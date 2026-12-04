@@ -1,0 +1,489 @@
+{
+ "scan_time_ct": "2026-12-04 16:30",
+ "window_start_ct": "2026-12-04 14:45",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-04 14:49",
+   "url": "https://x.com/SunriseTrader/status/2128954864697028864",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$ANT will put in a new closing high if holds near here",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128954864697028864",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 14:52",
+   "url": "https://x.com/3PeaksTrading/status/2128955681214697723",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Def seeing alot of call buyers today in Tech for Jan 8th expiration... plus the AVGO Feb $280 in the money calls for $12M\n\n$NVDA $AVGO $PLTR",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128955681214697723",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 14:52",
+   "url": "https://x.com/3PeaksTrading/status/2128955681214697723",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Def seeing alot of call buyers today in Tech for Jan 8th expiration... plus the AVGO Feb $280 in the money calls for $12M\n\n$NVDA $AVGO $PLTR",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128955681214697723",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 14:52",
+   "url": "https://x.com/3PeaksTrading/status/2128955681214697723",
+   "tickers": [
+    "PLTR"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Def seeing alot of call buyers today in Tech for Jan 8th expiration... plus the AVGO Feb $280 in the money calls for $12M\n\n$NVDA $AVGO $PLTR",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128955681214697723",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 14:55",
+   "url": "https://x.com/3PeaksTrading/status/2128956332682453292",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$3B to buy MOC imbalance here boosting some things into close",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128956332682453292",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-04 14:55",
+   "url": "https://x.com/SunriseTrader/status/2128956457135882699",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$MSFT holds on to the 200ma and the old er gap below.   See what next week brings",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128956457135882699",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 14:56",
+   "url": "https://x.com/3PeaksTrading/status/2128956720731070698",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "of course they are pinning at SPX 7300 after 3 straight days of 7400 pinning lol",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128956720731070698",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 14:57",
+   "url": "https://x.com/3PeaksTrading/status/2128956909135016344",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$ANT pops above 125 to close at highs... what a beast",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128956909135016344",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-04 15:04",
+   "url": "https://x.com/SunriseTrader/status/2128958734361907281",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "23/5 trading starts Dec 6",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128958734361907281",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-04 15:07",
+   "url": "https://x.com/SunriseTrader/status/2128959300584563182",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "23/5 trading and daily charts. https://t.co/exoCAk447G",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128959300584563182",
+   "reply_to_url": "https://x.com/SunriseTrader/status/2127847754907181272"
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-04 15:24",
+   "url": "https://x.com/JasonP138/status/2128963565885194252",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "The Revenge of Hard Assets | Holy Macro\n\nhttps://t.co/6shI02BbtB",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128963565885194252",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-04 15:37",
+   "url": "https://x.com/kpak82/status/2128967022986117523",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "I had a rough few months before September as I've mentioned before.  I did everything right - I waited for the best setups and still got beat during that time.\nBe aware that the market can make any of us look like fools at any time and do it relentlessly. \nOnly thing you can control is to slow things down and not trade as much during the beat down.\nSurvive. \nAnd then when your opportunity finally comes, you have to take full advantage (if you have any mental capital left) of every conviction play and not be afraid to lose.\nI recouped all my losses and had one of my best few months. This will allow me to keep playing. You keep going until the market finally knocks you out.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967022986117523",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "MAGS"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "NBIS"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "AND"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-04 15:39",
+   "url": "https://x.com/alphatrends/status/2128967364209524900",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Stock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ $SMH $SPY $NVDA $MAGS $MU $NBIS $AND $TSLA $SPCX risk management\n\nHAGW https://t.co/3czTb8EfcY",
+   "chart_notes": "Table image titled ALPHATRENDS.NET 'DECEMBER 4, 2026' with columns Yest, Today, Chg, Chg%, WK%, MTD%, YTD%. Rows: SPY 739.27 -> 728.08 (-1.51%, WK -0.03%), QQQ 672.16 -> 654.41 (-2.64%, WK +0.53%), IWM 276.71 -> 275.83 (-0.32%), SMH 467.19 -> 440.79 (-5.65%, WK +0.17%), XBI 164.62 -> 164.46, DIA 511.75 -> 507.56, XLF 56.60 -> 56.44, TLT 79.87 -> 80.51, XLE 62.82 -> 62.90, XLK 167.09 -> 160.76 (-3.79%), CL1! 84.27 -> 83.18, BTC 52,078 -> 48,522 (-6.83%, WK -18.05%). No trade levels, lines or pattern drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128967364209524900",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-04 15:51",
+   "url": "https://x.com/kpak82/status/2128970588261847408",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$VIX  +22% Boner https://t.co/hNEXtRzYrh https://t.co/C6FESXdGE0",
+   "chart_notes": "1-hour VIX chart (TradingView, Dec 4 16:51): green long-position style box from the Dec 3 low area up to about 22.45 with an up arrow, labeled +3.98 (21.56%); last 21.66. Embedded screenshot of the Dec 3 15:51 post '$VIX FAFO territory. Could see big boner soon.' No stop or target lines.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2128970588261847408",
+   "reply_to_url": "https://x.com/kpak82/status/2128593040243564636"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-04 15:59",
+   "url": "https://x.com/kpak82/status/2128972525560627445",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "When you win, you get people doing well. Feels good. But you try to stay focused and not get complacent.\nHopefully next week goes as planned and then I'll to relax a bit. https://t.co/5YUGKk63rV",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128972525560627445",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-04 16:03",
+   "url": "https://x.com/kpak82/status/2128973489335837108",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "When you win, you get people doing well. Feels good. But you try to stay focused and not get complacent.\nHopefully next week goes as planned and then I'll get to relax a bit. https://t.co/kXuEdICw3p",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128973489335837108",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-04 16:18",
+   "url": "https://x.com/kpak82/status/2128977370866442285",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "wow https://t.co/Kx2pEikfe6",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128977370866442285",
+   "reply_to_url": "https://x.com/liquidtrading/status/2128969279353782353"
+  }
+ ]
+}
