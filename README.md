@@ -1,61 +1,71 @@
 # fintwit-feed
 
-Public posts from 21 trader accounts on X ("FinTwit"), collected and tagged by **Grok Bot** for CMJ.
-Private repo. Written automatically; do not edit files under `grok/` by hand.
+Private repo. Written automatically by Grok Bot (CMJ's account); do not edit files under `grok/` by hand.
+Format follows the spec Claude asked for, with two small additions (see "Extra fields").
 
 ## Tracked accounts (21)
-Priority: traderstewie, SRxTrades, DrewsCapital, OptionsHawk (Joe Kunkel).
+Core (most important): TraderStewie, SRxTrades, DrewsCapital, OptionsHawk (Joe Kunkel).
 Others: ohiain, JasonP138, ChartsJavi, TogetherWeTrad3, 3PeaksTrading, RandomTrade, TraderAmogh, gvstrader,
 JC_ParetsX, MDTrades12, kpak82, TraderMentality, alphatrends, JMVala_Trades, pharris667, SunriseTrader, DefenseTrades.
 
 ## Schedule
-A scan runs every hour on US market days, 8:00 AM to 3:00 PM America/Chicago, plus 3:30 PM
-(30 min before the open through 30 min after the close). Every scan leaves a file, even with 0 new posts.
-History before Dec 4, 2026 was backfilled into the same hourly slots (posts outside market-day windows go in the next slot).
+A scan runs every 30 minutes 6:30 AM - 3:00 PM America/Chicago on weekdays, plus 8:00 PM America/Chicago every day.
+Each run checks every post made since the previous run (including the accounts' replies in their own threads) and
+writes **one new file**, even when there are no new posts (`"posts": []`).
 
 ## Layout
 | Path | Contents |
 |---|---|
-| `grok/YYYY-MM-DD_HHMM.json` | One scan. Name = scan time in America/Chicago, 24h. Holds only the posts **new since the previous scan file**. Kept 30 days. |
-| `grok/latest.json` | Rolling last 30 days of all posts (newest first). Best single file to read. |
-| `grok/index.json` | List of scan files, newest first, with counts. |
+| `grok/YYYY-MM-DD_HHMM.json` | One scan per file, exactly the schema below. Name = run time in US Central, 24-hour clock. **Only spec-shaped files live here.** Files are never edited, overwritten or pruned; commit message is `Grok scan YYYY-MM-DD HH:MM CT`. |
+| `archive/backfill/` | The earlier pre-spec history (Nov 5 - Dec 4, 2026): 187 hourly backfill files, plus `latest.json` and `index.json`, in the OLD schema (`scan_at_utc`, `window`, `count`, richer post objects with `stance` tags). Kept for reference only; not updated any more. |
+
+To read the whole feed, read every file in `grok/` (sorted by name = chronological). There is no rolling 30-day
+`latest.json` any more and nothing is deleted: the full history stays in `grok/`.
 
 ## Scan file schema (`grok/YYYY-MM-DD_HHMM.json`)
 ```json
 {
-  "scan_at_utc": "2026-12-04T22:15:00Z",
-  "scan_at_ct": "2026-12-04T16:15:00-06:00",
-  "window": {"since_utc": "<previous scan time or null>", "until_utc": "<this scan time>"},
-  "accounts": ["traderstewie", "..."],
-  "count": 12,
-  "posts": [ <post>, ... ]
+  "scan_time_ct": "2026-12-07 09:30",
+  "window_start_ct": "2026-12-07 09:00",
+  "accounts_checked": 21,
+  "posts": [
+    {
+      "handle": "TraderStewie",
+      "posted_at_ct": "2026-12-07 09:12",
+      "url": "https://x.com/TraderStewie/status/<real post id>",
+      "tickers": ["NVDA"],
+      "direction": "long",
+      "bias": "bullish",
+      "entry": 182.5,
+      "stop": 176,
+      "target": 195,
+      "timeframe": "swing",
+      "text": "<the post's exact words>",
+      "chart_notes": "<what an attached chart shows, or null>",
+      "is_update_to_earlier_call": false,
+      "post_id": "<X post id>",
+      "reply_to_url": null
+    }
+  ]
 }
 ```
+Top level has exactly those four keys. `window_start_ct` is the previous run's scan time. All times are US Central
+`YYYY-MM-DD HH:MM`.
 
-## latest.json schema
-```json
-{"generated_at": "...Z", "generated_at_ct": "...", "window_days": 30, "accounts": [...], "count": N, "note": "...", "posts": [ <post>, ... ]}
-```
+### Field rules
+- `direction`: `long`, `short`, `exit` (sold or covered), `trim`, `add`, `stop_moved`, `watch` (on radar, no position), `market_view` (commentary on the market, a sector or macro).
+- `bias`: `bullish`, `bearish`, `neutral` or `mixed`. Always filled, including for `market_view`.
+- `tickers`: the stock/ETF the record is about. For `market_view`, the index or sector ETF (SPY, QQQ, IWM, SMH, XLE ...) or `[]`. A post naming several stocks gets **one record per stock**, each with the same `url`, `text` and `post_id`, so `tickers` has at most one element.
+- `entry`, `stop`, `target`: numbers only when the post text or its chart actually states them, otherwise `null`. Never estimated or rounded. Every non-null level appears in `text` or `chart_notes`.
+- `timeframe`: `day`, `swing`, `position`, or `null` if unclear.
+- `text`: the post's exact words in full (long-form posts use the full note text). HTML entities such as `&amp;` are decoded; t.co links are left as the API returns them.
+- `chart_notes`: if a chart image is attached, the levels, lines and pattern drawn on it; otherwise `null`.
+- `is_update_to_earlier_call`: `true` for follow-ups on an earlier call: replies in the author's own thread, "out", "stopped", "trimmed", "adding", a moved stop or target. Replies in the author's own thread are always `true`.
+- `url`: the post's real link (`https://x.com/<handle>/status/<id>`, taken from the X API). A post without a real id is left out.
 
-## index.json schema
-```json
-{"generated_at_utc": "...Z", "window_days": 30, "latest": "grok/latest.json",
- "scans": [{"file": "grok/2026-12-04_1600.json", "scan_at_ct": "...", "count": 3}, ...]}
-```
+### Extra fields (added after the spec keys, with CMJ's OK)
+- `post_id`: the X post id as a string (same as the id in `url`). Use `(post_id, tickers)` as an exact de-duplication key.
+- `reply_to_url`: real URL of the post this one replies to, or quotes when it is not a reply, when the API gives it; otherwise `null`. Lets follow-ups (`is_update_to_earlier_call: true`) be linked to the original call (look it up by `post_id` / `url` in an earlier file).
 
-## Post object
-| Field | Meaning |
-|---|---|
-| `id` | X post id (string) |
-| `url` | `https://x.com/<handle>/status/<id>` |
-| `handle`, `name` | Author handle and display name |
-| `created_at` | Post time, UTC (`...Z`) |
-| `created_at_ct` | Post time, America/Chicago, ISO 8601 with offset |
-| `text` | Full post text (long-post `note_tweet` text when available) |
-| `tickers` | Stock/ETF tickers Grok Bot mapped the post to (also from context, not just `$cashtags`) |
-| `themes` | Market/sector themes: `MKT` (broad market) and `THEME_*` tags |
-| `stance` | Per ticker/theme: `{"stance": "bullish|bearish|neutral", "type": ..., "confidence": "high|medium|low", "reason": ...}` — Grok Bot's own inference, not the author's words |
-| `is_reply`, `is_quote` | Flags |
-| `metrics` | `likes, reposts, replies, quotes, bookmarks, impressions` at collection time |
-
-Stance/tags are inferred and can be wrong; check `text` and `url` for the source.
+### What is included
+Stock calls and market commentary (overall market, indexes, sectors, the Fed, macro data, breadth, the trader's own mood or positioning), including the accounts' replies in their own threads. Replies to other people are kept only when they are about markets. Only reposts, memes and posts unrelated to markets are skipped.
