@@ -4,6 +4,11 @@
  "latest": "grok/latest.json",
  "scans": [
   {
+   "file": "grok/2026-12-04_1616.json",
+   "scan_at_ct": "2026-12-04T16:16:00-06:00",
+   "count": 0
+  },
+  {
    "file": "grok/2026-12-04_1500.json",
    "scan_at_ct": "2026-12-04T15:00:00-06:00",
    "count": 21
