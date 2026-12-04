@@ -1,0 +1,888 @@
+{
+ "scan_at_utc": "2026-11-06T14:00:00Z",
+ "scan_at_ct": "2026-11-06T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-05T21:30:00Z",
+  "until_utc": "2026-11-06T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 23,
+ "posts": [
+  {
+   "id": "2118686904300544475",
+   "url": "https://x.com/OptionsHawk/status/2118686904300544475",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-06T12:48:15Z",
+   "created_at_ct": "2026-11-06T06:48:15-06:00",
+   "text": "Basically just needed to rotate to $ABNB and $SPOT for Q4",
+   "tickers": [
+    "ABNB",
+    "SPOT"
+   ],
+   "themes": [],
+   "stance": {
+    "SPOT": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "low",
+     "reason": "rotating into SPOT for Q4"
+    },
+    "ABNB": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "low",
+     "reason": "rotating into ABNB for Q4"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 8026
+   }
+  },
+  {
+   "id": "2118684006137184532",
+   "url": "https://x.com/OptionsHawk/status/2118684006137184532",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-06T12:36:44Z",
+   "created_at_ct": "2026-11-06T06:36:44-06:00",
+   "text": "$NET up 20%\n\nWith the tech complex getting wrecked yesterday and seeing NET was reporting A/H, strongly considering just going all-in on calls, one of the best Co's on the planet and hit extreme oversold into a catalyst...but tech just so ugly have kept little exposure to the",
+   "tickers": [
+    "NET"
+   ],
+   "themes": [],
+   "stance": {
+    "NET": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "up 20% on report; one of the best companies"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 2,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 8842
+   }
+  },
+  {
+   "id": "2118675987525255563",
+   "url": "https://x.com/pharris667/status/2118675987525255563",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-06T12:04:53Z",
+   "created_at_ct": "2026-11-06T06:04:53-06:00",
+   "text": "$VST\nGAAP third quarter 2026 Net Income of $1,140 million, including an unrealized gain from hedges expected to settle in future years of $559 million.\nAchieved more than 50% growth in Ongoing Operations Adjusted EBITDA1 to $2,378 million for the quarter compared to third quarter",
+   "tickers": [
+    "VST"
+   ],
+   "themes": [],
+   "stance": {
+    "VST": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 844
+   }
+  },
+  {
+   "id": "2118672676579631574",
+   "url": "https://x.com/pharris667/status/2118672676579631574",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-06T11:51:43Z",
+   "created_at_ct": "2026-11-06T05:51:43-06:00",
+   "text": "$LLY $HIMS Eli Lilly And Hims &amp; Hers Partner To Expand Access To Zepbound And  Orforglipron At Standard Self-Pay Prices\nBENZINGA  6:49 AM ET 11/6/2026",
+   "tickers": [
+    "HIMS",
+    "LLY"
+   ],
+   "themes": [],
+   "stance": {
+    "LLY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "HIMS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 741
+   }
+  },
+  {
+   "id": "2118668397114282393",
+   "url": "https://x.com/pharris667/status/2118668397114282393",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-06T11:34:43Z",
+   "created_at_ct": "2026-11-06T05:34:43-06:00",
+   "text": "** Gaming software provider Unity  Software $U has held recent talks to be acquired by a  consortium of investors including private equity firm Silver Lake  Partners and Saudi  Arabia's sovereign wealth fund PIF.",
+   "tickers": [
+    "U"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "U": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 710
+   }
+  },
+  {
+   "id": "2118666417931202844",
+   "url": "https://x.com/pharris667/status/2118666417931202844",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-06T11:26:51Z",
+   "created_at_ct": "2026-11-06T05:26:51-06:00",
+   "text": "$GOOGL Alphabet discloses $548 million worth of $QCOM Qualcomm stake\nREUTERS  6:13 AM ET 11/6/2026",
+   "tickers": [
+    "GOOGL",
+    "QCOM"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QCOM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 769
+   }
+  },
+  {
+   "id": "2118533370506617054",
+   "url": "https://x.com/kpak82/status/2118533370506617054",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T02:38:10Z",
+   "created_at_ct": "2026-11-05T20:38:10-06:00",
+   "text": "$PLTR cleaned up nicely. Smells better. https://t.co/MejdiaFISY https://t.co/wDc34tE0pR",
+   "tickers": [
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "PLTR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "victory lap on head and shoulders"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 38,
+    "reposts": 2,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 8832
+   }
+  },
+  {
+   "id": "2118531810854682650",
+   "url": "https://x.com/kpak82/status/2118531810854682650",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T02:31:58Z",
+   "created_at_ct": "2026-11-05T20:31:58-06:00",
+   "text": "$NVDA Some people will joke and say I just point the arrow down.\nThose people have no ambition to improve and figure out the \"why\" https://t.co/MDqfxKJPQ6 https://t.co/oQFCTcA26g",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 44,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 9054
+   }
+  },
+  {
+   "id": "2118507256308461866",
+   "url": "https://x.com/SRxTrades/status/2118507256308461866",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-06T00:54:24Z",
+   "created_at_ct": "2026-11-05T18:54:24-06:00",
+   "text": "caught a nice long on $NQ using this https://t.co/fKPQ8JsWff",
+   "tickers": [
+    "NQ"
+   ],
+   "themes": [],
+   "stance": {
+    "NQ": {
+     "stance": "bullish",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "caught a long"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4308
+   }
+  },
+  {
+   "id": "2118507035943653839",
+   "url": "https://x.com/SRxTrades/status/2118507035943653839",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-06T00:53:31Z",
+   "created_at_ct": "2026-11-05T18:53:31-06:00",
+   "text": "Some names on my list for this setup:\n\n$MRVL \n$SMH \n$LITE\n$STX \n$DDOG\n$COHR\n$EISC\n$PENG https://t.co/wZi8qSpcJL",
+   "tickers": [
+    "COHR",
+    "DDOG",
+    "EISC",
+    "LITE",
+    "MRVL",
+    "PENG",
+    "SMH",
+    "STX"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "COHR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "DDOG": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "EISC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "LITE": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "MRVL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "PENG": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "STX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 128,
+    "reposts": 7,
+    "replies": 14,
+    "quotes": 1,
+    "bookmarks": 63,
+    "impressions": 22196
+   }
+  },
+  {
+   "id": "2118504057392275540",
+   "url": "https://x.com/kpak82/status/2118504057392275540",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T00:41:41Z",
+   "created_at_ct": "2026-11-05T18:41:41-06:00",
+   "text": "$IBB $XLV  (daily) bearish reversals at ATHs. https://t.co/340e7GErJ5 https://t.co/RvjDRdugbH",
+   "tickers": [
+    "IBB",
+    "XLV"
+   ],
+   "themes": [],
+   "stance": {
+    "IBB": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "daily bearish reversal at ATHs"
+    },
+    "XLV": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "daily bearish reversal at ATHs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7267
+   }
+  },
+  {
+   "id": "2118501114916307153",
+   "url": "https://x.com/SRxTrades/status/2118501114916307153",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-06T00:30:00Z",
+   "created_at_ct": "2026-11-05T18:30:00-06:00",
+   "text": "A big spot I'm watching:\n\nPrevious all time high breakouts on many stocks\n\nThis is a good spot for the strongest names to try to build out and hold\n\n$QQQ $SMH getting very close\n\nMany individual names as these spots already https://t.co/LZj8uFDLjF",
+   "tickers": [
+    "QQQ",
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "watching prior ATH breakout retests"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "watching prior ATH breakout retests"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 110,
+    "reposts": 4,
+    "replies": 16,
+    "quotes": 3,
+    "bookmarks": 22,
+    "impressions": 36956
+   }
+  },
+  {
+   "id": "2118496391492403257",
+   "url": "https://x.com/kpak82/status/2118496391492403257",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T00:11:14Z",
+   "created_at_ct": "2026-11-05T18:11:14-06:00",
+   "text": "$AAOI Dont say there was no warning.\nIf someone tells you it was unexpected, they chose to ignore the monthly chart. Simple as that. https://t.co/OH22bzOYYi https://t.co/Cskl1xGj1O",
+   "tickers": [
+    "AAOI"
+   ],
+   "themes": [],
+   "stance": {
+    "AAOI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 30,
+    "reposts": 1,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 9029
+   }
+  },
+  {
+   "id": "2118495152922669184",
+   "url": "https://x.com/kpak82/status/2118495152922669184",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T00:06:18Z",
+   "created_at_ct": "2026-11-05T18:06:18-06:00",
+   "text": "$AAPL You know what's crazy and something you will likely never see happen again in your lifetime?\nThe largest company in the world held above daily 5ema after a market massacre where all the indices $SPY $QQQ $IWM $DJI  are at or below 200ema.",
+   "tickers": [
+    "AAPL",
+    "DJI",
+    "IWM",
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "IWM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "DJI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 103,
+    "reposts": 4,
+    "replies": 20,
+    "quotes": 2,
+    "bookmarks": 10,
+    "impressions": 13048
+   }
+  },
+  {
+   "id": "2118489719155937301",
+   "url": "https://x.com/kpak82/status/2118489719155937301",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T23:44:43Z",
+   "created_at_ct": "2026-11-05T17:44:43-06:00",
+   "text": "$SMH semiconductors (daily) \nIf you bought yesterday, you likely missed the big picture. https://t.co/ODxulEfJLz",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "buying the dip misses bearish big picture"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 50,
+    "reposts": 2,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 13,
+    "impressions": 11374
+   }
+  },
+  {
+   "id": "2118488490660724968",
+   "url": "https://x.com/kpak82/status/2118488490660724968",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T23:39:50Z",
+   "created_at_ct": "2026-11-05T17:39:50-06:00",
+   "text": "$MAGS major breakdown. Could chop around but it's now below the cage/safe space. https://t.co/vy0KvoprOw",
+   "tickers": [
+    "MAGS"
+   ],
+   "themes": [],
+   "stance": {
+    "MAGS": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "major breakdown below range"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7027
+   }
+  },
+  {
+   "id": "2118478979053355177",
+   "url": "https://x.com/DrewsCapital/status/2118478979053355177",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-05T23:02:02Z",
+   "created_at_ct": "2026-11-05T17:02:02-06:00",
+   "text": "$U SILVER LAKE, PIF HAVE HELD TALKS TO ACQUIRE UNITY SOFTWARE",
+   "tickers": [
+    "U"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "U": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "Silver Lake/PIF acquisition talks"
+    },
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1127
+   }
+  },
+  {
+   "id": "2118477131693031707",
+   "url": "https://x.com/kpak82/status/2118477131693031707",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T22:54:42Z",
+   "created_at_ct": "2026-11-05T16:54:42-06:00",
+   "text": "$DJI Dow Jones\nNasty bull trap. https://t.co/mrvcmDP28B",
+   "tickers": [
+    "DIA",
+    "DJI"
+   ],
+   "themes": [],
+   "stance": {
+    "DJI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "DIA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 2,
+    "replies": 12,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6441
+   }
+  },
+  {
+   "id": "2118473388176142415",
+   "url": "https://x.com/kpak82/status/2118473388176142415",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T22:39:49Z",
+   "created_at_ct": "2026-11-05T16:39:49-06:00",
+   "text": "$IWM reversal and big diarrhea dump. https://t.co/MExaL3fzXp https://t.co/EGwlrSsm2m",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6792
+   }
+  },
+  {
+   "id": "2118469426819510471",
+   "url": "https://x.com/kpak82/status/2118469426819510471",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T22:24:05Z",
+   "created_at_ct": "2026-11-05T16:24:05-06:00",
+   "text": "$QQQ (weekly) I guessed the correct candle for this week.\nI enjoy drawing random candles. https://t.co/topKd3C1gP",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 64,
+    "reposts": 2,
+    "replies": 13,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 8877
+   }
+  },
+  {
+   "id": "2118468411097317518",
+   "url": "https://x.com/kpak82/status/2118468411097317518",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T22:20:03Z",
+   "created_at_ct": "2026-11-05T16:20:03-06:00",
+   "text": "$QQQ yes, I believe Morpheus... in technical analysis🥹 https://t.co/DmWCthDGnX https://t.co/1Z94c3tQR1",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 43,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 10647
+   }
+  },
+  {
+   "id": "2118467029959118938",
+   "url": "https://x.com/kpak82/status/2118467029959118938",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T22:14:33Z",
+   "created_at_ct": "2026-11-05T16:14:33-06:00",
+   "text": "$MU down -17% more today. Holding and hoping for a bounce doesn't always work.\nBetter to start fresh and look for strong long setup opportunities rather than act in desperation. https://t.co/rIOrjMaePt",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "down 17% more; don't hold and hope"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 38,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6640
+   }
+  },
+  {
+   "id": "2118456555217825994",
+   "url": "https://x.com/kpak82/status/2118456555217825994",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T21:32:56Z",
+   "created_at_ct": "2026-11-05T15:32:56-06:00",
+   "text": "The problem with buying random dips without conviction is that it could dump a little big lower after your entry and then just chop sideways while you calls get burned with $VIX crush.\nThere are many ways the market can make things miserable for you.\nIf you are lost and down big,",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 86,
+    "reposts": 3,
+    "replies": 14,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 8443
+   }
+  }
+ ]
+}

@@ -1,0 +1,1979 @@
+{
+ "scan_at_utc": "2026-11-16T14:00:00Z",
+ "scan_at_ct": "2026-11-16T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-13T21:30:00Z",
+  "until_utc": "2026-11-16T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 55,
+ "posts": [
+  {
+   "id": "2122328175476969941",
+   "url": "https://x.com/DrewsCapital/status/2122328175476969941",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-16T13:57:22Z",
+   "created_at_ct": "2026-11-16T07:57:22-06:00",
+   "text": "$CGON up over 30% premarket on its Phase 3 bladder cancer data following all that recent size flow. \n\nThe PIVOT 006 trial showed a 68% improvement in recurrence free survival in intermediate risk bladder cancer, with a hazard ratio of 0.32 at 17 months of median follow up. It is https://t.co/OUpv7IZCj4",
+   "tickers": [
+    "CGON"
+   ],
+   "themes": [],
+   "stance": {
+    "CGON": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "high",
+     "reason": "Phase 3 bladder cancer data, +30% after size flow"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 929
+   }
+  },
+  {
+   "id": "2122324559806480771",
+   "url": "https://x.com/alphatrends/status/2122324559806480771",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-16T13:43:00Z",
+   "created_at_ct": "2026-11-16T07:43:00-06:00",
+   "text": "Earnings, Economic numbers and IPO $ANT for week of 11/16/26 https://t.co/ohHCiZBKH2",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 62,
+    "reposts": 6,
+    "replies": 2,
+    "quotes": 2,
+    "bookmarks": 9,
+    "impressions": 19194
+   }
+  },
+  {
+   "id": "2122314564683632778",
+   "url": "https://x.com/OptionsHawk/status/2122314564683632778",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-16T13:03:17Z",
+   "created_at_ct": "2026-11-16T07:03:17-06:00",
+   "text": "$CGON boom! Huge $$$ win to start the week!\n\nBeen all over it! https://t.co/LS0Sv0p7I2",
+   "tickers": [
+    "CGON"
+   ],
+   "themes": [],
+   "stance": {
+    "CGON": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "huge win on data"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 10958
+   }
+  },
+  {
+   "id": "2122303450365243867",
+   "url": "https://x.com/JC_ParetsX/status/2122303450365243867",
+   "handle": "JC_ParetsX",
+   "name": "JC_ParetsX",
+   "created_at": "2026-11-16T12:19:07Z",
+   "created_at_ct": "2026-11-16T06:19:07-06:00",
+   "text": "Here are some key levels I'll be watching this week in Nvidia. $168: where buyers showed up twice in the past year. $147: the old 2024 highs. In between, there's nothing but air, hope, and margin calls. $NVDA Earnings Tuesday after the close 👀 https://t.co/y4hWirEnKl",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 257,
+    "reposts": 13,
+    "replies": 6,
+    "quotes": 4,
+    "bookmarks": 42,
+    "impressions": 26208
+   }
+  },
+  {
+   "id": "2122190373976244484",
+   "url": "https://x.com/3PeaksTrading/status/2122190373976244484",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T04:49:48Z",
+   "created_at_ct": "2026-11-15T22:49:48-06:00",
+   "text": "You really have to wonder if this govt would eventually take a stake in $NVDA after this episode.. https://t.co/QU5tA6MyKK",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 38,
+    "reposts": 0,
+    "replies": 10,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 7038
+   }
+  },
+  {
+   "id": "2122169911237877876",
+   "url": "https://x.com/traderstewie/status/2122169911237877876",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-16T03:28:29Z",
+   "created_at_ct": "2026-11-15T21:28:29-06:00",
+   "text": "AOT Top Pick Strategy YTD +48.22% \n\nWeek 45:   $IBB  -2.43% \n(First selecion $TNA didn't trigger:\nTrade details in link below) \n\nTop Pick 2026 YTD: +48.22% \n\n2025: +10.19%\n\n2024: +37.46%\n\n2023: +131.86%\n\n2022: +115.74% (Bear market year)\n\nhttps://t.co/PNxyKwkZPw https://t.co/iPIB0POcNe",
+   "tickers": [
+    "IBB",
+    "MSTR",
+    "TNA"
+   ],
+   "themes": [],
+   "stance": {
+    "IBB": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "TNA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "MSTR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 43,
+    "reposts": 3,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 29138
+   }
+  },
+  {
+   "id": "2122169691116351732",
+   "url": "https://x.com/ohiain/status/2122169691116351732",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-16T03:27:37Z",
+   "created_at_ct": "2026-11-15T21:27:37-06:00",
+   "text": "Wasn't on X much this weekend, but apparently people are charging $25K to teach others how to trade? Insanity. I've been in the wrong biz, apparently, lol.\n\nAnyway, enough of that nonsense... heading into this week, we've got a lot of catalysts, including big boy $NVDA earnings https://t.co/5jaaYQUKhf",
+   "tickers": [
+    "NVDA",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 101,
+    "reposts": 3,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 64,
+    "impressions": 12934
+   }
+  },
+  {
+   "id": "2122157947203747918",
+   "url": "https://x.com/ohiain/status/2122157947203747918",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-16T02:40:57Z",
+   "created_at_ct": "2026-11-15T20:40:57-06:00",
+   "text": "$SPY pinched between ATH AVWAP + April 8th AVWAP.\n\nA close beyond either should signal buyer/seller aggression. Could build a HL this week, but I'm leaning toward LLs if Friday's low breaks.\n\nKeep it simple, no touch for me while we're chopping inside the Nov. 5th kill candle. https://t.co/ZboLpy7yB1",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "pinched between ATH AVWAP and April AVWAP"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 54,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 14,
+    "impressions": 9899
+   }
+  },
+  {
+   "id": "2122100270402576776",
+   "url": "https://x.com/alphatrends/status/2122100270402576776",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-15T22:51:45Z",
+   "created_at_ct": "2026-11-15T16:51:45-06:00",
+   "text": "Notes for the Friday video\n\nStock Market, Crypto &amp; Gold Analysis for Week Ending 11/13/26\n\n$SPY\n$QQQ\n$NVDA\n$IWM\n$XBI\n$SMH\n#Bitcoin\n$MAGS\n$NBIS\n$CBRS\n$CHA\n$GLD\netc https://t.co/zgfzJxxxJO https://t.co/pPqHiyMk8b",
+   "tickers": [
+    "BTC",
+    "CBRS",
+    "CHA",
+    "GLD",
+    "IWM",
+    "MAGS",
+    "NBIS",
+    "NVDA",
+    "QQQ",
+    "SMH",
+    "SPY",
+    "XBI"
+   ],
+   "themes": [
+    "THEME_BIO",
+    "THEME_CRYPTO",
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "IWM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "XBI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "MAGS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NBIS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "CBRS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "CHA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "GLD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "BTC": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_BIO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 59,
+    "reposts": 6,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 24,
+    "impressions": 19679
+   }
+  },
+  {
+   "id": "2122066659821105309",
+   "url": "https://x.com/JasonP138/status/2122066659821105309",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-15T20:38:12Z",
+   "created_at_ct": "2026-11-15T14:38:12-06:00",
+   "text": "$XBI https://t.co/Mhl5X2RT4P",
+   "tickers": [
+    "XBI"
+   ],
+   "themes": [
+    "THEME_BIO"
+   ],
+   "stance": {
+    "XBI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_BIO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 2408
+   }
+  },
+  {
+   "id": "2122039689989558407",
+   "url": "https://x.com/ohiain/status/2122039689989558407",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-15T18:51:02Z",
+   "created_at_ct": "2026-11-15T12:51:02-06:00",
+   "text": "$FROG closed last week +12.5%... trapped shorts covering fuel the momentum, the push into ATHs shows persistent demand, etc.\n\ncompression into a shakeout, then expansion- it's the same simple concepts playing out over &amp; over again. https://t.co/Q5CutLZrLU https://t.co/8t6LQAyqo0",
+   "tickers": [
+    "FROG"
+   ],
+   "themes": [],
+   "stance": {
+    "FROG": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 73,
+    "reposts": 3,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 19,
+    "impressions": 9747
+   }
+  },
+  {
+   "id": "2122024779796652144",
+   "url": "https://x.com/JasonP138/status/2122024779796652144",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-15T17:51:47Z",
+   "created_at_ct": "2026-11-15T11:51:47-06:00",
+   "text": "$XLE it aint pretty, but it's got potential. https://t.co/O4YUfz4AS5",
+   "tickers": [
+    "XLE"
+   ],
+   "themes": [],
+   "stance": {
+    "XLE": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 79,
+    "reposts": 4,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 10,
+    "impressions": 4486
+   }
+  },
+  {
+   "id": "2122007359660671239",
+   "url": "https://x.com/kpak82/status/2122007359660671239",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T16:42:34Z",
+   "created_at_ct": "2026-11-15T10:42:34-06:00",
+   "text": "$BTC is now below the 9 year uptrend line support extending up from June 2017 bottom.\nYou cant short it (too extended on the daily timeframe).\nYou cant go long (below major support, bearish until proven otherwise).\nSo it's a no touch chart for me as far as looking for short term",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "breakdown",
+     "confidence": "low",
+     "reason": "below 9-year uptrend but too extended to short"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 50,
+    "reposts": 2,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 8864
+   }
+  },
+  {
+   "id": "2122006470006833442",
+   "url": "https://x.com/kpak82/status/2122006470006833442",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T16:39:02Z",
+   "created_at_ct": "2026-11-15T10:39:02-06:00",
+   "text": "$BTC is now below the 9 year uptrend line support extending up from June 2017 bottom.\nYou can short it (too extended on the daily timeframe).\nYou cant go long (below major support, bearish until proven otherwise).\nSo it's a no touch chart for me as far as looking for short term",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "breakdown",
+     "confidence": "low",
+     "reason": "below 9-year uptrend but too extended to short"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4143
+   }
+  },
+  {
+   "id": "2121985151303565814",
+   "url": "https://x.com/kpak82/status/2121985151303565814",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T15:14:19Z",
+   "created_at_ct": "2026-11-15T09:14:19-06:00",
+   "text": "$BTC consolidation https://t.co/O6SkPHRXOc https://t.co/aP4ddpNpdp",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 29,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 8794
+   }
+  },
+  {
+   "id": "2121982953139908918",
+   "url": "https://x.com/ohiain/status/2121982953139908918",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-15T15:05:35Z",
+   "created_at_ct": "2026-11-15T09:05:35-06:00",
+   "text": "$APP is a textbook example of why I build a PEG list every earnings season.\n\nThis thing ripped nearly +50% in 3 days following a positive ER reaction, and instead of giving it all back while the market chops around, it's now building a tight multi day flag above its 9/21/50EMAs, https://t.co/ttgnLsvyE5 https://t.co/fWzW9AFHxl",
+   "tickers": [
+    "APP",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "APP": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "+50% post-earnings then tight flag above 9/21/50 EMA (PEG list)"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 364,
+    "reposts": 13,
+    "replies": 26,
+    "quotes": 3,
+    "bookmarks": 251,
+    "impressions": 37735
+   }
+  },
+  {
+   "id": "2121966260003168323",
+   "url": "https://x.com/kpak82/status/2121966260003168323",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T13:59:15Z",
+   "created_at_ct": "2026-11-15T07:59:15-06:00",
+   "text": "$XLF financial sector will be big problem for the market this coming week.\nIt closed right back into the mother of all resistances including the top of 27 year channel range.",
+   "tickers": [
+    "SPY",
+    "XLF"
+   ],
+   "themes": [],
+   "stance": {
+    "XLF": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 2,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7200
+   }
+  },
+  {
+   "id": "2121962618881540247",
+   "url": "https://x.com/kpak82/status/2121962618881540247",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T13:44:47Z",
+   "created_at_ct": "2026-11-15T07:44:47-06:00",
+   "text": "$NVDA the people that encouraged you to buy that all time high \"monster C&amp;H\" breakout?\nYeah, they fked you.\nTold you to buy when everyone is greedy at peak froth. https://t.co/2XEco4wQnQ https://t.co/KNjdLoA0Rk",
+   "tickers": [
+    "C",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "ATH cup and handle breakout bought at peak froth"
+    },
+    "C": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 66,
+    "reposts": 2,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 14,
+    "impressions": 11453
+   }
+  },
+  {
+   "id": "2121962370037924031",
+   "url": "https://x.com/kpak82/status/2121962370037924031",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T13:43:47Z",
+   "created_at_ct": "2026-11-15T07:43:47-06:00",
+   "text": "$NVDA the people that encourage you to buy that all time high \"monster C&amp;H\" breakout?\nYeah, they fked you.\nTold you to buy when everyone is greedy at peak froth. https://t.co/kwVE5fYP6k https://t.co/KNjdLoAyGS",
+   "tickers": [
+    "C",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "ATH cup and handle breakout bought at peak froth"
+    },
+    "C": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3759
+   }
+  },
+  {
+   "id": "2121958482543022167",
+   "url": "https://x.com/kpak82/status/2121958482543022167",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T13:28:20Z",
+   "created_at_ct": "2026-11-15T07:28:20-06:00",
+   "text": "$ETH (weekly) We are selling off following a major bull trap.\nBig picture, we are likely going to trend downward.\nShort term, we could get consolidation. https://t.co/cNgdz3TeAC",
+   "tickers": [
+    "ETH"
+   ],
+   "themes": [],
+   "stance": {
+    "ETH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 40,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 8549
+   }
+  },
+  {
+   "id": "2121955063174156738",
+   "url": "https://x.com/kpak82/status/2121955063174156738",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T13:14:45Z",
+   "created_at_ct": "2026-11-15T07:14:45-06:00",
+   "text": "If you're using Claude, you know Anthropic. They just filed for IPO.\nWhile waiting for the ticker, moomoo is offering a reward of up to $1k in Anthropic / $ANT stock to new users. Click below to claim.",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 6,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 13,
+    "impressions": 106063
+   }
+  },
+  {
+   "id": "2121844610599411957",
+   "url": "https://x.com/kpak82/status/2121844610599411957",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T05:55:51Z",
+   "created_at_ct": "2026-11-14T23:55:51-06:00",
+   "text": "If you like bearish reversals, watch $IYR real estate sector this week.\nLikely going to see red this week after 6 straight weeks higher.",
+   "tickers": [
+    "IYR"
+   ],
+   "themes": [],
+   "stance": {
+    "IYR": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "likely bearish reversal after 6 straight up weeks"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 4,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7915
+   }
+  },
+  {
+   "id": "2121841398823440878",
+   "url": "https://x.com/kpak82/status/2121841398823440878",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T05:43:06Z",
+   "created_at_ct": "2026-11-14T23:43:06-06:00",
+   "text": "$IGV Tech software sector (weekly)\nLooks ready for more pain. https://t.co/gRbUK67sPm",
+   "tickers": [
+    "IGV"
+   ],
+   "themes": [],
+   "stance": {
+    "IGV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 2,
+    "bookmarks": 5,
+    "impressions": 7468
+   }
+  },
+  {
+   "id": "2121838833281212420",
+   "url": "https://x.com/kpak82/status/2121838833281212420",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T05:32:54Z",
+   "created_at_ct": "2026-11-14T23:32:54-06:00",
+   "text": "$HGX housing sector  (weekly) bearish engulfing reversal.\n*High five* https://t.co/17Nkcx4Zzl https://t.co/5NyzMUuWZB",
+   "tickers": [
+    "HGX"
+   ],
+   "themes": [],
+   "stance": {
+    "HGX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "weekly bearish engulfing reversal"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6499
+   }
+  },
+  {
+   "id": "2121830955510092051",
+   "url": "https://x.com/traderstewie/status/2121830955510092051",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-15T05:01:36Z",
+   "created_at_ct": "2026-11-14T23:01:36-06:00",
+   "text": "When in doubt, zoom out ... \n\n$Nasdaq https://t.co/MwkMu8thv0",
+   "tickers": [
+    "NASDAQ",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "NASDAQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "zoom out"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 919,
+    "reposts": 97,
+    "replies": 46,
+    "quotes": 8,
+    "bookmarks": 194,
+    "impressions": 182986
+   }
+  },
+  {
+   "id": "2121813395066528060",
+   "url": "https://x.com/kpak82/status/2121813395066528060",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T03:51:49Z",
+   "created_at_ct": "2026-11-14T21:51:49-06:00",
+   "text": "$TSLA Dark cloud cover at major resistance zone. https://t.co/Og5EhjOQd4",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 41,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 6,
+    "impressions": 22566
+   }
+  },
+  {
+   "id": "2121807400315310284",
+   "url": "https://x.com/kpak82/status/2121807400315310284",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T03:28:00Z",
+   "created_at_ct": "2026-11-14T21:28:00-06:00",
+   "text": "$TSLA is a ticking time bomb with lots of compression on the weekly chart. Has potential to get  ugly.",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 82,
+    "reposts": 0,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 15198
+   }
+  },
+  {
+   "id": "2121795611242504249",
+   "url": "https://x.com/kpak82/status/2121795611242504249",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T02:41:09Z",
+   "created_at_ct": "2026-11-14T20:41:09-06:00",
+   "text": "$BTC hit the bottom of 4 month range/support so likely consolidate here for a bit.",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 56,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 18432
+   }
+  },
+  {
+   "id": "2121766800589205889",
+   "url": "https://x.com/kpak82/status/2121766800589205889",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-15T00:46:40Z",
+   "created_at_ct": "2026-11-14T18:46:40-06:00",
+   "text": "$BTC (weekly) shared the top reversal 1 month ago. https://t.co/aUbSnnksuW https://t.co/h6As6Yrhg5",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 48,
+    "reposts": 3,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 8327
+   }
+  },
+  {
+   "id": "2121689556294500853",
+   "url": "https://x.com/kpak82/status/2121689556294500853",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T19:39:43Z",
+   "created_at_ct": "2026-11-14T13:39:43-06:00",
+   "text": "$SPCX looks ready to take a dump.\nHas not been able to take off with Gandalf in the way.\nIf it does not get through Gandalf early next week, it's dumping into the underworld. https://t.co/zvZgo0MQAu",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "can't clear resistance; dump if not through early next week"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 48,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 13,
+    "impressions": 8605
+   }
+  },
+  {
+   "id": "2121686340920328467",
+   "url": "https://x.com/kpak82/status/2121686340920328467",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T19:26:57Z",
+   "created_at_ct": "2026-11-14T13:26:57-06:00",
+   "text": "$SPCX shared the top resistance zone before -30% decline. https://t.co/BluPOz9Brw https://t.co/xOscT3mKmp",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "victory lap on top call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 21,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 8204
+   }
+  },
+  {
+   "id": "2121673643520659691",
+   "url": "https://x.com/kpak82/status/2121673643520659691",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T18:36:30Z",
+   "created_at_ct": "2026-11-14T12:36:30-06:00",
+   "text": "Prediction for Friday:\n$AMZN weekly evening star reversal at megaphone and double top resistance.",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 47,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 11908
+   }
+  },
+  {
+   "id": "2121649270373974270",
+   "url": "https://x.com/TogetherWeTrad3/status/2121649270373974270",
+   "handle": "TogetherWeTrad3",
+   "name": "TogetherWeTrad3",
+   "created_at": "2026-11-14T16:59:39Z",
+   "created_at_ct": "2026-11-14T10:59:39-06:00",
+   "text": "$BTC absolutely demolished. Wow",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 336
+   }
+  },
+  {
+   "id": "2121641071683747872",
+   "url": "https://x.com/kpak82/status/2121641071683747872",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T16:27:04Z",
+   "created_at_ct": "2026-11-14T10:27:04-06:00",
+   "text": "$NVDA RSI still most oversold in 7 years which means you shouldnt try to short this.\nWhy? b/c its not a good chart to short and you have a choice to choose the best/better setups.\n\nWhy not go long?\nYou need more than just RSI to enter a trade.\nAnd most importantly, Rule #1 dont https://t.co/9gKLaN5NQO https://t.co/54UNRH1aE4",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "too oversold to short, not enough to go long"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 81,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 10721
+   }
+  },
+  {
+   "id": "2121637411666972866",
+   "url": "https://x.com/kpak82/status/2121637411666972866",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T16:12:31Z",
+   "created_at_ct": "2026-11-14T10:12:31-06:00",
+   "text": "$NVDA earnings Tuesday will be important as it could save it from further damage or potentially bring it into bear territory.\nWe closed below 1 year range this week and bounce off a key breakout backtest support level.\nIf we dont reclaim the 1 yr range and break this key support",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "closed below 1-year range; earnings decide if bear territory"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 45,
+    "reposts": 0,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 8992
+   }
+  },
+  {
+   "id": "2121635563404927428",
+   "url": "https://x.com/kpak82/status/2121635563404927428",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T16:05:11Z",
+   "created_at_ct": "2026-11-14T10:05:11-06:00",
+   "text": "If youre looking for a relief bounce from $NVDA, it already gave you +14% 2 day move from the lows which is a massive short term move for the 2nd largest company in the world. https://t.co/pAXBb58yrJ",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "relief bounce already +14% in 2 days"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 59,
+    "reposts": 0,
+    "replies": 9,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 19331
+   }
+  },
+  {
+   "id": "2121628902153998409",
+   "url": "https://x.com/kpak82/status/2121628902153998409",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T15:38:42Z",
+   "created_at_ct": "2026-11-14T09:38:42-06:00",
+   "text": "$BTC continuing to bleed.\nI took profit on my short position yesterday. Do I have fomo? No b/c if I held longer under extreme oversold condition, I'd be breaking my rules. Always operate the same way when conditions are met.\nAlso now I can plan and look forward to the eventual https://t.co/oTwjrObrqW",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "took profit on short at extreme oversold"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 39,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6873
+   }
+  },
+  {
+   "id": "2121589417856905431",
+   "url": "https://x.com/pharris667/status/2121589417856905431",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-14T13:01:49Z",
+   "created_at_ct": "2026-11-14T07:01:49-06:00",
+   "text": "Nov 14,2026 Nike $NKE will hold a highly-anticipated Investor Day event. Analysts say with the bar low, the athletic apparel giant could regain the confidence of investors with a strong update on the performance franchise, innovation pipeline, and margin recovery plan.",
+   "tickers": [
+    "NKE"
+   ],
+   "themes": [],
+   "stance": {
+    "NKE": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "Investor Day with low bar could restore confidence"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 916
+   }
+  },
+  {
+   "id": "2121563446382612541",
+   "url": "https://x.com/pharris667/status/2121563446382612541",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-14T11:18:37Z",
+   "created_at_ct": "2026-11-14T05:18:37-06:00",
+   "text": "$MSFT on Nov. 17, The three-day Microsoft Ignite event begins in San Francisco and online. As Microsoft's premier event for IT professionals and developers, the conference will highlight breakthroughs in AI integration, Copilot apps, cloud architecture, and cybersecurity.",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [
+    "THEME_AI",
+    "THEME_CYBER"
+   ],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CYBER": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 883
+   }
+  },
+  {
+   "id": "2121479903564431660",
+   "url": "https://x.com/kpak82/status/2121479903564431660",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T05:46:38Z",
+   "created_at_ct": "2026-11-13T23:46:38-06:00",
+   "text": "$DXY after chopping sideways for 5 weeks, clean breakout above weekly 200sma.\nHistorically, DXY starts major sustained uptrends after break away from 200ema.",
+   "tickers": [
+    "DXY"
+   ],
+   "themes": [],
+   "stance": {
+    "DXY": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "clean breakout above weekly 200 SMA after 5 weeks chop"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 43,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 6368
+   }
+  },
+  {
+   "id": "2121479720780919259",
+   "url": "https://x.com/kpak82/status/2121479720780919259",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T05:45:55Z",
+   "created_at_ct": "2026-11-13T23:45:55-06:00",
+   "text": "$DXY after chopping sideways for 5 weeks, clean breakout above weekly 200ema.\nHistorically, DXY starts major sustained uptrends after break away from 200ema.",
+   "tickers": [
+    "DXY"
+   ],
+   "themes": [],
+   "stance": {
+    "DXY": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "clean breakout above weekly 200 EMA after 5 weeks chop"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3620
+   }
+  },
+  {
+   "id": "2121477356120584291",
+   "url": "https://x.com/kpak82/status/2121477356120584291",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T05:36:31Z",
+   "created_at_ct": "2026-11-13T23:36:31-06:00",
+   "text": "$DXY https://t.co/ZZ9JsQDuGV https://t.co/vxIMwT6DPB",
+   "tickers": [
+    "DXY"
+   ],
+   "themes": [],
+   "stance": {
+    "DXY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6702
+   }
+  },
+  {
+   "id": "2121475535150985724",
+   "url": "https://x.com/kpak82/status/2121475535150985724",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T05:29:17Z",
+   "created_at_ct": "2026-11-13T23:29:17-06:00",
+   "text": "$NVDA earnings on Tuesday.\nEven if it pops +15% following earnings, the monthly candle will still be ugly.\nIt would be cruel if they dump it after earnings with everyone holding on to hope that earnings will dig them out of the hole. https://t.co/iYsBFpe4C8",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 44,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 9065
+   }
+  },
+  {
+   "id": "2121435496458961132",
+   "url": "https://x.com/kpak82/status/2121435496458961132",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T02:50:11Z",
+   "created_at_ct": "2026-11-13T20:50:11-06:00",
+   "text": "$QQQ failed back below daily 5/9ema and 200ema/sma today.  \nCould be nothing but we held above them for 2 days as support and everyone got super horny/excited/bullish about that.  Now breached below, so it should be a bearish development.  \nWe'll find out Monday. FAFO",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "failed back below daily 5/9 EMA and 200 EMA/SMA"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 62,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 9246
+   }
+  },
+  {
+   "id": "2121429842604196041",
+   "url": "https://x.com/kpak82/status/2121429842604196041",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T02:27:43Z",
+   "created_at_ct": "2026-11-13T20:27:43-06:00",
+   "text": "$SPY Pro tip. Not really. Basic knowledge:\nWhen daily 5/9/20/50/100ema are converged all together and you pick the wrong side, you get run over.\nMarket had a choppy quiet 3 days around these ema's.\nIt usually leads to either boner or diarrhea dump.\nExpect diarrhea dump Monday or",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 161,
+    "reposts": 3,
+    "replies": 10,
+    "quotes": 1,
+    "bookmarks": 52,
+    "impressions": 25324
+   }
+  },
+  {
+   "id": "2121420988889891076",
+   "url": "https://x.com/kpak82/status/2121420988889891076",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T01:52:32Z",
+   "created_at_ct": "2026-11-13T19:52:32-06:00",
+   "text": "If you had a million dollar to bet with, why would you bet on it with something so cheap? Based off news that's already made public.\nThat means thats all you got in your toolbox.\nI would be embarassed for myself.\nYou couldve bet on $ES_F with 10 point stop and got +130 points https://t.co/6u7fEhmqAS https://t.co/mXnVaTkk3P",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 8850
+   }
+  },
+  {
+   "id": "2121416652759941270",
+   "url": "https://x.com/kpak82/status/2121416652759941270",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T01:35:18Z",
+   "created_at_ct": "2026-11-13T19:35:18-06:00",
+   "text": "Wow. the way people throw money around is wild.\nPeople acting like this event crashed the market and now we're headed toward ATHs.\n$ES_F was only down -25 points when it closed up so I guess it'll open flat now that this issues is resolved. https://t.co/Y4Z2UKY1XA",
+   "tickers": [
+    "F",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 27,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 9547
+   }
+  },
+  {
+   "id": "2121412879408849069",
+   "url": "https://x.com/kpak82/status/2121412879408849069",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-14T01:20:19Z",
+   "created_at_ct": "2026-11-13T19:20:19-06:00",
+   "text": "$BTC (monthly) so far got the prediction candle I anticipate 2 weeks ago. https://t.co/1cEhYvFYZA",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 33,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7950
+   }
+  },
+  {
+   "id": "2121397218087448903",
+   "url": "https://x.com/traderstewie/status/2121397218087448903",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-14T00:18:05Z",
+   "created_at_ct": "2026-11-13T18:18:05-06:00",
+   "text": "@FluxCapacityInv Yes, $U did a decent PEG last week. Nice find",
+   "tickers": [
+    "U"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "U": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "decent post-earnings gap"
+    },
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 824
+   }
+  },
+  {
+   "id": "2121393606791463113",
+   "url": "https://x.com/ohiain/status/2121393606791463113",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-14T00:03:44Z",
+   "created_at_ct": "2026-11-13T18:03:44-06:00",
+   "text": "I'm 22 years old and starting to think I've already lived through 4 different historical eras this month alone.\n\n- Big Tech/AI earnings + guidance disappointments\n- Jensen Huang resignation as $NVDA CEO\n- US midterm elections: Democratic sweep\n- Middle East/Iran-related oil",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 84,
+    "reposts": 3,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 9747
+   }
+  },
+  {
+   "id": "2121380985413701764",
+   "url": "https://x.com/3PeaksTrading/status/2121380985413701764",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T23:13:34Z",
+   "created_at_ct": "2026-11-13T17:13:34-06:00",
+   "text": "$DRAM big late day buyer today for 30,000 April $57 calls at $2.86.. nearly $10M betting on a memory rebound into early next year",
+   "tickers": [
+    "DRAM"
+   ],
+   "themes": [],
+   "stance": {
+    "DRAM": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 47,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 18,
+    "impressions": 6444
+   }
+  },
+  {
+   "id": "2121368238051164178",
+   "url": "https://x.com/kpak82/status/2121368238051164178",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T22:22:55Z",
+   "created_at_ct": "2026-11-13T16:22:55-06:00",
+   "text": "$AMD if you chased this, you unfortunately have zero discipline and impulse control.\nTherefore, you are likely fked. https://t.co/Fa0XNg4Vg0",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 117,
+    "reposts": 4,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 16,
+    "impressions": 29291
+   }
+  },
+  {
+   "id": "2121358653332828609",
+   "url": "https://x.com/kpak82/status/2121358653332828609",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T21:44:50Z",
+   "created_at_ct": "2026-11-13T15:44:50-06:00",
+   "text": "$SPY $SPX $ES_F (daily) moving as anticipated. https://t.co/71iFpF0Wbn",
+   "tickers": [
+    "F",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7959
+   }
+  },
+  {
+   "id": "2121356775517827194",
+   "url": "https://x.com/traderstewie/status/2121356775517827194",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-13T21:37:22Z",
+   "created_at_ct": "2026-11-13T15:37:22-06:00",
+   "text": "$ZETA \n\nOnly new addition to the PEG watchlist this week! One of the stronger tech(software) sector stocks out there right now! Beat earnings estimates and raised guidance. Stock reacted accordingly. \n\nDefinitely one to watch going forward! https://t.co/puweYbvpop",
+   "tickers": [
+    "ZETA"
+   ],
+   "themes": [],
+   "stance": {
+    "ZETA": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "medium",
+     "reason": "beat and raised guidance; PEG watchlist"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 113,
+    "reposts": 9,
+    "replies": 16,
+    "quotes": 0,
+    "bookmarks": 38,
+    "impressions": 29734
+   }
+  },
+  {
+   "id": "2121356611759554647",
+   "url": "https://x.com/alphatrends/status/2121356611759554647",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-13T21:36:43Z",
+   "created_at_ct": "2026-11-13T15:36:43-06:00",
+   "text": "Stock Market, Crypto &amp; Gold Analysis for Week Ending 11/13/26\n\n$SPY $QQQ $NVDA $IWM $XBI $SMH #Bitcoin $MAGS $NBIS $CBRS $CHA $GLD etc https://t.co/Gk5DIZGgU0",
+   "tickers": [
+    "BTC",
+    "CBRS",
+    "CHA",
+    "GLD",
+    "IWM",
+    "MAGS",
+    "NBIS",
+    "NVDA",
+    "QQQ",
+    "SMH",
+    "SPY",
+    "XBI"
+   ],
+   "themes": [
+    "THEME_BIO",
+    "THEME_CRYPTO",
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "IWM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "XBI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "MAGS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NBIS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "CBRS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "CHA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "GLD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "BTC": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_BIO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 159,
+    "reposts": 14,
+    "replies": 10,
+    "quotes": 2,
+    "bookmarks": 50,
+    "impressions": 40323
+   }
+  }
+ ]
+}

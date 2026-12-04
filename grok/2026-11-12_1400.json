@@ -1,0 +1,262 @@
+{
+ "scan_at_utc": "2026-11-12T20:00:00Z",
+ "scan_at_ct": "2026-11-12T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-12T19:00:00Z",
+  "until_utc": "2026-11-12T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2120969621897367592",
+   "url": "https://x.com/ohiain/status/2120969621897367592",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T19:58:58Z",
+   "created_at_ct": "2026-11-12T13:58:58-06:00",
+   "text": "$U is knocking on the door of a 1,600+ day multi-year base b/o + Stage 1 → Stage 2 transition after a positive reaction to ER.\n\n&gt; 50, this thing could really get moving... love the exposure to gaming, AI-powered 3D/digital advertising.\n\nfrom compression comes... ??\n\nChart: $U. https://t.co/lfcY5YYdTK",
+   "tickers": [
+    "U"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "U": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "high",
+     "reason": "positive ER reaction; 1,600-day base breakout, Stage 1 to 2; over 50"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 93,
+    "reposts": 3,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 37,
+    "impressions": 11417
+   }
+  },
+  {
+   "id": "2120968148447117652",
+   "url": "https://x.com/OptionsHawk/status/2120968148447117652",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-12T19:53:06Z",
+   "created_at_ct": "2026-11-12T13:53:06-06:00",
+   "text": "Nvidia $NVDA employees updating their Facebook https://t.co/sYexf21ZlV",
+   "tickers": [
+    "META",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "META": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 2,
+    "bookmarks": 0,
+    "impressions": 8336
+   }
+  },
+  {
+   "id": "2120967260076757472",
+   "url": "https://x.com/DrewsCapital/status/2120967260076757472",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-12T19:49:35Z",
+   "created_at_ct": "2026-11-12T13:49:35-06:00",
+   "text": "TeraWulf $WULF 6100 January 2029 $13 calls bought $6.65",
+   "tickers": [
+    "WULF"
+   ],
+   "themes": [],
+   "stance": {
+    "WULF": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "6,100 Jan-2029 $13 calls bought"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 324
+   }
+  },
+  {
+   "id": "2120965284454420946",
+   "url": "https://x.com/kpak82/status/2120965284454420946",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T19:41:44Z",
+   "created_at_ct": "2026-11-12T13:41:44-06:00",
+   "text": "$NVDA  \n\"with great power comes great responsibility\"\n-Uncle Ben https://t.co/4t3p9Gczuz https://t.co/34hIeeniIy",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6122
+   }
+  },
+  {
+   "id": "2120964592931389574",
+   "url": "https://x.com/kpak82/status/2120964592931389574",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T19:38:59Z",
+   "created_at_ct": "2026-11-12T13:38:59-06:00",
+   "text": "$IWM bearish evening star reversal with fail back below 50ema.",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "bearish evening star, failed back below 50 EMA"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6725
+   }
+  },
+  {
+   "id": "2120963349789987104",
+   "url": "https://x.com/OptionsHawk/status/2120963349789987104",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-12T19:34:02Z",
+   "created_at_ct": "2026-11-12T13:34:02-06:00",
+   "text": "I am willing to accept the $NVDA CEO role under 3 conditions\n\n1) 8 Figure Salary\n2) No Work Required\n3) There are many Honeypot attempts",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 7529
+   }
+  },
+  {
+   "id": "2120957548451000452",
+   "url": "https://x.com/3PeaksTrading/status/2120957548451000452",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T19:10:59Z",
+   "created_at_ct": "2026-11-12T13:10:59-06:00",
+   "text": "$MSFT bouncing right back off lows from that headline",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4355
+   }
+  }
+ ]
+}

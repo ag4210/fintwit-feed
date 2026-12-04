@@ -1,0 +1,65 @@
+{
+ "scan_at_utc": "2026-11-16T20:00:00Z",
+ "scan_at_ct": "2026-11-16T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-16T19:00:00Z",
+  "until_utc": "2026-11-16T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 1,
+ "posts": [
+  {
+   "id": "2122405689100521708",
+   "url": "https://x.com/traderstewie/status/2122405689100521708",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-16T19:05:23Z",
+   "created_at_ct": "2026-11-16T13:05:23-06:00",
+   "text": "This $GDYN is definitely a big stand out today! \n\nhttps://t.co/LR6NDu1r39\n\nVery impressive Relative Strength \n\n#IBDpartner https://t.co/mUhmNe0CYr https://t.co/JK3W7RMWUw",
+   "tickers": [
+    "GDYN"
+   ],
+   "themes": [],
+   "stance": {
+    "GDYN": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "standout relative strength"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 80,
+    "reposts": 6,
+    "replies": 7,
+    "quotes": 2,
+    "bookmarks": 28,
+    "impressions": 43321
+   }
+  }
+ ]
+}

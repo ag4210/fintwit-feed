@@ -1,0 +1,150 @@
+{
+ "scan_at_utc": "2026-11-17T19:00:00Z",
+ "scan_at_ct": "2026-11-17T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-17T18:00:00Z",
+  "until_utc": "2026-11-17T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2122766245166805483",
+   "url": "https://x.com/traderstewie/status/2122766245166805483",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-17T18:58:06Z",
+   "created_at_ct": "2026-11-17T12:58:06-06:00",
+   "text": "More impressive Relative Strength in $GDYN as the post-PEG bull flag pattern firms up https://t.co/N20eX1KdQm https://t.co/4wTwrE20ok",
+   "tickers": [
+    "GDYN"
+   ],
+   "themes": [],
+   "stance": {
+    "GDYN": {
+     "stance": "bullish",
+     "type": "pattern",
+     "confidence": "medium",
+     "reason": "relative strength as the post-PEG bull flag firms"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 100,
+    "reposts": 6,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 20,
+    "impressions": 27592
+   }
+  },
+  {
+   "id": "2122759141441867893",
+   "url": "https://x.com/traderstewie/status/2122759141441867893",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-17T18:29:52Z",
+   "created_at_ct": "2026-11-17T12:29:52-06:00",
+   "text": "We got a full retest on $Nasdaq with MACD/RSI still present and we also got another VXX spike at a double top. Bounce scenario still on. \n\n$NVDA earnings after the close might be a potential catalyst https://t.co/ILzM1O9oyl https://t.co/NvQuBKhp8M",
+   "tickers": [
+    "NASDAQ",
+    "NVDA",
+    "QQQ",
+    "VXX"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "Nasdaq full retest with MACD/RSI divergence and VXX double top; NVDA earnings as catalyst"
+    },
+    "NASDAQ": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low"
+    },
+    "VXX": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 280,
+    "reposts": 17,
+    "replies": 18,
+    "quotes": 3,
+    "bookmarks": 39,
+    "impressions": 84239
+   }
+  },
+  {
+   "id": "2122758607087538643",
+   "url": "https://x.com/3PeaksTrading/status/2122758607087538643",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T18:27:45Z",
+   "created_at_ct": "2026-11-17T12:27:45-06:00",
+   "text": "$SPX 7350 gamma acting as magnet on the way up just as it did on way down from 7400 hmm. https://t.co/dXe1NT3brH",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4050
+   }
+  }
+ ]
+}

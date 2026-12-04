@@ -1,0 +1,106 @@
+{
+ "scan_at_utc": "2026-11-18T17:00:00Z",
+ "scan_at_ct": "2026-11-18T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-18T16:00:00Z",
+  "until_utc": "2026-11-18T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2123096661014491164",
+   "url": "https://x.com/ohiain/status/2123096661014491164",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-18T16:51:03Z",
+   "created_at_ct": "2026-11-18T10:51:03-06:00",
+   "text": "7 months ago, I wrote a detailed article about how I use $VIX to navigate any market.\n\n~ High $VIX = storm → unpredictable, erratic, no continuity.\n\n~ Low $VIX = highway → trends build, more follow-through, structure holds.\n\nknow the environment before risking $$. https://t.co/0wy8bHeYDM https://t.co/gBA1tEqdwC",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 149,
+    "reposts": 14,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 146,
+    "impressions": 12301
+   }
+  },
+  {
+   "id": "2123094778153980227",
+   "url": "https://x.com/3PeaksTrading/status/2123094778153980227",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T16:43:34Z",
+   "created_at_ct": "2026-11-18T10:43:34-06:00",
+   "text": "Still wild that breadth is nearly green with $RSP flat and this VIX future still -2% but off the lows. \n\nseems like $ANT IPO today also causing some Tech selling to raise cash perhaps",
+   "tickers": [
+    "ANT",
+    "RSP",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4433
+   }
+  }
+ ]
+}

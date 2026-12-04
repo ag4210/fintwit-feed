@@ -1,0 +1,267 @@
+{
+ "scan_at_utc": "2026-11-20T16:00:00Z",
+ "scan_at_ct": "2026-11-20T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-20T15:00:00Z",
+  "until_utc": "2026-11-20T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2123806681838518694",
+   "url": "https://x.com/kpak82/status/2123806681838518694",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T15:52:26Z",
+   "created_at_ct": "2026-11-20T09:52:26-06:00",
+   "text": "$TSLA Dont say there was no warning. I even spent 5 minutes to make the meme. https://t.co/M4smDJdmrE",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 36,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 6031
+   }
+  },
+  {
+   "id": "2123805157532266524",
+   "url": "https://x.com/OptionsHawk/status/2123805157532266524",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-20T15:46:22Z",
+   "created_at_ct": "2026-11-20T09:46:22-06:00",
+   "text": "$QQQ volume pocket short that opened at 703 now filling, stronger at 610-615 but some support now at 38.2% Fib as well https://t.co/CAXHxHQPb6",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "target",
+     "confidence": "low",
+     "reason": "volume pocket short from 703 filling; support at 38.2% fib"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 7245
+   }
+  },
+  {
+   "id": "2123803527008977075",
+   "url": "https://x.com/kpak82/status/2123803527008977075",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T15:39:53Z",
+   "created_at_ct": "2026-11-20T09:39:53-06:00",
+   "text": "So many fun charts and setups this week.\n$TSLA (daily) bearish breakdown. https://t.co/EY0eavFvei",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "daily bearish breakdown"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5751
+   }
+  },
+  {
+   "id": "2123802390424154420",
+   "url": "https://x.com/3PeaksTrading/status/2123802390424154420",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T15:35:22Z",
+   "created_at_ct": "2026-11-20T09:35:22-06:00",
+   "text": "$COST up another +2.2% as staple name strong for weeks",
+   "tickers": [
+    "COST"
+   ],
+   "themes": [],
+   "stance": {
+    "COST": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "staple strong for weeks, +2.2%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4279
+   }
+  },
+  {
+   "id": "2123797056452264358",
+   "url": "https://x.com/3PeaksTrading/status/2123797056452264358",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T15:14:11Z",
+   "created_at_ct": "2026-11-20T09:14:11-06:00",
+   "text": "All that matters is still this $VIX futures curve as its inverted and can see big moves up/down til that subsides https://t.co/TtTr2C6w64",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 4932
+   }
+  },
+  {
+   "id": "2123793551867945024",
+   "url": "https://x.com/3PeaksTrading/status/2123793551867945024",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T15:00:15Z",
+   "created_at_ct": "2026-11-20T09:00:15-06:00",
+   "text": "$SPY green and breadth surging to highs.. $VIX futures dumping. \n\nAll about OPEX pressures releasing today, so far constructive action\n\nHave some nice trades working now for next weeks short week in SPX",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "OPEX pressure releasing; breadth surging; VIX futures dumping"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "dumping"
+    },
+    "SPX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5516
+   }
+  },
+  {
+   "id": "2123793497761390639",
+   "url": "https://x.com/alphatrends/status/2123793497761390639",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T15:00:02Z",
+   "created_at_ct": "2026-11-20T09:00:02-06:00",
+   "text": "Not advice on $GC_F $GLD \n\nstudy price behavior on a long term (daily) chart at a key technical level (AVWAP from 2023 low) and at that LEVEL OF INTEREST\n\ndrill down to a shorter timeframe like the 10 minute here, how can you control risk if you think it has made a low?\n\nBuyers https://t.co/1NIEvjE4PK",
+   "tickers": [
+    "F",
+    "GLD"
+   ],
+   "themes": [],
+   "stance": {
+    "GLD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4169
+   }
+  }
+ ]
+}

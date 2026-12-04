@@ -1,0 +1,387 @@
+{
+ "scan_at_utc": "2026-11-24T17:00:00Z",
+ "scan_at_ct": "2026-11-24T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-24T16:00:00Z",
+  "until_utc": "2026-11-24T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 9,
+ "posts": [
+  {
+   "id": "2125272651279052896",
+   "url": "https://x.com/ohiain/status/2125272651279052896",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-24T16:57:40Z",
+   "created_at_ct": "2026-11-24T10:57:40-06:00",
+   "text": "$LLY is a great example of what I look for in leadership during a correction.\n\nNo tightness = no trade.\n\nThe infographic doesn't capture every nuance, so I've also attached my own annotated chart.\n\nHopefully this helps train your eyes to see what I see! :)\n\nChart: $LLY. https://t.co/S52NmCUIrx https://t.co/MpYBfksAYA",
+   "tickers": [
+    "LLY"
+   ],
+   "themes": [],
+   "stance": {
+    "LLY": {
+     "stance": "bullish",
+     "type": "pattern",
+     "confidence": "medium",
+     "reason": "leadership during correction: 3-day tight pullback, back above high-volume close"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 65,
+    "reposts": 3,
+    "replies": 6,
+    "quotes": 2,
+    "bookmarks": 55,
+    "impressions": 8297
+   }
+  },
+  {
+   "id": "2125271897508401491",
+   "url": "https://x.com/3PeaksTrading/status/2125271897508401491",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T16:54:40Z",
+   "created_at_ct": "2026-11-24T10:54:40-06:00",
+   "text": "Merger arbs between SPCX and TSLA today a bit much. \n\n$SPCX buyer of 3200x Dec 11th $126 calls into this dip for $2M https://t.co/Xpwoyqp6rZ",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "buyer of 3,200 Dec 11 $126 calls into the dip for $2M"
+    },
+    "TSLA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2834
+   }
+  },
+  {
+   "id": "2125270992910213352",
+   "url": "https://x.com/3PeaksTrading/status/2125270992910213352",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T16:51:04Z",
+   "created_at_ct": "2026-11-24T10:51:04-06:00",
+   "text": "$VIX only up 4% now in this selloff says alot.. market starting to discount the holiday upcoming and theta is a big tax on option buyers here..",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX only up 4% in selloff, holiday theta discounting"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3805
+   }
+  },
+  {
+   "id": "2125267546815480041",
+   "url": "https://x.com/ohiain/status/2125267546815480041",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-24T16:37:23Z",
+   "created_at_ct": "2026-11-24T10:37:23-06:00",
+   "text": "All have reclaimed their EMAs + shown noticeable RS these last few sessions.\n\nThese are the types of names I'm stalking for tight areas to develop on the daily.\n\nTrain your eyes to recognize strength first, then let the setup come to you.\n\nChart: $REGN, $SPOT, $DOCU, $MRNA. https://t.co/yHcEpnI3iM",
+   "tickers": [
+    "DOCU",
+    "MRNA",
+    "REGN",
+    "SPOT"
+   ],
+   "themes": [],
+   "stance": {
+    "REGN": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "medium",
+     "reason": "reclaimed EMAs with noticeable relative strength; stalking a tight daily area"
+    },
+    "SPOT": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "medium",
+     "reason": "reclaimed EMAs with noticeable relative strength; stalking a tight daily area"
+    },
+    "DOCU": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "medium",
+     "reason": "reclaimed EMAs with noticeable relative strength; stalking a tight daily area"
+    },
+    "MRNA": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "medium",
+     "reason": "reclaimed EMAs with noticeable relative strength; stalking a tight daily area"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 2145
+   }
+  },
+  {
+   "id": "2125265285045162069",
+   "url": "https://x.com/kpak82/status/2125265285045162069",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T16:28:24Z",
+   "created_at_ct": "2026-11-24T10:28:24-06:00",
+   "text": "$DXY (daily) working on a bearish engulfing reversal at the top of major 3 month rally into major resistance zone.",
+   "tickers": [
+    "DXY"
+   ],
+   "themes": [],
+   "stance": {
+    "DXY": {
+     "stance": "bearish",
+     "type": "pattern",
+     "confidence": "medium",
+     "reason": "bearish engulfing reversal at top of 3-month rally into major resistance"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2983
+   }
+  },
+  {
+   "id": "2125264908824756631",
+   "url": "https://x.com/ohiain/status/2125264908824756631",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-24T16:26:54Z",
+   "created_at_ct": "2026-11-24T10:26:54-06:00",
+   "text": "$OKTA is the strongest liquid cybersecurity name IMO, and it's shown tremendous RS over the last few weeks. \n\nI'm itching to get involved if we can flush into the support gap below and see bids step in off the 9EMA.\n\nThis one's setting up nicely into ER. Tracking it this week! https://t.co/RZsDpxl72S",
+   "tickers": [
+    "OKTA"
+   ],
+   "themes": [
+    "THEME_CYBER"
+   ],
+   "stance": {
+    "OKTA": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "strongest liquid cyber name, RS 99; wants a flush into the support gap (~196-202) with bids off the 9EMA, invalidation below 50EMA, into earnings"
+    },
+    "THEME_CYBER": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 2573
+   }
+  },
+  {
+   "id": "2125264654754849180",
+   "url": "https://x.com/3PeaksTrading/status/2125264654754849180",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T16:25:53Z",
+   "created_at_ct": "2026-11-24T10:25:53-06:00",
+   "text": "$SPX 7250 remains the bigger line in sand into month end with the big 30,000 put position expiring Dec 31 there as a large hedge. That put is a 53 delta now slightly ITM and worth $230 each contract or $700M (was worth more Friday though)\n\nCustomer still holding that long put so",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "7250 is the line in sand into month end; customer still holds 30,000 Dec 31 7250 puts as a hedge"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 2222
+   }
+  },
+  {
+   "id": "2125262935320629691",
+   "url": "https://x.com/ohiain/status/2125262935320629691",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-24T16:19:03Z",
+   "created_at_ct": "2026-11-24T10:19:03-06:00",
+   "text": "A few software names are starting to pique my interest.\n\n$QLYS, $TENB, $PANW, $APPN are beginning to tighten up off their prior lows.\n\nCybersecurity in particular has my attention.\n\nNo tightness = no trade for me, but definitely a group I'll be tracking moving forward. https://t.co/9rdjcoRgd1",
+   "tickers": [
+    "APPN",
+    "PANW",
+    "QLYS",
+    "TENB"
+   ],
+   "themes": [
+    "THEME_CYBER",
+    "THEME_SOFTWARE"
+   ],
+   "stance": {
+    "QLYS": {
+     "stance": "neutral",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "tightening off prior lows; cyber group on watch, no tightness no trade"
+    },
+    "TENB": {
+     "stance": "neutral",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "tightening off prior lows; cyber group on watch, no tightness no trade"
+    },
+    "PANW": {
+     "stance": "neutral",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "tightening off prior lows; cyber group on watch, no tightness no trade"
+    },
+    "APPN": {
+     "stance": "neutral",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "tightening off prior lows; cyber group on watch, no tightness no trade"
+    },
+    "THEME_CYBER": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SOFTWARE": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 37,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 18,
+    "impressions": 3161
+   }
+  },
+  {
+   "id": "2125259422129954868",
+   "url": "https://x.com/3PeaksTrading/status/2125259422129954868",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T16:05:06Z",
+   "created_at_ct": "2026-11-24T10:05:06-06:00",
+   "text": "Long $SPY strangles are working pretty well today if you are inclined to gamma scalp this volatility..",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "options",
+     "confidence": "low",
+     "reason": "long strangles to gamma scalp volatility, no direction"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2527
+   }
+  }
+ ]
+}

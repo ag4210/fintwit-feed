@@ -1,0 +1,131 @@
+{
+ "scan_at_utc": "2026-11-19T19:00:00Z",
+ "scan_at_ct": "2026-11-19T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-19T18:00:00Z",
+  "until_utc": "2026-11-19T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2123489803228397995",
+   "url": "https://x.com/ohiain/status/2123489803228397995",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-19T18:53:16Z",
+   "created_at_ct": "2026-11-19T12:53:16-06:00",
+   "text": "These 2 rules are foundational to how I trade.\n\n$QQQ hasn't closed above its 21EMA since Oct. 13th, and we still haven't seen a convincing character change off the lows. Therefore, we're still in a downtrend.\n\nwhat's my job right now? Track leadership/groups, study which names https://t.co/WiCK8G7F1q",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 100,
+    "reposts": 5,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 49,
+    "impressions": 8626
+   }
+  },
+  {
+   "id": "2123484620700385686",
+   "url": "https://x.com/DrewsCapital/status/2123484620700385686",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-19T18:32:40Z",
+   "created_at_ct": "2026-11-19T12:32:40-06:00",
+   "text": "Treasury $TLT also sees size buys as 25300 November 2027 $84 calls bought $2.55",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "25,300 Nov-2027 84 calls bought"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 719
+   }
+  },
+  {
+   "id": "2123482135638257943",
+   "url": "https://x.com/3PeaksTrading/status/2123482135638257943",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T18:22:48Z",
+   "created_at_ct": "2026-11-19T12:22:48-06:00",
+   "text": "Pretty wild how tick for tick $ANT is trading with $SPY\n\nThese first few days with no options market makes it hard since longs cant hedge, have to wait for Mondays options to list and some stability in the IPO likely after",
+   "tickers": [
+    "ANT",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 4542
+   }
+  }
+ ]
+}

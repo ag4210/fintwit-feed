@@ -1,0 +1,222 @@
+{
+ "scan_at_utc": "2026-11-17T16:00:00Z",
+ "scan_at_ct": "2026-11-17T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-17T15:00:00Z",
+  "until_utc": "2026-11-17T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 6,
+ "posts": [
+  {
+   "id": "2122721419666837529",
+   "url": "https://x.com/3PeaksTrading/status/2122721419666837529",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T15:59:59Z",
+   "created_at_ct": "2026-11-17T09:59:59-06:00",
+   "text": "$NVDA quick bounce off 150 key support again.. call fly structures into earnings are a nice risk/reward as IV should compress",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "quick bounce off key 150 support; call flies into earnings for IV compression"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3251
+   }
+  },
+  {
+   "id": "2122721168788746276",
+   "url": "https://x.com/3PeaksTrading/status/2122721168788746276",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T15:58:59Z",
+   "created_at_ct": "2026-11-17T09:58:59-06:00",
+   "text": "Long $QQQ 650 in IRA.. dont follow if you can take heat",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 68,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6164
+   }
+  },
+  {
+   "id": "2122718507930644621",
+   "url": "https://x.com/alphatrends/status/2122718507930644621",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-17T15:48:25Z",
+   "created_at_ct": "2026-11-17T09:48:25-06:00",
+   "text": "Current $NVDA volatility = paddling out at Mavericks during Saturday’s 60-foot El Niño storm.\n\nIf you don't know exactly what you're doing, stay on the beach.\n\nhttps://t.co/8YiVsrcLSe",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 56,
+    "reposts": 3,
+    "replies": 10,
+    "quotes": 2,
+    "bookmarks": 7,
+    "impressions": 19813
+   }
+  },
+  {
+   "id": "2122718458366615554",
+   "url": "https://x.com/alphatrends/status/2122718458366615554",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-17T15:48:13Z",
+   "created_at_ct": "2026-11-17T09:48:13-06:00",
+   "text": "Current $NVDA volatility = paddling out at Mavericks during Saturday’s 60-foot El Niño storm.\n\nIf you don't know exactly what you're doing, stay on the beach.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 8702
+   }
+  },
+  {
+   "id": "2122716093257269491",
+   "url": "https://x.com/RandomTrade/status/2122716093257269491",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-11-17T15:38:49Z",
+   "created_at_ct": "2026-11-17T09:38:49-06:00",
+   "text": "Does $TSLA announce Jensen stepping in as CEO or president? \n\nif I was a vindictive bitch, I would time this announcement 5 min into $NVDA earnings call...",
+   "tickers": [
+    "NVDA",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 367
+   }
+  },
+  {
+   "id": "2122707706201145815",
+   "url": "https://x.com/OptionsHawk/status/2122707706201145815",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T15:05:29Z",
+   "created_at_ct": "2026-11-17T09:05:29-06:00",
+   "text": "$TSCO recovery continues https://t.co/p9aaOv33mD",
+   "tickers": [
+    "TSCO"
+   ],
+   "themes": [],
+   "stance": {
+    "TSCO": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "recovery continues"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5725
+   }
+  }
+ ]
+}

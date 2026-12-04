@@ -1,0 +1,282 @@
+{
+ "scan_at_utc": "2026-11-10T18:00:00Z",
+ "scan_at_ct": "2026-11-10T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-10T17:00:00Z",
+  "until_utc": "2026-11-10T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2120213984674820265",
+   "url": "https://x.com/3PeaksTrading/status/2120213984674820265",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T17:56:20Z",
+   "created_at_ct": "2026-11-10T11:56:20-06:00",
+   "text": "Markets often like to retrace 38.2-50% of a move before continuing in that direction. \n\n$ES_F really just retracing some of that big bounce and while that zero gamma resistance held at 7600 so far this week, still has 50% fib retrace a big lower at 7460 as key support to hold. https://t.co/Tfa4lN8cM9",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 9178
+   }
+  },
+  {
+   "id": "2120209324199043583",
+   "url": "https://x.com/kpak82/status/2120209324199043583",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T17:37:49Z",
+   "created_at_ct": "2026-11-10T11:37:49-06:00",
+   "text": "$AVGO such a dirty chart. Going to get cleaned out soon. https://t.co/UOlawUoRmv",
+   "tickers": [
+    "AVGO"
+   ],
+   "themes": [],
+   "stance": {
+    "AVGO": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7950
+   }
+  },
+  {
+   "id": "2120207048587821374",
+   "url": "https://x.com/3PeaksTrading/status/2120207048587821374",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T17:28:46Z",
+   "created_at_ct": "2026-11-10T11:28:46-06:00",
+   "text": "$MSFT dump -2% on that headline https://t.co/CCNXgi4Z9d",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 19,
+    "reposts": 4,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5363
+   }
+  },
+  {
+   "id": "2120207003356189162",
+   "url": "https://x.com/kpak82/status/2120207003356189162",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T17:28:35Z",
+   "created_at_ct": "2026-11-10T11:28:35-06:00",
+   "text": "$HIMS Now -40% lower.\nDont chase boners and crowded trades, looking for instant gratification. They often lead to pain. https://t.co/vZgZMDtKFi https://t.co/WaXklgXlSF",
+   "tickers": [
+    "HIMS"
+   ],
+   "themes": [],
+   "stance": {
+    "HIMS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 30,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 8064
+   }
+  },
+  {
+   "id": "2120204710078800125",
+   "url": "https://x.com/3PeaksTrading/status/2120204710078800125",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T17:19:29Z",
+   "created_at_ct": "2026-11-10T11:19:29-06:00",
+   "text": "$RSP rising off lows over a point now... good sign for breadth",
+   "tickers": [
+    "RSP"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3813
+   }
+  },
+  {
+   "id": "2120202356751278452",
+   "url": "https://x.com/kpak82/status/2120202356751278452",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T17:10:07Z",
+   "created_at_ct": "2026-11-10T11:10:07-06:00",
+   "text": "$AAOI after 4 straight days higher, gains go poof for the bottom feeders.\nDont get married to one stock.\nThere are better options out there than to park  your money in dead money setup. https://t.co/kLRS82sChd https://t.co/GWkAih290w",
+   "tickers": [
+    "AAOI"
+   ],
+   "themes": [],
+   "stance": {
+    "AAOI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 11753
+   }
+  },
+  {
+   "id": "2120202324622868935",
+   "url": "https://x.com/SRxTrades/status/2120202324622868935",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-10T17:10:00Z",
+   "created_at_ct": "2026-11-10T11:10:00-06:00",
+   "text": "Yesterday was a no brainer short \n\nRally back into the underside of the 200 SMA + 8 EMA and top of gap\n\nGreat spot to risk off of...\n\nGrabbed some:\n\n$SPCX puts\n$GEV puts\n\nWoke up to a -10% move on $GEV and +150% on the contracts https://t.co/L8lJAwRjzJ",
+   "tickers": [
+    "GEV",
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "bought puts on the rally into the underside of the 200-SMA + 8 EMA and top of gap"
+    },
+    "GEV": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "bought puts on the rally into the underside of the 200-SMA + 8 EMA and top of gap; -10% next day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 104,
+    "reposts": 5,
+    "replies": 11,
+    "quotes": 1,
+    "bookmarks": 19,
+    "impressions": 23042
+   }
+  },
+  {
+   "id": "2120200825482117577",
+   "url": "https://x.com/3PeaksTrading/status/2120200825482117577",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T17:04:02Z",
+   "created_at_ct": "2026-11-10T11:04:02-06:00",
+   "text": "$NVDA staying a dog.. and the bigger issue is not much gamma support til that 150 bigger strike https://t.co/MvajvSETW5",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 7959
+   }
+  }
+ ]
+}

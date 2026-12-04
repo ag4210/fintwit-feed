@@ -1,0 +1,201 @@
+{
+ "scan_at_utc": "2026-11-23T18:00:00Z",
+ "scan_at_ct": "2026-11-23T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-23T17:00:00Z",
+  "until_utc": "2026-11-23T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 5,
+ "posts": [
+  {
+   "id": "2124925734296899905",
+   "url": "https://x.com/3PeaksTrading/status/2124925734296899905",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T17:59:08Z",
+   "created_at_ct": "2026-11-23T11:59:08-06:00",
+   "text": "This was a great $NVDA post last Friday from Steve. Calm in a sea of noise. https://t.co/C54mBcOhdr",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 2796
+   }
+  },
+  {
+   "id": "2124925385448018059",
+   "url": "https://x.com/kpak82/status/2124925385448018059",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-23T17:57:45Z",
+   "created_at_ct": "2026-11-23T11:57:45-06:00",
+   "text": "$TSLA it's been fun but scary as fk at the same time as I've gotten lucky getting out before the face rippers.\nDefinitely cant be greedy shorting this beast. https://t.co/koSr762M6r https://t.co/ASmYROC99u",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "covered shorts, no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4008
+   }
+  },
+  {
+   "id": "2124922921877745668",
+   "url": "https://x.com/3PeaksTrading/status/2124922921877745668",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T17:47:58Z",
+   "created_at_ct": "2026-11-23T11:47:58-06:00",
+   "text": "Those massive buyers in $NVDL  Thursday I posted for X Subs now makes alot of sense https://t.co/anScYhFIUx",
+   "tickers": [
+    "NVDL",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDL": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "large buyers in NVDL Thursday"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2593
+   }
+  },
+  {
+   "id": "2124920716458107129",
+   "url": "https://x.com/kpak82/status/2124920716458107129",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-23T17:39:12Z",
+   "created_at_ct": "2026-11-23T11:39:12-06:00",
+   "text": "Going to finish the month without any losses (I wont count $AAPL as loss). That would make it 2 months without loses with all exits provided.\nSeptember alerts all went green but I got fked. All part of the game.\nWont be taking new trades this week. https://t.co/lIxj4SsZ5Q",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "results",
+     "confidence": "low",
+     "reason": "monthly results recap, no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4552
+   }
+  },
+  {
+   "id": "2124918976459489611",
+   "url": "https://x.com/ohiain/status/2124918976459489611",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-23T17:32:17Z",
+   "created_at_ct": "2026-11-23T11:32:17-06:00",
+   "text": "I just witnessed history this morning, and since I didn't bottom tick Friday's close... I'm rewarding myself with a $2 Costco pizza + $1.50 hot dog for doing an extraordinary job of absolutely nothing.\n\ntime to go stretch my legs for a bit.\n\nwin, win situation! $NVDA",
+   "tickers": [
+    "COST",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "joke post, no directional call"
+    },
+    "COST": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 89,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 5018
+   }
+  }
+ ]
+}

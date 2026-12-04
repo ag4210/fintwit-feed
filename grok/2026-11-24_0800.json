@@ -1,0 +1,456 @@
+{
+ "scan_at_utc": "2026-11-24T14:00:00Z",
+ "scan_at_ct": "2026-11-24T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-23T21:30:00Z",
+  "until_utc": "2026-11-24T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 11,
+ "posts": [
+  {
+   "id": "2125214975480488205",
+   "url": "https://x.com/DrewsCapital/status/2125214975480488205",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-24T13:08:29Z",
+   "created_at_ct": "2026-11-24T07:08:29-06:00",
+   "text": "Sanofi to acquire $INSM at $175 per share in cash https://t.co/dNUc2eqGxs https://t.co/ZCuH2AbKV4",
+   "tickers": [
+    "INSM"
+   ],
+   "themes": [],
+   "stance": {
+    "INSM": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "Sanofi agreed to acquire INSM at $175 per share cash; deal news, no trade call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 376
+   }
+  },
+  {
+   "id": "2125055971659825220",
+   "url": "https://x.com/OptionsHawk/status/2125055971659825220",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-24T02:36:39Z",
+   "created_at_ct": "2026-11-23T20:36:39-06:00",
+   "text": "$KYMR sweet payday! https://t.co/0DlMvXH9UC",
+   "tickers": [
+    "KYMR"
+   ],
+   "themes": [],
+   "stance": {
+    "KYMR": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "low",
+     "reason": "trade result (options win paid off), exit not a new call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6047
+   }
+  },
+  {
+   "id": "2125055716926816735",
+   "url": "https://x.com/OptionsHawk/status/2125055716926816735",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-24T02:35:39Z",
+   "created_at_ct": "2026-11-23T20:35:39-06:00",
+   "text": "Had to wait a few days, but again, we hit!  $KYMR up huge https://t.co/EiYgm4Vaas",
+   "tickers": [
+    "KYMR"
+   ],
+   "themes": [],
+   "stance": {
+    "KYMR": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "low",
+     "reason": "trade result: earlier call hit, KYMR up big; exit not a new call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6192
+   }
+  },
+  {
+   "id": "2125031650459595080",
+   "url": "https://x.com/SRxTrades/status/2125031650459595080",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-24T01:00:01Z",
+   "created_at_ct": "2026-11-23T19:00:01-06:00",
+   "text": "Everyone wants to be first when it comes to timing bottoms\n\nThe thing is you dont need to be..\n\nThe real edge comes from buying the RIGHT side of the V... the part that forms AFTER the bottom is in\n\n$QQQ just ripped +7% off the lows\n\nBUT\n\nA V-bottom doesnt mean \"buy the first https://t.co/JG4rkgxiUm",
+   "tickers": [
+    "QQQ",
+    "V"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "V-bottom blueprint: Friday capitulation volume, now wait for higher low above 606, reclaim 8/21 EMA then 200 SMA; lose 606 and V is broken"
+    },
+    "V": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 256,
+    "reposts": 23,
+    "replies": 11,
+    "quotes": 2,
+    "bookmarks": 168,
+    "impressions": 23743
+   }
+  },
+  {
+   "id": "2125025693230604491",
+   "url": "https://x.com/kpak82/status/2125025693230604491",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T00:36:20Z",
+   "created_at_ct": "2026-11-23T18:36:20-06:00",
+   "text": "$SPY $QQQ Be greedy when others are fearful https://t.co/NXirQDND4G",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "sentiment",
+     "confidence": "low",
+     "reason": "be greedy when others are fearful, buy the dip at support"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "sentiment",
+     "confidence": "low",
+     "reason": "be greedy when others are fearful, buy the dip at support"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 27,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 7155
+   }
+  },
+  {
+   "id": "2125025646686400633",
+   "url": "https://x.com/ohiain/status/2125025646686400633",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-24T00:36:09Z",
+   "created_at_ct": "2026-11-23T18:36:09-06:00",
+   "text": "I don't think people realize how historic this week was.\n\nto name a few...\n\n- 5 trillion $$ wiped from the S&amp;P in 1 week.\n- $NVDA's rebound today was the largest market-cap gain in history, over 800 billion dollars, blowing past $MSFT's old record.\n- The $VIX jumped 86% in five",
+   "tickers": [
+    "MSFT",
+    "NVDA",
+    "S",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "recap of historic week: NVDA record one-day market-cap gain, no call"
+    },
+    "MSFT": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "mentioned as prior record holder"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "VIX jumped 86% in five days recap"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 101,
+    "reposts": 11,
+    "replies": 6,
+    "quotes": 4,
+    "bookmarks": 12,
+    "impressions": 10774
+   }
+  },
+  {
+   "id": "2125025336547287466",
+   "url": "https://x.com/kpak82/status/2125025336547287466",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T00:34:55Z",
+   "created_at_ct": "2026-11-23T18:34:55-06:00",
+   "text": "$SPY $QQQ https://t.co/oRto2qL01v https://t.co/fF4kbj9gh4",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "support",
+     "confidence": "low",
+     "reason": "SPY and QQQ at major support zones, expects Thanksgiving-week bounce"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "support",
+     "confidence": "low",
+     "reason": "SPY and QQQ at major support zones, expects Thanksgiving-week bounce"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 31,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6478
+   }
+  },
+  {
+   "id": "2125021264977056196",
+   "url": "https://x.com/3PeaksTrading/status/2125021264977056196",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T00:18:45Z",
+   "created_at_ct": "2026-11-23T18:18:45-06:00",
+   "text": "Good sized bullish call buys today in long term contracts for Semi names maybe a good sign into this move\n\n$SMH June $520 and $530 calls bought over $5M combined\n\n$EWY July $160 calls bought 3500x\n\n$AVGO May $490 calls bought 2000x",
+   "tickers": [
+    "AVGO",
+    "EWY",
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "June $520/$530 calls bought, over $5M combined"
+    },
+    "AVGO": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "2,000 May $490 calls bought"
+    },
+    "EWY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "3,500 July $160 calls bought"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 42,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 5218
+   }
+  },
+  {
+   "id": "2125018982772310239",
+   "url": "https://x.com/3PeaksTrading/status/2125018982772310239",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T00:09:41Z",
+   "created_at_ct": "2026-11-23T18:09:41-06:00",
+   "text": "$TSLA some large buys today for 2500 April $380 ITM calls for near $14M. \n\nAlso buyer action in the April $470 calls today",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "2,500 April $380 ITM calls bought for about $14M plus April $470 call buyers"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 4508
+   }
+  },
+  {
+   "id": "2125018538880712998",
+   "url": "https://x.com/DrewsCapital/status/2125018538880712998",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-24T00:07:55Z",
+   "created_at_ct": "2026-11-23T18:07:55-06:00",
+   "text": "$KOSPI opens up over 5% https://t.co/qAnnqZ2JeZ",
+   "tickers": [
+    "KOSPI"
+   ],
+   "themes": [],
+   "stance": {
+    "KOSPI": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "KOSPI opens up over 5%, news only"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 710
+   }
+  },
+  {
+   "id": "2124997672159289752",
+   "url": "https://x.com/ohiain/status/2124997672159289752",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-23T22:45:00Z",
+   "created_at_ct": "2026-11-23T16:45:00-06:00",
+   "text": "btw, let's not confuse a bounce with a trend change.\n\n$SPY closed &lt;9EMA.\n$QQQ closed &lt;9EMA.\n$IWM closed &lt;9EMA.\nno FTD confirmed\nno tight setups in leadership\nno HL established on indices\n\nwe're still driving on an icy road... just because you didn't crash doesn't mean it's safe.",
+   "tickers": [
+    "IWM",
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "caution",
+     "confidence": "medium",
+     "reason": "bounce not a trend change: closed under 9EMA, no follow-through day, no higher low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "caution",
+     "confidence": "medium",
+     "reason": "bounce not a trend change: closed under 9EMA, no follow-through day, no higher low"
+    },
+    "IWM": {
+     "stance": "neutral",
+     "type": "caution",
+     "confidence": "medium",
+     "reason": "bounce not a trend change: closed under 9EMA, no follow-through day, no higher low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 202,
+    "reposts": 8,
+    "replies": 16,
+    "quotes": 0,
+    "bookmarks": 27,
+    "impressions": 10513
+   }
+  }
+ ]
+}

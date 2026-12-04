@@ -1,0 +1,71 @@
+{
+ "scan_at_utc": "2026-11-23T21:30:00Z",
+ "scan_at_ct": "2026-11-23T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-23T21:00:00Z",
+  "until_utc": "2026-11-23T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 1,
+ "posts": [
+  {
+   "id": "2124972085462384904",
+   "url": "https://x.com/3PeaksTrading/status/2124972085462384904",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T21:03:19Z",
+   "created_at_ct": "2026-11-23T15:03:19-06:00",
+   "text": "Gotta say thats a pretty bullish end of day when just goes sideways finding balance around 7250 most of session after monster gap up held. $SPX path higher into holiday still very much in play but holding 7200 is key Tuesday.",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "gap held, balanced around 7250; path higher into holiday, holding 7200 key Tuesday"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 60,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 6173
+   }
+  }
+ ]
+}

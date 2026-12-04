@@ -1,0 +1,175 @@
+{
+ "scan_at_utc": "2026-11-13T20:00:00Z",
+ "scan_at_ct": "2026-11-13T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-13T19:00:00Z",
+  "until_utc": "2026-11-13T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2121320934627758369",
+   "url": "https://x.com/kpak82/status/2121320934627758369",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T19:14:57Z",
+   "created_at_ct": "2026-11-13T13:14:57-06:00",
+   "text": "$SMH  No one cares about what could go wrong. They only see the blue skies and stairway to heaven. https://t.co/kbqi1JvFEW https://t.co/s7wPczZpVK",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 39,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 2,
+    "bookmarks": 10,
+    "impressions": 9143
+   }
+  },
+  {
+   "id": "2121318640540586155",
+   "url": "https://x.com/kpak82/status/2121318640540586155",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T19:05:50Z",
+   "created_at_ct": "2026-11-13T13:05:50-06:00",
+   "text": "$MRNA (monthly) last time, it went on a parabolic run was 2021 top.\nAt the time, $SPY topped as well and went on a 9 month downtrend in 2022. https://t.co/uJY8MoxL9y",
+   "tickers": [
+    "MRNA",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "MRNA": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "monthly parabolic run like 2021 top"
+    },
+    "SPY": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "MRNA parabola echoes 2021 top before 2022 downtrend"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 1,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7985
+   }
+  },
+  {
+   "id": "2121318153494155323",
+   "url": "https://x.com/3PeaksTrading/status/2121318153494155323",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T19:03:54Z",
+   "created_at_ct": "2026-11-13T13:03:54-06:00",
+   "text": "What if todays Tech selling was just funds raising cash for $ANT IPO next week.. then send it all right back up. \n\nAll you have to watch is VIX on days like this and its not expanding like last weeks panic.. way different dynamic but works just as well to suck in emotional bears",
+   "tickers": [
+    "ANT",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 75,
+    "reposts": 1,
+    "replies": 15,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 6787
+   }
+  },
+  {
+   "id": "2121317869178990965",
+   "url": "https://x.com/3PeaksTrading/status/2121317869178990965",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T19:02:46Z",
+   "created_at_ct": "2026-11-13T13:02:46-06:00",
+   "text": "@sspencer_smb maybe just some Tech selling today to raise cash for $ANT what do you think?",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1453
+   }
+  }
+ ]
+}

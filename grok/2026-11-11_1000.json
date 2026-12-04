@@ -1,0 +1,720 @@
+{
+ "scan_at_utc": "2026-11-11T16:00:00Z",
+ "scan_at_ct": "2026-11-11T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-11T15:00:00Z",
+  "until_utc": "2026-11-11T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 20,
+ "posts": [
+  {
+   "id": "2120546863862759519",
+   "url": "https://x.com/DrewsCapital/status/2120546863862759519",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-11T15:59:04Z",
+   "created_at_ct": "2026-11-11T09:59:04-06:00",
+   "text": "$MU cruising all morning, at highs up 12%",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no reason stated (\"cruising, up 12%\")"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 255
+   }
+  },
+  {
+   "id": "2120546529618637037",
+   "url": "https://x.com/OptionsHawk/status/2120546529618637037",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T15:57:45Z",
+   "created_at_ct": "2026-11-11T09:57:45-06:00",
+   "text": "$QQQ wiped out the 11/5 \"crash\" candle already as VIX keeps collapsing",
+   "tickers": [
+    "QQQ",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "wiped out crash candle as VIX collapses"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5716
+   }
+  },
+  {
+   "id": "2120545191652438205",
+   "url": "https://x.com/3PeaksTrading/status/2120545191652438205",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T15:52:26Z",
+   "created_at_ct": "2026-11-11T09:52:26-06:00",
+   "text": "Sell the autographing of boobs.. buy the Chinese spy affair\n\n$NVDA",
+   "tickers": [
+    "NVDA",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "joke buy"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4301
+   }
+  },
+  {
+   "id": "2120544727321977242",
+   "url": "https://x.com/OptionsHawk/status/2120544727321977242",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T15:50:35Z",
+   "created_at_ct": "2026-11-11T09:50:35-06:00",
+   "text": "$QQQ rips to HOD with 1500 Dec. 2027 $660 calls bought $15M earlier",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "1,500 Dec-2027 660 calls bought ($15M); HOD"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5739
+   }
+  },
+  {
+   "id": "2120544644681597279",
+   "url": "https://x.com/kpak82/status/2120544644681597279",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T15:50:15Z",
+   "created_at_ct": "2026-11-11T09:50:15-06:00",
+   "text": "$VIX down -38 in 4 days with 4 straight days down and people shopping for longs today.\nThat's what makes it a market.",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 138,
+    "reposts": 4,
+    "replies": 12,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 15565
+   }
+  },
+  {
+   "id": "2120543441042162142",
+   "url": "https://x.com/SunriseTrader/status/2120543441042162142",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T15:45:28Z",
+   "created_at_ct": "2026-11-11T09:45:28-06:00",
+   "text": "$TTWO over all major ma's daily with more follow thru today.  Hitting an area of supply and resistance.  Coming from 180's to 230's+  Moved up all stops.",
+   "tickers": [
+    "TTWO"
+   ],
+   "themes": [],
+   "stance": {
+    "TTWO": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4151
+   }
+  },
+  {
+   "id": "2120542490914947478",
+   "url": "https://x.com/OptionsHawk/status/2120542490914947478",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T15:41:42Z",
+   "created_at_ct": "2026-11-11T09:41:42-06:00",
+   "text": "Bitcoin $IBIT to highs as a massive trade may have sparked the move, trader sold 100,000 Dec. 2027 $25 puts to buyer the $48/$75 call spreads",
+   "tickers": [
+    "BTC",
+    "IBIT"
+   ],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "IBIT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "100,000 Dec-2027 25 puts sold"
+    },
+    "BTC": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 6,
+    "impressions": 6238
+   }
+  },
+  {
+   "id": "2120542392453624067",
+   "url": "https://x.com/3PeaksTrading/status/2120542392453624067",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T15:41:18Z",
+   "created_at_ct": "2026-11-11T09:41:18-06:00",
+   "text": "$IBIT Bitcoin jumps to highs here with a massive bull trade selling 100,000 December 2027 $25 puts to buy 100k of the $48/$75 call spreads..\n\nThats quite the bet on a crypto rally the next year..",
+   "tickers": [
+    "BTC",
+    "IBIT"
+   ],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "IBIT": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "BTC": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4438
+   }
+  },
+  {
+   "id": "2120540862606369200",
+   "url": "https://x.com/SunriseTrader/status/2120540862606369200",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T15:35:14Z",
+   "created_at_ct": "2026-11-11T09:35:14-06:00",
+   "text": "$TSLA with a gap  up over many major ma's.  Moved all stops to make some coin.",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4975
+   }
+  },
+  {
+   "id": "2120539889720840494",
+   "url": "https://x.com/SunriseTrader/status/2120539889720840494",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T15:31:22Z",
+   "created_at_ct": "2026-11-11T09:31:22-06:00",
+   "text": "$DDOG reversal confirming with today's gap up.  Has a lot to prove is it an oversold bounce or does price want more.   First level watching is a close over 189 then 200 area https://t.co/c3aDQbBrrg",
+   "tickers": [
+    "DDOG"
+   ],
+   "themes": [],
+   "stance": {
+    "DDOG": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "reversal confirming with gap up; close over 189 next"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4132
+   }
+  },
+  {
+   "id": "2120539628952580309",
+   "url": "https://x.com/3PeaksTrading/status/2120539628952580309",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T15:30:19Z",
+   "created_at_ct": "2026-11-11T09:30:19-06:00",
+   "text": "Semi's mooning! $SMH back over 500\n\nSo much for all the bear market predictions the past week..",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3705
+   }
+  },
+  {
+   "id": "2120539074926969292",
+   "url": "https://x.com/SunriseTrader/status/2120539074926969292",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T15:28:07Z",
+   "created_at_ct": "2026-11-11T09:28:07-06:00",
+   "text": "$MU putting $800 roll in the rear view mirror so far.   Upping a couple of my stops to break even area.",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3776
+   }
+  },
+  {
+   "id": "2120538858542846230",
+   "url": "https://x.com/OptionsHawk/status/2120538858542846230",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T15:27:16Z",
+   "created_at_ct": "2026-11-11T09:27:16-06:00",
+   "text": "$VIX -8% below 18 now (hit 28 last week)\n\nEpic collapse, soft Vol. move yesterday made that sell-off look like a dip to buy",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "epic collapse from 28 to below 18"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6161
+   }
+  },
+  {
+   "id": "2120537861502234993",
+   "url": "https://x.com/OptionsHawk/status/2120537861502234993",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T15:23:18Z",
+   "created_at_ct": "2026-11-11T09:23:18-06:00",
+   "text": "$RDDT earnings gap in play here",
+   "tickers": [
+    "RDDT"
+   ],
+   "themes": [],
+   "stance": {
+    "RDDT": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "low",
+     "reason": "earnings gap in play"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5801
+   }
+  },
+  {
+   "id": "2120537622011408796",
+   "url": "https://x.com/ohiain/status/2120537622011408796",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-11T15:22:21Z",
+   "created_at_ct": "2026-11-11T09:22:21-06:00",
+   "text": "so... before everyone starts celebrating another market recovery, take a look at where we're trading.\n\n- $SPY is testing its declining 21EMA.\n- $QQQ is sitting in a resistance gap just above the 200day.\n\nThese are important areas of overhead supply.\n\nA rally into resistance isn't",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 124,
+    "reposts": 4,
+    "replies": 20,
+    "quotes": 0,
+    "bookmarks": 17,
+    "impressions": 13981
+   }
+  },
+  {
+   "id": "2120536178650976550",
+   "url": "https://x.com/SunriseTrader/status/2120536178650976550",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T15:16:37Z",
+   "created_at_ct": "2026-11-11T09:16:37-06:00",
+   "text": "$MU fills the gap and back over 10ema. $800 roll on deck? https://t.co/Gx27u9L5xG",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 5053
+   }
+  },
+  {
+   "id": "2120535836194451885",
+   "url": "https://x.com/OptionsHawk/status/2120535836194451885",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T15:15:15Z",
+   "created_at_ct": "2026-11-11T09:15:15-06:00",
+   "text": "People catching on to the $RSKD story ! https://t.co/cW7RfgTklz",
+   "tickers": [
+    "RSKD"
+   ],
+   "themes": [],
+   "stance": {
+    "RSKD": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "story catching on"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6138
+   }
+  },
+  {
+   "id": "2120534688661901471",
+   "url": "https://x.com/kpak82/status/2120534688661901471",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T15:10:42Z",
+   "created_at_ct": "2026-11-11T09:10:42-06:00",
+   "text": "$TSM tagged major resistance including downtrend and VWAP from ATHs.\nPretty wild how $NVDA is near the bottom while $TSM and $AVGO made parabolic +20% rally in 3-4 days.",
+   "tickers": [
+    "AVGO",
+    "NVDA",
+    "TSM"
+   ],
+   "themes": [],
+   "stance": {
+    "TSM": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "AVGO": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 2,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 11051
+   }
+  },
+  {
+   "id": "2120534110242554253",
+   "url": "https://x.com/3PeaksTrading/status/2120534110242554253",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T15:08:24Z",
+   "created_at_ct": "2026-11-11T09:08:24-06:00",
+   "text": "$MU back to 800 and +10% on the day while $AMD back over 540 is really telling you what market wants and sure looks like Semi's bottomed last week during that peak panic",
+   "tickers": [
+    "AMD",
+    "MU"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4475
+   }
+  },
+  {
+   "id": "2120533374721003966",
+   "url": "https://x.com/traderstewie/status/2120533374721003966",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-11T15:05:28Z",
+   "created_at_ct": "2026-11-11T09:05:28-06:00",
+   "text": "@IBDinvestors A mini ranged INSIDE DAY candle today in this $GDYN should set it up for the rest of the week https://t.co/dtHBuzkabL",
+   "tickers": [
+    "GDYN"
+   ],
+   "themes": [],
+   "stance": {
+    "GDYN": {
+     "stance": "bullish",
+     "type": "pattern",
+     "confidence": "medium",
+     "reason": "mini inside-day candle in the bull flag"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 8,
+    "impressions": 19926
+   }
+  }
+ ]
+}

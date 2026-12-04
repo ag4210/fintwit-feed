@@ -1,0 +1,200 @@
+{
+ "scan_at_utc": "2026-11-16T15:00:00Z",
+ "scan_at_ct": "2026-11-16T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-16T14:00:00Z",
+  "until_utc": "2026-11-16T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 5,
+ "posts": [
+  {
+   "id": "2122340036129726559",
+   "url": "https://x.com/3PeaksTrading/status/2122340036129726559",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T14:44:30Z",
+   "created_at_ct": "2026-11-16T08:44:30-06:00",
+   "text": "$NVDA strong since open and higher low today maybe forming on that dip under 160.. still believe last weeks 149 low will be held but we'll see.. selling my Nov $180 covered calls at 167 was nice as they are up nicely already",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "higher low after the dip under 160; expects last week's 149 low to hold"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4588
+   }
+  },
+  {
+   "id": "2122338570182721754",
+   "url": "https://x.com/3PeaksTrading/status/2122338570182721754",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T14:38:40Z",
+   "created_at_ct": "2026-11-16T08:38:40-06:00",
+   "text": "$SPCX barely down and about to go green above 140..  after that rock launch it would be up at least 5% probably if market wasnt weak",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "relative strength: nearly green above 140 on a weak day after launch"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4071
+   }
+  },
+  {
+   "id": "2122338521939665120",
+   "url": "https://x.com/JC_ParetsX/status/2122338521939665120",
+   "handle": "JC_ParetsX",
+   "name": "JC_ParetsX",
+   "created_at": "2026-11-16T14:38:29Z",
+   "created_at_ct": "2026-11-16T08:38:29-06:00",
+   "text": "Straight down for 10 weeks $ANT https://t.co/oXQm8cjqH1",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 137,
+    "reposts": 7,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 18252
+   }
+  },
+  {
+   "id": "2122336809728549107",
+   "url": "https://x.com/3PeaksTrading/status/2122336809728549107",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T14:31:41Z",
+   "created_at_ct": "2026-11-16T08:31:41-06:00",
+   "text": "At this point I dont think market wants this Jensen reinstated movement.. just move on and start fresh $NVDA",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4137
+   }
+  },
+  {
+   "id": "2122334669182226897",
+   "url": "https://x.com/3PeaksTrading/status/2122334669182226897",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T14:23:10Z",
+   "created_at_ct": "2026-11-16T08:23:10-06:00",
+   "text": "This week really feels like can be split in half as Monday-Tues still likely to have slippery negative gamma driving volatility but with VIX expiring after Tuesday a ton of pressure may reduce itself from stocks and if $NVDA has a strong outlook and confidence build into $ANT IPO",
+   "tickers": [
+    "ANT",
+    "NVDA",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX expiry should ease negative-gamma pressure; strong outlook into the ANT IPO"
+    },
+    "ANT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "strong NVDA outlook could build confidence into the ANT IPO"
+    },
+    "VIX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6415
+   }
+  }
+ ]
+}

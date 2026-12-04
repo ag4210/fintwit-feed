@@ -1,0 +1,712 @@
+{
+ "scan_at_utc": "2026-12-02T20:00:00Z",
+ "scan_at_ct": "2026-12-02T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-02T19:00:00Z",
+  "until_utc": "2026-12-02T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 18,
+ "posts": [
+  {
+   "id": "2128217071754629191",
+   "url": "https://x.com/3PeaksTrading/status/2128217071754629191",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T19:57:44Z",
+   "created_at_ct": "2026-12-02T13:57:44-06:00",
+   "text": "@MartyChargin @MalibuInvest always a bull market somewhere!",
+   "tickers": [
+    "BOX"
+   ],
+   "themes": [],
+   "stance": {
+    "BOX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 498
+   }
+  },
+  {
+   "id": "2128216789805089084",
+   "url": "https://x.com/3PeaksTrading/status/2128216789805089084",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-02T19:56:37Z",
+   "created_at_ct": "2026-12-02T13:56:37-06:00",
+   "text": "$MRVL 10 points off the lows.. \n\n$SNDK 5 points off the lows..\n\n$CRWV 4 points off the lows.. \n\nthey are buying the AI dips this week folks",
+   "tickers": [
+    "CRWV",
+    "MRVL",
+    "SNDK"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "MRVL": {
+     "stance": "bullish",
+     "type": "market",
+     "confidence": "low",
+     "reason": "AI dips being bought, 10 points off the lows"
+    },
+    "SNDK": {
+     "stance": "bullish",
+     "type": "market",
+     "confidence": "low",
+     "reason": "AI dips being bought, 5 points off the lows"
+    },
+    "CRWV": {
+     "stance": "bullish",
+     "type": "market",
+     "confidence": "low",
+     "reason": "AI dips being bought, 4 points off the lows"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2615
+   }
+  },
+  {
+   "id": "2128216608363675941",
+   "url": "https://x.com/SunriseTrader/status/2128216608363675941",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-02T19:55:54Z",
+   "created_at_ct": "2026-12-02T13:55:54-06:00",
+   "text": "$GLW good education on this chart.  Multiple up days and today a small inside day on lower volume.  Just what you want to see to help unwind intraday charts and allow price to gain energy for more.  Learn to love healthy basing action.  FWIW many charts looking like this today. https://t.co/qekdNB8Owe",
+   "tickers": [
+    "GLW"
+   ],
+   "themes": [],
+   "stance": {
+    "GLW": {
+     "stance": "bullish",
+     "type": "pattern",
+     "confidence": "medium",
+     "reason": "low-volume inside day after multiple up days; healthy base building energy"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2001
+   }
+  },
+  {
+   "id": "2128214747623350750",
+   "url": "https://x.com/kpak82/status/2128214747623350750",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-02T19:48:30Z",
+   "created_at_ct": "2026-12-02T13:48:30-06:00",
+   "text": "I try not to drain any mental capital during chop. \nMost of what I anticipated for this week has happened.\nUnless things change drastically, Im happy with how the market is arranged right now.\nIf you changed back and forth: bullish, bearish, bullish a few times today, you've drained yourself mentally needlessly.\nWould you be able to keep doing that for another 10-15 years?\nProbably would get burned out even if you somehow manage to make money.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 68,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 10,
+    "impressions": 9470
+   }
+  },
+  {
+   "id": "2128214360149635473",
+   "url": "https://x.com/SunriseTrader/status/2128214360149635473",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-02T19:46:58Z",
+   "created_at_ct": "2026-12-02T13:46:58-06:00",
+   "text": "@levi_86_M Let me know if I can help.  Brokers, charting platforms etc all offer them.  I use different sounds so I know if it is an alert to enter a trade, move up stops, etc etc",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 121
+   }
+  },
+  {
+   "id": "2128212101244334191",
+   "url": "https://x.com/SunriseTrader/status/2128212101244334191",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-02T19:37:59Z",
+   "created_at_ct": "2026-12-02T13:37:59-06:00",
+   "text": "@Vaultrades_ WTG  smart of you .",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 103
+   }
+  },
+  {
+   "id": "2128211272059720027",
+   "url": "https://x.com/kpak82/status/2128211272059720027",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-02T19:34:42Z",
+   "created_at_ct": "2026-12-02T13:34:42-06:00",
+   "text": "$ES_F (15min) lovely chop https://t.co/ub26v5ntcl https://t.co/e3Ke6Q5orv",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 21,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4398
+   }
+  },
+  {
+   "id": "2128208945231937557",
+   "url": "https://x.com/OptionsHawk/status/2128208945231937557",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T19:25:27Z",
+   "created_at_ct": "2026-12-02T13:25:27-06:00",
+   "text": "I hate to burst the bubble of the \"oh my god this market is cooked, bear market starting, the end is near\" crowd but equal weight S&amp;P $RSP is 1.7% under a record high",
+   "tickers": [
+    "RSP",
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "bullish",
+     "type": "breadth",
+     "confidence": "low",
+     "reason": "equal-weight S&P only 1.7% under a record high; not a bear market"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4183
+   }
+  },
+  {
+   "id": "2128208186280903005",
+   "url": "https://x.com/3PeaksTrading/status/2128208186280903005",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T19:22:26Z",
+   "created_at_ct": "2026-12-02T13:22:26-06:00",
+   "text": "Getting closer to triggering ZBT with breadth higher today but would help if Thur or Friday is one of those stronger 75-80% advancers days https://t.co/53Wc8NSx0v",
+   "tickers": [
+    "DIA",
+    "IWM",
+    "MDY",
+    "NDX",
+    "NYA",
+    "QQQ",
+    "RUT",
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "NYA": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "IWM": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "MDY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "DIA": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "RUT": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "NDX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "VIX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 66,
+    "reposts": 4,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 6204
+   }
+  },
+  {
+   "id": "2128206158263668760",
+   "url": "https://x.com/OptionsHawk/status/2128206158263668760",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T19:14:22Z",
+   "created_at_ct": "2026-12-02T13:14:22-06:00",
+   "text": "$MWH what a sweet morning alert, took the quick 3K as the move is wild, but love when aligns w/ my annual outlook work, last night it was a name identified in my process as wayyyy too cheap https://t.co/mBPuRboPur",
+   "tickers": [
+    "MWH"
+   ],
+   "themes": [],
+   "stance": {
+    "MWH": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "took quick profit on morning alert"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3657
+   }
+  },
+  {
+   "id": "2128206024796749973",
+   "url": "https://x.com/SunriseTrader/status/2128206024796749973",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-02T19:13:51Z",
+   "created_at_ct": "2026-12-02T13:13:51-06:00",
+   "text": "I use alerts. They are an extra set of eyes.  I have a plan waiting in the wings if they sound.  Some may take weeks/months others will never sound.  Use your alerts!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5009
+   }
+  },
+  {
+   "id": "2128205798534938965",
+   "url": "https://x.com/ohiain/status/2128205798534938965",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T19:12:57Z",
+   "created_at_ct": "2026-12-02T13:12:57-06:00",
+   "text": "@JSpitTrades I want the 9ema, but not sure if we get that w/ how strong the group/name is... :( Are you positioned?",
+   "tickers": [
+    "PANW"
+   ],
+   "themes": [],
+   "stance": {
+    "PANW": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1474
+   }
+  },
+  {
+   "id": "2128205698664395250",
+   "url": "https://x.com/OptionsHawk/status/2128205698664395250",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T19:12:33Z",
+   "created_at_ct": "2026-12-02T13:12:33-06:00",
+   "text": "Liberty (LBRT) jumpy as 10K Jan. 15 calls buy $1 to $1.05\n\nAll these AI power names getting it again $MWH $SEI",
+   "tickers": [
+    "LBRT",
+    "MWH",
+    "SEI"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "LBRT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "10K Jan-15 calls bought $1.00-1.05"
+    },
+    "MWH": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "AI power names getting bid again"
+    },
+    "SEI": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "AI power names getting bid again"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3524
+   }
+  },
+  {
+   "id": "2128205404354035870",
+   "url": "https://x.com/ohiain/status/2128205404354035870",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-12-02T19:11:23Z",
+   "created_at_ct": "2026-12-02T13:11:23-06:00",
+   "text": "Go back &amp; look at this post from last week, then pull up the charts of these individual names.\n\nThis is why I spend so much time tracking emerging leadership before the broader market turns.\n\nIdentify where $$ is flowing before it's obvious!\n\nChart: $QLYS, $TENB, $PANW, $APPN. https://t.co/XCJF08j9yF https://t.co/VvmJVmlXSy",
+   "tickers": [
+    "APPN",
+    "PANW",
+    "QLYS",
+    "TENB"
+   ],
+   "themes": [],
+   "stance": {
+    "QLYS": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "cybersecurity leadership tightening up off prior lows"
+    },
+    "TENB": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "cybersecurity leadership tightening up off prior lows"
+    },
+    "PANW": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "cybersecurity leadership tightening up off prior lows"
+    },
+    "APPN": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "software leadership tightening up off prior lows"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 16,
+    "impressions": 4188
+   }
+  },
+  {
+   "id": "2128205355117408677",
+   "url": "https://x.com/SunriseTrader/status/2128205355117408677",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-02T19:11:11Z",
+   "created_at_ct": "2026-12-02T13:11:11-06:00",
+   "text": "$DELL back over 200ma.  I have all shares in the let it ride pile.  Updated chart.   It was an alert that I had set for a long time that put my attention on this chart to start. https://t.co/1InD686xtP",
+   "tickers": [
+    "DELL"
+   ],
+   "themes": [],
+   "stance": {
+    "DELL": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "back over the 200-day MA; holding all shares (let-it-ride)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2426
+   }
+  },
+  {
+   "id": "2128204927424233491",
+   "url": "https://x.com/OptionsHawk/status/2128204927424233491",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T19:09:29Z",
+   "created_at_ct": "2026-12-02T13:09:29-06:00",
+   "text": "$VRSN +40% YTD, MOATY https://t.co/P81VIrSCQb https://t.co/JhZHSyqDm5",
+   "tickers": [
+    "VRSN"
+   ],
+   "themes": [],
+   "stance": {
+    "VRSN": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "+40% YTD, wide-moat business"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3544
+   }
+  },
+  {
+   "id": "2128203924125679756",
+   "url": "https://x.com/OptionsHawk/status/2128203924125679756",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-02T19:05:30Z",
+   "created_at_ct": "2026-12-02T13:05:30-06:00",
+   "text": "My watch always sees spikes in daily Stress in December...crazy time of year\n\nExtra work putting together the beast that is the Hawk Annual Market Outlook, worrying about XMAS shopping for everyone, getting up all the XMAS decorations and attending all the events, knocking out all the year-end tasks, traveling near every weekend for hockey tourneys, Elf on Shelf (worst of the list lol)\n\nAnd that's just on top of the usual, which is insane itself lol",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6110
+   }
+  },
+  {
+   "id": "2128203432138039360",
+   "url": "https://x.com/3PeaksTrading/status/2128203432138039360",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-02T19:03:32Z",
+   "created_at_ct": "2026-12-02T13:03:32-06:00",
+   "text": "$MRVL big buyer today for 3100 June $150 calls at $29.90 avg for over $9M in premium playing upside into next year",
+   "tickers": [
+    "MRVL"
+   ],
+   "themes": [],
+   "stance": {
+    "MRVL": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "3,100 June $150 calls bought $29.90 avg, over $9M premium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2879
+   }
+  }
+ ]
+}

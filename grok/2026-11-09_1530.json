@@ -1,0 +1,76 @@
+{
+ "scan_at_utc": "2026-11-09T21:30:00Z",
+ "scan_at_ct": "2026-11-09T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-09T21:00:00Z",
+  "until_utc": "2026-11-09T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 1,
+ "posts": [
+  {
+   "id": "2119901113910800465",
+   "url": "https://x.com/3PeaksTrading/status/2119901113910800465",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T21:13:06Z",
+   "created_at_ct": "2026-11-09T15:13:06-06:00",
+   "text": "$SPX 0DTE charm pressure map with over 2 hours to go in day today looked this way. Noted that potential pin to subscribers. \n\nIf VIX is heading back under 20 for good now into year end there will be plenty more of these setups as well as other iron condor plays on 0DTE so should https://t.co/YXOUMp0R5h",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 3,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4352
+   }
+  }
+ ]
+}

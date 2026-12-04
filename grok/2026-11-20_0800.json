@@ -1,0 +1,625 @@
+{
+ "scan_at_utc": "2026-11-20T14:00:00Z",
+ "scan_at_ct": "2026-11-20T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-19T21:00:00Z",
+  "until_utc": "2026-11-20T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 17,
+ "posts": [
+  {
+   "id": "2123770141305606351",
+   "url": "https://x.com/alphatrends/status/2123770141305606351",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T13:27:14Z",
+   "created_at_ct": "2026-11-20T07:27:14-06:00",
+   "text": "The Wall St marketing machine did their job on $ANT and they got paid very well for it.  \n\nTheir job is to create hype and distribute IPO shares so THEY can get paid.  They dont care about the price after the deal.\n\nDon't be surprised when the \"analysts\" at the investment banks https://t.co/tMC3xSe03j",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [
+    "THEME_BANKS"
+   ],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_BANKS": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 212,
+    "reposts": 18,
+    "replies": 19,
+    "quotes": 5,
+    "bookmarks": 23,
+    "impressions": 31695
+   }
+  },
+  {
+   "id": "2123768901729234983",
+   "url": "https://x.com/kpak82/status/2123768901729234983",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T13:22:18Z",
+   "created_at_ct": "2026-11-20T07:22:18-06:00",
+   "text": "$SPY solid +150% on the remaining 1/2.\nAll my exits are final. I feel fortunate to have been on the right side of the trade. Could have easily bought the dip like everyone else yesterday.\nNow save the dry powder for the next strong setup. https://t.co/EkW1cXqaFV",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "closed remaining puts at +150%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 70,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 11072
+   }
+  },
+  {
+   "id": "2123765190403691001",
+   "url": "https://x.com/OptionsHawk/status/2123765190403691001",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-20T13:07:33Z",
+   "created_at_ct": "2026-11-20T07:07:33-06:00",
+   "text": "$MOG.A posts big numbers again https://t.co/RQXVMaiZPz",
+   "tickers": [
+    "MOG.A"
+   ],
+   "themes": [],
+   "stance": {
+    "MOG.A": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "posted big numbers again (earnings)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5726
+   }
+  },
+  {
+   "id": "2123760416832770535",
+   "url": "https://x.com/OptionsHawk/status/2123760416832770535",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-20T12:48:35Z",
+   "created_at_ct": "2026-11-20T06:48:35-06:00",
+   "text": "$SPY A/D signal remains in bear/sell/caution mode as it has since crossing in September \n\nBut 7124 $ES_F 50% retrace of 2026 + CBOE Put/Call 5-MA nearing that 0.7 reading that tends to give some tradable lows https://t.co/R0sJ21NTLE",
+   "tickers": [
+    "F",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "A/D signal in sell mode since September; 50% retrace target"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 33,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 16,
+    "impressions": 11393
+   }
+  },
+  {
+   "id": "2123632681816883217",
+   "url": "https://x.com/alphatrends/status/2123632681816883217",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T04:21:01Z",
+   "created_at_ct": "2026-11-19T22:21:01-06:00",
+   "text": "This is the actual chart of $ANT today \n\nI will keep the VWAPs from the ⚫️first and 🔵2nd minute on there for the next few days until they converge https://t.co/VB0uu4bnBY",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 6250
+   }
+  },
+  {
+   "id": "2123628294201634827",
+   "url": "https://x.com/alphatrends/status/2123628294201634827",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T04:03:35Z",
+   "created_at_ct": "2026-11-19T22:03:35-06:00",
+   "text": "@RealSimpleAriel down a cool $10 BILLION on that Ethereum in $BMNR  but they are \"staking\" so it is okay! https://t.co/6i3oLizsgn",
+   "tickers": [
+    "BMNR",
+    "ETH"
+   ],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "BMNR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ETH": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4037
+   }
+  },
+  {
+   "id": "2123624789546004545",
+   "url": "https://x.com/alphatrends/status/2123624789546004545",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T03:49:39Z",
+   "created_at_ct": "2026-11-19T21:49:39-06:00",
+   "text": "Sure, its oversold and due for a bounce, but Gold has a history of long corrective periods\n\nIt is a real example of a market of \"if they don't scare you out, they will wear you out\"\n\n$GC_F $GLD https://t.co/SKNVoGpp5r",
+   "tickers": [
+    "F",
+    "GLD"
+   ],
+   "themes": [],
+   "stance": {
+    "GLD": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "oversold but gold has long corrective periods"
+    },
+    "F": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 209,
+    "reposts": 15,
+    "replies": 16,
+    "quotes": 1,
+    "bookmarks": 28,
+    "impressions": 26897
+   }
+  },
+  {
+   "id": "2123621832381420014",
+   "url": "https://x.com/alphatrends/status/2123621832381420014",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T03:37:54Z",
+   "created_at_ct": "2026-11-19T21:37:54-06:00",
+   "text": "Sure, its oversold and due for a bounce, but Gold has a history of long corrective periods\n\nIt is a real example of a market of \"if they don't scare you out, they will wear you out\"\n\n$GC-F $GLD https://t.co/Ndm6DnosIb",
+   "tickers": [
+    "F",
+    "GC",
+    "GLD"
+   ],
+   "themes": [],
+   "stance": {
+    "GLD": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "oversold but gold has long corrective periods"
+    },
+    "GC": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "oversold but gold has long corrective periods"
+    },
+    "F": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 11045
+   }
+  },
+  {
+   "id": "2123618143679705366",
+   "url": "https://x.com/alphatrends/status/2123618143679705366",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T03:23:15Z",
+   "created_at_ct": "2026-11-19T21:23:15-06:00",
+   "text": "Gold getting brutalized \n$GC_F $GLD \n\nProbing the 🟢⚓️VWAP from the 2023 low and showing no signs of support https://t.co/kC31vDH84n",
+   "tickers": [
+    "F",
+    "GLD"
+   ],
+   "themes": [],
+   "stance": {
+    "GLD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6271
+   }
+  },
+  {
+   "id": "2123571720560705983",
+   "url": "https://x.com/kpak82/status/2123571720560705983",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T00:18:46Z",
+   "created_at_ct": "2026-11-19T18:18:46-06:00",
+   "text": "$SMH breakdown below 1yr uptrend line support.",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "breakdown below 1-year uptrend line"
+    },
+    "THEME_SEMI": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6848
+   }
+  },
+  {
+   "id": "2123570495383552424",
+   "url": "https://x.com/kpak82/status/2123570495383552424",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T00:13:54Z",
+   "created_at_ct": "2026-11-19T18:13:54-06:00",
+   "text": "$TSLA (daily) Gonna get ugly https://t.co/eYccbLd0Z0 https://t.co/ASmYROC99u",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 32,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 11625
+   }
+  },
+  {
+   "id": "2123566750700896633",
+   "url": "https://x.com/kpak82/status/2123566750700896633",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T23:59:01Z",
+   "created_at_ct": "2026-11-19T17:59:01-06:00",
+   "text": "$META (daily) bearish reversal on Friday.\nNow major breakdown below 4yr uptrend line. https://t.co/PlPjc18YfQ",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "bearish reversal then breakdown below 4-year uptrend line"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 7334
+   }
+  },
+  {
+   "id": "2123563538325356994",
+   "url": "https://x.com/traderstewie/status/2123563538325356994",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-19T23:46:16Z",
+   "created_at_ct": "2026-11-19T17:46:16-06:00",
+   "text": "We're finally seeing $NYMO and $NAMO registering actual oversold readings with today's big gap up open and subsequent gradual fade lower. \n\nThis was a missing piece in the case for the folks who have been stalking the market action for an actual(more sustained) upside reversal https://t.co/KIOxQdLCJ0",
+   "tickers": [
+    "NAMO",
+    "NYMO",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "NYMO": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "oversold breadth reading supports sustained reversal"
+    },
+    "NAMO": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "oversold breadth reading supports sustained reversal"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 399,
+    "reposts": 37,
+    "replies": 55,
+    "quotes": 3,
+    "bookmarks": 149,
+    "impressions": 71014
+   }
+  },
+  {
+   "id": "2123561004894126150",
+   "url": "https://x.com/kpak82/status/2123561004894126150",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T23:36:12Z",
+   "created_at_ct": "2026-11-19T17:36:12-06:00",
+   "text": "$SPCX just technically speaking, has all the signs and symptoms right before a diarrhea dump. https://t.co/ih9IAbWwzC",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "classic topping signs before a sharp drop"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 42,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 9440
+   }
+  },
+  {
+   "id": "2123560148186873870",
+   "url": "https://x.com/3PeaksTrading/status/2123560148186873870",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T23:32:47Z",
+   "created_at_ct": "2026-11-19T17:32:47-06:00",
+   "text": "Definitely was odd to see the flip back to backwardation today and not just front two months so worth staying cautious until $VIX un-inverts https://t.co/XwhZSISpSR",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 61,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 18,
+    "impressions": 8857
+   }
+  },
+  {
+   "id": "2123558747599479262",
+   "url": "https://x.com/kpak82/status/2123558747599479262",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T23:27:13Z",
+   "created_at_ct": "2026-11-19T17:27:13-06:00",
+   "text": "$AMZN One benefit of following me. I remind people not to take suicidal trades.\nDont go long at major resistance folks.\nDont chase the top of extreme short term moves. https://t.co/Mi9vWAKWPa https://t.co/Wnfq9ZksY2",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7028
+   }
+  },
+  {
+   "id": "2123557551082201383",
+   "url": "https://x.com/3PeaksTrading/status/2123557551082201383",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T23:22:28Z",
+   "created_at_ct": "2026-11-19T17:22:28-06:00",
+   "text": "Bigger concern into 2027 is if the seasonality year end bounce is lackluster then will be hard to repair this $NYAD cumulative breadth trend which is now firmly under the 233 day EMA. \n\nA longer term metric I like to watch for multi quarter moves and can see how it held during https://t.co/ElYKhj2BNX",
+   "tickers": [
+    "NYAD"
+   ],
+   "themes": [],
+   "stance": {
+    "NYAD": {
+     "stance": "bearish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "cumulative breadth trend broken; repair hard if year-end bounce weak"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 53,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 22,
+    "impressions": 7095
+   }
+  }
+ ]
+}

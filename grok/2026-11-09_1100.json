@@ -1,0 +1,364 @@
+{
+ "scan_at_utc": "2026-11-09T17:00:00Z",
+ "scan_at_ct": "2026-11-09T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-09T16:00:00Z",
+  "until_utc": "2026-11-09T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 9,
+ "posts": [
+  {
+   "id": "2119835651013279775",
+   "url": "https://x.com/3PeaksTrading/status/2119835651013279775",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T16:52:58Z",
+   "created_at_ct": "2026-11-09T10:52:58-06:00",
+   "text": "$GOOGL was one stock that did not make a lower low last week during Thursdays turmoil.. those short puts from prior week so far have been right https://t.co/Cwsu2M14Bi",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "no lower low during turmoil; short puts working"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4721
+   }
+  },
+  {
+   "id": "2119835312121897263",
+   "url": "https://x.com/SunriseTrader/status/2119835312121897263",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-09T16:51:37Z",
+   "created_at_ct": "2026-11-09T10:51:37-06:00",
+   "text": "$NOW daily showing an oversold bounce opportunity.  Maybe more in time.  Stop is what I care most about the ER gap is going to be hard to fill but have +$20 before it gets there. Trade your own plan and time frame. https://t.co/24nPfmfgva",
+   "tickers": [
+    "NOW"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "NOW": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "low",
+     "reason": "oversold bounce opportunity with stop"
+    },
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4686
+   }
+  },
+  {
+   "id": "2119830494091288626",
+   "url": "https://x.com/ohiain/status/2119830494091288626",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-09T16:32:28Z",
+   "created_at_ct": "2026-11-09T10:32:28-06:00",
+   "text": "It seems like everyone's celebrating the relief bounce, but $QQQ is heading straight into its biggest test yet...\n\ndeclining 9EMA + 200day, all while still trapped inside last Thursday's nasty kill candle.\n\nlikely we chop around for a few days &amp; frustrate both buyers + sellers. https://t.co/cA5vE53Gqm",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "relief bounce into declining 9 EMA and 200-day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 139,
+    "reposts": 6,
+    "replies": 22,
+    "quotes": 2,
+    "bookmarks": 21,
+    "impressions": 28007
+   }
+  },
+  {
+   "id": "2119829106246426942",
+   "url": "https://x.com/alphatrends/status/2119829106246426942",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-09T16:26:58Z",
+   "created_at_ct": "2026-11-09T10:26:58-06:00",
+   "text": "The $SPY $QQQ $SMH are all below declining 🔵20 &amp; ⚫️50sma (daily chart on top)\n\nThere is a very clear pattern of LH and LL\n\nThe 15 min timeframe below shows these markets have rallied up to their declining 🟠5sma\n\nThis is how I think of things here, If: \n- long from higher https://t.co/gM3ZDZbqLd",
+   "tickers": [
+    "QQQ",
+    "SMH",
+    "SPY"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "below declining 20/50 SMA, lower highs and lower lows"
+    },
+    "QQQ": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "below declining 20/50 SMA, lower highs and lower lows"
+    },
+    "SMH": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "below declining 20/50 SMA, lower highs and lower lows"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 248,
+    "reposts": 10,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 76,
+    "impressions": 28200
+   }
+  },
+  {
+   "id": "2119827416206155942",
+   "url": "https://x.com/3PeaksTrading/status/2119827416206155942",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T16:20:15Z",
+   "created_at_ct": "2026-11-09T10:20:15-06:00",
+   "text": "$ES_F what a screamer! But right into key gamma and the November monthly VWAP at 7560... if this gets above its a strong sign but 7600 is the bigger POC from last week above here. \n\nAlso 80% rule in play on this hourly chart technically but maybe  a move for tomorrow after CPI https://t.co/faV6tziicL",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4036
+   }
+  },
+  {
+   "id": "2119825832503906541",
+   "url": "https://x.com/kpak82/status/2119825832503906541",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T16:13:57Z",
+   "created_at_ct": "2026-11-09T10:13:57-06:00",
+   "text": "$SPY have to lock in profits every single time in this market. Anything over 100%, you absolutely have to take cost off at least.\nAnything over 200%, you thank the market gods and save it for fresh setup. https://t.co/UK0wUoPs7i https://t.co/B1wYWJ6sPp",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 82,
+    "reposts": 2,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 9840
+   }
+  },
+  {
+   "id": "2119824477639069867",
+   "url": "https://x.com/3PeaksTrading/status/2119824477639069867",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T16:08:34Z",
+   "created_at_ct": "2026-11-09T10:08:34-06:00",
+   "text": "breadth strong with every sector green..led by $SMH +4.75% despite $NVDA lol the market never ceases to amaze https://t.co/CQbHzXwCZ8",
+   "tickers": [
+    "NVDA",
+    "SMH",
+    "SPY"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "strong breadth led by semis"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3572
+   }
+  },
+  {
+   "id": "2119823444376514899",
+   "url": "https://x.com/3PeaksTrading/status/2119823444376514899",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T16:04:28Z",
+   "created_at_ct": "2026-11-09T10:04:28-06:00",
+   "text": "When everyone is on one side of the boat.. tend to get a big move higher.. $QQQ vertical today!\n\nHave feeling all those 2027 call buyers are going to be seen as very smart buys in 3+ months https://t.co/cgyxf1qzN3",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "crowded bearish positioning; vertical move; 2027 call buyers"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 3895
+   }
+  },
+  {
+   "id": "2119822605242781776",
+   "url": "https://x.com/kpak82/status/2119822605242781776",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T16:01:08Z",
+   "created_at_ct": "2026-11-09T10:01:08-06:00",
+   "text": "$SPY $SPX Look at the leader board and chart all the top gainers from today that are lifting the market.\nIt could give you an idea of where we could be headed in the next 3-5 days. https://t.co/jWiDQ3SgXF",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 48,
+    "reposts": 3,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 11208
+   }
+  }
+ ]
+}

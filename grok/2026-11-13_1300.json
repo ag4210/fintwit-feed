@@ -1,0 +1,169 @@
+{
+ "scan_at_utc": "2026-11-13T19:00:00Z",
+ "scan_at_ct": "2026-11-13T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-13T18:00:00Z",
+  "until_utc": "2026-11-13T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2121317110005793138",
+   "url": "https://x.com/DrewsCapital/status/2121317110005793138",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-13T18:59:45Z",
+   "created_at_ct": "2026-11-13T12:59:45-06:00",
+   "text": "$ALNY back over the 8 day after $544K of insider buys this week. Good bull flow today including $2M in March $145 put sales, and the company authorized a $1B buyback last week and released five year HELIOS-B data on Monday. https://t.co/decKUQsunI",
+   "tickers": [
+    "ALNY"
+   ],
+   "themes": [],
+   "stance": {
+    "ALNY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "$544K insider buys, $1B buyback; $2M March 145 put sales; back over 8-day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 802
+   }
+  },
+  {
+   "id": "2121317096646950941",
+   "url": "https://x.com/3PeaksTrading/status/2121317096646950941",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T18:59:42Z",
+   "created_at_ct": "2026-11-13T12:59:42-06:00",
+   "text": "$RSP green on day and NYSE breadth at highs of day.. VIX also only up 3% now says it all",
+   "tickers": [
+    "RSP",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "green with NYSE breadth at highs; VIX only +3%"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4116
+   }
+  },
+  {
+   "id": "2121315671493730335",
+   "url": "https://x.com/3PeaksTrading/status/2121315671493730335",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T18:54:02Z",
+   "created_at_ct": "2026-11-13T12:54:02-06:00",
+   "text": "$SPX 60 points off that low now as higher low forming today.. got alot of bear market predictions in replies today.. usually good time to get long some stuff.",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "higher low forming; bear-market chatter is contrarian buy"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4430
+   }
+  },
+  {
+   "id": "2121307290720727356",
+   "url": "https://x.com/RandomTrade/status/2121307290720727356",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-11-13T18:20:44Z",
+   "created_at_ct": "2026-11-13T12:20:44-06:00",
+   "text": "$NVDA https://t.co/L2PcaJDBdy",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 347
+   }
+  }
+ ]
+}

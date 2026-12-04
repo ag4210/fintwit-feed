@@ -1,0 +1,609 @@
+{
+ "scan_at_utc": "2026-11-17T15:00:00Z",
+ "scan_at_ct": "2026-11-17T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-17T14:00:00Z",
+  "until_utc": "2026-11-17T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 16,
+ "posts": [
+  {
+   "id": "2122706122155176234",
+   "url": "https://x.com/OptionsHawk/status/2122706122155176234",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T14:59:12Z",
+   "created_at_ct": "2026-11-17T08:59:12-06:00",
+   "text": "I mean, look at Disney $DIS even",
+   "tickers": [
+    "DIS"
+   ],
+   "themes": [],
+   "stance": {
+    "DIS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2253
+   }
+  },
+  {
+   "id": "2122706075883565063",
+   "url": "https://x.com/SunriseTrader/status/2122706075883565063",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-17T14:59:01Z",
+   "created_at_ct": "2026-11-17T08:59:01-06:00",
+   "text": "Names/charts that caught my eye during homework. $NBIS $SNDK",
+   "tickers": [
+    "NBIS",
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "NBIS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SNDK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 4518
+   }
+  },
+  {
+   "id": "2122705022484177064",
+   "url": "https://x.com/OptionsHawk/status/2122705022484177064",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T14:54:49Z",
+   "created_at_ct": "2026-11-17T08:54:49-06:00",
+   "text": "Reminder that $QQQ triggered 8/21 bear cross on 10/14\n\nThose getting hurt w/ this market are not following easy risk-off rules and holding Tech \n\nEqual Weight S&amp;P remains near a record high and a ton of stocks working in strong trends",
+   "tickers": [
+    "QQQ",
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "8/21 bear cross on 10/14; risk-off for tech"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "S": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 12,
+    "impressions": 9639
+   }
+  },
+  {
+   "id": "2122704919828578693",
+   "url": "https://x.com/3PeaksTrading/status/2122704919828578693",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T14:54:25Z",
+   "created_at_ct": "2026-11-17T08:54:25-06:00",
+   "text": "$RSP equal weight going green off lows as NYSE breadth better than Nasdaq today so far",
+   "tickers": [
+    "QQQ",
+    "RSP"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3856
+   }
+  },
+  {
+   "id": "2122703370570113157",
+   "url": "https://x.com/SunriseTrader/status/2122703370570113157",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-17T14:48:16Z",
+   "created_at_ct": "2026-11-17T08:48:16-06:00",
+   "text": "$CRM traded the plan to the end stop hit and I took a loss.",
+   "tickers": [
+    "CRM"
+   ],
+   "themes": [],
+   "stance": {
+    "CRM": {
+     "stance": "neutral",
+     "type": "stop",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5067
+   }
+  },
+  {
+   "id": "2122702841018302858",
+   "url": "https://x.com/3PeaksTrading/status/2122702841018302858",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T14:46:09Z",
+   "created_at_ct": "2026-11-17T08:46:09-06:00",
+   "text": "Check out my $NVDA earnings preview posted on Spotgamma.. including a defined risk trade idea that makes alot of sense with IV rank sky high\n\nhttps://t.co/afHDpBgNuF",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3837
+   }
+  },
+  {
+   "id": "2122700358791340067",
+   "url": "https://x.com/DrewsCapital/status/2122700358791340067",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-17T14:36:18Z",
+   "created_at_ct": "2026-11-17T08:36:18-06:00",
+   "text": "$NKE strong, up 6% on the Investor Day news",
+   "tickers": [
+    "NKE"
+   ],
+   "themes": [],
+   "stance": {
+    "NKE": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "up 6% on Investor Day news"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 308
+   }
+  },
+  {
+   "id": "2122699925880541306",
+   "url": "https://x.com/3PeaksTrading/status/2122699925880541306",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T14:34:34Z",
+   "created_at_ct": "2026-11-17T08:34:34-06:00",
+   "text": "$SPCX above 140.. they trying to keep it down but just cannot..",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "holding above 140 despite selling pressure"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4179
+   }
+  },
+  {
+   "id": "2122699518827516193",
+   "url": "https://x.com/OptionsHawk/status/2122699518827516193",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T14:32:57Z",
+   "created_at_ct": "2026-11-17T08:32:57-06:00",
+   "text": "$SPY remains above rising 200MA and Nov. lows but we remain in a bear 8/21 cross regime and well under monthly value low w/ VIX 23, so really need to see improvements w/ price-action, and A/D signal in swing sell signal since early oct",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "bear 8/21 cross regime, under monthly value despite 200MA hold"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5939
+   }
+  },
+  {
+   "id": "2122699111791309243",
+   "url": "https://x.com/3PeaksTrading/status/2122699111791309243",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T14:31:20Z",
+   "created_at_ct": "2026-11-17T08:31:20-06:00",
+   "text": "$SPX options today pricing only 57 pts of movement which is far less than have seen realized vol display the past few days..\n\nLast day for VIX Nov to trade.. so is it a pause day perhaps and small range ahead of NVDA? Either way might be worth long premium play today in 0DTE",
+   "tickers": [
+    "NVDA",
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 2,
+    "bookmarks": 0,
+    "impressions": 6134
+   }
+  },
+  {
+   "id": "2122698907046367435",
+   "url": "https://x.com/OptionsHawk/status/2122698907046367435",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T14:30:31Z",
+   "created_at_ct": "2026-11-17T08:30:31-06:00",
+   "text": "$UNFI gaps out of monthly bull flag on the Goldman upgrade",
+   "tickers": [
+    "GS",
+    "UNFI"
+   ],
+   "themes": [],
+   "stance": {
+    "UNFI": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "Goldman upgrade; gaps out of monthly bull flag"
+    },
+    "GS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5289
+   }
+  },
+  {
+   "id": "2122697635639533583",
+   "url": "https://x.com/3PeaksTrading/status/2122697635639533583",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T14:25:28Z",
+   "created_at_ct": "2026-11-17T08:25:28-06:00",
+   "text": "Several catalysts the rest of week with $NVDA of course a big one but also $ANT IPO and VIX expiration tmrw while Trump/Xi  and then OPEX by Friday..\n\nAfter midweek the market should start looking towards 3.5 day holiday week next and vol's reprice lower as long as no shocks come",
+   "tickers": [
+    "ANT",
+    "NVDA",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4958
+   }
+  },
+  {
+   "id": "2122696402052812887",
+   "url": "https://x.com/OptionsHawk/status/2122696402052812887",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T14:20:34Z",
+   "created_at_ct": "2026-11-17T08:20:34-06:00",
+   "text": "$CGON Monday\n\n$SLS Tuesday\n\nCan I get a $KYMR Wednesday lol (options imply have to wait for Dec expiry there)",
+   "tickers": [
+    "CGON",
+    "KYMR",
+    "SLS"
+   ],
+   "themes": [],
+   "stance": {
+    "CGON": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "catalyst"
+    },
+    "SLS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "catalyst"
+    },
+    "KYMR": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "catalyst expected December"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6101
+   }
+  },
+  {
+   "id": "2122695225344950626",
+   "url": "https://x.com/OptionsHawk/status/2122695225344950626",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T14:15:54Z",
+   "created_at_ct": "2026-11-17T08:15:54-06:00",
+   "text": "$SLS +260%, just in time for Nov. expiry! https://t.co/bWrMecwpz9",
+   "tickers": [
+    "SLS"
+   ],
+   "themes": [],
+   "stance": {
+    "SLS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "+260% into Nov expiry"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5926
+   }
+  },
+  {
+   "id": "2122694185744802294",
+   "url": "https://x.com/pharris667/status/2122694185744802294",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-17T14:11:46Z",
+   "created_at_ct": "2026-11-17T08:11:46-06:00",
+   "text": "$NXT Nextpower Raises Fiscal 2030 Revenue Outlook, Issues Earnings  Target\nMT  NEWSWIRES 7:32 AM ET 11/17/2026",
+   "tickers": [
+    "NXT"
+   ],
+   "themes": [],
+   "stance": {
+    "NXT": {
+     "stance": "neutral",
+     "type": "target",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 675
+   }
+  },
+  {
+   "id": "2122692474892411001",
+   "url": "https://x.com/DrewsCapital/status/2122692474892411001",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-17T14:04:58Z",
+   "created_at_ct": "2026-11-17T08:04:58-06:00",
+   "text": "$NKE Nike targets adjusted EPS of $3.00 to $3.50 and operating margins of 12 to 14% by fiscal 2031 at its Investor Day, expects about $12B of dividends to holders through fiscal 2031",
+   "tickers": [
+    "NKE"
+   ],
+   "themes": [],
+   "stance": {
+    "NKE": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "Investor Day targets EPS $3.00-3.50 and 12-14% margins by FY2031"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 833
+   }
+  }
+ ]
+}

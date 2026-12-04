@@ -1,0 +1,496 @@
+{
+ "scan_at_utc": "2026-11-12T17:00:00Z",
+ "scan_at_ct": "2026-11-12T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-12T16:00:00Z",
+  "until_utc": "2026-11-12T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 14,
+ "posts": [
+  {
+   "id": "2120924326312685801",
+   "url": "https://x.com/3PeaksTrading/status/2120924326312685801",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T16:58:58Z",
+   "created_at_ct": "2026-11-12T10:58:58-06:00",
+   "text": "$MAGS Mag7 ETF strong and nearing a big MACD buy trigger breakout here..\n\nIf NVDA bottoms with this news and other Mag7 names continue strength its only going to further the case for a year end rally.\n\nRemember mega tech benefit from higher rates too since have billions in cash https://t.co/riLhShRw28",
+   "tickers": [
+    "MAGS",
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_MAG7"
+   ],
+   "stance": {
+    "MAGS": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "nearing MACD buy trigger breakout"
+    },
+    "NVDA": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium"
+    },
+    "THEME_MAG7": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4074
+   }
+  },
+  {
+   "id": "2120923955246793210",
+   "url": "https://x.com/alphatrends/status/2120923955246793210",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-12T16:57:30Z",
+   "created_at_ct": "2026-11-12T10:57:30-06:00",
+   "text": "Since its IPO last year $CHA has been a terrible stock to own. \n\nIf they didn't scare you out during the first year decline, they probably wore your out over the last 7-8 months of base building below declining key SMAs.\n\nThe stock is now above the rising 20, 50, 200SMAs and they https://t.co/QNnSCcJasA",
+   "tickers": [
+    "CHA"
+   ],
+   "themes": [],
+   "stance": {
+    "CHA": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "terrible stock since IPO"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 98,
+    "reposts": 6,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 55,
+    "impressions": 24833
+   }
+  },
+  {
+   "id": "2120923567156256889",
+   "url": "https://x.com/3PeaksTrading/status/2120923567156256889",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T16:55:57Z",
+   "created_at_ct": "2026-11-12T10:55:57-06:00",
+   "text": "$AMAT earnings tonight is another key one for Tech/Semis\n\nhere is what the options market is pricing in with roughly a $30 ATM straddle https://t.co/dimHWP5h4b",
+   "tickers": [
+    "AMAT"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "AMAT": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3947
+   }
+  },
+  {
+   "id": "2120920401668976949",
+   "url": "https://x.com/kpak82/status/2120920401668976949",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T16:43:23Z",
+   "created_at_ct": "2026-11-12T10:43:23-06:00",
+   "text": "$ES_F chopping in box range since yesterday. Pushed into new highs on this move but rejected at top of channel range again.",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6450
+   }
+  },
+  {
+   "id": "2120919359979913659",
+   "url": "https://x.com/ohiain/status/2120919359979913659",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T16:39:14Z",
+   "created_at_ct": "2026-11-12T10:39:14-06:00",
+   "text": "$SPOT 300+ days of basing, 600 psych acting as support, reclaimed the 30week + showing strong RS the last few weeks... now 5 tight days of compression.\n\nFrom compression comes expansion... could this be our next liquid leader? Nothing can go wrong here, right?\n\nChart: $SPOT. https://t.co/gnYTYgKhez https://t.co/Ensy8Vo8mK",
+   "tickers": [
+    "SPOT"
+   ],
+   "themes": [],
+   "stance": {
+    "SPOT": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "300-day base, 600 support, reclaimed 30-week, strong RS, 5 tight days compression"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 90,
+    "reposts": 1,
+    "replies": 15,
+    "quotes": 0,
+    "bookmarks": 22,
+    "impressions": 11206
+   }
+  },
+  {
+   "id": "2120917418247958924",
+   "url": "https://x.com/3PeaksTrading/status/2120917418247958924",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T16:31:31Z",
+   "created_at_ct": "2026-11-12T10:31:31-06:00",
+   "text": "$ES_F dip didnt last long and hourly volume profile chart shows it held above weekly VWAP (dashed blue line)\n\nA clear break and close above 7675 would trigger next move to 7740-60 POC zone.. maybe a thought for next week though https://t.co/DcusAYApHk",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 3920
+   }
+  },
+  {
+   "id": "2120916826213560657",
+   "url": "https://x.com/3PeaksTrading/status/2120916826213560657",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T16:29:10Z",
+   "created_at_ct": "2026-11-12T10:29:10-06:00",
+   "text": "Sold next weeks $NVDA Nov $180 covered calls at $3.75 into that move.. \n\nSo collecting premium into this bounce and at this point would not mind being called away at 180 plus the premium for a short term move",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "low",
+     "reason": "sold Nov 180 covered calls into bounce; fine being called away"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4088
+   }
+  },
+  {
+   "id": "2120916335165325574",
+   "url": "https://x.com/SunriseTrader/status/2120916335165325574",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-12T16:27:13Z",
+   "created_at_ct": "2026-11-12T10:27:13-06:00",
+   "text": "$AFL  filled black at top has me watching at the end of the day to take a slice.  I already moved up stops",
+   "tickers": [
+    "AFL"
+   ],
+   "themes": [],
+   "stance": {
+    "AFL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 6762
+   }
+  },
+  {
+   "id": "2120916145301860542",
+   "url": "https://x.com/SunriseTrader/status/2120916145301860542",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-12T16:26:28Z",
+   "created_at_ct": "2026-11-12T10:26:28-06:00",
+   "text": "$AAPL let it ride new high and went exdate.  I moved up stops",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "new high; raised let-it-ride stops"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4830
+   }
+  },
+  {
+   "id": "2120915955664793976",
+   "url": "https://x.com/3PeaksTrading/status/2120915955664793976",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T16:25:43Z",
+   "created_at_ct": "2026-11-12T10:25:43-06:00",
+   "text": "$AVGO new highs as well +7% with $AMD also +6.5%\n\n$GOOGL strong back to 300",
+   "tickers": [
+    "AMD",
+    "AVGO",
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "AVGO": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "new highs +7%"
+    },
+    "AMD": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "+6.5%"
+    },
+    "GOOGL": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "back to 300"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3685
+   }
+  },
+  {
+   "id": "2120913889168892412",
+   "url": "https://x.com/OptionsHawk/status/2120913889168892412",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-12T16:17:30Z",
+   "created_at_ct": "2026-11-12T10:17:30-06:00",
+   "text": "$QQQ green ha",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "green"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6238
+   }
+  },
+  {
+   "id": "2120913443863843255",
+   "url": "https://x.com/3PeaksTrading/status/2120913443863843255",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T16:15:44Z",
+   "created_at_ct": "2026-11-12T10:15:44-06:00",
+   "text": "$NVDA June 2027 $150 cash secured puts I was selling at $18.50 early today now down to $14.00.\n\nWild stuff for a long term put to move that much in 90 minutes",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3784
+   }
+  },
+  {
+   "id": "2120912090496135358",
+   "url": "https://x.com/3PeaksTrading/status/2120912090496135358",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T16:10:21Z",
+   "created_at_ct": "2026-11-12T10:10:21-06:00",
+   "text": "Trying to not look at $NVDA PnL so dont sell too fast with this good trade location.. \n\nWhat a strong market which clearly just wanted clarity that is now has.\n\nMarkets are VERY forward looking and now looking ahead of 6 months from now. \n\nThis may have been the reason that $NVDA",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "holding good trade location; market wanted clarity"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 4915
+   }
+  },
+  {
+   "id": "2120910277436981436",
+   "url": "https://x.com/SunriseTrader/status/2120910277436981436",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-12T16:03:09Z",
+   "created_at_ct": "2026-11-12T10:03:09-06:00",
+   "text": "Putting all $AMD into let it ride",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5021
+   }
+  }
+ ]
+}

@@ -1,0 +1,994 @@
+{
+ "scan_at_utc": "2026-11-30T16:00:00Z",
+ "scan_at_ct": "2026-11-30T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-30T15:00:00Z",
+  "until_utc": "2026-11-30T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 31,
+ "posts": [
+  {
+   "id": "2127432244054884532",
+   "url": "https://x.com/OptionsHawk/status/2127432244054884532",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-30T15:59:07Z",
+   "created_at_ct": "2026-11-30T09:59:07-06:00",
+   "text": "TSM and MU February bull spreads adjust to higher strikes. https://t.co/BFzQ3Obwze",
+   "tickers": [
+    "MU",
+    "TSM"
+   ],
+   "themes": [],
+   "stance": {
+    "TSM": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "MU": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5731
+   }
+  },
+  {
+   "id": "2127431709398544387",
+   "url": "https://x.com/3PeaksTrading/status/2127431709398544387",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T15:56:59Z",
+   "created_at_ct": "2026-11-30T09:56:59-06:00",
+   "text": "Got alot of hate for posting this bullish hammer chart last week on $ANT lol https://t.co/fAOtFtBzx5",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "recap of last week's bullish hammer chart working"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2201
+   }
+  },
+  {
+   "id": "2127431405156332012",
+   "url": "https://x.com/SunriseTrader/status/2127431405156332012",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T15:55:47Z",
+   "created_at_ct": "2026-11-30T09:55:47-06:00",
+   "text": "$CRWD daily with gap up today over many major ma's.  I still own swing. https://t.co/r4nTedl43Z",
+   "tickers": [
+    "CRWD"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWD": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "gap up over many major moving averages on the daily; still owns swing"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2057
+   }
+  },
+  {
+   "id": "2127431320469123313",
+   "url": "https://x.com/3PeaksTrading/status/2127431320469123313",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T15:55:27Z",
+   "created_at_ct": "2026-11-30T09:55:27-06:00",
+   "text": "$ANT back over 100 and those Dec $110 calls they bought last week at $1.40 are now $5.00 wowza! https://t.co/kSO9AWVobl",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "back over 100; Dec $110 calls bought last week at $1.40 now $5.00"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2148
+   }
+  },
+  {
+   "id": "2127430328562413654",
+   "url": "https://x.com/OptionsHawk/status/2127430328562413654",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-30T15:51:30Z",
+   "created_at_ct": "2026-11-30T09:51:30-06:00",
+   "text": "QQQ Dec. 2027 call buyer sold 9K of the $1020 calls in ratio spread",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2310
+   }
+  },
+  {
+   "id": "2127430212484755468",
+   "url": "https://x.com/JC_ParetsX/status/2127430212484755468",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-30T15:51:03Z",
+   "created_at_ct": "2026-11-30T09:51:03-06:00",
+   "text": "I haven't used the neon interface once yet. But I'm using it every day now. That’s cool.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 11386
+   }
+  },
+  {
+   "id": "2127430181472420079",
+   "url": "https://x.com/OptionsHawk/status/2127430181472420079",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-30T15:50:55Z",
+   "created_at_ct": "2026-11-30T09:50:55-06:00",
+   "text": "Nasdaq $QQQ buyer 3000 December 2027 $820 calls for $19.40",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "buyer of 3,000 Dec 2027 $820 calls for $19.40"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3712
+   }
+  },
+  {
+   "id": "2127430008281108846",
+   "url": "https://x.com/ohiain/status/2127430008281108846",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-30T15:50:14Z",
+   "created_at_ct": "2026-11-30T09:50:14-06:00",
+   "text": "Do you see why I obsess over high-beta, liquid RS names?\n\n$OKTA +29% in 3 days, followed by 5 days of tightness &amp; now +7% today on a gap n' go!\n\nthis is literally my playbook unfolding in front of you.\n\nwhen multiple names within the same group start setting up, it's go time!! https://t.co/IwOYQAAj4D https://t.co/c892mPytME",
+   "tickers": [
+    "OKTA"
+   ],
+   "themes": [],
+   "stance": {
+    "OKTA": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "high-beta RS leader; +29% in 3 days, 5 days tight, now +7% gap-and-go; group setting up"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 47,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 21,
+    "impressions": 5027
+   }
+  },
+  {
+   "id": "2127429476435005699",
+   "url": "https://x.com/SunriseTrader/status/2127429476435005699",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T15:48:07Z",
+   "created_at_ct": "2026-11-30T09:48:07-06:00",
+   "text": "@TradingMath7 WTG",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 99
+   }
+  },
+  {
+   "id": "2127429206548320608",
+   "url": "https://x.com/SunriseTrader/status/2127429206548320608",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T15:47:03Z",
+   "created_at_ct": "2026-11-30T09:47:03-06:00",
+   "text": "$ZS updated chart https://t.co/nR5qMVp5LE",
+   "tickers": [
+    "ZS"
+   ],
+   "themes": [],
+   "stance": {
+    "ZS": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "updated chart after the gap fill"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2129
+   }
+  },
+  {
+   "id": "2127428143535608161",
+   "url": "https://x.com/3PeaksTrading/status/2127428143535608161",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T15:42:49Z",
+   "created_at_ct": "2026-11-30T09:42:49-06:00",
+   "text": "Interesting how quickly things pivot with NVDA news and now data center headlines in Texas being more favorable. \n\nImagine when the Fed pivots back to no rate hike beyond December.\n\nThat scenario is still on table and would launch stocks higher into year end imo. \n\nJust alot of",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 53,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 6271
+   }
+  },
+  {
+   "id": "2127427534803349804",
+   "url": "https://x.com/JC_ParetsX/status/2127427534803349804",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-30T15:40:24Z",
+   "created_at_ct": "2026-11-30T09:40:24-06:00",
+   "text": "@N2ITIVCapital Ha I'm not from there. So it's a treat when I get to visit. Love that town",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 249
+   }
+  },
+  {
+   "id": "2127427049606595045",
+   "url": "https://x.com/SunriseTrader/status/2127427049606595045",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T15:38:28Z",
+   "created_at_ct": "2026-11-30T09:38:28-06:00",
+   "text": "$ZS fills the October 28 - 29 gap  chart in a few",
+   "tickers": [
+    "ZS"
+   ],
+   "themes": [],
+   "stance": {
+    "ZS": {
+     "stance": "neutral",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "filled the Oct 28-29 gap"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2051
+   }
+  },
+  {
+   "id": "2127426820517847295",
+   "url": "https://x.com/3PeaksTrading/status/2127426820517847295",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T15:37:34Z",
+   "created_at_ct": "2026-11-30T09:37:34-06:00",
+   "text": "Mixed day likely setting up with Nasdaq breadth green while NYSE small red but barely.. one of these days it feels like that bears attempt downside push and fail later",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3909
+   }
+  },
+  {
+   "id": "2127426732890472883",
+   "url": "https://x.com/SunriseTrader/status/2127426732890472883",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T15:37:13Z",
+   "created_at_ct": "2026-11-30T09:37:13-06:00",
+   "text": "$AMZN watching for a hold over 21ma daily to move up stops.  Price in the middle of the base. https://t.co/rQCXs1IV4v",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "watching for a hold over the 21-day MA to move stops up; price mid-base"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2292
+   }
+  },
+  {
+   "id": "2127426621611417730",
+   "url": "https://x.com/3PeaksTrading/status/2127426621611417730",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T15:36:46Z",
+   "created_at_ct": "2026-11-30T09:36:46-06:00",
+   "text": "Dealer hedger flows slightly negative today so far along with NYSE breadth so getting that fade from opening highs as expected back to retest 7300. \n\nWhere they close is more key for me and more so the weekly close. https://t.co/L2DiVlM3R9",
+   "tickers": [
+    "SPX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3661
+   }
+  },
+  {
+   "id": "2127426240747380812",
+   "url": "https://x.com/JC_ParetsX/status/2127426240747380812",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-30T15:35:16Z",
+   "created_at_ct": "2026-11-30T09:35:16-06:00",
+   "text": "@LutherLu4 Everyone agrees with you.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 206
+   }
+  },
+  {
+   "id": "2127425360749084818",
+   "url": "https://x.com/SunriseTrader/status/2127425360749084818",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T15:31:46Z",
+   "created_at_ct": "2026-11-30T09:31:46-06:00",
+   "text": "FWIW I do own IPO shares of this name. One broker gave me a token amount.  Another a good quantity. https://t.co/rbVHMfQuwO",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4246
+   }
+  },
+  {
+   "id": "2127425287839527286",
+   "url": "https://x.com/traderstewie/status/2127425287839527286",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-30T15:31:28Z",
+   "created_at_ct": "2026-11-30T09:31:28-06:00",
+   "text": "@aaronyarm Thank you, Aaron",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 672
+   }
+  },
+  {
+   "id": "2127425071421796491",
+   "url": "https://x.com/SunriseTrader/status/2127425071421796491",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T15:30:37Z",
+   "created_at_ct": "2026-11-30T09:30:37-06:00",
+   "text": "$WDC filled the overhead gap from Nov 4/5",
+   "tickers": [
+    "WDC"
+   ],
+   "themes": [],
+   "stance": {
+    "WDC": {
+     "stance": "neutral",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "filled the overhead gap from Nov 4-5"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2031
+   }
+  },
+  {
+   "id": "2127424718655701145",
+   "url": "https://x.com/3PeaksTrading/status/2127424718655701145",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T15:29:13Z",
+   "created_at_ct": "2026-11-30T09:29:13-06:00",
+   "text": "@options_insight Yeah I think maybe jobs friday keeps vol somewhat bid this week but watching Realized vol too if can calm",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 431
+   }
+  },
+  {
+   "id": "2127424586853806121",
+   "url": "https://x.com/SunriseTrader/status/2127424586853806121",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T15:28:41Z",
+   "created_at_ct": "2026-11-30T09:28:41-06:00",
+   "text": "$ANT hit the 100 roll and so far can't hold it.",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "hit the 100 level and so far can't hold it"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 3480
+   }
+  },
+  {
+   "id": "2127423093199212607",
+   "url": "https://x.com/kpak82/status/2127423093199212607",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-30T15:22:45Z",
+   "created_at_ct": "2026-11-30T09:22:45-06:00",
+   "text": "Yes, better than losing money all day. \nYou should give it a try💪 https://t.co/EAoE0VVCv9",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 52,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 8410
+   }
+  },
+  {
+   "id": "2127422847752761811",
+   "url": "https://x.com/OptionsHawk/status/2127422847752761811",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-30T15:21:47Z",
+   "created_at_ct": "2026-11-30T09:21:47-06:00",
+   "text": "Never fails, I go away for a week and I forget how to type",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5893
+   }
+  },
+  {
+   "id": "2127422641686601866",
+   "url": "https://x.com/3PeaksTrading/status/2127422641686601866",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T15:20:58Z",
+   "created_at_ct": "2026-11-30T09:20:58-06:00",
+   "text": "$GOOG big 4% pop today after last Wed buyer we noted of Dec 24th calls.. https://t.co/xV1YaIN78K",
+   "tickers": [
+    "GOOG"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOG": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "+4% pop after last Wednesday's Dec 24 call buyer"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2836
+   }
+  },
+  {
+   "id": "2127422015548358844",
+   "url": "https://x.com/3PeaksTrading/status/2127422015548358844",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T15:18:28Z",
+   "created_at_ct": "2026-11-30T09:18:28-06:00",
+   "text": "$SPY first test of 730 vol trigger seeing a bounce so far now as Trump starts posting to Truth.\n\nImagine markets will start to see upside risk anytime Trump starts talking now... but like the NVDA news he tends to make the big headlines when market is closed",
+   "tickers": [
+    "NVDA",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "first test of the 730 vol trigger bouncing; Trump headlines add upside risk"
+    },
+    "NVDA": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3117
+   }
+  },
+  {
+   "id": "2127420597819076685",
+   "url": "https://x.com/SunriseTrader/status/2127420597819076685",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T15:12:50Z",
+   "created_at_ct": "2026-11-30T09:12:50-06:00",
+   "text": "@GTDFLY Back at ya.  Cheers",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 93
+   }
+  },
+  {
+   "id": "2127420132167422234",
+   "url": "https://x.com/OptionsHawk/status/2127420132167422234",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-30T15:10:59Z",
+   "created_at_ct": "2026-11-30T09:10:59-06:00",
+   "text": "More importantly, 8MA sloping upwards",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2404
+   }
+  },
+  {
+   "id": "2127420065108959700",
+   "url": "https://x.com/OptionsHawk/status/2127420065108959700",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-30T15:10:43Z",
+   "created_at_ct": "2026-11-30T09:10:43-06:00",
+   "text": "Most AI plays retaking 8MA, now can we get the 8/21 cross...",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7783
+   }
+  },
+  {
+   "id": "2127418951068241949",
+   "url": "https://x.com/3PeaksTrading/status/2127418951068241949",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T15:06:18Z",
+   "created_at_ct": "2026-11-30T09:06:18-06:00",
+   "text": "So far today is more of a Tech rebound day as NYSE breadth small red along with RSP. \n\nBut a pause day above 7300 would be healthy overall after this giant move up.. QQQ up 50 pts off lows",
+   "tickers": [
+    "QQQ",
+    "RSP"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "RSP": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4244
+   }
+  },
+  {
+   "id": "2127417531552154079",
+   "url": "https://x.com/kpak82/status/2127417531552154079",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-30T15:00:39Z",
+   "created_at_ct": "2026-11-30T09:00:39-06:00",
+   "text": "Gains. jk 😑\nNew position entered today has a long way to go. https://t.co/soMLJHqxx7",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 17282
+   }
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "scan_at_utc": "2026-11-27T17:00:00Z",
+ "scan_at_ct": "2026-11-27T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-27T16:00:00Z",
+  "until_utc": "2026-11-27T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 14,
+ "posts": [
+  {
+   "id": "2126359769917378738",
+   "url": "https://x.com/3PeaksTrading/status/2126359769917378738",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T16:57:29Z",
+   "created_at_ct": "2026-11-27T10:57:29-06:00",
+   "text": "$SPX up +5.5% this week after OPEX pressures cleared and VIX has calmed considerably.\n\nThis week was about seasonal flows and it played out as expected. Never going to be easy when things are volatile but leaning bullish was the correct play",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "market",
+     "confidence": "medium",
+     "reason": "up 5.5% on the week after OPEX pressure cleared and VIX calmed; seasonal flows played out"
+    },
+    "VIX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3259
+   }
+  },
+  {
+   "id": "2126359357960937873",
+   "url": "https://x.com/kpak82/status/2126359357960937873",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T16:55:51Z",
+   "created_at_ct": "2026-11-27T10:55:51-06:00",
+   "text": "Market sentiment slowly healing after dipping down to 11 on Tuesday. https://t.co/10kL4OZwVs",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 38,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 8293
+   }
+  },
+  {
+   "id": "2126358838035275908",
+   "url": "https://x.com/3PeaksTrading/status/2126358838035275908",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T16:53:47Z",
+   "created_at_ct": "2026-11-27T10:53:47-06:00",
+   "text": "7300 SPX target for today achieved! https://t.co/KcFAlbFaO9",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4114
+   }
+  },
+  {
+   "id": "2126358315626271150",
+   "url": "https://x.com/JC_ParetsX/status/2126358315626271150",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T16:51:42Z",
+   "created_at_ct": "2026-11-27T10:51:42-06:00",
+   "text": "If you're pressing shorts with the Russell2000 IWM above 270, I think you need to get your head examined. https://t.co/Qu4B9qWpOV",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 191,
+    "reposts": 12,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 26,
+    "impressions": 16488
+   }
+  },
+  {
+   "id": "2126358007563047378",
+   "url": "https://x.com/3PeaksTrading/status/2126358007563047378",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T16:50:29Z",
+   "created_at_ct": "2026-11-27T10:50:29-06:00",
+   "text": "@alihobbalah I just use Thinkorswim for intraday stuff",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 231
+   }
+  },
+  {
+   "id": "2126357536815366359",
+   "url": "https://x.com/3PeaksTrading/status/2126357536815366359",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T16:48:37Z",
+   "created_at_ct": "2026-11-27T10:48:37-06:00",
+   "text": "SPX charm dealer flows boosting the index here with still $700M of 0-DTE based charm buying possible into close at current prices",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 7551
+   }
+  },
+  {
+   "id": "2126356865982538191",
+   "url": "https://x.com/3PeaksTrading/status/2126356865982538191",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T16:45:57Z",
+   "created_at_ct": "2026-11-27T10:45:57-06:00",
+   "text": "I use $VOLQD in Thinkorswim for volume ratio and $ADQD for Nasdaq A/D line https://t.co/hppgGBNuhf",
+   "tickers": [
+    "ADQD",
+    "QQQ",
+    "VOLQD"
+   ],
+   "themes": [],
+   "stance": {
+    "VOLQD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "indicator symbols for volume ratio, not a trade"
+    },
+    "ADQD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "indicator symbols for Nasdaq A/D line, not a trade"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 21,
+    "impressions": 3113
+   }
+  },
+  {
+   "id": "2126356853911347463",
+   "url": "https://x.com/JC_ParetsX/status/2126356853911347463",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T16:45:54Z",
+   "created_at_ct": "2026-11-27T10:45:54-06:00",
+   "text": "hello moto https://t.co/0NTdFxtdlY",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 90,
+    "reposts": 5,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 15,
+    "impressions": 9994
+   }
+  },
+  {
+   "id": "2126356684159569938",
+   "url": "https://x.com/3PeaksTrading/status/2126356684159569938",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T16:45:13Z",
+   "created_at_ct": "2026-11-27T10:45:13-06:00",
+   "text": "@LadderInvests lol for sure",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 213
+   }
+  },
+  {
+   "id": "2126354878977200157",
+   "url": "https://x.com/3PeaksTrading/status/2126354878977200157",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T16:38:03Z",
+   "created_at_ct": "2026-11-27T10:38:03-06:00",
+   "text": "Reminder Monday is month end with final day of November so should be interesting if get supportive flows into that. \n\nLove playing the month end volatility so will likely have the monthly SPX system trade ready for X subs Monday.",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4196
+   }
+  },
+  {
+   "id": "2126354511153463547",
+   "url": "https://x.com/3PeaksTrading/status/2126354511153463547",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T16:36:35Z",
+   "created_at_ct": "2026-11-27T10:36:35-06:00",
+   "text": "$SPX new highs of day.. that was a sweet reversal off lows with the bull signals.. VIX futures now selling into lows -7%",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "reversal off the lows with bull signals; VIX futures selling -7% into lows"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1310
+   }
+  },
+  {
+   "id": "2126350538128437303",
+   "url": "https://x.com/JasonP138/status/2126350538128437303",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-27T16:20:48Z",
+   "created_at_ct": "2026-11-27T10:20:48-06:00",
+   "text": "You can hate on it all you want, but it is still the best performing large cap sector YTD. $XLE https://t.co/u6WFiwlt7y",
+   "tickers": [
+    "XLE"
+   ],
+   "themes": [],
+   "stance": {
+    "XLE": {
+     "stance": "bullish",
+     "type": "rs",
+     "confidence": "low",
+     "reason": "best performing large cap sector YTD"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 543
+   }
+  },
+  {
+   "id": "2126350114318938169",
+   "url": "https://x.com/JasonP138/status/2126350114318938169",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-27T16:19:07Z",
+   "created_at_ct": "2026-11-27T10:19:07-06:00",
+   "text": "$GDX Hot damn. https://t.co/qWOuSUYNQZ",
+   "tickers": [
+    "GDX"
+   ],
+   "themes": [],
+   "stance": {
+    "GDX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 630
+   }
+  },
+  {
+   "id": "2126345311589401001",
+   "url": "https://x.com/ohiain/status/2126345311589401001",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T16:00:02Z",
+   "created_at_ct": "2026-11-27T10:00:02-06:00",
+   "text": "I asked one of my uncles a question this morning that I've been thinking about ever since...\n\n\"what's one thing you wish you knew at my age that you know now?\"\n\nI had just shown him my post about becoming a more intentional giver, and naturally, I was curious what advice he'd give me as I'm getting ready to enter a completely different season of life. His answer had absolutely nothing to do with money, business, or career aspirations.\n\n...community!!\n\nHe told me that outside of keeping the Lord at the center of my life, investing in relationships should be my #1 priority starting my future vocation. When he moved from the US to the Netherlands to start his career, he didn't know a soul. He had to be intentional about building community, and even looking back, he wishes he'd been MORE intentional.\n\nHe eventually met his wife, started a family, and now has 4 children who've graduated and are beginning to build lives of their own. No amount of $$ he's made throughout his career has brought him the fulfillment those relationships have.\n\nHim saying that hit home for me.\n\n2026 has probably been the most pivotal year of my life in understanding the importance of community. Come summer of 2027, I'll have finished my Master's and will finally have the freedom I've been working toward for years... full-time trading + growing my businesses. Younger me would've told you that was the ultimate dream, and don't get me wrong, I'm stupidly excited about it...\n\n...but what's the point of having all that freedom if I've neglected the very people I want to share it with?\n\nEntrepreneurship will be lonely. no getting around that!! There are often more lows than highs, and knowing myself, I need people around me who'll celebrate with me, challenge my thinking, hold me accountable, and tell me when I'm being an idiot.\n\n& the more days go by, the more I spend an absurd amount of time thinking about where to allocate my capital, yet I'm realizing that some of the most meaningful investments I'll ever make have absolutely nothing to do with the stock market.\n\nanyways, I'm curious to hear from some of the older folks on here (yes, I'm calling y'all old, respectfully). It's out of love, bc I do love you all, haha.\n\n...but what's 1 piece of advice you'd give your younger self about what to prioritize when stepping into the freedom of building your own life/career?\n\nNow, off to shopping w/ the cousins... ;) I'll be spending the rest of today with family, but I'm eagerly looking forward to reading through these later. One of my favorite things about this little corner of the internet is how much I get to learn from people in completely different seasons of life.\n\nGodspeed!! pls enjoy the weekend with your loved ones!!\n\npeace & love,\ntalk soon :)",
+   "tickers": [],
+   "themes": [
+    "THEME_BANKS"
+   ],
+   "stance": {
+    "THEME_BANKS": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 59,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 11543
+   }
+  }
+ ]
+}

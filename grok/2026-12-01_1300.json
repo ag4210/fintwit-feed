@@ -1,0 +1,932 @@
+{
+ "scan_at_utc": "2026-12-01T19:00:00Z",
+ "scan_at_ct": "2026-12-01T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-01T18:00:00Z",
+  "until_utc": "2026-12-01T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 29,
+ "posts": [
+  {
+   "id": "2127839875617665150",
+   "url": "https://x.com/kpak82/status/2127839875617665150",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T18:58:54Z",
+   "created_at_ct": "2026-12-01T12:58:54-06:00",
+   "text": "$ANT It's at the most dangerous level. IPO Opening price. https://t.co/XOe03IOCyA",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "at its IPO opening price, called the most dangerous level"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6294
+   }
+  },
+  {
+   "id": "2127836470606209054",
+   "url": "https://x.com/DrewsCapital/status/2127836470606209054",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-01T18:45:22Z",
+   "created_at_ct": "2026-12-01T12:45:22-06:00",
+   "text": "$SPY back over the 21 and 200 day and $QQQ back over the 21 day, see if they can close above",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "back over 21-day and 200-day MAs; watching for a close above"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "back over 21-day MA; watching for a close above"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 105
+   }
+  },
+  {
+   "id": "2127836115050897893",
+   "url": "https://x.com/3PeaksTrading/status/2127836115050897893",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T18:43:57Z",
+   "created_at_ct": "2026-12-01T12:43:57-06:00",
+   "text": "The next phase of the AI trade may depend less on how much companies spend on AI and more on how much revenue they generate from it.\n\nWhat if the recent market correction wasn't the end of the AI trade, but the reset before its next phase?\n\n2023–2026: How much are companies spending on AI?\n\n2027: How much revenue are they generating from it?\n\nThe next wave of AI winners may look very different from the first. \n\nIs the rotation already underway?",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 50,
+    "reposts": 4,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 7142
+   }
+  },
+  {
+   "id": "2127835959932957044",
+   "url": "https://x.com/kpak82/status/2127835959932957044",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T18:43:20Z",
+   "created_at_ct": "2026-12-01T12:43:20-06:00",
+   "text": "$NVDA bear flag consolidation. Could lead to evening star reversal tomorrow.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "bear flag consolidation; possible evening star reversal tomorrow"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1412
+   }
+  },
+  {
+   "id": "2127835810217259457",
+   "url": "https://x.com/SunriseTrader/status/2127835810217259457",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T18:42:45Z",
+   "created_at_ct": "2026-12-01T12:42:45-06:00",
+   "text": "@HKIStrategies Nice chart TY",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 117
+   }
+  },
+  {
+   "id": "2127835723508421119",
+   "url": "https://x.com/SunriseTrader/status/2127835723508421119",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T18:42:24Z",
+   "created_at_ct": "2026-12-01T12:42:24-06:00",
+   "text": "@HKIStrategies Without overthinking it.  Which is one thing I am good at.  😂  I am watching 182ish then 186ish.   I care most about my stops and will let price seek its own level.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 79
+   }
+  },
+  {
+   "id": "2127835352903684540",
+   "url": "https://x.com/kpak82/status/2127835352903684540",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T18:40:56Z",
+   "created_at_ct": "2026-12-01T12:40:56-06:00",
+   "text": "$WMT Major bullish breakout... followed by major fail (reversal). https://t.co/HskDCVa2WA",
+   "tickers": [
+    "WMT"
+   ],
+   "themes": [],
+   "stance": {
+    "WMT": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "major bullish breakout followed by a failed reversal"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1633
+   }
+  },
+  {
+   "id": "2127833480528871711",
+   "url": "https://x.com/SunriseTrader/status/2127833480528871711",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T18:33:29Z",
+   "created_at_ct": "2026-12-01T12:33:29-06:00",
+   "text": "Observation $VIX back under 20",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "observation",
+     "confidence": "low",
+     "reason": "VIX back under 20 (observation only)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1348
+   }
+  },
+  {
+   "id": "2127832423618818471",
+   "url": "https://x.com/SunriseTrader/status/2127832423618818471",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T18:29:17Z",
+   "created_at_ct": "2026-12-01T12:29:17-06:00",
+   "text": "@Shah2pac posted my $MU chart if interested.  #teamwork.",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "prefers MU over SNDK on product breadth (reply referencing own chart)"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 39
+   }
+  },
+  {
+   "id": "2127832313686024690",
+   "url": "https://x.com/SunriseTrader/status/2127832313686024690",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T18:28:51Z",
+   "created_at_ct": "2026-12-01T12:28:51-06:00",
+   "text": "@traderstewie yes. Hope all well for you.  It is good to see you posting.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1095
+   }
+  },
+  {
+   "id": "2127832114880229564",
+   "url": "https://x.com/SunriseTrader/status/2127832114880229564",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T18:28:04Z",
+   "created_at_ct": "2026-12-01T12:28:04-06:00",
+   "text": "$MU over 10ema and tapping on the 21ma daily.  I own this name and didn't post day bought. https://t.co/3xw9ClOTD8",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "high",
+     "reason": "owns it; reclaimed 10 EMA and tapping the 21 MA daily"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1544
+   }
+  },
+  {
+   "id": "2127832099399082018",
+   "url": "https://x.com/traderstewie/status/2127832099399082018",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-01T18:28:00Z",
+   "created_at_ct": "2026-12-01T12:28:00-06:00",
+   "text": "@SunriseTrader Crazy how fast this one snapped back",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3302
+   }
+  },
+  {
+   "id": "2127831344013320295",
+   "url": "https://x.com/SunriseTrader/status/2127831344013320295",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T18:25:00Z",
+   "created_at_ct": "2026-12-01T12:25:00-06:00",
+   "text": "@Shah2pac I own them both. Ty for your thoughts.",
+   "tickers": [
+    "MU",
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SNDK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 121
+   }
+  },
+  {
+   "id": "2127830796333683044",
+   "url": "https://x.com/traderstewie/status/2127830796333683044",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-01T18:22:49Z",
+   "created_at_ct": "2026-12-01T12:22:49-06:00",
+   "text": "+13% upside move thus far today on $SOXL \n\nPushed thru first $40 target, trading at $45 now. Looks headed for $55 secondary target\n\n$SOXL https://t.co/UjjkWdrjNo",
+   "tickers": [
+    "SOXL"
+   ],
+   "themes": [],
+   "stance": {
+    "SOXL": {
+     "stance": "bullish",
+     "type": "trade-update",
+     "confidence": "high",
+     "reason": "long from capitulation low; through $40 first target, now $45, heading for $55 secondary target"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3009
+   }
+  },
+  {
+   "id": "2127830206513893840",
+   "url": "https://x.com/alphatrends/status/2127830206513893840",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T18:20:29Z",
+   "created_at_ct": "2026-12-01T12:20:29-06:00",
+   "text": "@slowwayup I dont know what you mean\n\nwhen price is crossing moving averages it is choppy so avoid is best..",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 445
+   }
+  },
+  {
+   "id": "2127830073420259787",
+   "url": "https://x.com/SunriseTrader/status/2127830073420259787",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T18:19:57Z",
+   "created_at_ct": "2026-12-01T12:19:57-06:00",
+   "text": "$SNDK sitting at 10ema daily.  A move and hold over then 95 area are first levels on my radar if price wants more. https://t.co/KMZ3Bj9WcB",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "bullish",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "sitting at 10 EMA daily; move and hold over it, then 95 area next levels"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1679
+   }
+  },
+  {
+   "id": "2127830036954878194",
+   "url": "https://x.com/alphatrends/status/2127830036954878194",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T18:19:48Z",
+   "created_at_ct": "2026-12-01T12:19:48-06:00",
+   "text": "@JEFETRADES I am see the weekend video or subscribe here and you will see it everyday",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 464
+   }
+  },
+  {
+   "id": "2127829699351261684",
+   "url": "https://x.com/DrewsCapital/status/2127829699351261684",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-01T18:18:28Z",
+   "created_at_ct": "2026-12-01T12:18:28-06:00",
+   "text": "$DLTR weak again following Friday's put buying",
+   "tickers": [
+    "DLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "DLTR": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "weak again after Friday's Jan 2027 $135 put buying (1,800 contracts)"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 144
+   }
+  },
+  {
+   "id": "2127829628266103041",
+   "url": "https://x.com/traderstewie/status/2127829628266103041",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-01T18:18:11Z",
+   "created_at_ct": "2026-12-01T12:18:11-06:00",
+   "text": "$AEHR +16% mover today https://t.co/hkSKEThvUg",
+   "tickers": [
+    "AEHR"
+   ],
+   "themes": [],
+   "stance": {
+    "AEHR": {
+     "stance": "bullish",
+     "type": "momentum",
+     "confidence": "medium",
+     "reason": "+16% reversal bounce in a beaten-down name; 16% short interest"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2974
+   }
+  },
+  {
+   "id": "2127829160563192103",
+   "url": "https://x.com/JasonP138/status/2127829160563192103",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-01T18:16:19Z",
+   "created_at_ct": "2026-12-01T12:16:19-06:00",
+   "text": "@10009nyny Thanks brother you’re the man",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 32
+   }
+  },
+  {
+   "id": "2127829096772325431",
+   "url": "https://x.com/3PeaksTrading/status/2127829096772325431",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T18:16:04Z",
+   "created_at_ct": "2026-12-01T12:16:04-06:00",
+   "text": "@alihobbalah well its straight up lol so nothing to be concerned about there. Just meant need very strong breadth to trigger the ZBT. Again that is not a reason to be concerned if it doesnt happen.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 241
+   }
+  },
+  {
+   "id": "2127829087632720243",
+   "url": "https://x.com/JasonP138/status/2127829087632720243",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-01T18:16:02Z",
+   "created_at_ct": "2026-12-01T12:16:02-06:00",
+   "text": "@valuedrift And I’m still short bonds.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 324
+   }
+  },
+  {
+   "id": "2127829014148768204",
+   "url": "https://x.com/kpak82/status/2127829014148768204",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-01T18:15:44Z",
+   "created_at_ct": "2026-12-01T12:15:44-06:00",
+   "text": "Reminder:\nEverything we do in the market is a gamble. Only thing we have control over is how smart, controlled, and disciplined we are in taking those gambles.\nWait for the best hands and give yourself a fighting chance.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 95,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 13,
+    "impressions": 9035
+   }
+  },
+  {
+   "id": "2127828802319610173",
+   "url": "https://x.com/3PeaksTrading/status/2127828802319610173",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T18:14:54Z",
+   "created_at_ct": "2026-12-01T12:14:54-06:00",
+   "text": "That pesky 7400 strike holding as a magnet all day.. otherwise may try for 7420 test into the close as next upper gamma strike growing some teeth today so far.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3734
+   }
+  },
+  {
+   "id": "2127828716139299257",
+   "url": "https://x.com/SunriseTrader/status/2127828716139299257",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T18:14:33Z",
+   "created_at_ct": "2026-12-01T12:14:33-06:00",
+   "text": "$PLTR putting 100% of the trade shares into let it ride with a variety of stops.  Updated chart. https://t.co/Un3asBXiSW",
+   "tickers": [
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "PLTR": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "high",
+     "reason": "holding full trade shares as let-it-ride runner with tiered stops"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1677
+   }
+  },
+  {
+   "id": "2127827985998987480",
+   "url": "https://x.com/3PeaksTrading/status/2127827985998987480",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T18:11:39Z",
+   "created_at_ct": "2026-12-01T12:11:39-06:00",
+   "text": "So far at midday about 57% of NYSE stocks are advancers. \n\nGoing to need a bit stronger breadth between now and end of week to have shot at Zweig breadth thrust but have til Dec 7",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4380
+   }
+  },
+  {
+   "id": "2127827007027433741",
+   "url": "https://x.com/SunriseTrader/status/2127827007027433741",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T18:07:46Z",
+   "created_at_ct": "2026-12-01T12:07:46-06:00",
+   "text": "$AVGO with reversal stick and 3 gaps higher back over 50ma.  ER soon.",
+   "tickers": [
+    "AVGO"
+   ],
+   "themes": [],
+   "stance": {
+    "AVGO": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "reversal candle with 3 gaps higher, back over 50 MA ahead of earnings"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1731
+   }
+  },
+  {
+   "id": "2127826542260810141",
+   "url": "https://x.com/DrewsCapital/status/2127826542260810141",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-01T18:05:55Z",
+   "created_at_ct": "2026-12-01T12:05:55-06:00",
+   "text": "AbCellera $ABCL 2000 December $12 calls bought at $0.75, presenting today at Piper Sandler with Phase 1/2 data at SABCS this month, cheap lottos",
+   "tickers": [
+    "ABCL"
+   ],
+   "themes": [],
+   "stance": {
+    "ABCL": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "2,000 Dec $12 calls bought at $0.75 ahead of Piper Sandler presentation and SABCS Phase 1/2 data (lotto)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 361
+   }
+  },
+  {
+   "id": "2127826344725889315",
+   "url": "https://x.com/SunriseTrader/status/2127826344725889315",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T18:05:08Z",
+   "created_at_ct": "2026-12-01T12:05:08-06:00",
+   "text": "$ANT purple lines are IPO day https://t.co/qkpd2l1G1g",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "IPO-day levels marked on chart, no call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1921
+   }
+  }
+ ]
+}

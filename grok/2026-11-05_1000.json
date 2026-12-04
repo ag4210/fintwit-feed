@@ -1,0 +1,748 @@
+{
+ "scan_at_utc": "2026-11-05T16:00:00Z",
+ "scan_at_ct": "2026-11-05T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-05T15:00:00Z",
+  "until_utc": "2026-11-05T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 23,
+ "posts": [
+  {
+   "id": "2118372445040037949",
+   "url": "https://x.com/kpak82/status/2118372445040037949",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T15:58:43Z",
+   "created_at_ct": "2026-11-05T09:58:43-06:00",
+   "text": "Exited 1/2 of $SPY puts. Profit locked +280%\nUsed some of the profit to enter new swing position. Just posted in the private feed https://t.co/1PGuCPO6NF",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "trim",
+     "confidence": "medium",
+     "reason": "exited half puts at +280%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6097
+   }
+  },
+  {
+   "id": "2118371964062732639",
+   "url": "https://x.com/RandomTrade/status/2118371964062732639",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-11-05T15:56:48Z",
+   "created_at_ct": "2026-11-05T09:56:48-06:00",
+   "text": "Someone needs to dust off the circuit breaks to make sure they are still working.... $SPX $QQQ https://t.co/urcGWZOd9y",
+   "tickers": [
+    "QQQ",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 461
+   }
+  },
+  {
+   "id": "2118371558821687497",
+   "url": "https://x.com/OptionsHawk/status/2118371558821687497",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-05T15:55:11Z",
+   "created_at_ct": "2026-11-05T09:55:11-06:00",
+   "text": "$QQQ When I said tricky spot, I did not forecast a crash from there, but as always, when we close &lt; 8MA in anything, have to stay cautious, 8/21 bear regime cross is not a healthy tape to hold longs https://t.co/TGN3jSLaWd",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "close below 8MA warning"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7238
+   }
+  },
+  {
+   "id": "2118370982876606482",
+   "url": "https://x.com/OptionsHawk/status/2118370982876606482",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-05T15:52:54Z",
+   "created_at_ct": "2026-11-05T09:52:54-06:00",
+   "text": "$VIX +65%\n\nAre you having fun yet?",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "+65%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7935
+   }
+  },
+  {
+   "id": "2118370688864297329",
+   "url": "https://x.com/3PeaksTrading/status/2118370688864297329",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T15:51:44Z",
+   "created_at_ct": "2026-11-05T09:51:44-06:00",
+   "text": "Sold a little more $TLT at 82 to cash in some profits from 77 buy level. Still long overall just trimming",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "neutral",
+     "type": "trim",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3862
+   }
+  },
+  {
+   "id": "2118368703532478628",
+   "url": "https://x.com/kpak82/status/2118368703532478628",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T15:43:50Z",
+   "created_at_ct": "2026-11-05T09:43:50-06:00",
+   "text": "$BTC warned members with charts and detail prior to the dump today. https://t.co/hV0IHfL7gP",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5681
+   }
+  },
+  {
+   "id": "2118368666488316397",
+   "url": "https://x.com/ohiain/status/2118368666488316397",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-05T15:43:42Z",
+   "created_at_ct": "2026-11-05T09:43:42-06:00",
+   "text": "I hope you listened.\n\nyou can’t make this stuff up.\n\nmentioned yesterday, today $QQQ -5% and if you listened, you saved yourself a whole lot of pain.\n\nanother expensive lesson in why you don’t chase erratic PA, because somebody always knows something before the rest of us. https://t.co/BvOsbU50xU",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 75,
+    "reposts": 3,
+    "replies": 17,
+    "quotes": 1,
+    "bookmarks": 12,
+    "impressions": 9364
+   }
+  },
+  {
+   "id": "2118368529821167820",
+   "url": "https://x.com/ohiain/status/2118368529821167820",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-05T15:43:09Z",
+   "created_at_ct": "2026-11-05T09:43:09-06:00",
+   "text": "I hope you listened, you can’t make this stuff up.\n\nMentioned yesterday, today $QQQ -5% and if you listened, you saved yourself a whole lot of pain.\n\nAnother expensive lesson in why you don’t chase erratic PA, because somebody always knows something before the rest of us. https://t.co/BvOsbU50xU",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3089
+   }
+  },
+  {
+   "id": "2118368426943242371",
+   "url": "https://x.com/kpak82/status/2118368426943242371",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T15:42:45Z",
+   "created_at_ct": "2026-11-05T09:42:45-06:00",
+   "text": "$BTC  $IBIT shared some detail here and alerted puts in private feed last week. Closed 1/2 at +100% and riding the remaining 1/2 for free. https://t.co/mEkkTX7FNW https://t.co/gkOLEU44Pd",
+   "tickers": [
+    "BTC",
+    "IBIT"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    },
+    "IBIT": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 3,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5396
+   }
+  },
+  {
+   "id": "2118367235098239367",
+   "url": "https://x.com/3PeaksTrading/status/2118367235098239367",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T15:38:00Z",
+   "created_at_ct": "2026-11-05T09:38:00-06:00",
+   "text": "$MU sub 700.. havent touched this one since was over 1000 but sure feels like nibble territory now",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 33,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5184
+   }
+  },
+  {
+   "id": "2118366034499367391",
+   "url": "https://x.com/MDTrades12/status/2118366034499367391",
+   "handle": "MDTrades12",
+   "name": "MDTrades12",
+   "created_at": "2026-11-05T15:33:14Z",
+   "created_at_ct": "2026-11-05T09:33:14-06:00",
+   "text": "$VIX now what https://t.co/Iy4jRTZK8Z",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 341
+   }
+  },
+  {
+   "id": "2118364032105079188",
+   "url": "https://x.com/kpak82/status/2118364032105079188",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T15:25:17Z",
+   "created_at_ct": "2026-11-05T09:25:17-06:00",
+   "text": "$ES_F 4H down -200 points following rejection at channel. https://t.co/gggLrq7Hup",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6453
+   }
+  },
+  {
+   "id": "2118363773300048283",
+   "url": "https://x.com/MDTrades12/status/2118363773300048283",
+   "handle": "MDTrades12",
+   "name": "MDTrades12",
+   "created_at": "2026-11-05T15:24:15Z",
+   "created_at_ct": "2026-11-05T09:24:15-06:00",
+   "text": "$VIX https://t.co/lHtOvBJyhn",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 789
+   }
+  },
+  {
+   "id": "2118363252916977992",
+   "url": "https://x.com/3PeaksTrading/status/2118363252916977992",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T15:22:11Z",
+   "created_at_ct": "2026-11-05T09:22:11-06:00",
+   "text": "$QQQ into 660 which is 55 week EMA and YTD VWAP but in forced selling markets have to take technicals with grain of salt",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4315
+   }
+  },
+  {
+   "id": "2118362903854170481",
+   "url": "https://x.com/kpak82/status/2118362903854170481",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T15:20:48Z",
+   "created_at_ct": "2026-11-05T09:20:48-06:00",
+   "text": "$SPY entered this on Monday. Currently 2.89 \nNot taking profits yet. Will ride this one for a few days. https://t.co/Q4F3EtWLIm",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 47,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 8175
+   }
+  },
+  {
+   "id": "2118362169469460847",
+   "url": "https://x.com/3PeaksTrading/status/2118362169469460847",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T15:17:53Z",
+   "created_at_ct": "2026-11-05T09:17:53-06:00",
+   "text": "$SPY got 750 put wall tested there \n\nBrutal they didnt even let us into our long strangle idea for Thursday system play today.. would have paid big",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4421
+   }
+  },
+  {
+   "id": "2118361724638441828",
+   "url": "https://x.com/OptionsHawk/status/2118361724638441828",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-05T15:16:07Z",
+   "created_at_ct": "2026-11-05T09:16:07-06:00",
+   "text": "$QQQ weekly AVWAP from 2025 low $614, while 38.2% Fib aligns with retest of the 2026 breakout move at $626 and would also fill that volume pocket that opened up when we lost 703.5 https://t.co/qcWWOkPOrW",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "low",
+     "reason": "downside targets: 2025-low weekly AVWAP 614, 38.2% fib 626, volume pocket below 703.5"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 6936
+   }
+  },
+  {
+   "id": "2118361722629083345",
+   "url": "https://x.com/kpak82/status/2118361722629083345",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T15:16:06Z",
+   "created_at_ct": "2026-11-05T09:16:06-06:00",
+   "text": "$TSLA (weekly) \nI wouldnt call my sub an alert service b/c I provide detail and education behind every move I make.\nI let my members decide if a trade fits their appetite and let them have control whether or not to play. https://t.co/nVWRtswaIB",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 0,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 6797
+   }
+  },
+  {
+   "id": "2118360968606675430",
+   "url": "https://x.com/3PeaksTrading/status/2118360968606675430",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T15:13:06Z",
+   "created_at_ct": "2026-11-05T09:13:06-06:00",
+   "text": "$APP holding up +30% rally after earnings, crazy lol",
+   "tickers": [
+    "APP"
+   ],
+   "themes": [],
+   "stance": {
+    "APP": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3892
+   }
+  },
+  {
+   "id": "2118360811282571774",
+   "url": "https://x.com/OptionsHawk/status/2118360811282571774",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-05T15:12:29Z",
+   "created_at_ct": "2026-11-05T09:12:29-06:00",
+   "text": "$COST another 3% higher been a hiding spot https://t.co/xqQ6DnTdM2",
+   "tickers": [
+    "COST"
+   ],
+   "themes": [],
+   "stance": {
+    "COST": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "hiding spot, +3%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 11106
+   }
+  },
+  {
+   "id": "2118360712523256280",
+   "url": "https://x.com/JMVala_Trades/status/2118360712523256280",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-05T15:12:05Z",
+   "created_at_ct": "2026-11-05T09:12:05-06:00",
+   "text": "Oh no, we suck again! - $NDX https://t.co/RHLINsr6ts https://t.co/RO7e99dE8r",
+   "tickers": [
+    "NDX"
+   ],
+   "themes": [],
+   "stance": {
+    "NDX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 844
+   }
+  },
+  {
+   "id": "2118360507166200193",
+   "url": "https://x.com/3PeaksTrading/status/2118360507166200193",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T15:11:16Z",
+   "created_at_ct": "2026-11-05T09:11:16-06:00",
+   "text": "$GLD gold holding up well here after first dip.. now back up over Vwap",
+   "tickers": [
+    "GLD"
+   ],
+   "themes": [],
+   "stance": {
+    "GLD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3764
+   }
+  },
+  {
+   "id": "2118360139455476181",
+   "url": "https://x.com/kpak82/status/2118360139455476181",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T15:09:49Z",
+   "created_at_ct": "2026-11-05T09:09:49-06:00",
+   "text": "$TSLA bear porn. If you shorted. Lock in profits.\nIm all out remaining 1/2 puts @ 250%\nWill use the gains to fund next setup. https://t.co/OacaZoapZ3 https://t.co/LQuqXqeASu",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "closed remaining puts at +250%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 38,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 6,
+    "impressions": 19569
+   }
+  }
+ ]
+}

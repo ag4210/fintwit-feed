@@ -1,0 +1,714 @@
+{
+ "scan_at_utc": "2026-11-12T14:00:00Z",
+ "scan_at_ct": "2026-11-12T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-11T21:30:00Z",
+  "until_utc": "2026-11-12T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 20,
+ "posts": [
+  {
+   "id": "2120877253936738359",
+   "url": "https://x.com/OptionsHawk/status/2120877253936738359",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-12T13:51:55Z",
+   "created_at_ct": "2026-11-12T07:51:55-06:00",
+   "text": "$NVDA A/H buyers get an oopsies\n\nJensen resignation",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "after-hours buyers hit by the CEO resignation"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 6446
+   }
+  },
+  {
+   "id": "2120876776595562671",
+   "url": "https://x.com/DrewsCapital/status/2120876776595562671",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-12T13:50:02Z",
+   "created_at_ct": "2026-11-12T07:50:02-06:00",
+   "text": "$NVDA\nNvidia says Jensen Huang resigns as CEO, CFO Colette Kress named interim CEO",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "news",
+     "confidence": "medium",
+     "reason": "Jensen Huang resigns as CEO; CFO Kress interim CEO"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 880
+   }
+  },
+  {
+   "id": "2120865906201128996",
+   "url": "https://x.com/OptionsHawk/status/2120865906201128996",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-12T13:06:50Z",
+   "created_at_ct": "2026-11-12T07:06:50-06:00",
+   "text": "$RSG\n\nTrash pays https://t.co/6wLBpmlkn8",
+   "tickers": [
+    "RSG"
+   ],
+   "themes": [],
+   "stance": {
+    "RSG": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "trash pays"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5977
+   }
+  },
+  {
+   "id": "2120712461963886984",
+   "url": "https://x.com/ohiain/status/2120712461963886984",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T02:57:06Z",
+   "created_at_ct": "2026-11-11T20:57:06-06:00",
+   "text": "“NVDA is on sale!” 1 day later… stock drops another -10%.\n\n“EVEN BIGGER SALE!” drops another -10%.\n\n“GENERATIONAL BUYING OPPORTUNITY!” \n\nso… at what point do we acknowledge this isn’t Costco?\n\nStocks don’t come with a guaranteed return policy, take $NVDA as an example!! https://t.co/4nPBC4GhQt",
+   "tickers": [
+    "COST",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "COST": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 68,
+    "reposts": 2,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 9,
+    "impressions": 12962
+   }
+  },
+  {
+   "id": "2120707767338233900",
+   "url": "https://x.com/DefenseTrades/status/2120707767338233900",
+   "handle": "DefenseTrades",
+   "name": "DefenseTrades",
+   "created_at": "2026-11-12T02:38:27Z",
+   "created_at_ct": "2026-11-11T20:38:27-06:00",
+   "text": "Jensen Huang out here $NVDA https://t.co/tYBAQ4J09L",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 337
+   }
+  },
+  {
+   "id": "2120673592350576934",
+   "url": "https://x.com/ohiain/status/2120673592350576934",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T00:22:39Z",
+   "created_at_ct": "2026-11-11T18:22:39-06:00",
+   "text": "pov… 1/2 of FinTwit typing at 200 WPM trying to squeeze out one last Jensen Huang meme before civilization collapses tomorrow.\n\n$NVDA https://t.co/CIpNO0ftDO",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "meme post"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 45,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 12045
+   }
+  },
+  {
+   "id": "2120666669597225398",
+   "url": "https://x.com/JasonP138/status/2120666669597225398",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-11T23:55:08Z",
+   "created_at_ct": "2026-11-11T17:55:08-06:00",
+   "text": "$XLB https://t.co/kvMKHpk0eV",
+   "tickers": [
+    "XLB"
+   ],
+   "themes": [],
+   "stance": {
+    "XLB": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 1861
+   }
+  },
+  {
+   "id": "2120664706025509361",
+   "url": "https://x.com/3PeaksTrading/status/2120664706025509361",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T23:47:20Z",
+   "created_at_ct": "2026-11-11T17:47:20-06:00",
+   "text": "$SPX is sustaining strong breadth regardless of headlines this week.. \n\n71.6% of SPX stocks closed above 50 day MA today. https://t.co/U0N6oKmRLM",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "strong breadth: 71.6% above 50-day MA"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5316
+   }
+  },
+  {
+   "id": "2120659091400143129",
+   "url": "https://x.com/3PeaksTrading/status/2120659091400143129",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T23:25:01Z",
+   "created_at_ct": "2026-11-11T17:25:01-06:00",
+   "text": "Grabbed some $NVDA shares at 159 but would add more at 150 tmrw if get that.. \n\nHas this even been confirmed? Lol what if just random woman making allegations for money grab? Just thinking out loud",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "bought shares at 159, add at 150"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 51,
+    "reposts": 0,
+    "replies": 13,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 9054
+   }
+  },
+  {
+   "id": "2120655512950002018",
+   "url": "https://x.com/3PeaksTrading/status/2120655512950002018",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T23:10:48Z",
+   "created_at_ct": "2026-11-11T17:10:48-06:00",
+   "text": "Oh and this is good for $AMD lol over 570 now after hours... those bull flows in options keep going \n\nAMD even today saw a buyer of 400 June 2028 $1240 wayyy OTM calls at $43.75 for $1.8M",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "400 June-2028 1240 calls bought ($1.8M); over 570 after hours"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4250
+   }
+  },
+  {
+   "id": "2120654108231409948",
+   "url": "https://x.com/3PeaksTrading/status/2120654108231409948",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T23:05:13Z",
+   "created_at_ct": "2026-11-11T17:05:13-06:00",
+   "text": "Been patiently waiting for $NVDA 150 area maybe tested to get long here so tomorrow might be the day. Bigger gamma level and the Jan 2025 highs on the chart. Been so far mostly using $SMH to express diverse sector upside into year end https://t.co/qLyq3bOZpA",
+   "tickers": [
+    "NVDA",
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "waiting for 150 big gamma level and Jan 2025 highs to get long"
+    },
+    "SMH": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "using SMH for exposure"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 5062
+   }
+  },
+  {
+   "id": "2120653377390641622",
+   "url": "https://x.com/kpak82/status/2120653377390641622",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T23:02:19Z",
+   "created_at_ct": "2026-11-11T17:02:19-06:00",
+   "text": "$NVDA I know exactly what emotion buy the dippers and trolls go through.\nHow?\nI used to act this way: https://t.co/7xqpajEyxt https://t.co/G9tSkDz6R7",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "mocks dip buyers"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 74,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 2,
+    "bookmarks": 6,
+    "impressions": 19776
+   }
+  },
+  {
+   "id": "2120650955318587879",
+   "url": "https://x.com/3PeaksTrading/status/2120650955318587879",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T22:52:42Z",
+   "created_at_ct": "2026-11-11T16:52:42-06:00",
+   "text": "Back from some afternoon exercise and see that $NVDA news lol wow if true but probably will be the clearing event for Semi's group once smoke clears",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5473
+   }
+  },
+  {
+   "id": "2120649616932716550",
+   "url": "https://x.com/ohiain/status/2120649616932716550",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-11T22:47:23Z",
+   "created_at_ct": "2026-11-11T16:47:23-06:00",
+   "text": "@Remzztrades Dr. Lisa Su has all my eggs.\n\nI'm an $AMD shareholder now!! https://t.co/coPJ6tdEaD",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4071
+   }
+  },
+  {
+   "id": "2120647418958000144",
+   "url": "https://x.com/ohiain/status/2120647418958000144",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-11T22:38:39Z",
+   "created_at_ct": "2026-11-11T16:38:39-06:00",
+   "text": "Jensen spent 33+ years building one of the greatest companies on Earth: $NVDA.\n\nYou can be worth billions, run the most important company in AI + have the entire world admire you &amp; still be making decisions that could destroy the things that matter most in seconds.\n\nGood grief! https://t.co/wOkrQfKalP https://t.co/Yn22GhDBmm",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 80,
+    "reposts": 5,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 11903
+   }
+  },
+  {
+   "id": "2120644203126419815",
+   "url": "https://x.com/kpak82/status/2120644203126419815",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T22:25:52Z",
+   "created_at_ct": "2026-11-11T16:25:52-06:00",
+   "text": "$QQQ  so you went long on the breakout today above short term downtrend line, 5/9ema, and 200ema\nThat's the first line a scammer will present to you.\nYour job is to find the reasons why it could be a scam.",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "breakout above short-term downtrend, 5/9 and 200 EMA is a trap"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 41,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 8298
+   }
+  },
+  {
+   "id": "2120640384934273215",
+   "url": "https://x.com/ohiain/status/2120640384934273215",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-11T22:10:42Z",
+   "created_at_ct": "2026-11-11T16:10:42-06:00",
+   "text": "nutsooo... Chinese intelligence allegations, an FBI inquiry, a shareholder lawsuit + now another alleged affair... $NVDA's news cycle makes a biotech penny stock look like a Treasury bond. https://t.co/f0pYzALYC4",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_BIO"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_BIO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 54,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 8139
+   }
+  },
+  {
+   "id": "2120639711718859203",
+   "url": "https://x.com/ohiain/status/2120639711718859203",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-11T22:08:01Z",
+   "created_at_ct": "2026-11-11T16:08:01-06:00",
+   "text": "Jensen apparently took diversification a little too seriously... $NVDA investors wanted exposure to AI, not an international espionage soap opera.\n\nWall Street can't make this stuff up. https://t.co/GpknV04Z9N",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 33,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 10803
+   }
+  },
+  {
+   "id": "2120633227295744471",
+   "url": "https://x.com/ohiain/status/2120633227295744471",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-11T21:42:15Z",
+   "created_at_ct": "2026-11-11T15:42:15-06:00",
+   "text": "@BuiltByTrading Also, notice how March 30th bottom gapped above every single moving average while now, $QQQ is currently still below the 21/50ema.\n\nDifferent environments &amp; still a lot of overhead resistance above.",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "low",
+     "reason": "still below 21/50 EMA unlike March bottom"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 741
+   }
+  },
+  {
+   "id": "2120632680236868008",
+   "url": "https://x.com/OptionsHawk/status/2120632680236868008",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T21:40:05Z",
+   "created_at_ct": "2026-11-11T15:40:05-06:00",
+   "text": "The good news, $VIX and VIX Futures continued to collapse today\n\nThe bad news, both $QQQ $SPY remains below lower monthly value levels, and 21-MA rejections",
+   "tickers": [
+    "QQQ",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "below lower monthly value and 21-MA rejection"
+    },
+    "SPY": {
+     "stance": "bearish",
+     "type": "mention",
+     "confidence": "medium",
+     "reason": "below lower monthly value and 21-MA rejection"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "collapsing"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 12666
+   }
+  }
+ ]
+}

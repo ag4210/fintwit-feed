@@ -1,0 +1,229 @@
+{
+ "scan_at_utc": "2026-11-16T16:00:00Z",
+ "scan_at_ct": "2026-11-16T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-16T15:00:00Z",
+  "until_utc": "2026-11-16T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 6,
+ "posts": [
+  {
+   "id": "2122358443248128353",
+   "url": "https://x.com/3PeaksTrading/status/2122358443248128353",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T15:57:39Z",
+   "created_at_ct": "2026-11-16T09:57:39-06:00",
+   "text": "$MSFT green back to 525.. was strong Friday too",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "back to 525 with strength Friday too"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3946
+   }
+  },
+  {
+   "id": "2122358039865172313",
+   "url": "https://x.com/traderstewie/status/2122358039865172313",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-16T15:56:02Z",
+   "created_at_ct": "2026-11-16T09:56:02-06:00",
+   "text": "This is what I'm for in $Nasdaq this week .... A Higher Low essentially to form and then reverse course Higher https://t.co/7WCpK8Mo3L https://t.co/Rx4dyIfBiR",
+   "tickers": [
+    "NASDAQ",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "NASDAQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "looking for higher low then reversal higher"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 640,
+    "reposts": 52,
+    "replies": 52,
+    "quotes": 8,
+    "bookmarks": 97,
+    "impressions": 128491
+   }
+  },
+  {
+   "id": "2122356369554854380",
+   "url": "https://x.com/3PeaksTrading/status/2122356369554854380",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T15:49:24Z",
+   "created_at_ct": "2026-11-16T09:49:24-06:00",
+   "text": "interesting where $ES_F just bounced from 7475 and just above the 61.8% fibonacci retracement from the past weeks move.. key and pivotal zone here if like fib levels.. confirmation comes on a move back above 7530 weekly value area low https://t.co/Czc2YlmoqV",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5453
+   }
+  },
+  {
+   "id": "2122355571840225780",
+   "url": "https://x.com/3PeaksTrading/status/2122355571840225780",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T15:46:14Z",
+   "created_at_ct": "2026-11-16T09:46:14-06:00",
+   "text": "Some pretty large Feb call buys in $MU and $AMZN today here into this dip.. likely adjusting and giving 3 months of time",
+   "tickers": [
+    "AMZN",
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "AMZN": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 2,
+    "bookmarks": 1,
+    "impressions": 5663
+   }
+  },
+  {
+   "id": "2122354596081217778",
+   "url": "https://x.com/ohiain/status/2122354596081217778",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-16T15:42:21Z",
+   "created_at_ct": "2026-11-16T09:42:21-06:00",
+   "text": "@FranVezz I like it! also, $XYZ is setting up an inside day off the 9ema, but I'm sure you are also watching:)",
+   "tickers": [
+    "XYZ"
+   ],
+   "themes": [],
+   "stance": {
+    "XYZ": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "low",
+     "reason": "inside day off 9 EMA"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1254
+   }
+  },
+  {
+   "id": "2122348365799416118",
+   "url": "https://x.com/3PeaksTrading/status/2122348365799416118",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T15:17:36Z",
+   "created_at_ct": "2026-11-16T09:17:36-06:00",
+   "text": "Weak market breadth so far with negative gamma sucking prices lower but $QQQ into 665 worth watching for a bounce attempt https://t.co/FB3oYAPxCX",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3900
+   }
+  }
+ ]
+}

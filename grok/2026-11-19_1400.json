@@ -1,0 +1,96 @@
+{
+ "scan_at_utc": "2026-11-19T20:00:00Z",
+ "scan_at_ct": "2026-11-19T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-19T19:00:00Z",
+  "until_utc": "2026-11-19T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2123505077029941716",
+   "url": "https://x.com/DrewsCapital/status/2123505077029941716",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-19T19:53:57Z",
+   "created_at_ct": "2026-11-19T13:53:57-06:00",
+   "text": "Materials $MP more bull flow as 4050 March 2027 $65 far OTM calls bought $0.82",
+   "tickers": [
+    "MP"
+   ],
+   "themes": [],
+   "stance": {
+    "MP": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "4,050 Mar-2027 $65 far-OTM calls bought"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 399
+   }
+  },
+  {
+   "id": "2123500882067337260",
+   "url": "https://x.com/SunriseTrader/status/2123500882067337260",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-19T19:37:17Z",
+   "created_at_ct": "2026-11-19T13:37:17-06:00",
+   "text": "$HOOD possible bounce reversal small gap overhead and all ma's pointing south.  Clear risk.  My opinion your wallet. https://t.co/nYl2xyO2Kp",
+   "tickers": [
+    "HOOD"
+   ],
+   "themes": [],
+   "stance": {
+    "HOOD": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "possible bounce reversal, but small overhead gap and all MAs pointing down"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 5632
+   }
+  }
+ ]
+}

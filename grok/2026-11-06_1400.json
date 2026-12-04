@@ -1,0 +1,101 @@
+{
+ "scan_at_utc": "2026-11-06T20:00:00Z",
+ "scan_at_ct": "2026-11-06T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-06T19:00:00Z",
+  "until_utc": "2026-11-06T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2118782979065663782",
+   "url": "https://x.com/alphatrends/status/2118782979065663782",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-06T19:10:01Z",
+   "created_at_ct": "2026-11-06T13:10:01-06:00",
+   "text": "The volume weighted average price of $SNDK from their 2/24/25 spinoff out of $WDC is ~826 (the actual number is not important)\n\nThe stock is pretty much right on that level.  This is where we want to look for evidence the buyers are gaining control.\n\nPositive- \nit holds above https://t.co/EOTbSW3TCV",
+   "tickers": [
+    "SNDK",
+    "WDC"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    },
+    "WDC": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 178,
+    "reposts": 6,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 59,
+    "impressions": 22645
+   }
+  },
+  {
+   "id": "2118781781239300482",
+   "url": "https://x.com/kpak82/status/2118781781239300482",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T19:05:16Z",
+   "created_at_ct": "2026-11-06T13:05:16-06:00",
+   "text": "$TSLA (daily) power bearish element it was🧙‍♂️🧙 https://t.co/AFTWNiATiW",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "bearish resistance element held (wizard)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 4,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 8266
+   }
+  }
+ ]
+}

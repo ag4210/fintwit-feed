@@ -1,0 +1,219 @@
+{
+ "scan_at_utc": "2026-11-24T15:00:00Z",
+ "scan_at_ct": "2026-11-24T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-24T14:00:00Z",
+  "until_utc": "2026-11-24T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 6,
+ "posts": [
+  {
+   "id": "2125242859003801758",
+   "url": "https://x.com/3PeaksTrading/status/2125242859003801758",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T14:59:17Z",
+   "created_at_ct": "2026-11-24T08:59:17-06:00",
+   "text": "$RSP strong to highs showing breadth actually green and positive today.. Not what the bears wanted",
+   "tickers": [
+    "RSP"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "bullish",
+     "type": "breadth",
+     "confidence": "low",
+     "reason": "equal-weight to highs, breadth positive"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2960
+   }
+  },
+  {
+   "id": "2125242485811421226",
+   "url": "https://x.com/3PeaksTrading/status/2125242485811421226",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T14:57:48Z",
+   "created_at_ct": "2026-11-24T08:57:48-06:00",
+   "text": "$DELL earnings tonight could be a catalyst for Tech also.. https://t.co/EYlUAub9Os",
+   "tickers": [
+    "DELL"
+   ],
+   "themes": [],
+   "stance": {
+    "DELL": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low",
+     "reason": "earnings tonight could be a tech catalyst"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3281
+   }
+  },
+  {
+   "id": "2125237560079524109",
+   "url": "https://x.com/3PeaksTrading/status/2125237560079524109",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T14:38:13Z",
+   "created_at_ct": "2026-11-24T08:38:13-06:00",
+   "text": "$IWM small caps going green already is interesting. Rates down today helping small caps",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "small caps green, falling rates helping"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2779
+   }
+  },
+  {
+   "id": "2125236510945694087",
+   "url": "https://x.com/3PeaksTrading/status/2125236510945694087",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T14:34:03Z",
+   "created_at_ct": "2026-11-24T08:34:03-06:00",
+   "text": "$TSLA green on day and quickly.. relative strength continues there",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "relative strength continues, green on the day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3132
+   }
+  },
+  {
+   "id": "2125235378261008419",
+   "url": "https://x.com/JMVala_Trades/status/2125235378261008419",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-24T14:29:33Z",
+   "created_at_ct": "2026-11-24T08:29:33-06:00",
+   "text": "$ES_F the HVN at the upper arrow needs to hold, else the lack of volume on all time frames can reopen into last week's lows. \nLock out the red box and it offers back into 7500's https://t.co/OIp08u7hNV",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 672
+   }
+  },
+  {
+   "id": "2125229923598020992",
+   "url": "https://x.com/SRxTrades/status/2125229923598020992",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-24T14:07:53Z",
+   "created_at_ct": "2026-11-24T08:07:53-06:00",
+   "text": "Part 2... what I do as the $VIX comes back down\n\n-First days under 35 I start working my leaders list\n-Defined risk entries off the 8 &amp; 21 EMA\n-Only size up once I get follow through\n-Every step lower in the $VIX = a little more exposure\n\nThe flush builds the list\n\nThe repair is",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "education",
+     "confidence": "low",
+     "reason": "VIX framework: under 35 work the leaders list, size up with follow-through"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 2448
+   }
+  }
+ ]
+}

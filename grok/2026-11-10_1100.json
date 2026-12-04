@@ -1,0 +1,162 @@
+{
+ "scan_at_utc": "2026-11-10T17:00:00Z",
+ "scan_at_ct": "2026-11-10T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-10T16:00:00Z",
+  "until_utc": "2026-11-10T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2120199355223462319",
+   "url": "https://x.com/3PeaksTrading/status/2120199355223462319",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T16:58:12Z",
+   "created_at_ct": "2026-11-10T10:58:12-06:00",
+   "text": "$TLT staying soft at lows and markets more concerned about 50 bps of rate hikes now being priced",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3914
+   }
+  },
+  {
+   "id": "2120197974731202720",
+   "url": "https://x.com/SunriseTrader/status/2120197974731202720",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-10T16:52:43Z",
+   "created_at_ct": "2026-11-10T10:52:43-06:00",
+   "text": "Sold more $AMD made good coin.",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4843
+   }
+  },
+  {
+   "id": "2120191606204862540",
+   "url": "https://x.com/OptionsHawk/status/2120191606204862540",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-10T16:27:24Z",
+   "created_at_ct": "2026-11-10T10:27:24-06:00",
+   "text": "$TRGP quality Energy name standing out following through 200MA reversal yesterday https://t.co/ufgWGztC79",
+   "tickers": [
+    "TRGP"
+   ],
+   "themes": [
+    "THEME_ENERGY"
+   ],
+   "stance": {
+    "TRGP": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "follow-through on 200MA reversal"
+    },
+    "THEME_ENERGY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5883
+   }
+  },
+  {
+   "id": "2120189138247025008",
+   "url": "https://x.com/3PeaksTrading/status/2120189138247025008",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T16:17:36Z",
+   "created_at_ct": "2026-11-10T10:17:36-06:00",
+   "text": "$CRWV is staying green so thats interesting..earnings tonight in this dog",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4900
+   }
+  }
+ ]
+}

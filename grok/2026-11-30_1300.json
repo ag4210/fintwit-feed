@@ -1,0 +1,594 @@
+{
+ "scan_at_utc": "2026-11-30T19:00:00Z",
+ "scan_at_ct": "2026-11-30T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-30T18:00:00Z",
+  "until_utc": "2026-11-30T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 18,
+ "posts": [
+  {
+   "id": "2127477450858738045",
+   "url": "https://x.com/ohiain/status/2127477450858738045",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T18:58:45Z",
+   "created_at_ct": "2026-11-30T12:58:45-06:00",
+   "text": "@KynaKosling I've bookmarked it in my browser haha! I have a lot of your subs bookmarked;)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 341
+   }
+  },
+  {
+   "id": "2127477008280297853",
+   "url": "https://x.com/ohiain/status/2127477008280297853",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T18:57:00Z",
+   "created_at_ct": "2026-11-30T12:57:00-06:00",
+   "text": "@BuiltByTrading @anandragn lovely said, Dave!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 249
+   }
+  },
+  {
+   "id": "2127475420526485751",
+   "url": "https://x.com/ohiain/status/2127475420526485751",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T18:50:41Z",
+   "created_at_ct": "2026-11-30T12:50:41-06:00",
+   "text": "@KynaKosling I do remember! I actually have this write-up saved, pls coutninue to share SSs. yk obv. that I'm a huge fan of you, Kyna! Please continue to engage in my conversations; I learn something new from you every time we chat! I hope you had an incredible Thanksgiving!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 311
+   }
+  },
+  {
+   "id": "2127474964404326642",
+   "url": "https://x.com/traderstewie/status/2127474964404326642",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-30T18:48:52Z",
+   "created_at_ct": "2026-11-30T12:48:52-06:00",
+   "text": "Lovely +8.5% move higher in $CRWV after a quick gap down open this morning https://t.co/KpmCOhDIhI",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "recap",
+     "confidence": "low",
+     "reason": "recap of the +8.5% move after a gap-down open"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5121
+   }
+  },
+  {
+   "id": "2127474836415132068",
+   "url": "https://x.com/SunriseTrader/status/2127474836415132068",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T18:48:22Z",
+   "created_at_ct": "2026-11-30T12:48:22-06:00",
+   "text": "Welcome new followers.  I have no agenda on X. I joined for camaraderie, stock ideas, education &amp; laughs. I don't have a service &amp; don't blog.  I use my own money to trade.  My posts are for educational purposes. Teamwork is how I roll.",
+   "tickers": [
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "X": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 47,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5735
+   }
+  },
+  {
+   "id": "2127474258104463705",
+   "url": "https://x.com/ohiain/status/2127474258104463705",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T18:46:04Z",
+   "created_at_ct": "2026-11-30T12:46:04-06:00",
+   "text": "@anandragn I've been a full-time student for the last 5 years &amp; have also made it work. It's been an adjustment over the last 4 months to a full-time job... however, I'm starting full-time trading next summer, so I have something to look forward to!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1389
+   }
+  },
+  {
+   "id": "2127474094006583726",
+   "url": "https://x.com/alphatrends/status/2127474094006583726",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-11-30T18:45:25Z",
+   "created_at_ct": "2026-11-30T12:45:25-06:00",
+   "text": "@RichardMoglen @WishingWealth @StanWeinstein13 @markminervini @RossHaber @AmeetRai @OliverKell_ @LeifSoreide @Upticken @PradeepBonde @mwebster1971 thank you Richard, glad my work as been useful to you and thank you for sharing it (and all your great work) with others",
+   "tickers": [
+    "O"
+   ],
+   "themes": [],
+   "stance": {
+    "O": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1531
+   }
+  },
+  {
+   "id": "2127472352162435139",
+   "url": "https://x.com/3PeaksTrading/status/2127472352162435139",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T18:38:29Z",
+   "created_at_ct": "2026-11-30T12:38:29-06:00",
+   "text": "-1082 TICK reading there on a sell program from some Israel headlines\n\nSPX 7360 was the natural level to expect resistance but nearly made it to 7370 on that high print. \n\nCombined with VIX selling off hard its a constructive Monday overall",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4580
+   }
+  },
+  {
+   "id": "2127471573766697454",
+   "url": "https://x.com/ohiain/status/2127471573766697454",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T18:35:24Z",
+   "created_at_ct": "2026-11-30T12:35:24-06:00",
+   "text": "@PaytienceTrades 100p! I'm glad you found something that's worked for you.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 502
+   }
+  },
+  {
+   "id": "2127471501268193290",
+   "url": "https://x.com/ohiain/status/2127471501268193290",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T18:35:07Z",
+   "created_at_ct": "2026-11-30T12:35:07-06:00",
+   "text": "@shirtsz28 Irrelevant question to my thoughts above.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 474
+   }
+  },
+  {
+   "id": "2127471211365986308",
+   "url": "https://x.com/ohiain/status/2127471211365986308",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T18:33:57Z",
+   "created_at_ct": "2026-11-30T12:33:57-06:00",
+   "text": "@FelipeGuirao \"a few strategic minutes/day is all you need for 100%+ years when the market is good.\"\n\nThis is a very underrated comment, Felipe!",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 848
+   }
+  },
+  {
+   "id": "2127470438481809559",
+   "url": "https://x.com/traderstewie/status/2127470438481809559",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-30T18:30:53Z",
+   "created_at_ct": "2026-11-30T12:30:53-06:00",
+   "text": "An impressive +6.3% move in $GOOGL out of that 2B Reversal highlighted yesterday https://t.co/1ZOCSFO8Ui",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "high",
+     "reason": "+6.3% follow-through out of the weekly 2B reversal on the 100-week MA flagged yesterday"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2336
+   }
+  },
+  {
+   "id": "2127468819258257772",
+   "url": "https://x.com/3PeaksTrading/status/2127468819258257772",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T18:24:27Z",
+   "created_at_ct": "2026-11-30T12:24:27-06:00",
+   "text": "@Amerascendence of course they are but that can spur a squeeze in the current context of gamma positioning",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 245
+   }
+  },
+  {
+   "id": "2127468708247572991",
+   "url": "https://x.com/3PeaksTrading/status/2127468708247572991",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T18:24:01Z",
+   "created_at_ct": "2026-11-30T12:24:01-06:00",
+   "text": "VIX curve back into CONTANGO https://t.co/kYx4ZWLrqh",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 202,
+    "reposts": 18,
+    "replies": 7,
+    "quotes": 3,
+    "bookmarks": 34,
+    "impressions": 32409
+   }
+  },
+  {
+   "id": "2127468508032467090",
+   "url": "https://x.com/alphatrends/status/2127468508032467090",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-11-30T18:23:13Z",
+   "created_at_ct": "2026-11-30T12:23:13-06:00",
+   "text": "@epictrades1 it would be a great way to use AI if it has access to the data",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1279
+   }
+  },
+  {
+   "id": "2127464879430996066",
+   "url": "https://x.com/SunriseTrader/status/2127464879430996066",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T18:08:48Z",
+   "created_at_ct": "2026-11-30T12:08:48-06:00",
+   "text": "Stay focused on your process and the charts. Not every comment deserves your energy. It is best to protect your attention and keep moving forward on your own terms.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 4,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4796
+   }
+  },
+  {
+   "id": "2127463575853887858",
+   "url": "https://x.com/3PeaksTrading/status/2127463575853887858",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T18:03:37Z",
+   "created_at_ct": "2026-11-30T12:03:37-06:00",
+   "text": "S&amp;P 500 moves back above its 200-day moving average... \n\nLots of folks that use this line to guide their lives will be watching the close.",
+   "tickers": [
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 46,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5330
+   }
+  },
+  {
+   "id": "2127462792135671877",
+   "url": "https://x.com/3PeaksTrading/status/2127462792135671877",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T18:00:30Z",
+   "created_at_ct": "2026-11-30T12:00:30-06:00",
+   "text": "@Chog_Nasti lol",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 243
+   }
+  }
+ ]
+}

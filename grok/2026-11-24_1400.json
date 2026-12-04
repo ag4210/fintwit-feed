@@ -1,0 +1,158 @@
+{
+ "scan_at_utc": "2026-11-24T20:00:00Z",
+ "scan_at_ct": "2026-11-24T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-24T19:00:00Z",
+  "until_utc": "2026-11-24T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2125315502788825123",
+   "url": "https://x.com/SunriseTrader/status/2125315502788825123",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-24T19:47:56Z",
+   "created_at_ct": "2026-11-24T13:47:56-06:00",
+   "text": "$GILD breaking out today from a nice base.  None in trade account do own it in spec/gamble/invest account.",
+   "tickers": [
+    "GILD"
+   ],
+   "themes": [],
+   "stance": {
+    "GILD": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "breaking out today from a base; owns it in spec account"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2180
+   }
+  },
+  {
+   "id": "2125306479330857166",
+   "url": "https://x.com/SunriseTrader/status/2125306479330857166",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-24T19:12:05Z",
+   "created_at_ct": "2026-11-24T13:12:05-06:00",
+   "text": "$COST $30 special divy ex-date",
+   "tickers": [
+    "COST"
+   ],
+   "themes": [],
+   "stance": {
+    "COST": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "$30 special dividend ex-date, no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2493
+   }
+  },
+  {
+   "id": "2125305548438487440",
+   "url": "https://x.com/kpak82/status/2125305548438487440",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T19:08:23Z",
+   "created_at_ct": "2026-11-24T13:08:23-06:00",
+   "text": "$IWM https://t.co/dBaRTGPK4q https://t.co/gc3a8Nw2IX",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "extreme selloff into support: 1-year channel and 4-month megaphone support, watch for bullish reversal"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5478
+   }
+  },
+  {
+   "id": "2125304367314333846",
+   "url": "https://x.com/SunriseTrader/status/2125304367314333846",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-24T19:03:42Z",
+   "created_at_ct": "2026-11-24T13:03:42-06:00",
+   "text": "$CMG sitting at an old small gap from sept 2026.  None in trade account own in my investment/spec/gamble account from the late October buy",
+   "tickers": [
+    "CMG"
+   ],
+   "themes": [],
+   "stance": {
+    "CMG": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "sitting at old small Sept gap; owns from late-Oct buy"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2524
+   }
+  }
+ ]
+}

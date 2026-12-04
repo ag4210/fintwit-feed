@@ -1,0 +1,959 @@
+{
+ "scan_at_utc": "2026-11-11T14:00:00Z",
+ "scan_at_ct": "2026-11-11T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-10T21:30:00Z",
+  "until_utc": "2026-11-11T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 26,
+ "posts": [
+  {
+   "id": "2120514504928920018",
+   "url": "https://x.com/kpak82/status/2120514504928920018",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T13:50:29Z",
+   "created_at_ct": "2026-11-11T07:50:29-06:00",
+   "text": "$AVGO will be gapping up 4% to make it +20% bounce in 3 days. Doing crazy things.  Just slicing through resistances.\nWatch the 50ema.",
+   "tickers": [
+    "AVGO"
+   ],
+   "themes": [],
+   "stance": {
+    "AVGO": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "slicing through resistances, +20% in 3 days; watch 50 EMA"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 38,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 9487
+   }
+  },
+  {
+   "id": "2120513361699909733",
+   "url": "https://x.com/kpak82/status/2120513361699909733",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T13:45:57Z",
+   "created_at_ct": "2026-11-11T07:45:57-06:00",
+   "text": "Besides $NVDA most of the semiconductor leaders will now have caught up to daily 9ema and further up after today so it will be interesting to see how they react now that the extreme oversold conditions are reset.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 55,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 8354
+   }
+  },
+  {
+   "id": "2120512943859368113",
+   "url": "https://x.com/OptionsHawk/status/2120512943859368113",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T13:44:17Z",
+   "created_at_ct": "2026-11-11T07:44:17-06:00",
+   "text": "$SPY up 30 points since https://t.co/k3AW3EKAnC",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "up 30 points since call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6187
+   }
+  },
+  {
+   "id": "2120512154134589821",
+   "url": "https://x.com/kpak82/status/2120512154134589821",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T13:41:09Z",
+   "created_at_ct": "2026-11-11T07:41:09-06:00",
+   "text": "😂There was a 100% chance $SMH was going to gap up the next day 5% after I posted this bear flag in the most oversold sector with it's leader with the lowest RSI in nearly a decade. https://t.co/cXuVFq2RJB",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "gapped up 5% after bear flag post"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 49,
+    "reposts": 1,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 10023
+   }
+  },
+  {
+   "id": "2120512072777957666",
+   "url": "https://x.com/alphatrends/status/2120512072777957666",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-11T13:40:50Z",
+   "created_at_ct": "2026-11-11T07:40:50-06:00",
+   "text": "Good morning. Markets have been grinding steadily higher this morning. \n\nYesterday's pullback low, which tagged the anchored VWAP from Friday's gap, now marks an important higher low for measuring risk on the intraday charts.\n\n $SPY, $QQQ and $SMH are all still below their https://t.co/82CC5yVNLa",
+   "tickers": [
+    "QQQ",
+    "SMH",
+    "SPY"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "breakdown",
+     "confidence": "low",
+     "reason": "grinding higher; pullback low at gap AVWAP is support"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "breakdown",
+     "confidence": "low",
+     "reason": "grinding higher"
+    },
+    "SMH": {
+     "stance": "bullish",
+     "type": "breakdown",
+     "confidence": "low",
+     "reason": "grinding higher"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 161,
+    "reposts": 14,
+    "replies": 18,
+    "quotes": 0,
+    "bookmarks": 36,
+    "impressions": 23703
+   }
+  },
+  {
+   "id": "2120511788470964380",
+   "url": "https://x.com/pharris667/status/2120511788470964380",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-11T13:39:42Z",
+   "created_at_ct": "2026-11-11T07:39:42-06:00",
+   "text": "$RKLB MORGAN Stanley Adjusts Rocket Lab Price Target to $103 From $105, Maintains  Overweight Rating",
+   "tickers": [
+    "MS",
+    "RKLB"
+   ],
+   "themes": [],
+   "stance": {
+    "RKLB": {
+     "stance": "neutral",
+     "type": "target",
+     "confidence": "low",
+     "reason": "Morgan Stanley trims target to 103, keeps Overweight"
+    },
+    "MS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 742
+   }
+  },
+  {
+   "id": "2120496490103881837",
+   "url": "https://x.com/OptionsHawk/status/2120496490103881837",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T12:38:54Z",
+   "created_at_ct": "2026-11-11T06:38:54-06:00",
+   "text": "$SKHY also had this one, big jump pre-market https://t.co/MFot3b1FlB",
+   "tickers": [
+    "SKHY"
+   ],
+   "themes": [],
+   "stance": {
+    "SKHY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "big premarket jump after flagged flow"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5970
+   }
+  },
+  {
+   "id": "2120496035994955867",
+   "url": "https://x.com/OptionsHawk/status/2120496035994955867",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T12:37:06Z",
+   "created_at_ct": "2026-11-11T06:37:06-06:00",
+   "text": "Nice 8% pop in $SKHY buy yesterday , felt AI was ready to rally and fool the masses, hold or fold... https://t.co/KNHQjolOOV",
+   "tickers": [
+    "SKHY"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "SKHY": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "bought for AI rally; 8% pop"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6321
+   }
+  },
+  {
+   "id": "2120495295977099663",
+   "url": "https://x.com/OptionsHawk/status/2120495295977099663",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T12:34:10Z",
+   "created_at_ct": "2026-11-11T06:34:10-06:00",
+   "text": "$TQQQ $SOXL nicely timed into $CRWV saving AI ;) https://t.co/GGIAPRyZXv",
+   "tickers": [
+    "CRWV",
+    "SOXL",
+    "TQQQ"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "CRWV": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "saving AI"
+    },
+    "TQQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "nicely timed"
+    },
+    "SOXL": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "nicely timed"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 9017
+   }
+  },
+  {
+   "id": "2120494818212147618",
+   "url": "https://x.com/OptionsHawk/status/2120494818212147618",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T12:32:16Z",
+   "created_at_ct": "2026-11-11T06:32:16-06:00",
+   "text": "$ES_F\n\nS&amp;P Futures (ES_F) are rallying now back above key PoCs and the 1-week and 1-month VWAPs, flipping momentum and also above the 7600 strike after holding the key Fibonacci and trend-support at 7350. Volume profile has a pocket to 7675 and 7730 and 7764 are the next key https://t.co/LXNiEDSLt4",
+   "tickers": [
+    "ES",
+    "F",
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "ES": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 6404
+   }
+  },
+  {
+   "id": "2120492458874413218",
+   "url": "https://x.com/OptionsHawk/status/2120492458874413218",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T12:22:53Z",
+   "created_at_ct": "2026-11-11T06:22:53-06:00",
+   "text": "$SPY nice bounce continues, defended weekly volatility stop level and 730 major as big volume pocket under sends us to 697, trying to avoid the dreaded 8/21 weekly bear cross as well https://t.co/fhl1RDoa8v",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "stop",
+     "confidence": "medium",
+     "reason": "defended weekly vol stop and 730"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 10943
+   }
+  },
+  {
+   "id": "2120489635562541474",
+   "url": "https://x.com/pharris667/status/2120489635562541474",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-11T12:11:40Z",
+   "created_at_ct": "2026-11-11T06:11:40-06:00",
+   "text": "$CME BRIEF-CME Group Sets New Volume Record In Lean Hog Futures And  Options\nREUTERS  7:09 AM ET 11/11/2026",
+   "tickers": [
+    "CME"
+   ],
+   "themes": [],
+   "stance": {
+    "CME": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 698
+   }
+  },
+  {
+   "id": "2120484379508297779",
+   "url": "https://x.com/OptionsHawk/status/2120484379508297779",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T11:50:47Z",
+   "created_at_ct": "2026-11-11T05:50:47-06:00",
+   "text": "$RSKD +20% on results (long)\n\nReally enjoyed digging into this one for members, was a clear winner, as usual, unusual options flow was the signal, the research was the validation https://t.co/uSr01WSAD7",
+   "tickers": [
+    "RSKD"
+   ],
+   "themes": [],
+   "stance": {
+    "RSKD": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "+20% on results; long"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 10871
+   }
+  },
+  {
+   "id": "2120482770300350530",
+   "url": "https://x.com/pharris667/status/2120482770300350530",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-11T11:44:23Z",
+   "created_at_ct": "2026-11-11T05:44:23-06:00",
+   "text": "Dan Niles , founder of Niles Investment  Management, began buying Nvidia Corp. $NVDA shares on Tuesday,  after starting the session without a position.\n\nNiles said Nvidia’s valuation and broad weakness  across semiconductor stocks influenced his decision. Speaking with  CNBC’s",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "Dan Niles began buying on valuation and broad weakness"
+    },
+    "THEME_SEMI": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 52,
+    "reposts": 5,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 6,
+    "impressions": 20849
+   }
+  },
+  {
+   "id": "2120365031774884016",
+   "url": "https://x.com/3PeaksTrading/status/2120365031774884016",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T03:56:32Z",
+   "created_at_ct": "2026-11-10T21:56:32-06:00",
+   "text": "$CRWV surging overnight thus far over 57.. sure felt like it was ripe for short covering if that guidance was ok. \n\nThe call spread trade idea I wrote about below should work out well https://t.co/ZcBI7ThWyk",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "short covering on okay guidance; call spread idea"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6139
+   }
+  },
+  {
+   "id": "2120358249266626659",
+   "url": "https://x.com/OptionsHawk/status/2120358249266626659",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T03:29:35Z",
+   "created_at_ct": "2026-11-10T21:29:35-06:00",
+   "text": "$VLTO quietly been a star https://t.co/2lsppezWAG",
+   "tickers": [
+    "VLTO"
+   ],
+   "themes": [],
+   "stance": {
+    "VLTO": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "quiet star"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6932
+   }
+  },
+  {
+   "id": "2120340441627586993",
+   "url": "https://x.com/OptionsHawk/status/2120340441627586993",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T02:18:49Z",
+   "created_at_ct": "2026-11-10T20:18:49-06:00",
+   "text": "$CRWV not dying after reporting is the most bullish thing I've seen in AI for a couple months https://t.co/nNMosSqRE6",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "CRWV": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "not dying after reporting"
+    },
+    "THEME_AI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 65,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 9691
+   }
+  },
+  {
+   "id": "2120311151850397973",
+   "url": "https://x.com/SRxTrades/status/2120311151850397973",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-11T00:22:26Z",
+   "created_at_ct": "2026-11-10T18:22:26-06:00",
+   "text": "1. Start with the MARKET.\n\nI use the 8/21/50 EMAs on $SPY and $QQQ to gauge conditions. \n\nWhen the market is below those averages and breakouts aren't working, \n\nI short or sit out and wait for better conditions\n\nJust this process alone increases my probabilities and risk/reward https://t.co/CcsHmuawhx",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "below 8/21/50 EMAs, breakouts failing: short or sit out"
+    },
+    "QQQ": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "below 8/21/50 EMAs, breakouts failing: short or sit out"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 24,
+    "impressions": 3001
+   }
+  },
+  {
+   "id": "2120305723280437444",
+   "url": "https://x.com/3PeaksTrading/status/2120305723280437444",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T00:00:52Z",
+   "created_at_ct": "2026-11-10T18:00:52-06:00",
+   "text": "$COST Costco strong 2 month rally as a more defensive name and now announcing $4B buyback and $30 special dividend https://t.co/6a1fpqV6QC",
+   "tickers": [
+    "COST"
+   ],
+   "themes": [],
+   "stance": {
+    "COST": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "$4B buyback and $30 special dividend; strong 2-month rally"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4396
+   }
+  },
+  {
+   "id": "2120292507409944837",
+   "url": "https://x.com/kpak82/status/2120292507409944837",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T23:08:21Z",
+   "created_at_ct": "2026-11-10T17:08:21-06:00",
+   "text": "$SNDK the ideal short entry was 1 month ago.\nNow everyone wants to short this at the bottom of -50% decline. https://t.co/JchFkzgXO4 https://t.co/yN6P28PTZZ",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low",
+     "reason": "ideal short was a month ago; not at bottom of -50%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 73,
+    "reposts": 2,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 12737
+   }
+  },
+  {
+   "id": "2120291791908016369",
+   "url": "https://x.com/kpak82/status/2120291791908016369",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T23:05:30Z",
+   "created_at_ct": "2026-11-10T17:05:30-06:00",
+   "text": "Nope. That's probably the last chart I would short including $NVDA. It's still near the lows after the largest selloff in years. https://t.co/FA0dphc6nJ",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "would not short near lows after largest selloff in years"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 44,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 10538
+   }
+  },
+  {
+   "id": "2120288465866940552",
+   "url": "https://x.com/kpak82/status/2120288465866940552",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T22:52:17Z",
+   "created_at_ct": "2026-11-10T16:52:17-06:00",
+   "text": "$META closed 2 pennies higher to stretch the win streak to 3 days... while wicking down and closing below 200ema.\nThat's pretty funny.",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 12054
+   }
+  },
+  {
+   "id": "2120282856907755997",
+   "url": "https://x.com/SRxTrades/status/2120282856907755997",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-10T22:30:00Z",
+   "created_at_ct": "2026-11-10T16:30:00-06:00",
+   "text": "This simple rule will save you a ton of money in trading  \n\nWhen $SPY / $QQQ\nare above the 8/21 EMA's = long   \n\nWhen $SPY / $QQQ \nare under the 8/21/50 EMA's = short/or sit out  \n\nDon't try to outsmart the trend",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 346,
+    "reposts": 20,
+    "replies": 17,
+    "quotes": 3,
+    "bookmarks": 212,
+    "impressions": 29357
+   }
+  },
+  {
+   "id": "2120278701975957981",
+   "url": "https://x.com/kpak82/status/2120278701975957981",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T22:13:30Z",
+   "created_at_ct": "2026-11-10T16:13:30-06:00",
+   "text": "$NVDA 2nd largest company in the world with RSI most oversold in 7 years.\nMeanwhile #1 $AAPL is near ATHs. \nThis is officially one of the wildest markets we've ever seen. https://t.co/gO1klTByeg",
+   "tickers": [
+    "AAPL",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "AAPL": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 100,
+    "reposts": 7,
+    "replies": 10,
+    "quotes": 2,
+    "bookmarks": 9,
+    "impressions": 17891
+   }
+  },
+  {
+   "id": "2120269537270726988",
+   "url": "https://x.com/3PeaksTrading/status/2120269537270726988",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T21:37:05Z",
+   "created_at_ct": "2026-11-10T15:37:05-06:00",
+   "text": "And a big boy $SPY Nov 30th $760 call buyer at the close.. https://t.co/j0B9rqwEQH",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "big Nov 30 760 call buyer at close"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 32,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 5084
+   }
+  },
+  {
+   "id": "2120269382844915733",
+   "url": "https://x.com/3PeaksTrading/status/2120269382844915733",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T21:36:28Z",
+   "created_at_ct": "2026-11-10T15:36:28-06:00",
+   "text": "That was a 60 point rally off the lows on $ES_F after I posted this thought of being near key fibonacci support.. this looks pretty damn constructive if you combine with fact that VIX sank lower nicely https://t.co/eoXbd23KOO",
+   "tickers": [
+    "F",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4143
+   }
+  }
+ ]
+}

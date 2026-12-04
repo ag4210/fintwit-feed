@@ -1,0 +1,644 @@
+{
+ "scan_at_utc": "2026-11-30T18:00:00Z",
+ "scan_at_ct": "2026-11-30T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-30T17:00:00Z",
+  "until_utc": "2026-11-30T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 19,
+ "posts": [
+  {
+   "id": "2127462664431644876",
+   "url": "https://x.com/3PeaksTrading/status/2127462664431644876",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T18:00:00Z",
+   "created_at_ct": "2026-11-30T12:00:00-06:00",
+   "text": "$SMMT up +90% on the drug data today and last Monday saw those odd March $15 calls bought as shared the action on the X premium page.. wild move\n\nTopline results from its global Phase III HARMONi-3 trial showed that ivonescimab plus chemotherapy significantly improved median https://t.co/zUr9nad1T7",
+   "tickers": [
+    "SMMT",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "SMMT": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "medium",
+     "reason": "+90% on Phase III HARMONi-3 ivonescimab data; recap of last Monday's March $15 call buys"
+    },
+    "X": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2067
+   }
+  },
+  {
+   "id": "2127461259050357087",
+   "url": "https://x.com/3PeaksTrading/status/2127461259050357087",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T17:54:25Z",
+   "created_at_ct": "2026-11-30T11:54:25-06:00",
+   "text": "Lots of angry bears on here. I was literally pointing out a scenario sheesh! https://t.co/PC2eQLKpdq",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 49,
+    "reposts": 1,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6023
+   }
+  },
+  {
+   "id": "2127461073305600338",
+   "url": "https://x.com/JasonP138/status/2127461073305600338",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-30T17:53:40Z",
+   "created_at_ct": "2026-11-30T11:53:40-06:00",
+   "text": "@TrailsideTrades Good level",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 38
+   }
+  },
+  {
+   "id": "2127459805610512689",
+   "url": "https://x.com/kpak82/status/2127459805610512689",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-30T17:48:38Z",
+   "created_at_ct": "2026-11-30T11:48:38-06:00",
+   "text": "$XLV healthcare sector vulnerable for takedown.\nFailed bull flag breakout today so far.",
+   "tickers": [
+    "XLV"
+   ],
+   "themes": [],
+   "stance": {
+    "XLV": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "failed bull flag breakout today; healthcare vulnerable to a takedown"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3540
+   }
+  },
+  {
+   "id": "2127458907421630972",
+   "url": "https://x.com/alphatrends/status/2127458907421630972",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-11-30T17:45:04Z",
+   "created_at_ct": "2026-11-30T11:45:04-06:00",
+   "text": "@epictrades1 hey David\nhave you or anyone else done any work to see what expected moves are of competitors are when a leader in a group reports?\ndoes it trickle over to stocks like PANW CRWD OKTA etc",
+   "tickers": [
+    "CRWD",
+    "OKTA",
+    "PANW"
+   ],
+   "themes": [],
+   "stance": {
+    "OKTA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "PANW": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "CRWD": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7387
+   }
+  },
+  {
+   "id": "2127457335207747950",
+   "url": "https://x.com/kpak82/status/2127457335207747950",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-30T17:38:49Z",
+   "created_at_ct": "2026-11-30T11:38:49-06:00",
+   "text": "$BRK.A (daily) Bearish reversal and breakdown below bear flag.\nThis reversal comes after 6 straight daily green bars.",
+   "tickers": [
+    "BRK.A"
+   ],
+   "themes": [],
+   "stance": {
+    "BRK.A": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "daily bearish reversal and breakdown below a bear flag after 6 straight green days"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4018
+   }
+  },
+  {
+   "id": "2127456994185691399",
+   "url": "https://x.com/3PeaksTrading/status/2127456994185691399",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T17:37:28Z",
+   "created_at_ct": "2026-11-30T11:37:28-06:00",
+   "text": "$ANT more call buyers aggressive today with 5900x Dec 11th $110 calls attracting interest \n\nAlso some buys in 800x April $150 calls way OTM\n\nFeels like above 100 here is chasing this one but worth watching if builds a flag now",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "5,900 Dec 11 $110 calls and 800 April $150 calls bought; says above 100 is chasing, watch for a flag"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2817
+   }
+  },
+  {
+   "id": "2127456567888843043",
+   "url": "https://x.com/kpak82/status/2127456567888843043",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-30T17:35:46Z",
+   "created_at_ct": "2026-11-30T11:35:46-06:00",
+   "text": "$ANT (daily) retraced past .618fib\nNot enough data to really chart this yet.\nNo, Im not desperate enough to chase anything after a +40% 3 day parabolic rally. https://t.co/tr6LCeJLbg",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "retraced past the .618 Fib after a +40% 3-day parabolic run; won't chase"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4735
+   }
+  },
+  {
+   "id": "2127454212258680833",
+   "url": "https://x.com/JC_ParetsX/status/2127454212258680833",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-30T17:26:25Z",
+   "created_at_ct": "2026-11-30T11:26:25-06:00",
+   "text": "@StockMarketNerd 🙏",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 556
+   }
+  },
+  {
+   "id": "2127453848344367564",
+   "url": "https://x.com/3PeaksTrading/status/2127453848344367564",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T17:24:58Z",
+   "created_at_ct": "2026-11-30T11:24:58-06:00",
+   "text": "VIX futures into 21 handle https://t.co/t38KLsF4Nn",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4136
+   }
+  },
+  {
+   "id": "2127452766473732348",
+   "url": "https://x.com/kpak82/status/2127452766473732348",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-30T17:20:40Z",
+   "created_at_ct": "2026-11-30T11:20:40-06:00",
+   "text": "You cant trade reversals without having conviction and trading in your own bubble (without outside influence).\nBecause the herd, popular belief will be against your trade.\nYou want to be liked in the moment, then you will not be able to handle the psychological aspect of reversal",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 47,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 8351
+   }
+  },
+  {
+   "id": "2127452074610970960",
+   "url": "https://x.com/DrewsCapital/status/2127452074610970960",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-30T17:17:55Z",
+   "created_at_ct": "2026-11-30T11:17:55-06:00",
+   "text": "$ANT back over 100, up 12% on the day after Friday's size bull flow",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "back over 100, +12% on the day after Friday's large bullish call flow"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 216
+   }
+  },
+  {
+   "id": "2127451554202648615",
+   "url": "https://x.com/3PeaksTrading/status/2127451554202648615",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T17:15:51Z",
+   "created_at_ct": "2026-11-30T11:15:51-06:00",
+   "text": "$SMH up 3% and into highs seeing the semi group sustain bid side action today.. $AVGO also reports next week",
+   "tickers": [
+    "AVGO",
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "semis up 3% into highs with the group holding bids"
+    },
+    "AVGO": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low",
+     "reason": "reports next week"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2617
+   }
+  },
+  {
+   "id": "2127451556027203813",
+   "url": "https://x.com/kpak82/status/2127451556027203813",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-30T17:15:51Z",
+   "created_at_ct": "2026-11-30T11:15:51-06:00",
+   "text": "https://t.co/rHK4okxGas https://t.co/CKAgBzCRqq",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 28,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 12617
+   }
+  },
+  {
+   "id": "2127451178925469761",
+   "url": "https://x.com/kpak82/status/2127451178925469761",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-30T17:14:21Z",
+   "created_at_ct": "2026-11-30T11:14:21-06:00",
+   "text": "$VIX wont be closing the month above 35. \nNow -36% lower. https://t.co/RNuxZO9QYh https://t.co/5w6UYBwqLU",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "won't close the month above 35; now 36% lower"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4959
+   }
+  },
+  {
+   "id": "2127449627255578983",
+   "url": "https://x.com/SunriseTrader/status/2127449627255578983",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T17:08:11Z",
+   "created_at_ct": "2026-11-30T11:08:11-06:00",
+   "text": "You're in control of your own results and your own satisfaction. I just post what I see on the chart. Turning those observations into trades that fit your own plan—and owning the results—is on you. That’s where the real progress happens.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4590
+   }
+  },
+  {
+   "id": "2127448706828177754",
+   "url": "https://x.com/3PeaksTrading/status/2127448706828177754",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T17:04:32Z",
+   "created_at_ct": "2026-11-30T11:04:32-06:00",
+   "text": "More catalysts like this could get interesting.. add it to the list of upside fuel potential https://t.co/xnTdBUEMHX",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 27,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3715
+   }
+  },
+  {
+   "id": "2127447948384731353",
+   "url": "https://x.com/JasonP138/status/2127447948384731353",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-30T17:01:31Z",
+   "created_at_ct": "2026-11-30T11:01:31-06:00",
+   "text": "@TrailsideTrades Yes. I am only pointing to the fact of being cautious.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 50
+   }
+  },
+  {
+   "id": "2127447578153492569",
+   "url": "https://x.com/ohiain/status/2127447578153492569",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T17:00:03Z",
+   "created_at_ct": "2026-11-30T11:00:03-06:00",
+   "text": "I work a 9-5 (thankfully with some remote flexibility) for my Master's program + still find a way to be actively involved in the market every day.\n\nwork has picked up tremendously this past month, which I'm thankful for bc it's given me something productive to do outside of",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 245,
+    "reposts": 9,
+    "replies": 27,
+    "quotes": 6,
+    "bookmarks": 60,
+    "impressions": 35476
+   }
+  }
+ ]
+}

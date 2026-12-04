@@ -1,0 +1,371 @@
+{
+ "scan_at_utc": "2026-11-18T18:00:00Z",
+ "scan_at_ct": "2026-11-18T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-18T17:00:00Z",
+  "until_utc": "2026-11-18T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 10,
+ "posts": [
+  {
+   "id": "2123112892065264059",
+   "url": "https://x.com/3PeaksTrading/status/2123112892065264059",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T17:55:33Z",
+   "created_at_ct": "2026-11-18T11:55:33-06:00",
+   "text": "$AMDL 2x AMD Long sees a buyer of 7000 January 2028 $70 calls today for over $10M in premium... people are nuts with these 2x leveraged funds",
+   "tickers": [
+    "AMD",
+    "AMDL"
+   ],
+   "themes": [],
+   "stance": {
+    "AMDL": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "AMD": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 6748
+   }
+  },
+  {
+   "id": "2123107180643852330",
+   "url": "https://x.com/DrewsCapital/status/2123107180643852330",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-18T17:32:51Z",
+   "created_at_ct": "2026-11-18T11:32:51-06:00",
+   "text": "$VIX LOD, down 7.4% with QQQ back near highs of day",
+   "tickers": [
+    "QQQ",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "down 7.4%, QQQ near highs"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 630
+   }
+  },
+  {
+   "id": "2123105594592592059",
+   "url": "https://x.com/ohiain/status/2123105594592592059",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-18T17:26:33Z",
+   "created_at_ct": "2026-11-18T11:26:33-06:00",
+   "text": "@thomaschasten $VIX is a good volatility index ;))",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 284
+   }
+  },
+  {
+   "id": "2123105457040695457",
+   "url": "https://x.com/3PeaksTrading/status/2123105457040695457",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T17:26:01Z",
+   "created_at_ct": "2026-11-18T11:26:01-06:00",
+   "text": "Pretty telling that $VIX futures stayed RED that whole morning.. and $QQQ never broke yesterdays lows. \n\nBut def got a ton of bearish replies on X saying its the start of a bear market!",
+   "tickers": [
+    "QQQ",
+    "VIX",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX futures red and no break of prior lows"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "VIX futures red"
+    },
+    "X": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 78,
+    "reposts": 1,
+    "replies": 10,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 5788
+   }
+  },
+  {
+   "id": "2123105389059223638",
+   "url": "https://x.com/kpak82/status/2123105389059223638",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-18T17:25:44Z",
+   "created_at_ct": "2026-11-18T11:25:44-06:00",
+   "text": "$SPCX Still chopping sideways in box range for almost 2 weeks.\nHit a major resistance zone today with 2 straight days higher.\nLooks vulnerable. I would not go long.",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "two-week box range; hit major resistance after 2 up days; vulnerable"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 38,
+    "reposts": 0,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 16667
+   }
+  },
+  {
+   "id": "2123104155950850443",
+   "url": "https://x.com/3PeaksTrading/status/2123104155950850443",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T17:20:50Z",
+   "created_at_ct": "2026-11-18T11:20:50-06:00",
+   "text": "Those $NVDA Dec 31st $175 calls bought 6000x into that low.. hmmm I'm sure its nothing :)",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "Dec-31 $175 calls bought 6,000x volume into the low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 73,
+    "reposts": 3,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 16,
+    "impressions": 9073
+   }
+  },
+  {
+   "id": "2123103319010730126",
+   "url": "https://x.com/kpak82/status/2123103319010730126",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-18T17:17:31Z",
+   "created_at_ct": "2026-11-18T11:17:31-06:00",
+   "text": "$JPM (weekly) last week's breakout was a bull trap.\nWorking on bearish engulfing reversal and major breakdown. https://t.co/BLMsukIGhX",
+   "tickers": [
+    "JPM"
+   ],
+   "themes": [],
+   "stance": {
+    "JPM": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "weekly breakout was a bull trap; bearish engulfing and major breakdown"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6860
+   }
+  },
+  {
+   "id": "2123103273729048607",
+   "url": "https://x.com/JasonP138/status/2123103273729048607",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-18T17:17:20Z",
+   "created_at_ct": "2026-11-18T11:17:20-06:00",
+   "text": "Can natural gas stick this 200 day high this week? $NG_F https://t.co/fEegTtSVss",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 1939
+   }
+  },
+  {
+   "id": "2123100297937744183",
+   "url": "https://x.com/3PeaksTrading/status/2123100297937744183",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T17:05:30Z",
+   "created_at_ct": "2026-11-18T11:05:30-06:00",
+   "text": "$QQQ green and more key is $WM small cappers green all day so far and up nearly 1%",
+   "tickers": [
+    "QQQ",
+    "WM"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "WM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3934
+   }
+  },
+  {
+   "id": "2123099207989158279",
+   "url": "https://x.com/3PeaksTrading/status/2123099207989158279",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T17:01:11Z",
+   "created_at_ct": "2026-11-18T11:01:11-06:00",
+   "text": "$AMZN staying strong at highs of day showing relative strength\n\nAccording to Anthropic's SEC filings, Amazon will hold about 14.7% (roughly 1.92 billion shares) of Anthropic's equity following the IPO and concurrent private placement.",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "Amazon will hold ~14.7% of Anthropic after the IPO; relative strength at highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4241
+   }
+  }
+ ]
+}

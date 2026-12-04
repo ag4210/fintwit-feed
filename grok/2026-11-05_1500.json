@@ -1,0 +1,125 @@
+{
+ "scan_at_utc": "2026-11-05T21:00:00Z",
+ "scan_at_ct": "2026-11-05T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-05T20:00:00Z",
+  "until_utc": "2026-11-05T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2118446589740265578",
+   "url": "https://x.com/3PeaksTrading/status/2118446589740265578",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T20:53:20Z",
+   "created_at_ct": "2026-11-05T14:53:20-06:00",
+   "text": "Seems like those 60,000 $VIX Feb $22 calls that bought recently are selling into this spike.. avg price 3.10 https://t.co/unCyLP7d2Z",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 34,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5064
+   }
+  },
+  {
+   "id": "2118442832520429713",
+   "url": "https://x.com/3PeaksTrading/status/2118442832520429713",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T20:38:24Z",
+   "created_at_ct": "2026-11-05T14:38:24-06:00",
+   "text": "$RSP equal weight made new highs yesterday.. just a brutal move today but finally a correlated move with all sectors that probably was needed\n\nLooking like a 85% down volume day which is super rare https://t.co/8HzJcSZptF",
+   "tickers": [
+    "RSP"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "correlated selloff after new highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 4,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4368
+   }
+  },
+  {
+   "id": "2118439953801847068",
+   "url": "https://x.com/traderstewie/status/2118439953801847068",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-05T20:26:58Z",
+   "created_at_ct": "2026-11-05T14:26:58-06:00",
+   "text": "The type of Bear Engulfing candle you'll mostly just see in Technical Analysis 101 text books .... 😃 \n\n$VIX surging over 50% in a single day has historically indicated major washout bottoms. Like the last one we saw in late March 2026 for a recent example. Remains to be seen. https://t.co/T59kIJJhyS https://t.co/FpRb50HUuP",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 291,
+    "reposts": 24,
+    "replies": 32,
+    "quotes": 0,
+    "bookmarks": 60,
+    "impressions": 65518
+   }
+  }
+ ]
+}

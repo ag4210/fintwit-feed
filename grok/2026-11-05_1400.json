@@ -1,0 +1,169 @@
+{
+ "scan_at_utc": "2026-11-05T20:00:00Z",
+ "scan_at_ct": "2026-11-05T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-05T19:00:00Z",
+  "until_utc": "2026-11-05T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2118424399355490713",
+   "url": "https://x.com/3PeaksTrading/status/2118424399355490713",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T19:25:09Z",
+   "created_at_ct": "2026-11-05T13:25:09-06:00",
+   "text": "Comical $SOXX Semi ETF decided to have its stock split today",
+   "tickers": [
+    "SOXX"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SOXX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4505
+   }
+  },
+  {
+   "id": "2118422023575883957",
+   "url": "https://x.com/3PeaksTrading/status/2118422023575883957",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T19:15:43Z",
+   "created_at_ct": "2026-11-05T13:15:43-06:00",
+   "text": "Comical tht $SOXX Semi ETF decided to have its stock split today",
+   "tickers": [
+    "SOXX"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SOXX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3133
+   }
+  },
+  {
+   "id": "2118420850743324672",
+   "url": "https://x.com/kpak82/status/2118420850743324672",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T19:11:03Z",
+   "created_at_ct": "2026-11-05T13:11:03-06:00",
+   "text": "Im all out on the $SPY puts now +235%\nOne thing I dont do is milk a win saying I left  few runners and go +400% a few days later.\nWhen I say Im out, Im all out. https://t.co/QtdTBPi7rU",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "all out of puts at +235%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 121,
+    "reposts": 6,
+    "replies": 14,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 17795
+   }
+  },
+  {
+   "id": "2118418778795241635",
+   "url": "https://x.com/3PeaksTrading/status/2118418778795241635",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T19:02:49Z",
+   "created_at_ct": "2026-11-05T13:02:49-06:00",
+   "text": "$QQQ hitting 1 year AVWAP here today at 654 roughly but 635 is the January high and 630 the bigger volume shelf on the profile.. pure liquidation day but some levels of interest there to watch https://t.co/sycFz0OW5o",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 6,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 10,
+    "impressions": 5262
+   }
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "scan_at_utc": "2026-11-06T16:00:00Z",
+ "scan_at_ct": "2026-11-06T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-06T15:00:00Z",
+  "until_utc": "2026-11-06T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 6,
+ "posts": [
+  {
+   "id": "2118734206692110353",
+   "url": "https://x.com/OptionsHawk/status/2118734206692110353",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-06T15:56:13Z",
+   "created_at_ct": "2026-11-06T09:56:13-06:00",
+   "text": "$QQQ $MAGS $XLK\n\nTech 2027 positioning this week looking at the past month like https://t.co/b3zhLVFvjE",
+   "tickers": [
+    "MAGS",
+    "QQQ",
+    "XLK"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "2027 tech call positioning"
+    },
+    "MAGS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "2027 tech call positioning"
+    },
+    "XLK": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "2027 tech call positioning"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6556
+   }
+  },
+  {
+   "id": "2118733761861050704",
+   "url": "https://x.com/OptionsHawk/status/2118733761861050704",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-06T15:54:27Z",
+   "created_at_ct": "2026-11-06T09:54:27-06:00",
+   "text": "$NVDA buyer 50,000 Feb. 210/255 call spreads, adjusting Nov call spreads",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "buyer of 50,000 Feb 210/255 call spreads (rolling Nov spreads)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 2,
+    "bookmarks": 3,
+    "impressions": 6806
+   }
+  },
+  {
+   "id": "2118730591206297724",
+   "url": "https://x.com/OptionsHawk/status/2118730591206297724",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-06T15:41:51Z",
+   "created_at_ct": "2026-11-06T09:41:51-06:00",
+   "text": "$MRNA new high\n\nBears got loud on the one sell-off day, again 🤣 https://t.co/Lk6jI0wknq",
+   "tickers": [
+    "MRNA"
+   ],
+   "themes": [],
+   "stance": {
+    "MRNA": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "new high after the one-day selloff"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6698
+   }
+  },
+  {
+   "id": "2118730156227617162",
+   "url": "https://x.com/OptionsHawk/status/2118730156227617162",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-06T15:40:08Z",
+   "created_at_ct": "2026-11-06T09:40:08-06:00",
+   "text": "Nasdaq $QQQ 2000 June 2028 $550 short puts open $30.50, essentially willing to be long around the 200-week EMA (which is a reasonable trade)",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "2,000 June-2028 550 puts sold; willing long near 200-week EMA"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7192
+   }
+  },
+  {
+   "id": "2118730020785156367",
+   "url": "https://x.com/3PeaksTrading/status/2118730020785156367",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T15:39:35Z",
+   "created_at_ct": "2026-11-06T09:39:35-06:00",
+   "text": "$XLP staples right back up to nearly flat with safe haven bid",
+   "tickers": [
+    "XLP"
+   ],
+   "themes": [
+    "THEME_STAPLES"
+   ],
+   "stance": {
+    "XLP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_STAPLES": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3641
+   }
+  },
+  {
+   "id": "2118724257345867908",
+   "url": "https://x.com/OptionsHawk/status/2118724257345867908",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-06T15:16:41Z",
+   "created_at_ct": "2026-11-06T09:16:41-06:00",
+   "text": "$SKHY big bull strikes https://t.co/Seyjm5pcrE",
+   "tickers": [
+    "SKHY"
+   ],
+   "themes": [],
+   "stance": {
+    "SKHY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "big bullish strikes traded"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 10036
+   }
+  }
+ ]
+}

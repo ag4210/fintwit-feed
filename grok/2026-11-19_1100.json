@@ -1,0 +1,475 @@
+{
+ "scan_at_utc": "2026-11-19T17:00:00Z",
+ "scan_at_ct": "2026-11-19T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-19T16:00:00Z",
+  "until_utc": "2026-11-19T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 14,
+ "posts": [
+  {
+   "id": "2123460437882863733",
+   "url": "https://x.com/OptionsHawk/status/2123460437882863733",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-19T16:56:35Z",
+   "created_at_ct": "2026-11-19T10:56:35-06:00",
+   "text": "A damn shame $HOOD did not give me my 50,000 $ANT shares",
+   "tickers": [
+    "ANT",
+    "HOOD"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "HOOD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 9728
+   }
+  },
+  {
+   "id": "2123459667032789233",
+   "url": "https://x.com/3PeaksTrading/status/2123459667032789233",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T16:53:31Z",
+   "created_at_ct": "2026-11-19T10:53:31-06:00",
+   "text": "Thats the risk in opening it this high.. going to be alot of sellers after the opening print for $ANT now has to maintain 111.50",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3843
+   }
+  },
+  {
+   "id": "2123458796882387450",
+   "url": "https://x.com/DrewsCapital/status/2123458796882387450",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-19T16:50:03Z",
+   "created_at_ct": "2026-11-19T10:50:03-06:00",
+   "text": "$NTDOY HOD, up 8% now",
+   "tickers": [
+    "NTDOY"
+   ],
+   "themes": [],
+   "stance": {
+    "NTDOY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "HOD up 8%"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 322
+   }
+  },
+  {
+   "id": "2123458698588917861",
+   "url": "https://x.com/OptionsHawk/status/2123458698588917861",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-19T16:49:40Z",
+   "created_at_ct": "2026-11-19T10:49:40-06:00",
+   "text": "$ANT ftw!",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5875
+   }
+  },
+  {
+   "id": "2123458601079677425",
+   "url": "https://x.com/3PeaksTrading/status/2123458601079677425",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T16:49:17Z",
+   "created_at_ct": "2026-11-19T10:49:17-06:00",
+   "text": "$ANT opens 111.50 and quickly up to 115",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3591
+   }
+  },
+  {
+   "id": "2123457053285138938",
+   "url": "https://x.com/3PeaksTrading/status/2123457053285138938",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T16:43:08Z",
+   "created_at_ct": "2026-11-19T10:43:08-06:00",
+   "text": "$ANT to open at $111 now which equals that $2 trillion market cap https://t.co/hu5rZn2tbF",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3746
+   }
+  },
+  {
+   "id": "2123455997167472884",
+   "url": "https://x.com/kpak82/status/2123455997167472884",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T16:38:56Z",
+   "created_at_ct": "2026-11-19T10:38:56-06:00",
+   "text": "$V (daily) Im a reversal trader so even if I dont take all the setups, I share lots of reversal signals in my private feed. https://t.co/wAoL15aTlF",
+   "tickers": [
+    "V"
+   ],
+   "themes": [],
+   "stance": {
+    "V": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6566
+   }
+  },
+  {
+   "id": "2123455511718945187",
+   "url": "https://x.com/3PeaksTrading/status/2123455511718945187",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T16:37:00Z",
+   "created_at_ct": "2026-11-19T10:37:00-06:00",
+   "text": "Hunterbrook short hit piece on $AMD surely was a factor on that selloff but now rebounding 25 pts off lows",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "rebounding 25 points after Hunterbrook short report selloff"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3932
+   }
+  },
+  {
+   "id": "2123455149029179803",
+   "url": "https://x.com/DrewsCapital/status/2123455149029179803",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-19T16:35:34Z",
+   "created_at_ct": "2026-11-19T10:35:34-06:00",
+   "text": "$NTDOY moving on this https://t.co/la16n1zKpd",
+   "tickers": [
+    "NTDOY"
+   ],
+   "themes": [],
+   "stance": {
+    "NTDOY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "moving on news"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 911
+   }
+  },
+  {
+   "id": "2123454083604660659",
+   "url": "https://x.com/TraderAmogh/status/2123454083604660659",
+   "handle": "TraderAmogh",
+   "name": "TraderAmogh",
+   "created_at": "2026-11-19T16:31:20Z",
+   "created_at_ct": "2026-11-19T10:31:20-06:00",
+   "text": "$AMD\n\nTodays dip should be bought  back https://t.co/AsP5tlut1K",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3900
+   }
+  },
+  {
+   "id": "2123453148257718516",
+   "url": "https://x.com/ohiain/status/2123453148257718516",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-19T16:27:37Z",
+   "created_at_ct": "2026-11-19T10:27:37-06:00",
+   "text": "what do you notice about $U intraday as the indexes made new lows?\n\nthis name has been showing RS for weeks, and today's PA is another clue I look for when identifying potential intraday entries.\n\npay attention to what a stock doesn't do when the market gets smoked.\n\nChart: $U. https://t.co/YT4mgsbDDW",
+   "tickers": [
+    "SPY",
+    "U"
+   ],
+   "themes": [],
+   "stance": {
+    "U": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "relative strength for weeks, held up as indexes made new lows"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 92,
+    "reposts": 4,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 19,
+    "impressions": 10119
+   }
+  },
+  {
+   "id": "2123452500544262297",
+   "url": "https://x.com/kpak82/status/2123452500544262297",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T16:25:02Z",
+   "created_at_ct": "2026-11-19T10:25:02-06:00",
+   "text": "$AMD (daily) if you chased the top of the relief bounce into the downtrend line resistance, once again, you have no impulse control.\nFked again. https://t.co/sT1ow5OeMc https://t.co/DkSGg9jt1F",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "relief bounce ran into downtrend-line resistance"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 31,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7672
+   }
+  },
+  {
+   "id": "2123448386133115035",
+   "url": "https://x.com/kpak82/status/2123448386133115035",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T16:08:41Z",
+   "created_at_ct": "2026-11-19T10:08:41-06:00",
+   "text": "$SPCX Gandalf still alive. \nWill he save Middle-earth? Stay tuned to find out. https://t.co/nBlDZTnbmx https://t.co/M0KZQGwZnZ",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "still capped at resistance"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 12920
+   }
+  },
+  {
+   "id": "2123447316191539326",
+   "url": "https://x.com/3PeaksTrading/status/2123447316191539326",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T16:04:26Z",
+   "created_at_ct": "2026-11-19T10:04:26-06:00",
+   "text": "$ANT shares indicated to open $106 now as demand keeps rising\n\nWonder if that selloff was just massive cash raise as funds sell other stuff to have cash ready for ANT",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4814
+   }
+  }
+ ]
+}

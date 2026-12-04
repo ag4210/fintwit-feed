@@ -1,0 +1,256 @@
+{
+ "scan_at_utc": "2026-11-05T14:00:00Z",
+ "scan_at_ct": "2026-11-05T08:00:00-06:00",
+ "window": {
+  "since_utc": null,
+  "until_utc": "2026-11-05T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2118342135871058030",
+   "url": "https://x.com/ohiain/status/2118342135871058030",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-05T13:58:16Z",
+   "created_at_ct": "2026-11-05T07:58:16-06:00",
+   "text": "$IBIT is finding support, building a potential HL, and curling off the 9/21EMA crossback while trying to reclaim the ATH AVWAP + 9week.\n\nIf buyers can get this thing back above those pivots and hold, I wouldn't be surprised to see momentum pick up toward 50+ again. https://t.co/qjR9iscBE3",
+   "tickers": [
+    "IBIT"
+   ],
+   "themes": [],
+   "stance": {
+    "IBIT": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "support, potential higher low, curling off 9/21 EMA crossback"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 43,
+    "reposts": 0,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 6627
+   }
+  },
+  {
+   "id": "2118339448782086367",
+   "url": "https://x.com/OptionsHawk/status/2118339448782086367",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-05T13:47:36Z",
+   "created_at_ct": "2026-11-05T07:47:36-06:00",
+   "text": "$APP flying over 20% on results, big ITM put seller into earnings way certainly eye-catching! https://t.co/f5b5DBvzjg",
+   "tickers": [
+    "APP"
+   ],
+   "themes": [],
+   "stance": {
+    "APP": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "up over 20% on results; big ITM put seller into earnings"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 8454
+   }
+  },
+  {
+   "id": "2118325437227213247",
+   "url": "https://x.com/ohiain/status/2118325437227213247",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-05T12:51:55Z",
+   "created_at_ct": "2026-11-05T06:51:55-06:00",
+   "text": "@insidegadsmind $IBIT",
+   "tickers": [
+    "IBIT"
+   ],
+   "themes": [],
+   "stance": {
+    "IBIT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 288
+   }
+  },
+  {
+   "id": "2118322713400107353",
+   "url": "https://x.com/OptionsHawk/status/2118322713400107353",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-05T12:41:06Z",
+   "created_at_ct": "2026-11-05T06:41:06-06:00",
+   "text": "$PH one of the goats, posts big numbers, Aero names should continue recovery moves well as Iran war / Oil outlook shifts",
+   "tickers": [
+    "PH"
+   ],
+   "themes": [],
+   "stance": {
+    "PH": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "big numbers; aero recovery"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6268
+   }
+  },
+  {
+   "id": "2118316121589956944",
+   "url": "https://x.com/OptionsHawk/status/2118316121589956944",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-05T12:14:54Z",
+   "created_at_ct": "2026-11-05T06:14:54-06:00",
+   "text": "Unity $U go boom!  \n\nThese mega butterfly's traded minutes into closing bell look to hit big https://t.co/7HmYfoQ5oO",
+   "tickers": [
+    "U"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "U": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "mega butterflies before acquisition news"
+    },
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6686
+   }
+  },
+  {
+   "id": "2118158938365661592",
+   "url": "https://x.com/kpak82/status/2118158938365661592",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T01:50:19Z",
+   "created_at_ct": "2026-11-04T19:50:19-06:00",
+   "text": "$MU (monthly) if you are considering a stock as a long term investment (2-3 years), you dont ever want to buy at the top of a lifetime channel range..\nunless you dont mind price going down toward the bottom of the channel range at some point. https://t.co/noqkghpvKA",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 109,
+    "reposts": 5,
+    "replies": 19,
+    "quotes": 1,
+    "bookmarks": 25,
+    "impressions": 29721
+   }
+  },
+  {
+   "id": "2118132039022985604",
+   "url": "https://x.com/kpak82/status/2118132039022985604",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-05T00:03:25Z",
+   "created_at_ct": "2026-11-04T18:03:25-06:00",
+   "text": "$AAPL as I mentioned is at the mother of all resistance zone so you can pick and choose from multiple time frames.\nMeaning, you dont want to chase this long. Dont have to short it but you dont want to be stupid long.\nOn the daily timeframe, this could be an ascending wedge https://t.co/Oovns7qiMd",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "at major resistance zone across timeframes; don't chase"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 99,
+    "reposts": 3,
+    "replies": 20,
+    "quotes": 0,
+    "bookmarks": 16,
+    "impressions": 14170
+   }
+  }
+ ]
+}

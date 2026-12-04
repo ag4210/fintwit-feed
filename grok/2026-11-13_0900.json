@@ -1,0 +1,247 @@
+{
+ "scan_at_utc": "2026-11-13T15:00:00Z",
+ "scan_at_ct": "2026-11-13T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-13T14:00:00Z",
+  "until_utc": "2026-11-13T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2121256424106058022",
+   "url": "https://x.com/3PeaksTrading/status/2121256424106058022",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T14:58:37Z",
+   "created_at_ct": "2026-11-13T08:58:37-06:00",
+   "text": "Breadth so far the opposite from yday.. Nasdaq weak while NYSE slightly green but barely... interest rates becoming a nasty problem again this week \n\nSee if $QQQ can hold above 680 put wall at least and bounce https://t.co/xPrX3bEk3j",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3831
+   }
+  },
+  {
+   "id": "2121254991730225233",
+   "url": "https://x.com/kpak82/status/2121254991730225233",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T14:52:55Z",
+   "created_at_ct": "2026-11-13T08:52:55-06:00",
+   "text": "$AAPL  \"fk your bearish failed breakout reversal at ATHs\"\nGap up another new ATHs\nYes, Im holding puts 1 month out.\nNo, this was not in my bingo cards. https://t.co/lllauuXv59",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bearish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "holding puts despite gap to new ATHs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 50,
+    "reposts": 0,
+    "replies": 9,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 10279
+   }
+  },
+  {
+   "id": "2121254313917927853",
+   "url": "https://x.com/kpak82/status/2121254313917927853",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T14:50:14Z",
+   "created_at_ct": "2026-11-13T08:50:14-06:00",
+   "text": "$NVDA roller coaster ride continues https://t.co/Gt9ZZ1oqtJ https://t.co/tNcHwP6Rfh",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 10910
+   }
+  },
+  {
+   "id": "2121252518059446531",
+   "url": "https://x.com/ohiain/status/2121252518059446531",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-13T14:43:05Z",
+   "created_at_ct": "2026-11-13T08:43:05-06:00",
+   "text": "The more I compare this bottom to March 30th, the more skeptical I get... &amp; still, I could be completely wrong.\n\nBack in March, we had a multi-week correction, roughly -10% off the highs in $SPY, with only ~18% of stocks above their 50day MA at one point. so... from the data,",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 108,
+    "reposts": 2,
+    "replies": 17,
+    "quotes": 2,
+    "bookmarks": 17,
+    "impressions": 23284
+   }
+  },
+  {
+   "id": "2121249740109312373",
+   "url": "https://x.com/DrewsCapital/status/2121249740109312373",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-13T14:32:03Z",
+   "created_at_ct": "2026-11-13T08:32:03-06:00",
+   "text": "$SKM nice gap higher, been on a good run since last Friday's call buying",
+   "tickers": [
+    "SKM"
+   ],
+   "themes": [],
+   "stance": {
+    "SKM": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "gap higher after call buying"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 260
+   }
+  },
+  {
+   "id": "2121248824165577126",
+   "url": "https://x.com/OptionsHawk/status/2121248824165577126",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-13T14:28:25Z",
+   "created_at_ct": "2026-11-13T08:28:25-06:00",
+   "text": "$NVDA 170, quick 20 off yesterday lows when size Feb calls bought https://t.co/k8Qu6nULG5",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "quick 20 points off lows after size Feb calls bought"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6760
+   }
+  },
+  {
+   "id": "2121243786777067941",
+   "url": "https://x.com/3PeaksTrading/status/2121243786777067941",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T14:08:24Z",
+   "created_at_ct": "2026-11-13T08:08:24-06:00",
+   "text": "$NVDA hitting 170.. nice 20 points in 24 hours for those who followed.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4381
+   }
+  }
+ ]
+}

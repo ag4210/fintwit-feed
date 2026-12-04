@@ -1,0 +1,471 @@
+{
+ "scan_at_utc": "2026-11-25T17:00:00Z",
+ "scan_at_ct": "2026-11-25T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-25T16:00:00Z",
+  "until_utc": "2026-11-25T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 13,
+ "posts": [
+  {
+   "id": "2125635419224326234",
+   "url": "https://x.com/3PeaksTrading/status/2125635419224326234",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T16:59:10Z",
+   "created_at_ct": "2026-11-25T10:59:10-06:00",
+   "text": "+1018 TICK here showing first real buy programs now. SPX holding that 7000 key strike still..",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 3,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3990
+   }
+  },
+  {
+   "id": "2125635207667888297",
+   "url": "https://x.com/3PeaksTrading/status/2125635207667888297",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T16:58:20Z",
+   "created_at_ct": "2026-11-25T10:58:20-06:00",
+   "text": "The Burry bottom?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 5016
+   }
+  },
+  {
+   "id": "2125634584834650363",
+   "url": "https://x.com/3PeaksTrading/status/2125634584834650363",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T16:55:52Z",
+   "created_at_ct": "2026-11-25T10:55:52-06:00",
+   "text": "$SPCX ticking higher on that.. so overdone to downside since lumped in as AI play lately https://t.co/QS14dsBLDv",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "FCC authorized SpaceX to deploy 1M satellites for data centers; oversold after being lumped in as an AI play"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3002
+   }
+  },
+  {
+   "id": "2125634139001074107",
+   "url": "https://x.com/DrewsCapital/status/2125634139001074107",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-25T16:54:05Z",
+   "created_at_ct": "2026-11-25T10:54:05-06:00",
+   "text": "Pinterest $PINS red to green sees 3000 December 2027 $20 calls bought $3.85, recent takeover speculation",
+   "tickers": [
+    "PINS"
+   ],
+   "themes": [],
+   "stance": {
+    "PINS": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "3,000 Dec-2027 $20 calls bought at $3.85 on red-to-green day amid takeover speculation"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 509
+   }
+  },
+  {
+   "id": "2125633645234819173",
+   "url": "https://x.com/ohiain/status/2125633645234819173",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T16:52:08Z",
+   "created_at_ct": "2026-11-25T10:52:08-06:00",
+   "text": "@2aTLFoD Happy Thanksgiving!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 437
+   }
+  },
+  {
+   "id": "2125633318880256276",
+   "url": "https://x.com/JC_ParetsX/status/2125633318880256276",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-25T16:50:50Z",
+   "created_at_ct": "2026-11-25T10:50:50-06:00",
+   "text": "Disney is hitting new 52-week highs again... https://t.co/mAosfnapMH",
+   "tickers": [
+    "DIS"
+   ],
+   "themes": [],
+   "stance": {
+    "DIS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 85,
+    "reposts": 4,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 9,
+    "impressions": 11011
+   }
+  },
+  {
+   "id": "2125632958274892219",
+   "url": "https://x.com/JC_ParetsX/status/2125632958274892219",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-25T16:49:24Z",
+   "created_at_ct": "2026-11-25T10:49:24-06:00",
+   "text": "@forttitude22787 Of course",
+   "tickers": [],
+   "themes": [
+    "THEME_BANKS"
+   ],
+   "stance": {
+    "THEME_BANKS": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 485
+   }
+  },
+  {
+   "id": "2125631198034829586",
+   "url": "https://x.com/3PeaksTrading/status/2125631198034829586",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T16:42:24Z",
+   "created_at_ct": "2026-11-25T10:42:24-06:00",
+   "text": "$MU hitting 550 now.. nasty https://t.co/2zb5Jnqp9c",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "hitting 550, nasty breakdown"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3036
+   }
+  },
+  {
+   "id": "2125629869539344559",
+   "url": "https://x.com/3PeaksTrading/status/2125629869539344559",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T16:37:07Z",
+   "created_at_ct": "2026-11-25T10:37:07-06:00",
+   "text": "$QQQ 610 is lower yearly value area for current 2026 so far. But 596 roughly is the top of last years full value area high. \n\nPretty close to tagging it as key long term support whether or not it comes. https://t.co/1hPXLK5btD",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "610 is the lower 2026 yearly value area; ~596 prior-year VAH flagged as key long-term support"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1102
+   }
+  },
+  {
+   "id": "2125629415413662119",
+   "url": "https://x.com/ohiain/status/2125629415413662119",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-25T16:35:19Z",
+   "created_at_ct": "2026-11-25T10:35:19-06:00",
+   "text": "The warning signs were there.\n\ntoday...\n\n$SPY -2.5%\n$QQQ -4%\n$NVDA -9%\n$MU -12%\n\nI have 0 interest in trading a market swinging 2-4% every day. I've tried to be a steady voice amidst all this noise, and hopefully y'all are learning something from it.\n\nHappy Thanksgiving, family! https://t.co/6fse8ARyag",
+   "tickers": [
+    "MU",
+    "NVDA",
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "indices closed below 9 EMA, no follow-through day, no higher low; steps aside from 2-4% daily swings"
+    },
+    "QQQ": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "closed below 9 EMA with no FTD or higher low; QQQ -4% today, warning signs were there"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap of -9% day, no new call"
+    },
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap of -12% day, no new call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1667
+   }
+  },
+  {
+   "id": "2125629236052426891",
+   "url": "https://x.com/kpak82/status/2125629236052426891",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-25T16:34:36Z",
+   "created_at_ct": "2026-11-25T10:34:36-06:00",
+   "text": "$SPCX down -23% in 5 days. Dipped into new lows 4 month lows.\nAt trend line support. Positive RSI divergence.\nNo, I would not short it.",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "down 23% in 5 days into trendline support with positive RSI divergence; would not short it"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2173
+   }
+  },
+  {
+   "id": "2125627636395426120",
+   "url": "https://x.com/3PeaksTrading/status/2125627636395426120",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T16:28:15Z",
+   "created_at_ct": "2026-11-25T10:28:15-06:00",
+   "text": "Michael Burry closed his Nasdaq puts now apparently \n\nFunny he and other bears will get the glory even though been short for over a year and finally made something back. https://t.co/nGPDwqKQAC",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 61,
+    "reposts": 2,
+    "replies": 10,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6895
+   }
+  },
+  {
+   "id": "2125627043316646147",
+   "url": "https://x.com/3PeaksTrading/status/2125627043316646147",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T16:25:54Z",
+   "created_at_ct": "2026-11-25T10:25:54-06:00",
+   "text": "Seems slightly odd Bitcoin only down -1.5% now and well off the lows.. maybe nothing but also seeing some crypto miners with call buying",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "BTC": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    },
+    "THEME_CRYPTO": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 6336
+   }
+  }
+ ]
+}

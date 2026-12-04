@@ -1,0 +1,230 @@
+{
+ "scan_at_utc": "2026-11-18T20:00:00Z",
+ "scan_at_ct": "2026-11-18T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-18T19:00:00Z",
+  "until_utc": "2026-11-18T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 5,
+ "posts": [
+  {
+   "id": "2123143262437601415",
+   "url": "https://x.com/OptionsHawk/status/2123143262437601415",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-18T19:56:14Z",
+   "created_at_ct": "2026-11-18T13:56:14-06:00",
+   "text": "$SPY $QQQ \nQ4 this far has been that expected rotation out of Tech trade predicted for the Quarterly outlook as the group shifts to looking at tougher 2027 comps and hawkish Fed also not helping, but plenty of quality large caps are working very well and bull flags in things like",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "Q4 rotation out of tech on tougher 2027 comps and hawkish Fed"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "rotation but quality large caps working"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 17,
+    "impressions": 8541
+   }
+  },
+  {
+   "id": "2123141741478051982",
+   "url": "https://x.com/ohiain/status/2123141741478051982",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-18T19:50:11Z",
+   "created_at_ct": "2026-11-18T13:50:11-06:00",
+   "text": "@waelanwar1111 no I'm not, I keep it stupid simple and just follow price.\n\nI'm not a fan of $RKLB until it reclaims the 50ema and establishes a HL on the chart!",
+   "tickers": [
+    "RKLB"
+   ],
+   "themes": [],
+   "stance": {
+    "RKLB": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "below the 50 EMA with no higher low; not a fan until it reclaims"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 707
+   }
+  },
+  {
+   "id": "2123141370349060429",
+   "url": "https://x.com/ohiain/status/2123141370349060429",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-18T19:48:43Z",
+   "created_at_ct": "2026-11-18T13:48:43-06:00",
+   "text": "$AMZN is showing some strong RS against both its peers + the broader market.\n\nfollowing a +20% post-ER move, price pulled back on declining volume into the 50EMA, found support + is now catching an aggressive bid off AVWAP from the lows and the EMA cluster.\n\nthis is the type of https://t.co/prVvuEi5Iu",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "relative strength; after +20% post-earnings, pulled back on light volume to the 50 EMA and held"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 68,
+    "reposts": 4,
+    "replies": 10,
+    "quotes": 1,
+    "bookmarks": 21,
+    "impressions": 8743
+   }
+  },
+  {
+   "id": "2123139973641826501",
+   "url": "https://x.com/OptionsHawk/status/2123139973641826501",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-18T19:43:10Z",
+   "created_at_ct": "2026-11-18T13:43:10-06:00",
+   "text": "AI Doomsday Trade\n\n$NBIS buyer 1500 Jan. 2029 $25 puts $6.80",
+   "tickers": [
+    "NBIS"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "NBIS": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "buyer of 1,500 Jan-2029 $25 puts (\"AI doomsday trade\")"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 43,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 12997
+   }
+  },
+  {
+   "id": "2123137621769486453",
+   "url": "https://x.com/ohiain/status/2123137621769486453",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-18T19:33:49Z",
+   "created_at_ct": "2026-11-18T13:33:49-06:00",
+   "text": "I'm starting to notice a character change in $AVGO, $AMD, $SPCX &amp; $ANET while the indexes hang near lows.\n\nearly signs of RS... if the market turns higher into EOW, these are names I'd be watching for a potential FTD.\n\nChart: $AVGO, $AMD, $SPCX, $ANET. https://t.co/NTMfMfuPax",
+   "tickers": [
+    "AMD",
+    "ANET",
+    "AVGO",
+    "SPCX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "AVGO": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "early relative strength / character change while indexes sit at lows"
+    },
+    "AMD": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "early relative strength / character change while indexes sit at lows"
+    },
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "early relative strength / character change while indexes sit at lows"
+    },
+    "ANET": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "early relative strength / character change while indexes sit at lows"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 431,
+    "reposts": 30,
+    "replies": 28,
+    "quotes": 1,
+    "bookmarks": 241,
+    "impressions": 36706
+   }
+  }
+ ]
+}

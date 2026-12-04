@@ -1,0 +1,303 @@
+{
+ "scan_at_utc": "2026-11-25T21:30:00Z",
+ "scan_at_ct": "2026-11-25T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-25T21:00:00Z",
+  "until_utc": "2026-11-25T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2125702736494964955",
+   "url": "https://x.com/3PeaksTrading/status/2125702736494964955",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T21:26:40Z",
+   "created_at_ct": "2026-11-25T15:26:40-06:00",
+   "text": "$AMD July 2027 $390 putssold to open today also for $3.5M a strong near the money candidate for a rebound.",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "$3.5M of July 2027 $390 puts sold to open near the money, a rebound candidate"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3991
+   }
+  },
+  {
+   "id": "2125702542302888199",
+   "url": "https://x.com/3PeaksTrading/status/2125702542302888199",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T21:25:54Z",
+   "created_at_ct": "2026-11-25T15:25:54-06:00",
+   "text": "Good sized put sellers today in $MU for $5M each in March 2027 $430 and August $500 short puts plus January $270 short puts near the money.",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "$5M-each put sales: March 2027 $430, August $500, January $270 near the money"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 4938
+   }
+  },
+  {
+   "id": "2125701980349952078",
+   "url": "https://x.com/3PeaksTrading/status/2125701980349952078",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T21:23:40Z",
+   "created_at_ct": "2026-11-25T15:23:40-06:00",
+   "text": "@andey_options huh? strongest buy pressure in weeks, fantastic close",
+   "tickers": [
+    "SPX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 283
+   }
+  },
+  {
+   "id": "2125701891221062019",
+   "url": "https://x.com/3PeaksTrading/status/2125701891221062019",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T21:23:19Z",
+   "created_at_ct": "2026-11-25T15:23:19-06:00",
+   "text": "@trijoey @Amerascendence It literally pushed it straight up into the close so not sure what you mean. Yes its a very short term play for 0DTE plays",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 217
+   }
+  },
+  {
+   "id": "2125699719670493375",
+   "url": "https://x.com/JasonP138/status/2125699719670493375",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-25T21:14:41Z",
+   "created_at_ct": "2026-11-25T15:14:41-06:00",
+   "text": "$NVDA https://t.co/XCoZll7lQn",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "other",
+     "confidence": "low",
+     "reason": "quoted unrelated news, no trading content"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2114
+   }
+  },
+  {
+   "id": "2125697329093366188",
+   "url": "https://x.com/3PeaksTrading/status/2125697329093366188",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T21:05:11Z",
+   "created_at_ct": "2026-11-25T15:05:11-06:00",
+   "text": "SPX pinning at 7200 two days in a row? AFTER opening 200 pts lower today. Wow",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 5674
+   }
+  },
+  {
+   "id": "2125697061580685524",
+   "url": "https://x.com/3PeaksTrading/status/2125697061580685524",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T21:04:07Z",
+   "created_at_ct": "2026-11-25T15:04:07-06:00",
+   "text": "An oversold runup into Dec 9th FOMC meeting would surprise many and then maybe see more chop into mid/late December but one day at a time. Today was constructive action for bulls. https://t.co/E9DE4USMko",
+   "tickers": [
+    "IWM",
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4663
+   }
+  },
+  {
+   "id": "2125696743509803378",
+   "url": "https://x.com/3PeaksTrading/status/2125696743509803378",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T21:02:51Z",
+   "created_at_ct": "2026-11-25T15:02:51-06:00",
+   "text": "Ha they kept $SPY small red on close but heck of a move higher and bull candles all over! $IWM strong green move.\n\nBodes well for a clearing event confirmed this morning, and now we see if get a follow through Friday into next week which seems likely.\n\nHappy Thanksgiving all!",
+   "tickers": [
+    "IWM",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "strong bull candles across the market, clearing event confirmed, expects follow-through Friday into next week"
+    },
+    "IWM": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "strong green move in small caps, breadth confirming the clearing event"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4294
+   }
+  }
+ ]
+}

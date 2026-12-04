@@ -1,0 +1,668 @@
+{
+ "scan_at_utc": "2026-12-02T18:00:00Z",
+ "scan_at_ct": "2026-12-02T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-02T17:00:00Z",
+  "until_utc": "2026-12-02T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 19,
+ "posts": [
+  {
+   "id": "2128187233345982964",
+   "url": "https://x.com/SunriseTrader/status/2128187233345982964",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-02T17:59:10Z",
+   "created_at_ct": "2026-12-02T11:59:10-06:00",
+   "text": "$MRVL reversed and had follow thru I needed to wait for ER to be out of the way.  New here today https://t.co/Lsx1sum0lN",
+   "tickers": [
+    "MRVL"
+   ],
+   "themes": [],
+   "stance": {
+    "MRVL": {
+     "stance": "bullish",
+     "type": "trade",
+     "confidence": "high",
+     "reason": "reversed with follow-through after earnings, new position today"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1955
+   }
+  },
+  {
+   "id": "2128186013805932946",
+   "url": "https://x.com/3PeaksTrading/status/2128186013805932946",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T17:54:20Z",
+   "created_at_ct": "2026-12-02T11:54:20-06:00",
+   "text": "VIX futures curve saying all is well again.. big signal last Friday when went back to contango and now Dec vs Jan is nearly 1 point apart.\n\nCan see the further decline today from yesterday (grey line)\n\nImagine the spread at 1.0 points is probably fair value now. https://t.co/Z3RZ839Ajp",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4243
+   }
+  },
+  {
+   "id": "2128185470240665620",
+   "url": "https://x.com/ohiain/status/2128185470240665620",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T17:52:10Z",
+   "created_at_ct": "2026-12-02T11:52:10-06:00",
+   "text": "@waelanwar1111 beautiful looks.",
+   "tickers": [
+    "ANET",
+    "OKTA",
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "OKTA": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "ANET": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 813
+   }
+  },
+  {
+   "id": "2128185283707625802",
+   "url": "https://x.com/JasonP138/status/2128185283707625802",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-12-02T17:51:26Z",
+   "created_at_ct": "2026-12-02T11:51:26-06:00",
+   "text": "Silver: Found support at the 200 week moving average. $SLV $SL_F https://t.co/HuZHl9OSn3",
+   "tickers": [
+    "F",
+    "SLV"
+   ],
+   "themes": [],
+   "stance": {
+    "SLV": {
+     "stance": "bullish",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "found support at the 200-week moving average"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 868
+   }
+  },
+  {
+   "id": "2128185247669850582",
+   "url": "https://x.com/ohiain/status/2128185247669850582",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T17:51:17Z",
+   "created_at_ct": "2026-12-02T11:51:17-06:00",
+   "text": "@Parallax_Cap do you prefer to trade low ADR stocks?",
+   "tickers": [
+    "SCHW"
+   ],
+   "themes": [],
+   "stance": {
+    "SCHW": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 564
+   }
+  },
+  {
+   "id": "2128185057785397427",
+   "url": "https://x.com/ohiain/status/2128185057785397427",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T17:50:32Z",
+   "created_at_ct": "2026-12-02T11:50:32-06:00",
+   "text": "@JamesTrvdes I mentioned yday in a post about how I think DCs have bottomed. I totally see what you mean, and I am seeing capitulation off the lows + bottoming on the weekly. good looks, I can envision what you're seeing!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 369
+   }
+  },
+  {
+   "id": "2128183923658383799",
+   "url": "https://x.com/SunriseTrader/status/2128183923658383799",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-02T17:46:01Z",
+   "created_at_ct": "2026-12-02T11:46:01-06:00",
+   "text": "$MRVL with ER behind it and went red to green.  (position)",
+   "tickers": [
+    "MRVL"
+   ],
+   "themes": [],
+   "stance": {
+    "MRVL": {
+     "stance": "bullish",
+     "type": "trade",
+     "confidence": "high",
+     "reason": "earnings behind it, went red to green, in position"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2065
+   }
+  },
+  {
+   "id": "2128183426301997184",
+   "url": "https://x.com/JMVala_Trades/status/2128183426301997184",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-12-02T17:44:03Z",
+   "created_at_ct": "2026-12-02T11:44:03-06:00",
+   "text": "Potential jam higher into this afternoon session if they keep locking out ~7410 area. Volume is thin, and envelope now allowing for expansion. $SPX https://t.co/QICPhmADRT",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "possible jam higher this afternoon if ~7410 holds, envelope allows expansion"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 555
+   }
+  },
+  {
+   "id": "2128182086645563694",
+   "url": "https://x.com/3PeaksTrading/status/2128182086645563694",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T17:38:43Z",
+   "created_at_ct": "2026-12-02T11:38:43-06:00",
+   "text": "@LeverageMonkey good to know thanks. I usually try to get 5g creatine with my protein shake but didnt know the sleep angle",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 210
+   }
+  },
+  {
+   "id": "2128180688302043252",
+   "url": "https://x.com/kpak82/status/2128180688302043252",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-02T17:33:10Z",
+   "created_at_ct": "2026-12-02T11:33:10-06:00",
+   "text": "$IBB new ATH breakout today. \nStill at major resistance zone. \nStill favor a red December. https://t.co/26HxgC3dfs",
+   "tickers": [
+    "IBB"
+   ],
+   "themes": [],
+   "stance": {
+    "IBB": {
+     "stance": "bearish",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "new ATH breakout but still at major resistance; favors a red December"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3690
+   }
+  },
+  {
+   "id": "2128179277325815871",
+   "url": "https://x.com/OptionsHawk/status/2128179277325815871",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T17:27:34Z",
+   "created_at_ct": "2026-12-02T11:27:34-06:00",
+   "text": "$ANT stock buyers collaring 6500X with June 170/70",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "stock buyers collaring with June 170/70 (hedged, not directional)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3724
+   }
+  },
+  {
+   "id": "2128178746091827420",
+   "url": "https://x.com/kpak82/status/2128178746091827420",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-02T17:25:27Z",
+   "created_at_ct": "2026-12-02T11:25:27-06:00",
+   "text": "$ES_F (15min) https://t.co/rcjOYfIz5W",
+   "tickers": [
+    "ES_F",
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "ES_F": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5084
+   }
+  },
+  {
+   "id": "2128178724822724701",
+   "url": "https://x.com/3PeaksTrading/status/2128178724822724701",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T17:25:22Z",
+   "created_at_ct": "2026-12-02T11:25:22-06:00",
+   "text": "Can you tell what price level the SPX is attracted to today? \n\nBiggest gamma node at 7400 on the 0DTE Spotgamma map here.. \n\nBreadth holding up firmly with NYSE advancers outpacing decliners by +560 so far is constructive. https://t.co/c3TFoHzcnQ",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4083
+   }
+  },
+  {
+   "id": "2128177045889028465",
+   "url": "https://x.com/OptionsHawk/status/2128177045889028465",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-02T17:18:42Z",
+   "created_at_ct": "2026-12-02T11:18:42-06:00",
+   "text": "ROIV continues to be a big winner and unusual 4500 Dec. 50/55 call spreads bought https://t.co/kvEGS0uuDk",
+   "tickers": [
+    "CODI",
+    "IREN",
+    "ROIV"
+   ],
+   "themes": [],
+   "stance": {
+    "IREN": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    },
+    "ROIV": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    },
+    "CODI": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5538
+   }
+  },
+  {
+   "id": "2128176274371993765",
+   "url": "https://x.com/kpak82/status/2128176274371993765",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-02T17:15:38Z",
+   "created_at_ct": "2026-12-02T11:15:38-06:00",
+   "text": "$GOOGL Working on bearish reversal after closing right at  the top of 1 month channel range yesterday.\nThis is also after 3 straight close higher and +15% rally.\nSo anyone that chased fomo yesterday, could feel pain in the coming days.",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "bearish",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "bearish reversal after closing at top of 1-month channel after +15% rally"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4689
+   }
+  },
+  {
+   "id": "2128176269431091364",
+   "url": "https://x.com/ohiain/status/2128176269431091364",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-12-02T17:15:36Z",
+   "created_at_ct": "2026-12-02T11:15:36-06:00",
+   "text": "@JamesTrvdes why $IREN over the other DC names?",
+   "tickers": [
+    "IREN"
+   ],
+   "themes": [],
+   "stance": {
+    "IREN": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 472
+   }
+  },
+  {
+   "id": "2128175830404583519",
+   "url": "https://x.com/ohiain/status/2128175830404583519",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T17:13:52Z",
+   "created_at_ct": "2026-12-02T11:13:52-06:00",
+   "text": "@ChrisGanim2025 what are some names you're watching?",
+   "tickers": [],
+   "themes": [
+    "THEME_CYBER"
+   ],
+   "stance": {
+    "THEME_CYBER": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 846
+   }
+  },
+  {
+   "id": "2128173833236648114",
+   "url": "https://x.com/OptionsHawk/status/2128173833236648114",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-02T17:05:56Z",
+   "created_at_ct": "2026-12-02T11:05:56-06:00",
+   "text": "@charttalk7 Well, yes, Nov 2026 has passed",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 454
+   }
+  },
+  {
+   "id": "2128172473653010669",
+   "url": "https://x.com/OptionsHawk/status/2128172473653010669",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T17:00:31Z",
+   "created_at_ct": "2026-12-02T11:00:31-06:00",
+   "text": "Google $GOOGL 1000 November $250 short puts open 18.85",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "1,000 Nov $250 puts sold to open"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4203
+   }
+  }
+ ]
+}

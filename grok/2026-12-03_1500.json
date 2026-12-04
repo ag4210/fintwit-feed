@@ -1,0 +1,872 @@
+{
+ "scan_at_utc": "2026-12-03T21:00:00Z",
+ "scan_at_ct": "2026-12-03T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-03T20:00:00Z",
+  "until_utc": "2026-12-03T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 26,
+ "posts": [
+  {
+   "id": "2128594973503397955",
+   "url": "https://x.com/OptionsHawk/status/2128594973503397955",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-03T20:59:23Z",
+   "created_at_ct": "2026-12-03T14:59:23-06:00",
+   "text": "Oracle (ORCL) 1350 Feb. $90 puts sold to open 5.41",
+   "tickers": [
+    "ORCL"
+   ],
+   "themes": [],
+   "stance": {
+    "ORCL": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 6691
+   }
+  },
+  {
+   "id": "2128593889493999806",
+   "url": "https://x.com/3PeaksTrading/status/2128593889493999806",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T20:55:05Z",
+   "created_at_ct": "2026-12-03T14:55:05-06:00",
+   "text": "$IBIT opening seller late today for 26,000 Dec 31st $25 puts at $1.02.. \n\nCollects $2.6M in premium willing to be long at 24 net basis. Nice wheel trade idea if inclined to catch knives",
+   "tickers": [
+    "IBIT"
+   ],
+   "themes": [],
+   "stance": {
+    "IBIT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "opening seller of 26,000 Dec 31 $25 puts, willing to own at 24"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 5,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 4804
+   }
+  },
+  {
+   "id": "2128593795835216217",
+   "url": "https://x.com/SunriseTrader/status/2128593795835216217",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-03T20:54:42Z",
+   "created_at_ct": "2026-12-03T14:54:42-06:00",
+   "text": "updated charts $CRWD  and $ZS I have all of both names into let it rides https://t.co/pWQe7NdkUp",
+   "tickers": [
+    "CRWD",
+    "ZS"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWD": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "low",
+     "reason": "holding runners into let-it-ride"
+    },
+    "ZS": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "low",
+     "reason": "holding runners into let-it-ride"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3844
+   }
+  },
+  {
+   "id": "2128593040243564636",
+   "url": "https://x.com/kpak82/status/2128593040243564636",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T20:51:42Z",
+   "created_at_ct": "2026-12-03T14:51:42-06:00",
+   "text": "$VIX FAFO territory. Could see big boner soon.",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bullish",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "FAFO territory, volatility spike soon"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 143,
+    "reposts": 1,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 16,
+    "impressions": 19322
+   }
+  },
+  {
+   "id": "2128593022585819436",
+   "url": "https://x.com/3PeaksTrading/status/2128593022585819436",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T20:51:38Z",
+   "created_at_ct": "2026-12-03T14:51:38-06:00",
+   "text": "About $1 bil to buy MOC imbalance $SPY\n\nSo close to the 7400 pin again..",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "$1B MOC buy imbalance, 7400 pin"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4044
+   }
+  },
+  {
+   "id": "2128592709355192336",
+   "url": "https://x.com/SunriseTrader/status/2128592709355192336",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T20:50:23Z",
+   "created_at_ct": "2026-12-03T14:50:23-06:00",
+   "text": "@Daybtrades I still own close to 30% of original buy",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 109
+   }
+  },
+  {
+   "id": "2128591652730425702",
+   "url": "https://x.com/JasonP138/status/2128591652730425702",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-03T20:46:11Z",
+   "created_at_ct": "2026-12-03T14:46:11-06:00",
+   "text": "When a stock is consolidating following a significant advance, I generally don’t want to see an enormous amount of trading activity. I want to see the price range tighten, volatility contract, and overall volume diminish as the pattern matures.\n\n https://t.co/He9jDIPzBa",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1078
+   }
+  },
+  {
+   "id": "2128589923330531703",
+   "url": "https://x.com/JasonP138/status/2128589923330531703",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-03T20:39:19Z",
+   "created_at_ct": "2026-12-03T14:39:19-06:00",
+   "text": "@ecomodfam I'm long natty as well.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 305
+   }
+  },
+  {
+   "id": "2128589679863963849",
+   "url": "https://x.com/JasonP138/status/2128589679863963849",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-03T20:38:21Z",
+   "created_at_ct": "2026-12-03T14:38:21-06:00",
+   "text": "What a great time to hear from @haumicharts and @JC_ParetsX about the current state of the crypto market. \n\nhttps://t.co/ZXJayvPX1U https://t.co/nSsQbT2101",
+   "tickers": [],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 909
+   }
+  },
+  {
+   "id": "2128589295888011349",
+   "url": "https://x.com/traderstewie/status/2128589295888011349",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T20:36:50Z",
+   "created_at_ct": "2026-12-03T14:36:50-06:00",
+   "text": "@BigMouthBarkley Secondary target is $150\n\n1st tgt is $120",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 764
+   }
+  },
+  {
+   "id": "2128589198181671381",
+   "url": "https://x.com/SunriseTrader/status/2128589198181671381",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-03T20:36:26Z",
+   "created_at_ct": "2026-12-03T14:36:26-06:00",
+   "text": "$HD if still holding this name.  It went ex-date $2.33 a share.  See bottom of chart near volume. An added bonus on this let it ride holding https://t.co/6w5tvE6Lk1",
+   "tickers": [
+    "HD"
+   ],
+   "themes": [],
+   "stance": {
+    "HD": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "ex-dividend $2.33 note for holders"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1055
+   }
+  },
+  {
+   "id": "2128588987392791017",
+   "url": "https://x.com/3PeaksTrading/status/2128588987392791017",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T20:35:36Z",
+   "created_at_ct": "2026-12-03T14:35:36-06:00",
+   "text": "$CRM dip buyers today for 2676 March $180 calls for $4.6M in aggressive sweep buys as it forms a big bull reversal candle off the lows \nhttps://t.co/AQZ89KutpX",
+   "tickers": [
+    "CRM"
+   ],
+   "themes": [],
+   "stance": {
+    "CRM": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "2,676 March $180 calls ($4.6M) aggressive sweeps plus bull reversal candle off lows"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1282
+   }
+  },
+  {
+   "id": "2128588709817938200",
+   "url": "https://x.com/kpak82/status/2128588709817938200",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T20:34:30Z",
+   "created_at_ct": "2026-12-03T14:34:30-06:00",
+   "text": "$DJI Dow Jones \nGreen daily candle but it will be the first red close after 7 consecutive close higher.\nLittle clues that could matter.",
+   "tickers": [
+    "DIA",
+    "DJI"
+   ],
+   "themes": [],
+   "stance": {
+    "DJI": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "first red close after 7 straight higher closes"
+    },
+    "DIA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1973
+   }
+  },
+  {
+   "id": "2128588270305235016",
+   "url": "https://x.com/3PeaksTrading/status/2128588270305235016",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T20:32:45Z",
+   "created_at_ct": "2026-12-03T14:32:45-06:00",
+   "text": "$ANT keeps marching.. all dips getting bought there is impressive.",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "steady uptrend, all dips bought"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1474
+   }
+  },
+  {
+   "id": "2128588200197451930",
+   "url": "https://x.com/3PeaksTrading/status/2128588200197451930",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T20:32:28Z",
+   "created_at_ct": "2026-12-03T14:32:28-06:00",
+   "text": "If you believe in markets needing a 'clearing event' to form a washout low.. perhaps this was the one for crypto. \n\nWill need confirmation of course but just feels like the type of headlines you get at a bottom.. now just need some newspaper covers saying 'Bitcoin is dead'",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 42,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 5284
+   }
+  },
+  {
+   "id": "2128586378615414993",
+   "url": "https://x.com/kpak82/status/2128586378615414993",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T20:25:14Z",
+   "created_at_ct": "2026-12-03T14:25:14-06:00",
+   "text": "$IWM super charged. Big move coming.",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "super charged, big move coming"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3079
+   }
+  },
+  {
+   "id": "2128585052854579455",
+   "url": "https://x.com/SunriseTrader/status/2128585052854579455",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T20:19:58Z",
+   "created_at_ct": "2026-12-03T14:19:58-06:00",
+   "text": "AAPL with a potential temp top on 11-27 confirmed the next day.  Price is now back to 50ma.  I have a variety of stops on my long let it rides.  I have taken some off",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4916
+   }
+  },
+  {
+   "id": "2128584355169931606",
+   "url": "https://x.com/kpak82/status/2128584355169931606",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T20:17:12Z",
+   "created_at_ct": "2026-12-03T14:17:12-06:00",
+   "text": "$META  if not fked yet, likely feeling buyers remorse. https://t.co/szPkVwqdg1",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "today's longs trapped after intraday reversal"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3236
+   }
+  },
+  {
+   "id": "2128584325029642625",
+   "url": "https://x.com/JasonP138/status/2128584325029642625",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-12-03T20:17:04Z",
+   "created_at_ct": "2026-12-03T14:17:04-06:00",
+   "text": "$EEM: Don't call it a come back! https://t.co/VMt03EZt7T",
+   "tickers": [
+    "EEM"
+   ],
+   "themes": [],
+   "stance": {
+    "EEM": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "chart comeback, breaking higher"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 513
+   }
+  },
+  {
+   "id": "2128584047542595851",
+   "url": "https://x.com/kpak82/status/2128584047542595851",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-03T20:15:58Z",
+   "created_at_ct": "2026-12-03T14:15:58-06:00",
+   "text": "https://t.co/m8WI0mBKKg https://t.co/bIov3lD50j",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7035
+   }
+  },
+  {
+   "id": "2128583072513958174",
+   "url": "https://x.com/3PeaksTrading/status/2128583072513958174",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T20:12:06Z",
+   "created_at_ct": "2026-12-03T14:12:06-06:00",
+   "text": "Get yourself a girl that likes you as much as SPX likes the 7400 strike this week",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 44,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5006
+   }
+  },
+  {
+   "id": "2128582674436780453",
+   "url": "https://x.com/OptionsHawk/status/2128582674436780453",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T20:10:31Z",
+   "created_at_ct": "2026-12-03T14:10:31-06:00",
+   "text": "$SPY and $QQQ have rallied 10% each + off this note\n\nSignals work if you removed your emotions\n\nProcess for corrections (market slipping under 55MA) is wait for this signal + CBOE P/C 5MA Signal + Confluence of Supports which was 690\n\nThen safe to play rebound while acknowledging https://t.co/pTf1RWIx4O",
+   "tickers": [
+    "C",
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "market",
+     "confidence": "low",
+     "reason": "recap: correction-bottom signal (VIX:VXV, P/C 5MA, 690 support) led to 10% rally"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "market",
+     "confidence": "low",
+     "reason": "recap: correction-bottom signal led to 10% rally"
+    },
+    "C": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 14,
+    "impressions": 3332
+   }
+  },
+  {
+   "id": "2128582516613304652",
+   "url": "https://x.com/kpak82/status/2128582516613304652",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T20:09:53Z",
+   "created_at_ct": "2026-12-03T14:09:53-06:00",
+   "text": "$QQQ added a clean but powerful new resistance today.",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "printed a clean new resistance today"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3365
+   }
+  },
+  {
+   "id": "2128581429777084684",
+   "url": "https://x.com/traderstewie/status/2128581429777084684",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T20:05:34Z",
+   "created_at_ct": "2026-12-03T14:05:34-06:00",
+   "text": "@Jimbo24590 $60 is the next target. Take it day by day. Try not to look too far out into the future",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 657
+   }
+  },
+  {
+   "id": "2128581185005896087",
+   "url": "https://x.com/traderstewie/status/2128581185005896087",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T20:04:36Z",
+   "created_at_ct": "2026-12-03T14:04:36-06:00",
+   "text": "@oncetravelled My pleasure. Turned into a bigger move than I expected",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 639
+   }
+  },
+  {
+   "id": "2128580147611910447",
+   "url": "https://x.com/OptionsHawk/status/2128580147611910447",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-03T20:00:28Z",
+   "created_at_ct": "2026-12-03T14:00:28-06:00",
+   "text": "PUMP IT lmao\n\nCan not wait for him to flip INTC proceeds to long NVDA gov't stake https://t.co/HLPxLJfIwF",
+   "tickers": [
+    "INTC",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "INTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7138
+   }
+  }
+ ]
+}

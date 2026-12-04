@@ -1,0 +1,409 @@
+{
+ "scan_at_utc": "2026-11-12T16:00:00Z",
+ "scan_at_ct": "2026-11-12T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-12T15:00:00Z",
+  "until_utc": "2026-11-12T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 12,
+ "posts": [
+  {
+   "id": "2120909315599204693",
+   "url": "https://x.com/3PeaksTrading/status/2120909315599204693",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T15:59:20Z",
+   "created_at_ct": "2026-11-12T09:59:20-06:00",
+   "text": "$SPY green lol thanks for playing",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3598
+   }
+  },
+  {
+   "id": "2120907854999945292",
+   "url": "https://x.com/kpak82/status/2120907854999945292",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T15:53:31Z",
+   "created_at_ct": "2026-11-12T09:53:31-06:00",
+   "text": "$NVDA nipples are hard once again.\nEmotional roller coaster for those living on the edge. https://t.co/mOYfXWMfnP https://t.co/yBXZ66I4zH",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 17,
+    "reposts": 3,
+    "replies": 10,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 12241
+   }
+  },
+  {
+   "id": "2120905239503228944",
+   "url": "https://x.com/kpak82/status/2120905239503228944",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T15:43:08Z",
+   "created_at_ct": "2026-11-12T09:43:08-06:00",
+   "text": "$BABA went -15% lower in 1 week. \nMagic was correct but off on the timing. https://t.co/pc4aOvwjCW https://t.co/5e3WZJ1dl1",
+   "tickers": [
+    "BABA"
+   ],
+   "themes": [],
+   "stance": {
+    "BABA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 8318
+   }
+  },
+  {
+   "id": "2120904289405292595",
+   "url": "https://x.com/3PeaksTrading/status/2120904289405292595",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T15:39:21Z",
+   "created_at_ct": "2026-11-12T09:39:21-06:00",
+   "text": "$NVDA implied vols at open spiked to 85% nearly and now back ot 65%... gotta confirm if thats right but wow if so",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4141
+   }
+  },
+  {
+   "id": "2120903986480119955",
+   "url": "https://x.com/kpak82/status/2120903986480119955",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T15:38:09Z",
+   "created_at_ct": "2026-11-12T09:38:09-06:00",
+   "text": "$SPCX 🤣🧙\nThey pushed it into new 2 week highs and then dumped it back in range.",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "new 2-week highs failed back into range"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6262
+   }
+  },
+  {
+   "id": "2120903251407065254",
+   "url": "https://x.com/kpak82/status/2120903251407065254",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T15:35:14Z",
+   "created_at_ct": "2026-11-12T09:35:14-06:00",
+   "text": "$AMZN continuing to fk around with everyone. Chopping sideways in tight 4 day range after rejecting at major resistance zone. https://t.co/bGsbiBpB0h",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 10739
+   }
+  },
+  {
+   "id": "2120901054317707525",
+   "url": "https://x.com/3PeaksTrading/status/2120901054317707525",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T15:26:30Z",
+   "created_at_ct": "2026-11-12T09:26:30-06:00",
+   "text": "$NVDA 165 now 15 pts off that low https://t.co/zRcZKRXznK",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3859
+   }
+  },
+  {
+   "id": "2120898957983285702",
+   "url": "https://x.com/kpak82/status/2120898957983285702",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T15:18:10Z",
+   "created_at_ct": "2026-11-12T09:18:10-06:00",
+   "text": "\"so hows the market looking?\"\n$BRK.A if you know you know. https://t.co/N588TeOCu9",
+   "tickers": [
+    "BRK.A",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "BRK.A": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 6753
+   }
+  },
+  {
+   "id": "2120898554701267050",
+   "url": "https://x.com/SunriseTrader/status/2120898554701267050",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-12T15:16:34Z",
+   "created_at_ct": "2026-11-12T09:16:34-06:00",
+   "text": "Stops hit on $TTWO and $MSTR final piece of the let it rides",
+   "tickers": [
+    "MSTR",
+    "TTWO"
+   ],
+   "themes": [],
+   "stance": {
+    "TTWO": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "MSTR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5026
+   }
+  },
+  {
+   "id": "2120898499478687816",
+   "url": "https://x.com/ohiain/status/2120898499478687816",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T15:16:21Z",
+   "created_at_ct": "2026-11-12T09:16:21-06:00",
+   "text": "@TheProfInvestor First, I respect you and what you built, and have thoroughly enjoyed your work. I agree with everything you just mentioned.\n\n2nd... I bought $NBIS at $24. does that make me a better investor than you? obviously not, so what's your point?\n\nTo clarify...\n\nI'm an investor/trader.\nI",
+   "tickers": [
+    "NBIS"
+   ],
+   "themes": [],
+   "stance": {
+    "NBIS": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1394
+   }
+  },
+  {
+   "id": "2120897022861688969",
+   "url": "https://x.com/kpak82/status/2120897022861688969",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T15:10:29Z",
+   "created_at_ct": "2026-11-12T09:10:29-06:00",
+   "text": "$IBIT puts doing well. Will continue to ride it. https://t.co/NpjNLczV4G https://t.co/ZPFHwxS5cU",
+   "tickers": [
+    "IBIT"
+   ],
+   "themes": [],
+   "stance": {
+    "IBIT": {
+     "stance": "bearish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "puts working; riding it"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5818
+   }
+  },
+  {
+   "id": "2120895214860800494",
+   "url": "https://x.com/OptionsHawk/status/2120895214860800494",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-12T15:03:18Z",
+   "created_at_ct": "2026-11-12T09:03:18-06:00",
+   "text": "$NVDA may set a record options volume number today",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "record options volume (no direction)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6399
+   }
+  }
+ ]
+}

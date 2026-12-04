@@ -1,0 +1,471 @@
+{
+ "scan_at_utc": "2026-11-30T20:00:00Z",
+ "scan_at_ct": "2026-11-30T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-30T19:00:00Z",
+  "until_utc": "2026-11-30T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 14,
+ "posts": [
+  {
+   "id": "2127492367712448866",
+   "url": "https://x.com/OptionsHawk/status/2127492367712448866",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-30T19:58:02Z",
+   "created_at_ct": "2026-11-30T13:58:02-06:00",
+   "text": "Emerging Markets Ex-China (EMXC) oddest trade today sees 4000 June $85 short puts open $7.20",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6865
+   }
+  },
+  {
+   "id": "2127492285021757581",
+   "url": "https://x.com/3PeaksTrading/status/2127492285021757581",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T19:57:42Z",
+   "created_at_ct": "2026-11-30T13:57:42-06:00",
+   "text": "This trend of fixed strike IV's lower again today in $NVDA as dealers smash vol's around this 150 level.. option sellers winning. \n\nHere's the $QQQ fixed strike matrix showing all expirations beyond this week compressing implied volatility. Jobs report Friday likely keeps Dec 4th IV bid",
+   "tickers": [
+    "NVDA",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "vol",
+     "confidence": "low",
+     "reason": "fixed-strike IV falling around 150; no directional call"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "vol",
+     "confidence": "low",
+     "reason": "implied vol compressing across expirations; no directional call"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 952
+   }
+  },
+  {
+   "id": "2127491883341689220",
+   "url": "https://x.com/alphatrends/status/2127491883341689220",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-11-30T19:56:06Z",
+   "created_at_ct": "2026-11-30T13:56:06-06:00",
+   "text": "@ColinHartl @epictrades1 it's not my area of expertise, if it was I would look deeply and try to create a useful tool.  Seems like a great opportunity for someone to step up",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 528
+   }
+  },
+  {
+   "id": "2127491269219999963",
+   "url": "https://x.com/OptionsHawk/status/2127491269219999963",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-30T19:53:40Z",
+   "created_at_ct": "2026-11-30T13:53:40-06:00",
+   "text": "lol, Kass been pushing $MSOS as a great buy since $40 https://t.co/ev1cWgQN8M",
+   "tickers": [
+    "MSOS"
+   ],
+   "themes": [],
+   "stance": {
+    "MSOS": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "mocking a pundit's call; no directional view"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4511
+   }
+  },
+  {
+   "id": "2127489652152307913",
+   "url": "https://x.com/3PeaksTrading/status/2127489652152307913",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T19:47:14Z",
+   "created_at_ct": "2026-11-30T13:47:14-06:00",
+   "text": "$MU sustaining above 700 level so far.. up +8.5% on day. Got near that open gap at 550 from May 1st.. and big rip since last week.\n\nLots of negative gamma at and 700 if keeps this up can add fuel to 750-800 https://t.co/jqLAJaIaK5",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "holding above 700 after +8.5%; negative gamma at 700 can fuel 750-800"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2933
+   }
+  },
+  {
+   "id": "2127488073822822885",
+   "url": "https://x.com/ohiain/status/2127488073822822885",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T19:40:58Z",
+   "created_at_ct": "2026-11-30T13:40:58-06:00",
+   "text": "@anandragn I respect you tremendously, my friend. Godspeed!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 656
+   }
+  },
+  {
+   "id": "2127487034956939404",
+   "url": "https://x.com/traderstewie/status/2127487034956939404",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-30T19:36:50Z",
+   "created_at_ct": "2026-11-30T13:36:50-06:00",
+   "text": "New 52 Week Highs scans showing technology names on the list... finally https://t.co/wvipeMwvek",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 204,
+    "reposts": 20,
+    "replies": 13,
+    "quotes": 3,
+    "bookmarks": 66,
+    "impressions": 39212
+   }
+  },
+  {
+   "id": "2127486976777662493",
+   "url": "https://x.com/alphatrends/status/2127486976777662493",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-11-30T19:36:36Z",
+   "created_at_ct": "2026-11-30T13:36:36-06:00",
+   "text": "@tradertvshawn @traderTVLIVE ‼️",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 2225
+   }
+  },
+  {
+   "id": "2127486975477227829",
+   "url": "https://x.com/ohiain/status/2127486975477227829",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T19:36:36Z",
+   "created_at_ct": "2026-11-30T13:36:36-06:00",
+   "text": "6+ years studying charts only to find myself looking for the same sequence of PA over/over again.\n\n1) big move? watch.\n2) pullback? watch.\n3) undercut? watch.\n4) reclaim? close.\n5) surfing EMAs? interested.\n6) tightness? prepare.\n7) expansion? execute if R is favorable.\n\nget it?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 315,
+    "reposts": 26,
+    "replies": 11,
+    "quotes": 2,
+    "bookmarks": 222,
+    "impressions": 22350
+   }
+  },
+  {
+   "id": "2127484259849883881",
+   "url": "https://x.com/ohiain/status/2127484259849883881",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T19:25:48Z",
+   "created_at_ct": "2026-11-30T13:25:48-06:00",
+   "text": "@Zwandun185876 Took 3 years (lost -60k in my first 3 years). The 3rd year was when I started seeing consistency. Going into my 6th year in the Markets, almost dropped out sophomore year of college but stayed in and graduated this last May. Finishing my master's in May and will move out and go",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 309
+   }
+  },
+  {
+   "id": "2127484222055293002",
+   "url": "https://x.com/alphatrends/status/2127484222055293002",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-30T19:25:39Z",
+   "created_at_ct": "2026-11-30T13:25:39-06:00",
+   "text": "This is how I like to think about a stock as I consider it for an entry\n\n1- Daily chart $DCTH (from @Marketsurge ) was up big on EPS report and has spent the last 3 wks consolidating those gains above the 🔴20sma\n\n2- Intraday 30 minute timeframe inset.  The stock has  rallied from 1850 to 2030 (10%) from its low last week.  That makes it extended near term so I want it to pullback.\n\n3-It has bumped up against VWAP from EPS (sketched in green on intraday) a couple of times in the last week.\n\n4- I want to see it pullback towards the 🟠5sma and then buy strength.\n\n5- Depending on how (and if) a pullback materializes I want to buy strength, not the pullback.\n\n6- A stop would go under either of the two ❌ or maybe split the stops with half below each.\n\n7- The target is the same as all stocks in an uptrend- HIGHER, but it seems like a reasonable upside level is a minimum of a new high above the post earnings high of 2251.  That is enough to justify the trade from a risk reward standpoint.\n\nI will update this setup for X subscribers in the next few days and follow it with swing suggestions along the way as the trade unfolds.  If it fails to develop in a low risk way I will also update that.",
+   "tickers": [
+    "DCTH"
+   ],
+   "themes": [],
+   "stance": {
+    "DCTH": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "3 weeks consolidating post-earnings gains above the 20 SMA; intraday entry process"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 22,
+    "impressions": 9823
+   }
+  },
+  {
+   "id": "2127480754737410458",
+   "url": "https://x.com/ohiain/status/2127480754737410458",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T19:11:53Z",
+   "created_at_ct": "2026-11-30T13:11:53-06:00",
+   "text": "And yes, I do have a sub ($7/M) where I post my Focus List + Commentary/Trade Ideas every single day for those interested. I answer any/all questions for those curious! HAGW.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 2657
+   }
+  },
+  {
+   "id": "2127480045883076857",
+   "url": "https://x.com/ohiain/status/2127480045883076857",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T19:09:04Z",
+   "created_at_ct": "2026-11-30T13:09:04-06:00",
+   "text": "My entire pre/post-market routine takes no more than 30mins a day, with a more in-depth scan on weekends that takes 1-2hrs.\n\nI've conditioned my eyes through studying +10,000s of charts to know exactly what I'm looking for.\n\nEvery evening, I recap the day and look at which groups https://t.co/BX41uA58v1",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 212,
+    "reposts": 5,
+    "replies": 10,
+    "quotes": 0,
+    "bookmarks": 143,
+    "impressions": 13081
+   }
+  },
+  {
+   "id": "2127479355471503523",
+   "url": "https://x.com/3PeaksTrading/status/2127479355471503523",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T19:06:19Z",
+   "created_at_ct": "2026-11-30T13:06:19-06:00",
+   "text": "SPX gamma map showing supportive dip buyer flows still and potential for a charm based drift up towards 7360 into the close so a pinning zone possibly\n\nBut also tend to see wild last 15 minute moves for final day of month so a pin less likely imo\n\nThe key 7335 gamma floor strike https://t.co/lvA4tkzkZJ",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4771
+   }
+  }
+ ]
+}

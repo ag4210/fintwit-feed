@@ -1,0 +1,162 @@
+{
+ "scan_at_utc": "2026-11-17T21:00:00Z",
+ "scan_at_ct": "2026-11-17T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-17T20:00:00Z",
+  "until_utc": "2026-11-17T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2122790392211063021",
+   "url": "https://x.com/OptionsHawk/status/2122790392211063021",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T20:34:03Z",
+   "created_at_ct": "2026-11-17T14:34:03-06:00",
+   "text": "They want a $SPY 200MA hammer perhaps",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "possible 200MA hammer"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 10091
+   }
+  },
+  {
+   "id": "2122789631322382532",
+   "url": "https://x.com/SunriseTrader/status/2122789631322382532",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-17T20:31:02Z",
+   "created_at_ct": "2026-11-17T14:31:02-06:00",
+   "text": "$CTSH a rung of the let it rides sold for excellent profit.  Still own shares just  a few less.",
+   "tickers": [
+    "CTSH"
+   ],
+   "themes": [],
+   "stance": {
+    "CTSH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4537
+   }
+  },
+  {
+   "id": "2122782339248074896",
+   "url": "https://x.com/DrewsCapital/status/2122782339248074896",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-17T20:02:03Z",
+   "created_at_ct": "2026-11-17T14:02:03-06:00",
+   "text": "$GDYN held up well through the tech selloff, tight range under highs, sees 2050 December $15 calls bought $0.51 https://t.co/LUFDdpzYIz",
+   "tickers": [
+    "GDYN"
+   ],
+   "themes": [],
+   "stance": {
+    "GDYN": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "held up in tech selloff, tight under highs; 2,050 Dec $15 calls bought"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 709
+   }
+  },
+  {
+   "id": "2122781984951091702",
+   "url": "https://x.com/SunriseTrader/status/2122781984951091702",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-17T20:00:39Z",
+   "created_at_ct": "2026-11-17T14:00:39-06:00",
+   "text": "A piece of the let it rides on $MNST and $TJX sold. I made good coin on both and still own some",
+   "tickers": [
+    "MNST",
+    "TJX"
+   ],
+   "themes": [],
+   "stance": {
+    "MNST": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "TJX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4658
+   }
+  }
+ ]
+}

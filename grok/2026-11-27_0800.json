@@ -1,0 +1,4600 @@
+{
+ "scan_at_utc": "2026-11-27T14:00:00Z",
+ "scan_at_ct": "2026-11-27T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-25T21:30:00Z",
+  "until_utc": "2026-11-27T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 148,
+ "posts": [
+  {
+   "id": "2126314311434047830",
+   "url": "https://x.com/JasonP138/status/2126314311434047830",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-27T13:56:51Z",
+   "created_at_ct": "2026-11-27T07:56:51-06:00",
+   "text": "@SJisrael @JC_ParetsX @sstrazza @granthawkridge @haumicharts @AlfCharts @sam_gatlin @SeanHasOptions @HitTheBidRadio @JeffMacke @HostileCharts @DChartLife @hihotraders @TheDonInvesting @ppearlman @mjthwaites Happy holidays to you and your family!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 329
+   }
+  },
+  {
+   "id": "2126314196459495666",
+   "url": "https://x.com/JasonP138/status/2126314196459495666",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-27T13:56:24Z",
+   "created_at_ct": "2026-11-27T07:56:24-06:00",
+   "text": "@jc_tricky LMAO",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 41
+   }
+  },
+  {
+   "id": "2126313904460452268",
+   "url": "https://x.com/ohiain/status/2126313904460452268",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T13:55:14Z",
+   "created_at_ct": "2026-11-27T07:55:14-06:00",
+   "text": "@LillyL464172 yes! I'm currently doing a unique Master's program that puts a huge emphasis on this very subject. Needless to say, I'm learning a lot!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 368
+   }
+  },
+  {
+   "id": "2126313714500702695",
+   "url": "https://x.com/ohiain/status/2126313714500702695",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T13:54:29Z",
+   "created_at_ct": "2026-11-27T07:54:29-06:00",
+   "text": "@insidegadsmind I'm frugal, so it allows me to give back.\n\nwhether that be my time, physical resources, or monetary giving, I think of it kinda as tithing!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 407
+   }
+  },
+  {
+   "id": "2126312060606689401",
+   "url": "https://x.com/ohiain/status/2126312060606689401",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T13:47:54Z",
+   "created_at_ct": "2026-11-27T07:47:54-06:00",
+   "text": "I've always sucked at giving gifts.\n\noutside of my mom, my family never really made a big deal of it... but this past year I've realized I'm young, have more than I need, and could be a lot more intentional about giving my time & resources.\n\nI've spent more this Christmas season on gifts than ever before combined. It's embarrassing to think about that!! I made a few big purchases for myself, my family, friends, even my followers, and it's honestly shifted the way I now want to live my life.\n\na life of giving >> a life of hoarding:)\n\nIf you're in a position to give your hard earned resources, I'd encourage you to, even if it's small. The little things matter bc it takes the spotlight off yourself for a bit.\n\ndefinitely doing more of this!! once my bank account recovers, haha.",
+   "tickers": [],
+   "themes": [
+    "THEME_BANKS"
+   ],
+   "stance": {
+    "THEME_BANKS": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 103,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 2,
+    "bookmarks": 10,
+    "impressions": 19199
+   }
+  },
+  {
+   "id": "2126308493854433556",
+   "url": "https://x.com/ohiain/status/2126308493854433556",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T13:33:44Z",
+   "created_at_ct": "2026-11-27T07:33:44-06:00",
+   "text": "@TLAMB91 I'm taking the cousins shopping instead of trading this gap higher... I'd encourage others to enjoy their day &amp; get off the screens! market will always be here as we both know! :)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2082
+   }
+  },
+  {
+   "id": "2126308414745612289",
+   "url": "https://x.com/JC_ParetsX/status/2126308414745612289",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T13:33:25Z",
+   "created_at_ct": "2026-11-27T07:33:25-06:00",
+   "text": "The Morning Show https://t.co/XO8O4NeKMi",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 3,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 8493
+   }
+  },
+  {
+   "id": "2126307404141007126",
+   "url": "https://x.com/traderstewie/status/2126307404141007126",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-27T13:29:24Z",
+   "created_at_ct": "2026-11-27T07:29:24-06:00",
+   "text": "It finds the strongest market leading stocks first and stocks making new highs breakouts and/or new PEGs making new highs. Then you want to track the best ones moving on volume in a bigger watchlist(i.e. the PEG watchlist). Then from there you'll start tracking and monitoring the individual stocks, one by one. Each stock will begin starting basing patterns in due time or pullback patterns to buy into(i.e. Holy Grail setups etc)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 778
+   }
+  },
+  {
+   "id": "2126306581067231568",
+   "url": "https://x.com/kpak82/status/2126306581067231568",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T13:26:08Z",
+   "created_at_ct": "2026-11-27T07:26:08-06:00",
+   "text": "If youve had a solid run, make sure to always cash out and pretend it didnt happen. \nStart fresh. You are only as good as your next trade. Make it count. https://t.co/jOna6gSm09",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 236,
+    "reposts": 2,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 16,
+    "impressions": 13928
+   }
+  },
+  {
+   "id": "2126302745992872344",
+   "url": "https://x.com/kpak82/status/2126302745992872344",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-27T13:10:54Z",
+   "created_at_ct": "2026-11-27T07:10:54-06:00",
+   "text": "$SPY Im out +130%.\nOfficially closed 2 months without a loss with all exact exits provided.\nWill be very careful and wait patiently for next ideal setup. https://t.co/kBYwwCMTZQ",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "high",
+     "reason": "exit: sold remaining SPY Dec31 750 calls at 7.55 (+130%), says will wait for next setup"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2649
+   }
+  },
+  {
+   "id": "2126290868974064083",
+   "url": "https://x.com/JC_ParetsX/status/2126290868974064083",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T12:23:42Z",
+   "created_at_ct": "2026-11-27T06:23:42-06:00",
+   "text": "A week ago the S&amp;P500 Volatility Index hit 40. It's since then collapsed down to 25. This is only the 3rd time we've seen the VIX hit 40 during this bull market. https://t.co/57nu114IJV",
+   "tickers": [
+    "S",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 335,
+    "reposts": 39,
+    "replies": 0,
+    "quotes": 5,
+    "bookmarks": 58,
+    "impressions": 23447
+   }
+  },
+  {
+   "id": "2126285141580365988",
+   "url": "https://x.com/ohiain/status/2126285141580365988",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T12:00:56Z",
+   "created_at_ct": "2026-11-27T06:00:56-06:00",
+   "text": "@KynaKosling We spent an hour talking about this certain topic. Thanks for sharing such your experience also, super encouraged!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 752
+   }
+  },
+  {
+   "id": "2126283462214549748",
+   "url": "https://x.com/JC_ParetsX/status/2126283462214549748",
+   "handle": "JC_ParetsX",
+   "name": "JC_ParetsX",
+   "created_at": "2026-11-27T11:54:16Z",
+   "created_at_ct": "2026-11-27T05:54:16-06:00",
+   "text": "If the Russell2000 $IWM can stay above 270, these short sellers get crushed. https://t.co/WBn3zYL00Y",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "reclaiming the 270 breakdown level; holding above 270 traps shorts (failed breakdown)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 4838
+   }
+  },
+  {
+   "id": "2126282406520934791",
+   "url": "https://x.com/JC_ParetsX/status/2126282406520934791",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T11:50:04Z",
+   "created_at_ct": "2026-11-27T05:50:04-06:00",
+   "text": "Is it like this? Is this the stock we want to own for the next U.S. housing boom? https://t.co/PWBOagcZvl",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 151,
+    "reposts": 12,
+    "replies": 0,
+    "quotes": 3,
+    "bookmarks": 27,
+    "impressions": 13524
+   }
+  },
+  {
+   "id": "2126281866567446924",
+   "url": "https://x.com/JC_ParetsX/status/2126281866567446924",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T11:47:56Z",
+   "created_at_ct": "2026-11-27T05:47:56-06:00",
+   "text": "@AnonPivot maybe. what about if the squeeze continues when your cash and bonds are open.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 208
+   }
+  },
+  {
+   "id": "2126281717371855174",
+   "url": "https://x.com/JC_ParetsX/status/2126281717371855174",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T11:47:20Z",
+   "created_at_ct": "2026-11-27T05:47:20-06:00",
+   "text": "@runningprofits I thank them constantly. Many times I am one of them. All good.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 197
+   }
+  },
+  {
+   "id": "2126277799430222064",
+   "url": "https://x.com/JC_ParetsX/status/2126277799430222064",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T11:31:46Z",
+   "created_at_ct": "2026-11-27T05:31:46-06:00",
+   "text": "What if the consumer is a lot more healthy than they want you to believe? https://t.co/ltsSOrHafr",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 128,
+    "reposts": 7,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 9,
+    "impressions": 11923
+   }
+  },
+  {
+   "id": "2126270917844038080",
+   "url": "https://x.com/JC_ParetsX/status/2126270917844038080",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T11:04:25Z",
+   "created_at_ct": "2026-11-27T05:04:25-06:00",
+   "text": "Can Silver get back above those 2011 highs and squeeze em? https://t.co/VFK7CRoY3B",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 102,
+    "reposts": 6,
+    "replies": 0,
+    "quotes": 2,
+    "bookmarks": 16,
+    "impressions": 11875
+   }
+  },
+  {
+   "id": "2126270742253785461",
+   "url": "https://x.com/JC_ParetsX/status/2126270742253785461",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T11:03:43Z",
+   "created_at_ct": "2026-11-27T05:03:43-06:00",
+   "text": "@4_Flechas @Kalshi_Finance yup",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 221
+   }
+  },
+  {
+   "id": "2126264519492014375",
+   "url": "https://x.com/pharris667/status/2126264519492014375",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-27T10:39:00Z",
+   "created_at_ct": "2026-11-27T04:39:00-06:00",
+   "text": "Rocket Lab $RKLB launched another dedicated Electron mission for Japanese synthetic aperture radar satellite operator Synspective, deploying its 14th StriX satellite into low Earth orbit.",
+   "tickers": [
+    "RKLB"
+   ],
+   "themes": [],
+   "stance": {
+    "RKLB": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "Electron launched 14th StriX SAR satellite for Synspective; news only, no call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 443
+   }
+  },
+  {
+   "id": "2126264311987208213",
+   "url": "https://x.com/pharris667/status/2126264311987208213",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-27T10:38:10Z",
+   "created_at_ct": "2026-11-27T04:38:10-06:00",
+   "text": "Los Angeles School districts are moving to disable Google’s $GOOG $GOOGL AI features and weighing a broader shift away from its products unless the tech giant provides a permanent way to opt out, challenging a company whose Chromebooks and educational tools are widely used in",
+   "tickers": [
+    "GOOG",
+    "GOOGL"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "GOOG": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "LA school districts moving to disable Google AI features; news relay, no call"
+    },
+    "GOOGL": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "LA school districts moving to disable Google AI features; news relay, no call"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 427
+   }
+  },
+  {
+   "id": "2126264040251072698",
+   "url": "https://x.com/pharris667/status/2126264040251072698",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-27T10:37:05Z",
+   "created_at_ct": "2026-11-27T04:37:05-06:00",
+   "text": "Uber Technologies $UBER announced via its indirect wholly-owned subsidiary, Uber International Technologies II Corporation, the final results of its voluntary public takeover offer for all remaining registered shares of Delivery Hero SE.",
+   "tickers": [
+    "SE",
+    "UBER"
+   ],
+   "themes": [],
+   "stance": {
+    "UBER": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "final results of Delivery Hero takeover offer; news only, no call"
+    },
+    "SE": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 430
+   }
+  },
+  {
+   "id": "2126263850597294529",
+   "url": "https://x.com/pharris667/status/2126263850597294529",
+   "handle": "pharris667",
+   "name": "Harris Market Trends",
+   "created_at": "2026-11-27T10:36:20Z",
+   "created_at_ct": "2026-11-27T04:36:20-06:00",
+   "text": "SpaceX Secures Air Quality Permit From Texas for Its $24 Billion Project",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 703
+   }
+  },
+  {
+   "id": "2126263617909612736",
+   "url": "https://x.com/pharris667/status/2126263617909612736",
+   "handle": "pharris667",
+   "name": "Harris Market Trends",
+   "created_at": "2026-11-27T10:35:25Z",
+   "created_at_ct": "2026-11-27T04:35:25-06:00",
+   "text": "Economics\n8:30am International Trade in Goods\n8:30 am Retail Inventories\n8:30 am Wholesale Inventories\n1:00 pm Close",
+   "tickers": [],
+   "themes": [
+    "THEME_RETAIL"
+   ],
+   "stance": {
+    "THEME_RETAIL": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 715
+   }
+  },
+  {
+   "id": "2126182523042681139",
+   "url": "https://x.com/3PeaksTrading/status/2126182523042681139",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T05:13:10Z",
+   "created_at_ct": "2026-11-26T23:13:10-06:00",
+   "text": "Going to be a nice payday Black Friday for our call flys and calls I suggested for X subs the last few days.\n\nhuge rally the past 48 hours and that Tuesday night selloff was clearly a BS trap",
+   "tickers": [
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "X": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 56,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5965
+   }
+  },
+  {
+   "id": "2126171217132728661",
+   "url": "https://x.com/3PeaksTrading/status/2126171217132728661",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T04:28:15Z",
+   "created_at_ct": "2026-11-26T22:28:15-06:00",
+   "text": "Buffalo Bills with a heck of a field goal there in the weather conditions to win it!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4548
+   }
+  },
+  {
+   "id": "2126170654039035988",
+   "url": "https://x.com/ChartsJavi/status/2126170654039035988",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-11-27T04:26:00Z",
+   "created_at_ct": "2026-11-26T22:26:00-06:00",
+   "text": "@EingeLtrade 😂 Javi GPT",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 179
+   }
+  },
+  {
+   "id": "2126170174361682092",
+   "url": "https://x.com/3PeaksTrading/status/2126170174361682092",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T04:24:06Z",
+   "created_at_ct": "2026-11-26T22:24:06-06:00",
+   "text": "They are watching now.. https://t.co/TM7pFWGTH1",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 34,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5424
+   }
+  },
+  {
+   "id": "2126163422379151391",
+   "url": "https://x.com/kpak82/status/2126163422379151391",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-27T03:57:16Z",
+   "created_at_ct": "2026-11-26T21:57:16-06:00",
+   "text": "$ES_F now 300 points higher.\nIf you are greedy now, you are 300 points too late. https://t.co/stsW31ciCT https://t.co/01n7tuplqH",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 112,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 9899
+   }
+  },
+  {
+   "id": "2126158860377600100",
+   "url": "https://x.com/kpak82/status/2126158860377600100",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T03:39:09Z",
+   "created_at_ct": "2026-11-26T21:39:09-06:00",
+   "text": "Futures https://t.co/IauyBpdPtS",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 56,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 9669
+   }
+  },
+  {
+   "id": "2126146870875697286",
+   "url": "https://x.com/JasonP138/status/2126146870875697286",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-27T02:51:30Z",
+   "created_at_ct": "2026-11-26T20:51:30-06:00",
+   "text": "@ReedzuanH Thanks brother! Hope you had a blessed day",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 32
+   }
+  },
+  {
+   "id": "2126146646463701201",
+   "url": "https://x.com/JasonP138/status/2126146646463701201",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-27T02:50:37Z",
+   "created_at_ct": "2026-11-26T20:50:37-06:00",
+   "text": "@capitalflows Thanks brother",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 62
+   }
+  },
+  {
+   "id": "2126145570117136500",
+   "url": "https://x.com/ohiain/status/2126145570117136500",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T02:46:20Z",
+   "created_at_ct": "2026-11-26T20:46:20-06:00",
+   "text": "@Tbur7MOB All you brotha!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 283
+   }
+  },
+  {
+   "id": "2126144430356738148",
+   "url": "https://x.com/ohiain/status/2126144430356738148",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T02:41:48Z",
+   "created_at_ct": "2026-11-26T20:41:48-06:00",
+   "text": "@johnsonfzzz It all starts in the trenches!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 417
+   }
+  },
+  {
+   "id": "2126144234403312109",
+   "url": "https://x.com/ohiain/status/2126144234403312109",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T02:41:01Z",
+   "created_at_ct": "2026-11-26T20:41:01-06:00",
+   "text": "@neilgala04 100%, I’ve shared other specifics of my first 3 years multiple times on here. I’ll start sharing more! Have a great week my friend.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 343
+   }
+  },
+  {
+   "id": "2126143993369018678",
+   "url": "https://x.com/ohiain/status/2126143993369018678",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T02:40:04Z",
+   "created_at_ct": "2026-11-26T20:40:04-06:00",
+   "text": "@JoshRoyWootton I’d argue that we technically all are…",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 313
+   }
+  },
+  {
+   "id": "2126143825639018999",
+   "url": "https://x.com/ohiain/status/2126143825639018999",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T02:39:24Z",
+   "created_at_ct": "2026-11-26T20:39:24-06:00",
+   "text": "@LeviVance1 Wishing you the best, Levi! I believe in your judgment, enjoy the rest of your week!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 490
+   }
+  },
+  {
+   "id": "2126143621984346434",
+   "url": "https://x.com/ohiain/status/2126143621984346434",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T02:38:35Z",
+   "created_at_ct": "2026-11-26T20:38:35-06:00",
+   "text": "@AlexanderNikaj It’s always built in the trenches. Enjoy your afternoon my friend!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 331
+   }
+  },
+  {
+   "id": "2126143057279979740",
+   "url": "https://x.com/ohiain/status/2126143057279979740",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T02:36:21Z",
+   "created_at_ct": "2026-11-26T20:36:21-06:00",
+   "text": "@ManuelAir_ I wouldn’t have done it any other way:)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 573
+   }
+  },
+  {
+   "id": "2126142962744910087",
+   "url": "https://x.com/3PeaksTrading/status/2126142962744910087",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T02:35:58Z",
+   "created_at_ct": "2026-11-26T20:35:58-06:00",
+   "text": "Brother in law is a huge Eagles fan so that was a fun comeback to watch during Thanksgiving",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4767
+   }
+  },
+  {
+   "id": "2126142747610685927",
+   "url": "https://x.com/3PeaksTrading/status/2126142747610685927",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T02:35:07Z",
+   "created_at_ct": "2026-11-26T20:35:07-06:00",
+   "text": "Futures up another 100 points since yesterdays close now hitting 7300 as that negative gamma squeeze gets going \n\nWild how quickly they turned from that low this week..",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 75,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 7609
+   }
+  },
+  {
+   "id": "2126138276465533034",
+   "url": "https://x.com/JC_ParetsX/status/2126138276465533034",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T02:17:21Z",
+   "created_at_ct": "2026-11-26T20:17:21-06:00",
+   "text": "What's your favorite part about Thanksgiving?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 12166
+   }
+  },
+  {
+   "id": "2126137026797846542",
+   "url": "https://x.com/OptionsHawk/status/2126137026797846542",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-27T02:12:23Z",
+   "created_at_ct": "2026-11-26T20:12:23-06:00",
+   "text": "@MRBullMktEver @TrendSpider A take under the more likely outcome",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 376
+   }
+  },
+  {
+   "id": "2126121156269015327",
+   "url": "https://x.com/JC_ParetsX/status/2126121156269015327",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T01:09:19Z",
+   "created_at_ct": "2026-11-26T19:09:19-06:00",
+   "text": "I'm grateful for funny shit like this https://t.co/7THG20ezoR",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 74,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 12894
+   }
+  },
+  {
+   "id": "2126100900347617656",
+   "url": "https://x.com/SRxTrades/status/2126100900347617656",
+   "handle": "SRxTrades",
+   "name": "Sean trades",
+   "created_at": "2026-11-26T23:48:50Z",
+   "created_at_ct": "2026-11-26T17:48:50-06:00",
+   "text": "@ashtradin You’re telling me I won’t make money trading a turtle soup?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2061
+   }
+  },
+  {
+   "id": "2126100501406314865",
+   "url": "https://x.com/SRxTrades/status/2126100501406314865",
+   "handle": "SRxTrades",
+   "name": "Sean trades",
+   "created_at": "2026-11-26T23:47:15Z",
+   "created_at_ct": "2026-11-26T17:47:15-06:00",
+   "text": "@FranVezz Happy Thanksgiving brother 🙏 Enjoy the spa day, well deserved",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1422
+   }
+  },
+  {
+   "id": "2126090967585603677",
+   "url": "https://x.com/3PeaksTrading/status/2126090967585603677",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T23:09:22Z",
+   "created_at_ct": "2026-11-26T17:09:22-06:00",
+   "text": "@goc_87 Got it, was just pointing out what vanna is and how it works. Really not saying it’s the main reason to expect upside yet",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 220
+   }
+  },
+  {
+   "id": "2126084569187172430",
+   "url": "https://x.com/JC_ParetsX/status/2126084569187172430",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T22:43:56Z",
+   "created_at_ct": "2026-11-26T16:43:56-06:00",
+   "text": "@David__Mathias No. Too hard tbh.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 206
+   }
+  },
+  {
+   "id": "2126079801467310493",
+   "url": "https://x.com/ohiain/status/2126079801467310493",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T22:24:59Z",
+   "created_at_ct": "2026-11-26T16:24:59-06:00",
+   "text": "The first 3 years of trading absolutely wrecked my life, and I don’t think I’ve ever got specific about that on here.\n\nI caught up with one of my high school buddies yesterday, and he brought up something I’d completely forgotten about… I practically stopped going to lunch during my junior + senior years of high school. And instead, I’d go straight to the library and stare at charts during our lunch break. It all started when one of my buddies turned $50 into $500 trading $LCID IPO in the back of the class. I’m sitting there as a high schooler thinking, “wait, you just made 500 bucks doing what?” …needless to say, I was hooked.\n\nWhat followed were 3 years of being borderline obsessed with figuring this thing out. I neglected friendships, missed out on experiences I’ll never get back, and spent an embarrassing amount of time staring at charts without really knowing what the heck I was looking for. And the kicker? I lost money for 3 straight years. Never paid myself a single dollar. It wasn’t until at the beginning of that third year, when I was genuinely sick and tired of being sick and tired, that I started questioning how I was approaching this rather than just throwing more hours at it.\n\nLooking back, I wouldn’t trade those years for anything, but I also wouldn’t encourage anyone to sacrifice their relationships the way I did. There’s a difference between being committed to something and letting it consume you. Took me a few years + a whole lot of $$ to figure that one out.\n\nFor those of you still in the trenches, I believe in you. There’s hope, but this profession will humble you in ways you can’t even begin to imagine. I’m thankful for those first 3+ years because they’ve shaped so much of the man I am today, both on and off the charts.\n\nHappy Thanksgiving, X family. Go be intentional w the people around you today. Also, remember we have a fun 1/2 day tomorrow;)\n\nLove y’all.\n\nExcited for the end of 2026!!",
+   "tickers": [
+    "LCID",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "LCID": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 448,
+    "reposts": 9,
+    "replies": 25,
+    "quotes": 1,
+    "bookmarks": 112,
+    "impressions": 29692
+   }
+  },
+  {
+   "id": "2126078448133153228",
+   "url": "https://x.com/kpak82/status/2126078448133153228",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-26T22:19:37Z",
+   "created_at_ct": "2026-11-26T16:19:37-06:00",
+   "text": "My thought process are written in the newsletter. Put in 15-20 hours a week going over that and whatever I post in the private feed and here in public.\nCopy all my charts or better yet, read it and then try to draw them onto the chart. See if you can recognize them without bias. That alone should take you 5-10 hours a week.\nIts basic concepts mentioned in all books: Trends lines, channels, EMAs, fibs, etc. It's about knowing how to identify them and knowing when to utilize them. \nI've never read a full book as they are all pretty garbage and half the stuff they use dont work (you need to actually see them (before and after) work to internalize).\nSimilar to starting a new job and just reading the startup manual without first hand experience.\nYou can read a 200 page book and they'll give 2-3 examples from 5-10 yrs ago where they probably did not even trade it.\n\nMost lazy people ask about books when I share all the relevant info to get started.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 36,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 13,
+    "impressions": 8568
+   }
+  },
+  {
+   "id": "2126072542268137778",
+   "url": "https://x.com/3PeaksTrading/status/2126072542268137778",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T21:56:09Z",
+   "created_at_ct": "2026-11-26T15:56:09-06:00",
+   "text": "@goc_87 Was not saying it will. Lol the start of the potential fuel is in place was the point and clearly has started the past day. I can tell you are likely bearish tho",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 228
+   }
+  },
+  {
+   "id": "2126066275831198115",
+   "url": "https://x.com/3PeaksTrading/status/2126066275831198115",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T21:31:15Z",
+   "created_at_ct": "2026-11-26T15:31:15-06:00",
+   "text": "@options_insight Yes staying in backwardation probably limits the vanna fuel at some point but if can get uninverted then may really\nIgnite",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 358
+   }
+  },
+  {
+   "id": "2126065873626841575",
+   "url": "https://x.com/3PeaksTrading/status/2126065873626841575",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T21:29:39Z",
+   "created_at_ct": "2026-11-26T15:29:39-06:00",
+   "text": "Wow Bears stun the Lions in final seconds! Heck of a TD drive there for Caleb",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4749
+   }
+  },
+  {
+   "id": "2126065122544357788",
+   "url": "https://x.com/3PeaksTrading/status/2126065122544357788",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T21:26:40Z",
+   "created_at_ct": "2026-11-26T15:26:40-06:00",
+   "text": "Many thanks! And much appreciated 💪 https://t.co/0Jnzxvt2cZ",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4893
+   }
+  },
+  {
+   "id": "2126064734407676395",
+   "url": "https://x.com/3PeaksTrading/status/2126064734407676395",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T21:25:07Z",
+   "created_at_ct": "2026-11-26T15:25:07-06:00",
+   "text": "@options_insight Yea prefer flys myself",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 431
+   }
+  },
+  {
+   "id": "2126052411332788725",
+   "url": "https://x.com/ohiain/status/2126052411332788725",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T20:36:09Z",
+   "created_at_ct": "2026-11-26T14:36:09-06:00",
+   "text": "@durangokid77 @belikejustin you're wrong. enjoy your Thanksgiving.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 422
+   }
+  },
+  {
+   "id": "2126052222719127820",
+   "url": "https://x.com/ChartsJavi/status/2126052222719127820",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-11-26T20:35:24Z",
+   "created_at_ct": "2026-11-26T14:35:24-06:00",
+   "text": "@Ange002007 Thank you Angela, happy Thanksgiving to you as well! It felt good to go on another charting binge for a bit.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 196
+   }
+  },
+  {
+   "id": "2126049159627338173",
+   "url": "https://x.com/kpak82/status/2126049159627338173",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-26T20:23:14Z",
+   "created_at_ct": "2026-11-26T14:23:14-06:00",
+   "text": "If you've been following me for the past 3 months, I've been accurate with my market predictions and top and bottom reversal calls.\nThat's b/c the market is cooperating and moving technically for the past 3 months. (it did not for 3-4 months before that during which time I was no better than a newbie buying every dip).\n\nSo how do you anticipate potential scenarios when the market moves technically?\nHow does an fighter prepare for an actual fight?\nFrom watching and studying previous fights and from personal experience. They visualize all potential scenarios in their head over and over. They do simulation and sparring.\n\nSame thing for me. I study charts going back 40-50 years at major market events, I spend several hours going through monthly, weekly, daily timeframes in all the key charts as if I am actually there, planning and deciding on what to do for that week.\nOnce you start seeing consistency in your backtest, you begin to apply the same concept to the current situation.\nOnce you begin to see positive results from your planning, you grow as a trader and technician (mental capital).",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 131,
+    "reposts": 6,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 19,
+    "impressions": 12916
+   }
+  },
+  {
+   "id": "2126046970909499534",
+   "url": "https://x.com/3PeaksTrading/status/2126046970909499534",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T20:14:32Z",
+   "created_at_ct": "2026-11-26T14:14:32-06:00",
+   "text": "Well tornado warning east of Seattle was not expected today 😂 https://t.co/STbAIFm0rz",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 4671
+   }
+  },
+  {
+   "id": "2126043757959409880",
+   "url": "https://x.com/kpak82/status/2126043757959409880",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-26T20:01:46Z",
+   "created_at_ct": "2026-11-26T14:01:46-06:00",
+   "text": "😂another soldier dodged a bullet. \nImagine cleaning, cooking, and doing laundry during the week. How terrifying. She survived modern day slavery.\nInterestingly, I enjoying doing all 3 things. https://t.co/uidSw2fwf2",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 58,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 16834
+   }
+  },
+  {
+   "id": "2126038066787918316",
+   "url": "https://x.com/kpak82/status/2126038066787918316",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-26T19:39:09Z",
+   "created_at_ct": "2026-11-26T13:39:09-06:00",
+   "text": "$HYG putting in a weekly bullish hammer reversal at 2 year lows with positive RSI divergence",
+   "tickers": [
+    "HYG"
+   ],
+   "themes": [],
+   "stance": {
+    "HYG": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "weekly bullish hammer reversal at 2-year lows with positive RSI divergence"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3458
+   }
+  },
+  {
+   "id": "2126038017408151837",
+   "url": "https://x.com/kpak82/status/2126038017408151837",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-26T19:38:57Z",
+   "created_at_ct": "2026-11-26T13:38:57-06:00",
+   "text": "New users: up to $1,000 in Anthropic/$ANT stock based on initial deposit and holding period, up to $200 in trading coupons with a $100 deposit. Terms & Conditions apply. \nAny app images provided are not current and any securities shown are for illustrative purposes only and is not a recommendation.  \nSponsored content. Creator is paid by Moomoo Financial Inc. (MFI) and is not affiliated with MFI. \nSecurities offered through MFI, Member FINRA/SIPC.",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2728
+   }
+  },
+  {
+   "id": "2126037798348116143",
+   "url": "https://x.com/kpak82/status/2126037798348116143",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-26T19:38:05Z",
+   "created_at_ct": "2026-11-26T13:38:05-06:00",
+   "text": "Even a strong $NVDA quarter doesn’t settle whether the stock is cheap or expensive.\nValuation on @moomoo scores P/E, P/B and P/S against their own historical range and same-industry peers.\n\nNew to moomoo? Deposit and get $ANT stock! Terms in comments.",
+   "tickers": [
+    "ANT",
+    "NVDA",
+    "S"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "other",
+     "confidence": "low",
+     "reason": "moomoo sponsored promo, no trade call"
+    },
+    "ANT": {
+     "stance": "neutral",
+     "type": "other",
+     "confidence": "low",
+     "reason": "moomoo sponsored promo (free stock offer), no trade call"
+    },
+    "S": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3130
+   }
+  },
+  {
+   "id": "2126033431079305656",
+   "url": "https://x.com/JasonP138/status/2126033431079305656",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-26T19:20:44Z",
+   "created_at_ct": "2026-11-26T13:20:44-06:00",
+   "text": "@updowninwaves I was out of town. We are back.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 63
+   }
+  },
+  {
+   "id": "2126028420576579635",
+   "url": "https://x.com/3PeaksTrading/status/2126028420576579635",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-26T19:00:49Z",
+   "created_at_ct": "2026-11-26T13:00:49-06:00",
+   "text": "5/5 The takeaway for traders:\n\nWatch /VX futures alongside $SPX, particularly following a volatility spike.\n\nSustained volatility compression can provide a significant tailwind for equities when dealer positioning is supportive. Conversely, renewed volatility expansion can",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "thread: watch /VX with SPX; vol compression helps equities, expansion hurts; conditional, no call"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 1001
+   }
+  },
+  {
+   "id": "2126028419150528631",
+   "url": "https://x.com/3PeaksTrading/status/2126028419150528631",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T19:00:49Z",
+   "created_at_ct": "2026-11-26T13:00:49-06:00",
+   "text": "4/5 This is why some of the most violent upside rallies occur immediately following periods of market stress.\n\nIt isn't necessarily a sudden improvement in fundamentals. It can be mechanically driven buying from the unwinding of billions in defensive hedges.\n\nThe larger the positioning imbalance, the greater the potential fuel.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1871
+   }
+  },
+  {
+   "id": "2126028417724502181",
+   "url": "https://x.com/3PeaksTrading/status/2126028417724502181",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T19:00:49Z",
+   "created_at_ct": "2026-11-26T13:00:49-06:00",
+   "text": "3/5 Dealers may no longer need as much of their short equity hedge.\n\nWhat happens next?\n\n• Volatility declines\n• Put deltas move toward zero\n• Dealers buy back short hedges\n• Equities rally\n• Volatility compresses further\nThis can create a powerful, self-reinforcing feedback loop.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 899
+   }
+  },
+  {
+   "id": "2126028415082078568",
+   "url": "https://x.com/3PeaksTrading/status/2126028415082078568",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-26T19:00:48Z",
+   "created_at_ct": "2026-11-26T13:00:48-06:00",
+   "text": "1/5 🧵There has been a ton of talk about the $VIX lately with the volatility curve inverting but why does $VIX matter so much at these elevated levels as it starts to subside?\n\nWhen volatility is elevated and investors are heavily hedged, even a 1-point decline in /VX futures can",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "thread on why VIX matters at elevated levels as it subsides; education, no call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 34,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 18,
+    "impressions": 3825
+   }
+  },
+  {
+   "id": "2126028416608866481",
+   "url": "https://x.com/3PeaksTrading/status/2126028416608866481",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T19:00:48Z",
+   "created_at_ct": "2026-11-26T13:00:48-06:00",
+   "text": "2/5 Vanna measures how an option’s delta changes as implied volatility changes.\n\nWhen investors buy downside protection, dealers who sell those puts often hedge their exposure by shorting stock or index futures.\n\nAs implied volatility falls, those OTM puts typically lose directional sensitivity.",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 1259
+   }
+  },
+  {
+   "id": "2126027153028604029",
+   "url": "https://x.com/ohiain/status/2126027153028604029",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T18:55:47Z",
+   "created_at_ct": "2026-11-26T12:55:47-06:00",
+   "text": "@FranVezz Enjoy it Fran! Thankful for ya!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 971
+   }
+  },
+  {
+   "id": "2126021014815384056",
+   "url": "https://x.com/ChartsJavi/status/2126021014815384056",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T18:31:24Z",
+   "created_at_ct": "2026-11-26T12:31:24-06:00",
+   "text": "$SAIL agreed with Neil here this is a nice looking base showing relative strength in a market under pressure https://t.co/l57KTbRANQ https://t.co/R4l4VzJ76G",
+   "tickers": [
+    "SAIL"
+   ],
+   "themes": [],
+   "stance": {
+    "SAIL": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "IPO base near highs with relative strength while the broad market is under pressure"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1297
+   }
+  },
+  {
+   "id": "2126015889799589924",
+   "url": "https://x.com/JC_ParetsX/status/2126015889799589924",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T18:11:02Z",
+   "created_at_ct": "2026-11-26T12:11:02-06:00",
+   "text": "@ebonaduce 👊",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 611
+   }
+  },
+  {
+   "id": "2126010087722426444",
+   "url": "https://x.com/ohiain/status/2126010087722426444",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T17:47:58Z",
+   "created_at_ct": "2026-11-26T11:47:58-06:00",
+   "text": "@kklilac thanks for the kind words! have fun filling up the stomach;)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 353
+   }
+  },
+  {
+   "id": "2126009996492116361",
+   "url": "https://x.com/ohiain/status/2126009996492116361",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T17:47:37Z",
+   "created_at_ct": "2026-11-26T11:47:37-06:00",
+   "text": "@NitranTrades &amp; to you, my friend!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 309
+   }
+  },
+  {
+   "id": "2126009856993657319",
+   "url": "https://x.com/ohiain/status/2126009856993657319",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T17:47:03Z",
+   "created_at_ct": "2026-11-26T11:47:03-06:00",
+   "text": "@GAndersonTrades enjoy Gabe! keep on crushin'.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 516
+   }
+  },
+  {
+   "id": "2126009318549917890",
+   "url": "https://x.com/ChartsJavi/status/2126009318549917890",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-11-26T17:44:55Z",
+   "created_at_ct": "2026-11-26T11:44:55-06:00",
+   "text": "@KingofSwingsIII yep a lot of those names are doing just that, that's telling!",
+   "tickers": [
+    "MCD"
+   ],
+   "themes": [],
+   "stance": {
+    "MCD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 189
+   }
+  },
+  {
+   "id": "2126005911252828245",
+   "url": "https://x.com/kpak82/status/2126005911252828245",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-26T17:31:23Z",
+   "created_at_ct": "2026-11-26T11:31:23-06:00",
+   "text": "Its in the bio. If you cant find it, take it as a sign from the market gods that my subscription wont help you. https://t.co/QMKJ2Ht24A",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 38,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 8576
+   }
+  },
+  {
+   "id": "2126004731013136857",
+   "url": "https://x.com/JC_ParetsX/status/2126004731013136857",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T17:26:41Z",
+   "created_at_ct": "2026-11-26T11:26:41-06:00",
+   "text": "@ebonaduce Not sarcasm. This is just math.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 1607
+   }
+  },
+  {
+   "id": "2125997527480860929",
+   "url": "https://x.com/ohiain/status/2125997527480860929",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T16:58:04Z",
+   "created_at_ct": "2026-11-26T10:58:04-06:00",
+   "text": "@rah1265 Hans, you're the man! thankful for ya &amp; the interactions we've had. Happy T!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 298
+   }
+  },
+  {
+   "id": "2125997431988900302",
+   "url": "https://x.com/ohiain/status/2125997431988900302",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T16:57:41Z",
+   "created_at_ct": "2026-11-26T10:57:41-06:00",
+   "text": "@saygiomat thanks, my friend! enjoy it as well.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 299
+   }
+  },
+  {
+   "id": "2125997354658758809",
+   "url": "https://x.com/ohiain/status/2125997354658758809",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T16:57:23Z",
+   "created_at_ct": "2026-11-26T10:57:23-06:00",
+   "text": "@AlyCharts you as well, ALY!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 303
+   }
+  },
+  {
+   "id": "2125996075391795208",
+   "url": "https://x.com/DefenseTrades/status/2125996075391795208",
+   "handle": "DefenseTrades",
+   "name": "Ice Cream Capital",
+   "created_at": "2026-11-26T16:52:18Z",
+   "created_at_ct": "2026-11-26T10:52:18-06:00",
+   "text": "Happy Thanksgiving to everyone except for the people that don't put their cart back at Costco. \n\nI hope you grow up and marry into a family that sets early alarms to run 5k races on Thanksgiving instead of sleeping in and making sourdough cinnamon rolls from scratch.",
+   "tickers": [
+    "COST"
+   ],
+   "themes": [],
+   "stance": {
+    "COST": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 282
+   }
+  },
+  {
+   "id": "2125990028904153173",
+   "url": "https://x.com/ohiain/status/2125990028904153173",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T16:28:16Z",
+   "created_at_ct": "2026-11-26T10:28:16-06:00",
+   "text": "@investingluc thankful for the legend himself (you). enjoy you're time with your parents an Gma's cooked turkey;) Happy Thanksgiving, Luc!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 813
+   }
+  },
+  {
+   "id": "2125989458243903717",
+   "url": "https://x.com/ohiain/status/2125989458243903717",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T16:26:00Z",
+   "created_at_ct": "2026-11-26T10:26:00-06:00",
+   "text": "@KarenSmithFL Super thankful for you Karen! you’re one of the hardest workers I know. Thanks for always supporting me &amp; steering me in the right direction.\n\nThinking about you and your family this morning! Happy Thanksgiving:)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 570
+   }
+  },
+  {
+   "id": "2125988365539369350",
+   "url": "https://x.com/kpak82/status/2125988365539369350",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-26T16:21:39Z",
+   "created_at_ct": "2026-11-26T10:21:39-06:00",
+   "text": "$VIX has been a widow-maker this week.\nExtreme rallies to start the past 2 days followed by dump right back to the lows. https://t.co/UAa9Bh4Uti",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "VIX spiked at the open two days running then dumped back to the lows; observation, no trade call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2359
+   }
+  },
+  {
+   "id": "2125988134303240225",
+   "url": "https://x.com/ohiain/status/2125988134303240225",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T16:20:44Z",
+   "created_at_ct": "2026-11-26T10:20:44-06:00",
+   "text": "@TedHZhang enjoy the time with family, Ted!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 678
+   }
+  },
+  {
+   "id": "2125987826416132522",
+   "url": "https://x.com/JasonP138/status/2125987826416132522",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-26T16:19:31Z",
+   "created_at_ct": "2026-11-26T10:19:31-06:00",
+   "text": "@WrongVery1968 Many https://t.co/ichH5lB7A0",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 46
+   }
+  },
+  {
+   "id": "2125987070745428163",
+   "url": "https://x.com/ohiain/status/2125987070745428163",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T16:16:31Z",
+   "created_at_ct": "2026-11-26T10:16:31-06:00",
+   "text": "@artisanwill12 Happy Thanksgiving, Will! eat a lot of good food:) https://t.co/nmXBUtMSJp",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 474
+   }
+  },
+  {
+   "id": "2125985664932122643",
+   "url": "https://x.com/kpak82/status/2125985664932122643",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-26T16:10:56Z",
+   "created_at_ct": "2026-11-26T10:10:56-06:00",
+   "text": "Prepared and shared this important fun fact and chart with members at 11:29am yesterday, 5 minutes before $VIX cratered -19% straight down. https://t.co/jfatbw5s2O https://t.co/5w6UYBwYBs",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "other",
+     "confidence": "low",
+     "reason": "promo recap of a members-only chart before the -19% VIX drop; no trade call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 27,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3230
+   }
+  },
+  {
+   "id": "2125983807950229823",
+   "url": "https://x.com/TraderAmogh/status/2125983807950229823",
+   "handle": "TraderAmogh",
+   "name": "TraderAmogh",
+   "created_at": "2026-11-26T16:03:33Z",
+   "created_at_ct": "2026-11-26T10:03:33-06:00",
+   "text": "https://t.co/VOLCI3aHBp",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3740
+   }
+  },
+  {
+   "id": "2125977231352586299",
+   "url": "https://x.com/kpak82/status/2125977231352586299",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-26T15:37:25Z",
+   "created_at_ct": "2026-11-26T09:37:25-06:00",
+   "text": "There's usually 2-3 scenarios a chart can take.\nThe tough part is figuring out the pickup/entry area, which can vary in size (small or large range).\nYou do not want to be stuck in a big parking lot with 10 buses trying to figure out which one after buying the ticket already.\nAlso you might just be waiting at the wrong pickup area/wrong time, the bus might not come and you’ll waste your ticket.\nAfter a few too many missed buses, you decide to raise your criteria for entry so you don’t get fucked as much. \n\nHow do you figure out the correct pickup time and location?\nIt’s not easy (no guarantees), but you need to filter out the obvious fake locations/traps first.\nThen you watch all the major timeframes and check all your sources (elements on the charts).\nThe location and destination should become clearer the more you wait and allow the chart to beg to look, rather than forcing something that isn’t there.\nThe less desperate you are to trade, the better the opportunities.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 46,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 7806
+   }
+  },
+  {
+   "id": "2125975749798641675",
+   "url": "https://x.com/ohiain/status/2125975749798641675",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T15:31:32Z",
+   "created_at_ct": "2026-11-26T09:31:32-06:00",
+   "text": "@epictrades1 means a lot! give Spencer some hard love for me;)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 386
+   }
+  },
+  {
+   "id": "2125975711479480539",
+   "url": "https://x.com/JasonP138/status/2125975711479480539",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-26T15:31:22Z",
+   "created_at_ct": "2026-11-26T09:31:22-06:00",
+   "text": "We are live: \n\nhttps://t.co/tVL4gIqwnx",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 1672
+   }
+  },
+  {
+   "id": "2125973747207168306",
+   "url": "https://x.com/JasonP138/status/2125973747207168306",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-26T15:23:34Z",
+   "created_at_ct": "2026-11-26T09:23:34-06:00",
+   "text": "The Last Bull Standing: Is Apple Next to Fall? https://t.co/flZOwwNRsj",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 6,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 2291
+   }
+  },
+  {
+   "id": "2125972864646213937",
+   "url": "https://x.com/ohiain/status/2125972864646213937",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T15:20:04Z",
+   "created_at_ct": "2026-11-26T09:20:04-06:00",
+   "text": "@semtrades diddo, my friend!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 245
+   }
+  },
+  {
+   "id": "2125972306610606214",
+   "url": "https://x.com/ohiain/status/2125972306610606214",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T15:17:51Z",
+   "created_at_ct": "2026-11-26T09:17:51-06:00",
+   "text": "@Ollie_AllCaps happy T oliver! enjoy the time w/ family!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 397
+   }
+  },
+  {
+   "id": "2125972010308444474",
+   "url": "https://x.com/ohiain/status/2125972010308444474",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T15:16:40Z",
+   "created_at_ct": "2026-11-26T09:16:40-06:00",
+   "text": "@epictrades1 I've never seen anyone with the same work ethic as you, thanks for being a beacon of light and edu... we love DP!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 639
+   }
+  },
+  {
+   "id": "2125971638026227819",
+   "url": "https://x.com/ohiain/status/2125971638026227819",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T15:15:11Z",
+   "created_at_ct": "2026-11-26T09:15:11-06:00",
+   "text": "@GnT_Trades beyond thankful for Tito! happy T, my friend:)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 658
+   }
+  },
+  {
+   "id": "2125971491527275004",
+   "url": "https://x.com/ohiain/status/2125971491527275004",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T15:14:36Z",
+   "created_at_ct": "2026-11-26T09:14:36-06:00",
+   "text": "@artisanwill12 super thankful for Will! enjoy the reset this week:)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 626
+   }
+  },
+  {
+   "id": "2125970946167312472",
+   "url": "https://x.com/kpak82/status/2125970946167312472",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-26T15:12:26Z",
+   "created_at_ct": "2026-11-26T09:12:26-06:00",
+   "text": "@CordovaTrades Welcome back💪",
+   "tickers": [
+    "NQ"
+   ],
+   "themes": [],
+   "stance": {
+    "NQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1231
+   }
+  },
+  {
+   "id": "2125970637990826457",
+   "url": "https://x.com/ohiain/status/2125970637990826457",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T15:11:13Z",
+   "created_at_ct": "2026-11-26T09:11:13-06:00",
+   "text": "@anandragn Enjoy your time with family/friends. I'm a huge fan of Anand!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 844
+   }
+  },
+  {
+   "id": "2125969874182722008",
+   "url": "https://x.com/ohiain/status/2125969874182722008",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T15:08:11Z",
+   "created_at_ct": "2026-11-26T09:08:11-06:00",
+   "text": "Happy Thanksgiving to you, Market addicts!\n\nI'm beyond thankful for the failures, friendships, conversations &amp; lessons this little corner of the internet has brought me.\n\nEat an irresponsible amount of food, hug your loved ones &amp; thank the Lord for another day.\n\nLuv ya!\niain.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 157,
+    "reposts": 0,
+    "replies": 13,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 10040
+   }
+  },
+  {
+   "id": "2125969161813684376",
+   "url": "https://x.com/ohiain/status/2125969161813684376",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T15:05:21Z",
+   "created_at_ct": "2026-11-26T09:05:21-06:00",
+   "text": "@SPYderMomTrades @tradingview check DMs pls!",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 277
+   }
+  },
+  {
+   "id": "2125968451151753258",
+   "url": "https://x.com/JasonP138/status/2125968451151753258",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-26T15:02:31Z",
+   "created_at_ct": "2026-11-26T09:02:31-06:00",
+   "text": "@capitalflows ❤️",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 166
+   }
+  },
+  {
+   "id": "2125966572573602045",
+   "url": "https://x.com/ohiain/status/2125966572573602045",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T14:55:04Z",
+   "created_at_ct": "2026-11-26T08:55:04-06:00",
+   "text": "@Trader_Brodz agreed.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 486
+   }
+  },
+  {
+   "id": "2125966207740432668",
+   "url": "https://x.com/ohiain/status/2125966207740432668",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T14:53:37Z",
+   "created_at_ct": "2026-11-26T08:53:37-06:00",
+   "text": "@belikejustin @OleosCapital that's why you track on the way down... trade on the way up!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 454
+   }
+  },
+  {
+   "id": "2125965002100383880",
+   "url": "https://x.com/ohiain/status/2125965002100383880",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-26T14:48:49Z",
+   "created_at_ct": "2026-11-26T08:48:49-06:00",
+   "text": "@belikejustin well duh... the market made LL's.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2351
+   }
+  },
+  {
+   "id": "2125960483215671484",
+   "url": "https://x.com/JC_ParetsX/status/2125960483215671484",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T14:30:52Z",
+   "created_at_ct": "2026-11-26T08:30:52-06:00",
+   "text": "The average stock in the S&amp;P500 is up over 12% so far this year, well above the annual average. And the average semiconductor stock is up over 16%. Well done America. Happy Thanksgiving!",
+   "tickers": [
+    "S",
+    "SPY"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 79,
+    "reposts": 3,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 10412
+   }
+  },
+  {
+   "id": "2125959078446825946",
+   "url": "https://x.com/JC_ParetsX/status/2125959078446825946",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T14:25:17Z",
+   "created_at_ct": "2026-11-26T08:25:17-06:00",
+   "text": "With Gold in the midst of a historic 30% Drawdown and Silver crashing over 60%, even the S&amp;P500 is breaking out to new 52-week highs relative to these useless rocks. https://t.co/viR9WrPSjV",
+   "tickers": [
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 93,
+    "reposts": 8,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 10915
+   }
+  },
+  {
+   "id": "2125937550212685891",
+   "url": "https://x.com/JC_ParetsX/status/2125937550212685891",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T12:59:44Z",
+   "created_at_ct": "2026-11-26T06:59:44-06:00",
+   "text": "@pointsnfigures1 Too much fruit imo. Overpowers the Turkey. But you're not wrong about the sweet potatoes. Funny I actually have some of the OG Zin https://t.co/82ZpsL2Pwd",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 256
+   }
+  },
+  {
+   "id": "2125933047895728231",
+   "url": "https://x.com/JC_ParetsX/status/2125933047895728231",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T12:41:51Z",
+   "created_at_ct": "2026-11-26T06:41:51-06:00",
+   "text": "Just remember, the best time to destroy the lives of aggressive short sellers who've overstayed their welcome is during holidays and holiday-shortened trading sessions. \n\nHappy Thanksgiving.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 329,
+    "reposts": 21,
+    "replies": 8,
+    "quotes": 2,
+    "bookmarks": 8,
+    "impressions": 18570
+   }
+  },
+  {
+   "id": "2125912350897197367",
+   "url": "https://x.com/kpak82/status/2125912350897197367",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-26T11:19:36Z",
+   "created_at_ct": "2026-11-26T05:19:36-06:00",
+   "text": "@harryscrypto calls*",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 309
+   }
+  },
+  {
+   "id": "2125843613049672038",
+   "url": "https://x.com/ChartsJavi/status/2125843613049672038",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T06:46:28Z",
+   "created_at_ct": "2026-11-26T00:46:28-06:00",
+   "text": "$FLYW https://t.co/1rXGx7CWMm",
+   "tickers": [
+    "FLYW"
+   ],
+   "themes": [],
+   "stance": {
+    "FLYW": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "chart-only post, no comment (likely the 52-week-high breakout traderstewie flagged)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3764
+   }
+  },
+  {
+   "id": "2125843577842323488",
+   "url": "https://x.com/ChartsJavi/status/2125843577842323488",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-11-26T06:46:19Z",
+   "created_at_ct": "2026-11-26T00:46:19-06:00",
+   "text": "@mrguy289_ stupid typo, thanks!",
+   "tickers": [
+    "FLYW"
+   ],
+   "themes": [],
+   "stance": {
+    "FLYW": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 153
+   }
+  },
+  {
+   "id": "2125840757621997711",
+   "url": "https://x.com/ChartsJavi/status/2125840757621997711",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T06:35:07Z",
+   "created_at_ct": "2026-11-26T00:35:07-06:00",
+   "text": "$TGT https://t.co/sAsTeZvQDs https://t.co/IhWRQrX6n1",
+   "tickers": [
+    "TGT"
+   ],
+   "themes": [],
+   "stance": {
+    "TGT": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "daily chart breaking to new highs above the post-earnings range after the EMA retest it flagged earlier"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 27,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3545
+   }
+  },
+  {
+   "id": "2125840522183082444",
+   "url": "https://x.com/ChartsJavi/status/2125840522183082444",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T06:34:11Z",
+   "created_at_ct": "2026-11-26T00:34:11-06:00",
+   "text": "$GDYN https://t.co/oRsuKSrBBa",
+   "tickers": [
+    "GDYN"
+   ],
+   "themes": [],
+   "stance": {
+    "GDYN": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "tight bull flag holding near highs after the big gap-up, rising 10/20-day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 3427
+   }
+  },
+  {
+   "id": "2125840162919702663",
+   "url": "https://x.com/ChartsJavi/status/2125840162919702663",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T06:32:45Z",
+   "created_at_ct": "2026-11-26T00:32:45-06:00",
+   "text": "$FLY https://t.co/0cC9lalM1J",
+   "tickers": [
+    "FLY"
+   ],
+   "themes": [],
+   "stance": {
+    "FLY": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "uptrend to new highs, consolidating above the rising 20/50-day after a breakout"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2326
+   }
+  },
+  {
+   "id": "2125839466606580208",
+   "url": "https://x.com/ChartsJavi/status/2125839466606580208",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T06:29:59Z",
+   "created_at_ct": "2026-11-26T00:29:59-06:00",
+   "text": "$TENB https://t.co/WR1kbffFuS",
+   "tickers": [
+    "TENB"
+   ],
+   "themes": [],
+   "stance": {
+    "TENB": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "base breakout over the prior range highs, now retesting the breakout area (green box)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 3443
+   }
+  },
+  {
+   "id": "2125838187352166812",
+   "url": "https://x.com/ChartsJavi/status/2125838187352166812",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-11-26T06:24:54Z",
+   "created_at_ct": "2026-11-26T00:24:54-06:00",
+   "text": "@dafster17 base wide AF bro!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 351
+   }
+  },
+  {
+   "id": "2125831002043928753",
+   "url": "https://x.com/ChartsJavi/status/2125831002043928753",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T05:56:21Z",
+   "created_at_ct": "2026-11-25T23:56:21-06:00",
+   "text": "$SPOT https://t.co/2FtvnbzaWU",
+   "tickers": [
+    "SPOT"
+   ],
+   "themes": [],
+   "stance": {
+    "SPOT": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "breaking out above a multi-month horizontal base / resistance band"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 50,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 12,
+    "impressions": 2604
+   }
+  },
+  {
+   "id": "2125830884011979101",
+   "url": "https://x.com/ChartsJavi/status/2125830884011979101",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T05:55:53Z",
+   "created_at_ct": "2026-11-25T23:55:53-06:00",
+   "text": "$SPOT https://t.co/OpQuXjojCW",
+   "tickers": [
+    "SPOT"
+   ],
+   "themes": [],
+   "stance": {
+    "SPOT": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "price pushing above the long multi-month base resistance band on the daily"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2232
+   }
+  },
+  {
+   "id": "2125830524463878174",
+   "url": "https://x.com/ChartsJavi/status/2125830524463878174",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T05:54:27Z",
+   "created_at_ct": "2026-11-25T23:54:27-06:00",
+   "text": "$NTSK love this base, nice find by Justin https://t.co/99cDYphfIM https://t.co/8X5i1LqvpF",
+   "tickers": [
+    "NTSK"
+   ],
+   "themes": [],
+   "stance": {
+    "NTSK": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "tight base near highs with strong relative strength (quotes ohiain: acting like a leader)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 40,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 14,
+    "impressions": 3828
+   }
+  },
+  {
+   "id": "2125827649616728364",
+   "url": "https://x.com/ChartsJavi/status/2125827649616728364",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T05:43:02Z",
+   "created_at_ct": "2026-11-25T23:43:02-06:00",
+   "text": "$ZS https://t.co/xvI1NAXVkL",
+   "tickers": [
+    "ZS"
+   ],
+   "themes": [],
+   "stance": {
+    "ZS": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "bounce off the pullback low, chart sketches a higher-low and push back up"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 3831
+   }
+  },
+  {
+   "id": "2125827067656937980",
+   "url": "https://x.com/ChartsJavi/status/2125827067656937980",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T05:40:43Z",
+   "created_at_ct": "2026-11-25T23:40:43-06:00",
+   "text": "$PANW https://t.co/7PVszYDJCr",
+   "tickers": [
+    "PANW"
+   ],
+   "themes": [],
+   "stance": {
+    "PANW": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "pulled back to the rising 200-day / high-volume shelf and bouncing"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 3798
+   }
+  },
+  {
+   "id": "2125826034012668092",
+   "url": "https://x.com/ChartsJavi/status/2125826034012668092",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-26T05:36:37Z",
+   "created_at_ct": "2026-11-25T23:36:37-06:00",
+   "text": "$OKTA https://t.co/W7W6debaGW",
+   "tickers": [
+    "OKTA"
+   ],
+   "themes": [],
+   "stance": {
+    "OKTA": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "falling wedge / bull flag after the uptrend, holding the support shelf"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 43,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 3959
+   }
+  },
+  {
+   "id": "2125822278722060753",
+   "url": "https://x.com/ChartsJavi/status/2125822278722060753",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-11-26T05:21:41Z",
+   "created_at_ct": "2026-11-25T23:21:41-06:00",
+   "text": "@YocumsCharting https://t.co/goHiea3eMx",
+   "tickers": [
+    "SOXX"
+   ],
+   "themes": [],
+   "stance": {
+    "SOXX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 374
+   }
+  },
+  {
+   "id": "2125821702080967143",
+   "url": "https://x.com/3PeaksTrading/status/2125821702080967143",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T05:19:24Z",
+   "created_at_ct": "2026-11-25T23:19:24-06:00",
+   "text": "@jdonovan42 Thanks sir! Enjoy your thanksgiving",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 464
+   }
+  },
+  {
+   "id": "2125821320101511243",
+   "url": "https://x.com/ChartsJavi/status/2125821320101511243",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-11-26T05:17:53Z",
+   "created_at_ct": "2026-11-25T23:17:53-06:00",
+   "text": "@Trades_with_Jim Love it, K.I.S.S.!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 161
+   }
+  },
+  {
+   "id": "2125789811701059620",
+   "url": "https://x.com/JC_ParetsX/status/2125789811701059620",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T03:12:41Z",
+   "created_at_ct": "2026-11-25T21:12:41-06:00",
+   "text": "@OddStats 🔥🔥",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1189
+   }
+  },
+  {
+   "id": "2125786269544542447",
+   "url": "https://x.com/JC_ParetsX/status/2125786269544542447",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T02:58:36Z",
+   "created_at_ct": "2026-11-25T20:58:36-06:00",
+   "text": "The answer is Red Burgundy with Thanksgiving dinner. There's no reason to try to get cute.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 75,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 12826
+   }
+  },
+  {
+   "id": "2125782627059740856",
+   "url": "https://x.com/OptionsHawk/status/2125782627059740856",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-26T02:44:08Z",
+   "created_at_ct": "2026-11-25T20:44:08-06:00",
+   "text": "Damn that’s an all timer https://t.co/VhqxZGVhTf",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 15,
+    "reposts": 3,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 15390
+   }
+  },
+  {
+   "id": "2125774276032971154",
+   "url": "https://x.com/traderstewie/status/2125774276032971154",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-26T02:10:57Z",
+   "created_at_ct": "2026-11-25T20:10:57-06:00",
+   "text": "Took one for the team! \n\n#Legend https://t.co/iJJTm0vtet https://t.co/QLVWrHG1e6",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 35,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 27561
+   }
+  },
+  {
+   "id": "2125773093939327386",
+   "url": "https://x.com/JasonP138/status/2125773093939327386",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-26T02:06:15Z",
+   "created_at_ct": "2026-11-25T20:06:15-06:00",
+   "text": "🙌🏽 https://t.co/KtKUrNloO5",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1495
+   }
+  },
+  {
+   "id": "2125771210940109214",
+   "url": "https://x.com/JC_ParetsX/status/2125771210940109214",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T01:58:46Z",
+   "created_at_ct": "2026-11-25T19:58:46-06:00",
+   "text": "@RyanDetrick @vivekBWT lol",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1419
+   }
+  },
+  {
+   "id": "2125764907069321370",
+   "url": "https://x.com/3PeaksTrading/status/2125764907069321370",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T01:33:43Z",
+   "created_at_ct": "2026-11-25T19:33:43-06:00",
+   "text": "Bears getting squeezed tonight like turkeys with futures into 7250 already! Gobble gobble",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 123,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 9643
+   }
+  },
+  {
+   "id": "2125753975123419265",
+   "url": "https://x.com/3PeaksTrading/status/2125753975123419265",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-26T00:50:16Z",
+   "created_at_ct": "2026-11-25T18:50:16-06:00",
+   "text": "Heres the updated market strength model as it moved back up to Neutral from Bearish the past week.. its progress! \n\nA freebie look to what I share after each day to X subs as a great way to measure 5 pillars of market strength and staying unbiased. We want to see all 5 pillars in positive territory for confidence to rise back into Bull mode in a medium to longer term timeframe.\n\n📊 3 Peaks Market Strength Model — Nov. 25\n\nOverall Score: 45.8/100 — NEUTRAL\n\nConfidence: 8% | Risk Regime: DEFENSIVE\n\n5 Pillars\n🔴 Trend: -22.7\n🔴 Volatility: -75.5\n🟡 Breadth: +2.0\n🟢 Sentiment: +33.0\n🟢 Seasonality: +81.0\n\nSector Trend Composite: +18.2\n7 bullish / 4 bearish\n\n🟢 Consumer Staples +100\n🟢 Real Estate +80\n🟢 Financials +60\n🟢 Health Care +60\n🟢 Consumer Discretionary +40\n🟢 Materials +40\n🟢 Utilities +30\n🔴 Energy -30\n🔴 Communication Services -30\n🔴 Industrials -70\n🔴 Technology -80\n\nBottom line: The model improved to 45.8 — Neutral, with Breadth finally turning positive and the Sector Composite strengthening to +18.2.\n\nSector participation has broadened considerably, from 4 bullish sectors yesterday to 7 today. However, volatility remains a significant headwind at -75.5, keeping the risk regime DEFENSIVE.\n\nStrong Thanksgiving-week Seasonality at +81 and improving market internals support the potential for further recovery, but volatility stabilization and a recovery in Technology are needed for a more convincing bullish reversal.",
+   "tickers": [
+    "X"
+   ],
+   "themes": [
+    "THEME_BANKS",
+    "THEME_RETAIL",
+    "THEME_STAPLES"
+   ],
+   "stance": {
+    "X": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_BANKS": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_STAPLES": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_RETAIL": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 5191
+   }
+  },
+  {
+   "id": "2125753072576307274",
+   "url": "https://x.com/kpak82/status/2125753072576307274",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-26T00:46:41Z",
+   "created_at_ct": "2026-11-25T18:46:41-06:00",
+   "text": "🤝 https://t.co/Co4OnmClRv",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 8304
+   }
+  },
+  {
+   "id": "2125751231310078151",
+   "url": "https://x.com/MDTrades12/status/2125751231310078151",
+   "handle": "MDTrades12",
+   "name": "MD",
+   "created_at": "2026-11-26T00:39:22Z",
+   "created_at_ct": "2026-11-25T18:39:22-06:00",
+   "text": "MORE.  Give those lottery winnings back to the taxpayers https://t.co/rTj4bfbpfw",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 531
+   }
+  },
+  {
+   "id": "2125744048132755935",
+   "url": "https://x.com/JC_ParetsX/status/2125744048132755935",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-26T00:10:50Z",
+   "created_at_ct": "2026-11-25T18:10:50-06:00",
+   "text": "@Tom730410985 maybe. not sure what your water buckets have to do with the stock market.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 299
+   }
+  },
+  {
+   "id": "2125740315252576314",
+   "url": "https://x.com/traderstewie/status/2125740315252576314",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-25T23:56:00Z",
+   "created_at_ct": "2026-11-25T17:56:00-06:00",
+   "text": "@PatriotInvestr Good move my friend https://t.co/iUesMsy8hX",
+   "tickers": [
+    "ADP"
+   ],
+   "themes": [],
+   "stance": {
+    "ADP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 873
+   }
+  },
+  {
+   "id": "2125735972436312363",
+   "url": "https://x.com/kpak82/status/2125735972436312363",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-25T23:38:44Z",
+   "created_at_ct": "2026-11-25T17:38:44-06:00",
+   "text": "$NVDA and... that was the bottom support. If you traded it, you banked +6%. \nNow you are officially a trader. https://t.co/v0493nbkA8 https://t.co/9QzVgR9Pmy",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "medium",
+     "reason": "trade result: bought the .618 Fib support bounce, banked +6% (exit, not a new call)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 52,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 9412
+   }
+  },
+  {
+   "id": "2125734893321597373",
+   "url": "https://x.com/JasonP138/status/2125734893321597373",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-25T23:34:27Z",
+   "created_at_ct": "2026-11-25T17:34:27-06:00",
+   "text": "@wellbredbaker It’s deep lol!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 59
+   }
+  },
+  {
+   "id": "2125734452328542474",
+   "url": "https://x.com/kpak82/status/2125734452328542474",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-25T23:32:42Z",
+   "created_at_ct": "2026-11-25T17:32:42-06:00",
+   "text": "My random free commentary better than some paid subs. I know. Go me 👨‍🌾👨‍🍳\n$SPCX went straight up +10% https://t.co/3WmUYFF0Z7 https://t.co/Eja2CWBlQC",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "medium",
+     "reason": "trade result: +10% bounce from trendline support it flagged (exit/brag)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 53,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7895
+   }
+  },
+  {
+   "id": "2125734073926840345",
+   "url": "https://x.com/ohiain/status/2125734073926840345",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T23:31:12Z",
+   "created_at_ct": "2026-11-25T17:31:12-06:00",
+   "text": "In this tape:\n\ngreen opens scare me.\n&amp;\nred opens excite me.\n\nmake of that what you will.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 122,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 11,
+    "impressions": 13880
+   }
+  },
+  {
+   "id": "2125713198296809839",
+   "url": "https://x.com/JC_ParetsX/status/2125713198296809839",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-25T22:08:14Z",
+   "created_at_ct": "2026-11-25T16:08:14-06:00",
+   "text": "@R1chardMaur1ce lol I didn't know this was the peak. Now I know I guess...",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1422
+   }
+  },
+  {
+   "id": "2125710949722267798",
+   "url": "https://x.com/JC_ParetsX/status/2125710949722267798",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-25T21:59:18Z",
+   "created_at_ct": "2026-11-25T15:59:18-06:00",
+   "text": "@JoelShackleton What even is that lol",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 393
+   }
+  },
+  {
+   "id": "2125709276324761817",
+   "url": "https://x.com/JC_ParetsX/status/2125709276324761817",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-25T21:52:39Z",
+   "created_at_ct": "2026-11-25T15:52:39-06:00",
+   "text": "Just for some perspective, the average stock in the S&amp;P500 is down 1% this month. The median stock is UP 1% in November. What do you think everyone is so upset about?",
+   "tickers": [
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 93,
+    "reposts": 6,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 13911
+   }
+  },
+  {
+   "id": "2125703634516431200",
+   "url": "https://x.com/3PeaksTrading/status/2125703634516431200",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T21:30:14Z",
+   "created_at_ct": "2026-11-25T15:30:14-06:00",
+   "text": "Big jump higher today for breadth helps the odds of the Zweig Breadth Thrust potential.\n\n10 EMA of NYSE Advancers up to 0.484 after today still plenty of time to get above 0.615 threshold by Dec 7th deadline. https://t.co/LaMg3IECAq",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 75,
+    "reposts": 6,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 11,
+    "impressions": 8633
+   }
+  }
+ ]
+}

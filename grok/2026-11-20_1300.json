@@ -1,0 +1,133 @@
+{
+ "scan_at_utc": "2026-11-20T19:00:00Z",
+ "scan_at_ct": "2026-11-20T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-20T18:00:00Z",
+  "until_utc": "2026-11-20T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2123852475233096181",
+   "url": "https://x.com/3PeaksTrading/status/2123852475233096181",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T18:54:24Z",
+   "created_at_ct": "2026-11-20T12:54:24-06:00",
+   "text": "$ANT bounce off 83 again.. crazy they opened it at 110 and shuoved it down retail's throat but 83 is the line in sand from here. \n\nStill seems overvalued to me but see how it acts next week with options listed",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [
+    "THEME_RETAIL"
+   ],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "bounced off 83 again (line in the sand) after opening at 110; still seems overvalued"
+    },
+    "THEME_RETAIL": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4716
+   }
+  },
+  {
+   "id": "2123845645245223314",
+   "url": "https://x.com/kpak82/status/2123845645245223314",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T18:27:15Z",
+   "created_at_ct": "2026-11-20T12:27:15-06:00",
+   "text": "$PLTR shared the Head and shoulders before the move.\nAnd then the bear flag.\n2 opportunities. Now fun is over. \nNeed to let things marinate before new setup appears. https://t.co/7vxmJWrjnj https://t.co/vK9bAGMLP7",
+   "tickers": [
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "PLTR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "head-and-shoulders then bear flag played out; waiting for new setup"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5965
+   }
+  },
+  {
+   "id": "2123839925975912461",
+   "url": "https://x.com/kpak82/status/2123839925975912461",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T18:04:32Z",
+   "created_at_ct": "2026-11-20T12:04:32-06:00",
+   "text": "$TSLA all out remaining half 5.08. Finished.\nIt can go without me now. https://t.co/vpG2rUKOeH",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5530
+   }
+  }
+ ]
+}

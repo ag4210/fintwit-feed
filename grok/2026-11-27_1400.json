@@ -1,0 +1,186 @@
+{
+ "scan_at_utc": "2026-11-27T20:00:00Z",
+ "scan_at_ct": "2026-11-27T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-27T19:00:00Z",
+  "until_utc": "2026-11-27T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 5,
+ "posts": [
+  {
+   "id": "2126405510174068936",
+   "url": "https://x.com/kpak82/status/2126405510174068936",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T19:59:14Z",
+   "created_at_ct": "2026-11-27T13:59:14-06:00",
+   "text": "For the ones that went over +100%, I should have sold half (take cost off) to manage risk but for the most part, I dont exit based off P&L but based off my short term targets/potential.\nIf a trade just started moving in my direction, I stay in and maximize the potential. I try not to bail b/c \"market fked me last time\"\nCant trade scared aka tilt.\nIn the end, there are only  2 outcomes from each trade: \n\nI took a strong setup with discipline, and I won. Grateful  to the market for letting me have this round.\nvs\nI took a strong setup but market just did not cooperate. I have no regrets.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 29,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7527
+   }
+  },
+  {
+   "id": "2126404923026026554",
+   "url": "https://x.com/JC_ParetsX/status/2126404923026026554",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T19:56:54Z",
+   "created_at_ct": "2026-11-27T13:56:54-06:00",
+   "text": "In this country shareholders are the number 1 priority. Companies need to do what's best for their shareholders. Otherwise shareholders will leave and allocate their assets to places that don't forget this common sense. As they should.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 103,
+    "reposts": 5,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 12378
+   }
+  },
+  {
+   "id": "2126403962836295815",
+   "url": "https://x.com/kpak82/status/2126403962836295815",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-27T19:53:06Z",
+   "created_at_ct": "2026-11-27T13:53:06-06:00",
+   "text": "$VIX fun fact wins.\nLikely close this month below 35\nUnless it rallies +47% on Monday. https://t.co/5w6UYBwqLU",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "VIX likely to close the month below 35 (historically fails to close above 35 monthly) unless it rallies 47% Monday"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3160
+   }
+  },
+  {
+   "id": "2126403568617865668",
+   "url": "https://x.com/kpak82/status/2126403568617865668",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T19:51:32Z",
+   "created_at_ct": "2026-11-27T13:51:32-06:00",
+   "text": "New users: up to $1,000 in Anthropic/$ANT stock based on initial deposit and holding period, up to $200 in trading coupons with a $100 deposit. Terms & Conditions apply. \nAny app images provided are not current and any securities shown are for illustrative purposes only and is not a recommendation.  \nSponsored content. Creator is paid by Moomoo Financial Inc. (MFI) and is not affiliated with MFI. \nSecurities offered through MFI, Member FINRA/SIPC.",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3513
+   }
+  },
+  {
+   "id": "2126403300681781632",
+   "url": "https://x.com/kpak82/status/2126403300681781632",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-27T19:50:28Z",
+   "created_at_ct": "2026-11-27T13:50:28-06:00",
+   "text": "I can’t watch $NVDA all day. Turns out I don’t have to. Custom Alerts on @moomoo tell me when the price, the volume or an indicator hits the level I set.\n\nNew users who deposit get up to $1,000 in ANT stock + up to $200 in trading coupons.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "promo",
+     "confidence": "low",
+     "reason": "broker promo, no stock call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3198
+   }
+  }
+ ]
+}

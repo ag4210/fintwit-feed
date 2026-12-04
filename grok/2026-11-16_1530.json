@@ -1,0 +1,204 @@
+{
+ "scan_at_utc": "2026-11-16T21:30:00Z",
+ "scan_at_ct": "2026-11-16T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-16T21:00:00Z",
+  "until_utc": "2026-11-16T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 5,
+ "posts": [
+  {
+   "id": "2122441844030345621",
+   "url": "https://x.com/kpak82/status/2122441844030345621",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T21:29:03Z",
+   "created_at_ct": "2026-11-16T15:29:03-06:00",
+   "text": "Market does not put in a major bottom (hopium some of you are smoking) when $AAPL and $BRK.A are at all time highs and just put in the first daily reversal.",
+   "tickers": [
+    "AAPL",
+    "BRK.A"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "BRK.A": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 165,
+    "reposts": 8,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 15,
+    "impressions": 12371
+   }
+  },
+  {
+   "id": "2122441806759768287",
+   "url": "https://x.com/kpak82/status/2122441806759768287",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T21:28:54Z",
+   "created_at_ct": "2026-11-16T15:28:54-06:00",
+   "text": "Market does not put in a major bottom (hopium some of you are smoking) when $AAPL and $BRK.A are at all time highs and just put in the first daily reversal.",
+   "tickers": [
+    "AAPL",
+    "BRK.A"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "BRK.A": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2856
+   }
+  },
+  {
+   "id": "2122441701570838575",
+   "url": "https://x.com/kpak82/status/2122441701570838575",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T21:28:29Z",
+   "created_at_ct": "2026-11-16T15:28:29-06:00",
+   "text": "Market does not put in a major bottom (hopium some of you are smoking) when $AAPL and $BKR.A are at all time highs and just put in the first daily reversal.",
+   "tickers": [
+    "AAPL",
+    "BKR.A"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "BKR.A": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3463
+   }
+  },
+  {
+   "id": "2122437092072415373",
+   "url": "https://x.com/kpak82/status/2122437092072415373",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T21:10:10Z",
+   "created_at_ct": "2026-11-16T15:10:10-06:00",
+   "text": "$VIX (daily) bullish breakout https://t.co/ojJBCBZFOF",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "daily bullish breakout"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 43,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 9760
+   }
+  },
+  {
+   "id": "2122434943435567382",
+   "url": "https://x.com/OptionsHawk/status/2122434943435567382",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-16T21:01:38Z",
+   "created_at_ct": "2026-11-16T15:01:38-06:00",
+   "text": "Why of course Druck bought $APP last Q",
+   "tickers": [
+    "APP"
+   ],
+   "themes": [],
+   "stance": {
+    "APP": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "low",
+     "reason": "Druckenmiller bought APP last quarter (13F)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 8453
+   }
+  }
+ ]
+}

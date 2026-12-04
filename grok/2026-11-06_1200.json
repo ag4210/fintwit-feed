@@ -1,0 +1,191 @@
+{
+ "scan_at_utc": "2026-11-06T18:00:00Z",
+ "scan_at_ct": "2026-11-06T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-06T17:00:00Z",
+  "until_utc": "2026-11-06T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 5,
+ "posts": [
+  {
+   "id": "2118760239558484190",
+   "url": "https://x.com/DrewsCapital/status/2118760239558484190",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-06T17:39:40Z",
+   "created_at_ct": "2026-11-06T11:39:40-06:00",
+   "text": "SK Telecom $SKM Anthropic stake owner sees 6050 January 2027 $30 ITM calls bought $2.85, $1.7M",
+   "tickers": [
+    "SKM"
+   ],
+   "themes": [],
+   "stance": {
+    "SKM": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "Anthropic stake owner; 6,050 Jan-2027 30 ITM calls bought ($1.7M)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 1707
+   }
+  },
+  {
+   "id": "2118759872007455114",
+   "url": "https://x.com/3PeaksTrading/status/2118759872007455114",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T17:38:12Z",
+   "created_at_ct": "2026-11-06T11:38:12-06:00",
+   "text": "Theres the sell program on $MSFT $ORCL news..",
+   "tickers": [
+    "MSFT",
+    "ORCL"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ORCL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 3,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5154
+   }
+  },
+  {
+   "id": "2118758750714507282",
+   "url": "https://x.com/JasonP138/status/2118758750714507282",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-06T17:33:45Z",
+   "created_at_ct": "2026-11-06T11:33:45-06:00",
+   "text": "$VNM https://t.co/6elEW1fP6s",
+   "tickers": [
+    "VNM"
+   ],
+   "themes": [],
+   "stance": {
+    "VNM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1612
+   }
+  },
+  {
+   "id": "2118756976641323375",
+   "url": "https://x.com/kpak82/status/2118756976641323375",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T17:26:42Z",
+   "created_at_ct": "2026-11-06T11:26:42-06:00",
+   "text": "When will $AAOI have an attractive long reversal setup?\nI would say start looking at the chart if and when price goes to $38-$40",
+   "tickers": [
+    "AAOI"
+   ],
+   "themes": [],
+   "stance": {
+    "AAOI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": 1,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 9269
+   }
+  },
+  {
+   "id": "2118753573177602195",
+   "url": "https://x.com/kpak82/status/2118753573177602195",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T17:13:11Z",
+   "created_at_ct": "2026-11-06T11:13:11-06:00",
+   "text": "$HOOD example where you realize that buying the random dip can be painful. https://t.co/N3rcd2Abnm https://t.co/sh1QM8hbP4",
+   "tickers": [
+    "HOOD"
+   ],
+   "themes": [],
+   "stance": {
+    "HOOD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 27,
+    "reposts": 2,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7222
+   }
+  }
+ ]
+}

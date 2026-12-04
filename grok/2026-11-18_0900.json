@@ -1,0 +1,355 @@
+{
+ "scan_at_utc": "2026-11-18T15:00:00Z",
+ "scan_at_ct": "2026-11-18T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-18T14:00:00Z",
+  "until_utc": "2026-11-18T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 9,
+ "posts": [
+  {
+   "id": "2123065298659991728",
+   "url": "https://x.com/alphatrends/status/2123065298659991728",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-18T14:46:26Z",
+   "created_at_ct": "2026-11-18T08:46:26-06:00",
+   "text": "Straight into the AVWAP from the YTD low for $NVDA  \n\nhttps://t.co/EtQpsoyjW1 https://t.co/yawSiCrQmC",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 103,
+    "reposts": 4,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 14,
+    "impressions": 18800
+   }
+  },
+  {
+   "id": "2123064735868588403",
+   "url": "https://x.com/3PeaksTrading/status/2123064735868588403",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T14:44:12Z",
+   "created_at_ct": "2026-11-18T08:44:12-06:00",
+   "text": "$TLT bonds back over 80 here as rates falling at least today is a good sign... now getting crude oil to sink lower too",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [
+    "THEME_ENERGY"
+   ],
+   "stance": {
+    "TLT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_ENERGY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3723
+   }
+  },
+  {
+   "id": "2123064553173049838",
+   "url": "https://x.com/3PeaksTrading/status/2123064553173049838",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T14:43:28Z",
+   "created_at_ct": "2026-11-18T08:43:28-06:00",
+   "text": "$AAPL strong like bull back over 355, has stayed so strong as a safer tech play",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "back over 355; safer tech play holding strong"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 3819
+   }
+  },
+  {
+   "id": "2123063417737257318",
+   "url": "https://x.com/3PeaksTrading/status/2123063417737257318",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T14:38:58Z",
+   "created_at_ct": "2026-11-18T08:38:58-06:00",
+   "text": "Neoclouds like $CRWV getting hit ahead of $ANT IPO",
+   "tickers": [
+    "ANT",
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4155
+   }
+  },
+  {
+   "id": "2123062537227022677",
+   "url": "https://x.com/3PeaksTrading/status/2123062537227022677",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T14:35:28Z",
+   "created_at_ct": "2026-11-18T08:35:28-06:00",
+   "text": "Great result for $NVDA premium sellers.. any strangles or iron condors are solid and most of these covered calls I sold should be max profit\n\nIf you are buying options with IV that high you should be jailed",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 4777
+   }
+  },
+  {
+   "id": "2123061594590703906",
+   "url": "https://x.com/3PeaksTrading/status/2123061594590703906",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T14:31:43Z",
+   "created_at_ct": "2026-11-18T08:31:43-06:00",
+   "text": "$MAGS showing some strength with Mag7 names higher early",
+   "tickers": [
+    "MAGS"
+   ],
+   "themes": [
+    "THEME_MAG7"
+   ],
+   "stance": {
+    "MAGS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_MAG7": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3695
+   }
+  },
+  {
+   "id": "2123061508221669490",
+   "url": "https://x.com/3PeaksTrading/status/2123061508221669490",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T14:31:22Z",
+   "created_at_ct": "2026-11-18T08:31:22-06:00",
+   "text": "$TSLA into 390 nearly on the opening  gap higher..",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3639
+   }
+  },
+  {
+   "id": "2123059115626991822",
+   "url": "https://x.com/3PeaksTrading/status/2123059115626991822",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T14:21:52Z",
+   "created_at_ct": "2026-11-18T08:21:52-06:00",
+   "text": "The Dow kicked Intel out for Nvidia in Nov 2024. Since the swap, Intel has gained 111%, while Nvidia is up just 5%. $INTC $NVDA https://t.co/youSiv2cow",
+   "tickers": [
+    "DIA",
+    "INTC",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "INTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "DIA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4472
+   }
+  },
+  {
+   "id": "2123058858075799591",
+   "url": "https://x.com/3PeaksTrading/status/2123058858075799591",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T14:20:50Z",
+   "created_at_ct": "2026-11-18T08:20:50-06:00",
+   "text": "2/4 📉 Returns since Dow inclusion:\n\n🟢 $AMZN: +47.6% (Feb 2024)\n\n🟢 $NVDA: +5.3% (Nov 2024)\n\n🔴 $SHW: −11.0% (Nov 2024)\n\n🔴 $GOOGL: −20.8% (Jun 2026)\n\nPrice returns, excluding dividends.",
+   "tickers": [
+    "AMZN",
+    "GOOGL",
+    "NVDA",
+    "SHW"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SHW": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "GOOGL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 706
+   }
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+{
+ "scan_at_utc": "2026-12-01T18:00:00Z",
+ "scan_at_ct": "2026-12-01T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-01T17:00:00Z",
+  "until_utc": "2026-12-01T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 17,
+ "posts": [
+  {
+   "id": "2127823203347415340",
+   "url": "https://x.com/3PeaksTrading/status/2127823203347415340",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T17:52:39Z",
+   "created_at_ct": "2026-12-01T11:52:39-06:00",
+   "text": "$AMZN flying on this https://t.co/JnLHTern3Z",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "medium",
+     "reason": "rallying on Ergo AI model and next-gen chip unveil"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2671
+   }
+  },
+  {
+   "id": "2127823050481787284",
+   "url": "https://x.com/3PeaksTrading/status/2127823050481787284",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T17:52:02Z",
+   "created_at_ct": "2026-12-01T11:52:02-06:00",
+   "text": "VIX December puts I bought a week too early now are in profit.. reason why options are so great as can define your risk based on debit paid when long premium and no stops needed.\n\nAmazing IV crush but was to be expected. They just waited til end of November to sell vol.",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3908
+   }
+  },
+  {
+   "id": "2127821643737337957",
+   "url": "https://x.com/gvstrader/status/2127821643737337957",
+   "handle": "gvstrader",
+   "name": "gvstrader",
+   "created_at": "2026-12-01T17:46:27Z",
+   "created_at_ct": "2026-12-01T11:46:27-06:00",
+   "text": "@AOTtrades $PANW a nice inside day thus far...",
+   "tickers": [
+    "PANW"
+   ],
+   "themes": [],
+   "stance": {
+    "PANW": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "inside day so far"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 37
+   }
+  },
+  {
+   "id": "2127821194045132956",
+   "url": "https://x.com/3PeaksTrading/status/2127821194045132956",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T17:44:40Z",
+   "created_at_ct": "2026-12-01T11:44:40-06:00",
+   "text": "@Mark_Lexus yes likely just playing the potential IV rise ahead of any news, still crazy to me",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 346
+   }
+  },
+  {
+   "id": "2127820615260524726",
+   "url": "https://x.com/3PeaksTrading/status/2127820615260524726",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T17:42:22Z",
+   "created_at_ct": "2026-12-01T11:42:22-06:00",
+   "text": "$ANT back above opening print of IPO day 111.50.. any dip back to AVWAP near 95 would be a nice re-entry point now https://t.co/pGhfKCfhyk",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "back above IPO-day opening print 111.50; dip to AVWAP near 95 a re-entry"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2347
+   }
+  },
+  {
+   "id": "2127819938031362489",
+   "url": "https://x.com/3PeaksTrading/status/2127819938031362489",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T17:39:40Z",
+   "created_at_ct": "2026-12-01T11:39:40-06:00",
+   "text": "Pretty amount of call buying today in February expiration in names like $PLTR $MSFT $COHR $GE plus a big Jan call buy in $META",
+   "tickers": [
+    "COHR",
+    "GE",
+    "META",
+    "MSFT",
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "PLTR": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "February call buying"
+    },
+    "MSFT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "February call buying"
+    },
+    "COHR": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "February call buying"
+    },
+    "GE": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "February call buying"
+    },
+    "META": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "large January call buy"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 2398
+   }
+  },
+  {
+   "id": "2127819619268227399",
+   "url": "https://x.com/kpak82/status/2127819619268227399",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T17:38:24Z",
+   "created_at_ct": "2026-12-01T11:38:24-06:00",
+   "text": "$VIX has a rare bullish signal today.\nGood chance it goes higher tomorrow.",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bullish",
+     "type": "signal",
+     "confidence": "medium",
+     "reason": "rare bullish VIX signal today; likely higher tomorrow"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 100,
+    "reposts": 3,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 7028
+   }
+  },
+  {
+   "id": "2127819446832210004",
+   "url": "https://x.com/3PeaksTrading/status/2127819446832210004",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T17:37:43Z",
+   "created_at_ct": "2026-12-01T11:37:43-06:00",
+   "text": "@NoelSmith seems a bit harsh",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 523
+   }
+  },
+  {
+   "id": "2127818627160420776",
+   "url": "https://x.com/alphatrends/status/2127818627160420776",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T17:34:28Z",
+   "created_at_ct": "2026-12-01T11:34:28-06:00",
+   "text": "@Nashrancher thank you Charles!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 900
+   }
+  },
+  {
+   "id": "2127816900402880516",
+   "url": "https://x.com/JasonP138/status/2127816900402880516",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-01T17:27:36Z",
+   "created_at_ct": "2026-12-01T11:27:36-06:00",
+   "text": "@ntomas67 🙏🏽",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 93
+   }
+  },
+  {
+   "id": "2127816835047538816",
+   "url": "https://x.com/kpak82/status/2127816835047538816",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T17:27:21Z",
+   "created_at_ct": "2026-12-01T11:27:21-06:00",
+   "text": "$IWM with this current push higher tagged daily 200ema.",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "neutral",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "push higher tagged the daily 200 EMA (resistance test)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4286
+   }
+  },
+  {
+   "id": "2127816782253846666",
+   "url": "https://x.com/3PeaksTrading/status/2127816782253846666",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T17:27:08Z",
+   "created_at_ct": "2026-12-01T11:27:08-06:00",
+   "text": "You can just feel the change of character in price action this week.. even today every dip getting bought up and the dips are more shallow. \n\nThats the effect or more stability as negative gamma reduces its hold on volatility. VIX now under 20",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 51,
+    "reposts": 4,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4987
+   }
+  },
+  {
+   "id": "2127815456043979202",
+   "url": "https://x.com/JasonP138/status/2127815456043979202",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-01T17:21:52Z",
+   "created_at_ct": "2026-12-01T11:21:52-06:00",
+   "text": "@capitalflows It’s a great word. Just people use it for hyperinflation.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 173
+   }
+  },
+  {
+   "id": "2127815273780589037",
+   "url": "https://x.com/kpak82/status/2127815273780589037",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-01T17:21:08Z",
+   "created_at_ct": "2026-12-01T11:21:08-06:00",
+   "text": "Rest in peace Alfred https://t.co/Uj2AqxEtFF https://t.co/YDAZ4pR1iI",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 96,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6345
+   }
+  },
+  {
+   "id": "2127814574623662173",
+   "url": "https://x.com/JasonP138/status/2127814574623662173",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-01T17:18:22Z",
+   "created_at_ct": "2026-12-01T11:18:22-06:00",
+   "text": "Thanks Nick! Been putting in a lot of work on the environment model lately. Not the most exciting thing for people to read. But it helps you make money lol. https://t.co/UriHvTnoCG",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1148
+   }
+  },
+  {
+   "id": "2127814220549062684",
+   "url": "https://x.com/JasonP138/status/2127814220549062684",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-01T17:16:57Z",
+   "created_at_ct": "2026-12-01T11:16:57-06:00",
+   "text": "@ntomas67 A break out would be weird and significant.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 46
+   }
+  },
+  {
+   "id": "2127810504848548035",
+   "url": "https://x.com/kpak82/status/2127810504848548035",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T17:02:11Z",
+   "created_at_ct": "2026-12-01T11:02:11-06:00",
+   "text": "$SPY $QQQ \nThe people telling you to stay long right now are people that either:\n1) missed ideal long entry at the bottom (entered days before actual bottom (got ass handed to them). Now finally seeing trade turn green - want more return for the trouble/abuse they took)\n\n2) or https://t.co/EF3wdVIChv https://t.co/fF4kbj8Irw",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "opinion",
+     "confidence": "medium",
+     "reason": "skeptical of staying long here after the bounce from support"
+    },
+    "QQQ": {
+     "stance": "bearish",
+     "type": "opinion",
+     "confidence": "medium",
+     "reason": "skeptical of staying long here after the bounce from support"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 64,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 8772
+   }
+  }
+ ]
+}

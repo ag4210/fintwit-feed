@@ -1,0 +1,699 @@
+{
+ "scan_at_utc": "2026-11-27T16:00:00Z",
+ "scan_at_ct": "2026-11-27T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-27T15:00:00Z",
+  "until_utc": "2026-11-27T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 20,
+ "posts": [
+  {
+   "id": "2126344692464046129",
+   "url": "https://x.com/JC_ParetsX/status/2126344692464046129",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T15:57:34Z",
+   "created_at_ct": "2026-11-27T09:57:34-06:00",
+   "text": "You think bringing back Jensen Huang was big. How about what bringing back old Uncle Herschel did for Cracker Barrel: https://t.co/AYa3DAGUO0",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 117,
+    "reposts": 7,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 11581
+   }
+  },
+  {
+   "id": "2126344287822770607",
+   "url": "https://x.com/DrewsCapital/status/2126344287822770607",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-27T15:55:58Z",
+   "created_at_ct": "2026-11-27T09:55:58-06:00",
+   "text": "$PINS also sees 1100 February 2027 $21 calls bought $2.44",
+   "tickers": [
+    "PINS"
+   ],
+   "themes": [],
+   "stance": {
+    "PINS": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "1,100 Feb 2027 $21 calls bought at $2.44"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 250
+   }
+  },
+  {
+   "id": "2126344266721198298",
+   "url": "https://x.com/3PeaksTrading/status/2126344266721198298",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T15:55:53Z",
+   "created_at_ct": "2026-11-27T09:55:53-06:00",
+   "text": "$QQQ back to 645 which is the first gamma resistance zone here but similar to SPX 7250 if can clear this above then 660 is next target based on current GEX in Nasdaq. \n\nAll negative gamma so volatility should be expected. And that neg gamma doesn't really flatten up much til 690 https://t.co/NDdOZGML0f",
+   "tickers": [
+    "QQQ",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "at 645 first gamma resistance; clear it and 660 is next GEX target; negative gamma = volatility"
+    },
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 2610
+   }
+  },
+  {
+   "id": "2126343177564983546",
+   "url": "https://x.com/JC_ParetsX/status/2126343177564983546",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T15:51:33Z",
+   "created_at_ct": "2026-11-27T09:51:33-06:00",
+   "text": "The equally-weighted Software index closed the month of August out at the highest levels in history. Since then, it's been flat for 3 months. Is that bearish? https://t.co/TNiYNebr0d",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 64,
+    "reposts": 6,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 9182
+   }
+  },
+  {
+   "id": "2126341515769438656",
+   "url": "https://x.com/3PeaksTrading/status/2126341515769438656",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T15:44:57Z",
+   "created_at_ct": "2026-11-27T09:44:57-06:00",
+   "text": "SPX gamma map still has path to 7500s as that is where negative gamma starts to flatten out. \n\nBut could easily overshoot to 7600 if something drives it like a headline into next week or FOMC. Not a prediction, just one scenario if this keeps squeezing into start of Dec https://t.co/gDaumaeSUK",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 57,
+    "reposts": 4,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 5803
+   }
+  },
+  {
+   "id": "2126340229133119588",
+   "url": "https://x.com/3PeaksTrading/status/2126340229133119588",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T15:39:50Z",
+   "created_at_ct": "2026-11-27T09:39:50-06:00",
+   "text": "SPX round tripper lol and right back to hgihs of morning now with that market breadth being the big signal earlier combined with gamma map.. you're welcome https://t.co/KcFAlbFaO9",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 36,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4632
+   }
+  },
+  {
+   "id": "2126339843697553471",
+   "url": "https://x.com/DrewsCapital/status/2126339843697553471",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-27T15:38:18Z",
+   "created_at_ct": "2026-11-27T09:38:18-06:00",
+   "text": "China Internet $KWEB strong sees 9950 February 2027 $23 calls bought $1.18, $1.1M, also 4500 February 2027 $22 calls bought $1.71, following news of China calling for its state backed national team to steady markets https://t.co/iWR4pWyrvT",
+   "tickers": [
+    "KWEB"
+   ],
+   "themes": [],
+   "stance": {
+    "KWEB": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "9,950 Feb 2027 $23 calls bought ($1.1M) + 4,500 Feb $22 calls, after China told national team to steady markets"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 381
+   }
+  },
+  {
+   "id": "2126339543628718261",
+   "url": "https://x.com/3PeaksTrading/status/2126339543628718261",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T15:37:07Z",
+   "created_at_ct": "2026-11-27T09:37:07-06:00",
+   "text": "$TSLA 400 print incoming",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no reason stated (400 print incoming)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2516
+   }
+  },
+  {
+   "id": "2126339334001529126",
+   "url": "https://x.com/3PeaksTrading/status/2126339334001529126",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T15:36:17Z",
+   "created_at_ct": "2026-11-27T09:36:17-06:00",
+   "text": "More $ANT call buyers today in January with size and also 900 February $80 short puts sold to open.\n\nIf they get this turd back over 100 it will drive buyers back into AI stocks into December imo.",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "size January call buyers plus 900 Feb $80 puts sold to open; reclaiming 100 would lift AI names"
+    },
+    "THEME_AI": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2613
+   }
+  },
+  {
+   "id": "2126338482700456428",
+   "url": "https://x.com/3PeaksTrading/status/2126338482700456428",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T15:32:54Z",
+   "created_at_ct": "2026-11-27T09:32:54-06:00",
+   "text": "The tug of war at SPX 7250 as it retests again from the low. \n\nLets see where they close today but breadth is strong.",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4194
+   }
+  },
+  {
+   "id": "2126338318946508955",
+   "url": "https://x.com/JC_ParetsX/status/2126338318946508955",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T15:32:15Z",
+   "created_at_ct": "2026-11-27T09:32:15-06:00",
+   "text": "You buying this Butterfly down here? https://t.co/iXdgsNWTyf",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 38,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 13,
+    "impressions": 9747
+   }
+  },
+  {
+   "id": "2126337046205837608",
+   "url": "https://x.com/3PeaksTrading/status/2126337046205837608",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T15:27:11Z",
+   "created_at_ct": "2026-11-27T09:27:11-06:00",
+   "text": "$TSLA very strong today after those early week call buys focused on April https://t.co/50V4KeYchx",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "strength after early-week April call buying"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2662
+   }
+  },
+  {
+   "id": "2126336577286926728",
+   "url": "https://x.com/3PeaksTrading/status/2126336577286926728",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T15:25:20Z",
+   "created_at_ct": "2026-11-27T09:25:20-06:00",
+   "text": "Now Nasdaq breadth chugging to highs.. they just trapped a new load of shorts into that downmove.\n\nVIX futures sinking back a bit now to 24",
+   "tickers": [
+    "QQQ",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 5570
+   }
+  },
+  {
+   "id": "2126335738736439391",
+   "url": "https://x.com/3PeaksTrading/status/2126335738736439391",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T15:22:00Z",
+   "created_at_ct": "2026-11-27T09:22:00-06:00",
+   "text": "$ANT back up to 90 from the 75 low this week.. and big call buying in December https://t.co/fAOtFtBzx5",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "big December call buying; bounced from 75 low to 90"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2733
+   }
+  },
+  {
+   "id": "2126335328050892918",
+   "url": "https://x.com/JC_ParetsX/status/2126335328050892918",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T15:20:22Z",
+   "created_at_ct": "2026-11-27T09:20:22-06:00",
+   "text": "I keep being told that inflation is a problem. The bond market keeps telling me those people are lying. https://t.co/TbOONt8UfR",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 296,
+    "reposts": 26,
+    "replies": 1,
+    "quotes": 4,
+    "bookmarks": 45,
+    "impressions": 14431
+   }
+  },
+  {
+   "id": "2126333458670645432",
+   "url": "https://x.com/JC_ParetsX/status/2126333458670645432",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T15:12:56Z",
+   "created_at_ct": "2026-11-27T09:12:56-06:00",
+   "text": "@PeterTrottier1 you think that's why gold keeps hitting new 52-week lows? because of high inflation? Crude oil at the same levels as it was 5 years ago, when deflation was the concern?",
+   "tickers": [],
+   "themes": [
+    "THEME_ENERGY"
+   ],
+   "stance": {
+    "THEME_ENERGY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1615
+   }
+  },
+  {
+   "id": "2126333407093538876",
+   "url": "https://x.com/DrewsCapital/status/2126333407093538876",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-27T15:12:44Z",
+   "created_at_ct": "2026-11-27T09:12:44-06:00",
+   "text": "Pinterest $PINS up 5% clearing the 200 day sees 4500 February 2027 $24 calls bought $1.24, OI check, also 1000 December $20.50 short puts open $1.15",
+   "tickers": [
+    "PINS"
+   ],
+   "themes": [],
+   "stance": {
+    "PINS": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "up 5% clearing the 200-day; 4,500 Feb 2027 $24 calls bought + 1,000 Dec $20.50 puts sold to open"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 459
+   }
+  },
+  {
+   "id": "2126332799485649186",
+   "url": "https://x.com/3PeaksTrading/status/2126332799485649186",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T15:10:19Z",
+   "created_at_ct": "2026-11-27T09:10:19-06:00",
+   "text": "Market breadth still on fire today here so this could squeeze back up to opening highs if they want to push it around into weekend https://t.co/2RZMog0v8l",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4232
+   }
+  },
+  {
+   "id": "2126330920366174536",
+   "url": "https://x.com/kpak82/status/2126330920366174536",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T15:02:51Z",
+   "created_at_ct": "2026-11-27T09:02:51-06:00",
+   "text": "@Starlinkreports @lemonana2008 https://t.co/S2PkiUv61F",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 446
+   }
+  },
+  {
+   "id": "2126330496657609043",
+   "url": "https://x.com/3PeaksTrading/status/2126330496657609043",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T15:01:10Z",
+   "created_at_ct": "2026-11-27T09:01:10-06:00",
+   "text": "$NVDA sellers above 150-155 so far not ideal on that gap up. Dragging QQQ's under 640 so far but many other Mag7 names green still",
+   "tickers": [
+    "NVDA",
+    "QQQ"
+   ],
+   "themes": [
+    "THEME_MAG7"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "sellers above 150-155 on the gap up"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_MAG7": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3082
+   }
+  }
+ ]
+}

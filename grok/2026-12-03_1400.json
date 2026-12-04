@@ -1,0 +1,343 @@
+{
+ "scan_at_utc": "2026-12-03T20:00:00Z",
+ "scan_at_ct": "2026-12-03T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-03T19:00:00Z",
+  "until_utc": "2026-12-03T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 10,
+ "posts": [
+  {
+   "id": "2128579632530325798",
+   "url": "https://x.com/OptionsHawk/status/2128579632530325798",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-03T19:58:26Z",
+   "created_at_ct": "2026-12-03T13:58:26-06:00",
+   "text": "Do we get a 2026 Santa Rally or do we get this... https://t.co/tOiRsb255I",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5358
+   }
+  },
+  {
+   "id": "2128578833540678120",
+   "url": "https://x.com/traderstewie/status/2128578833540678120",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T19:55:15Z",
+   "created_at_ct": "2026-12-03T13:55:15-06:00",
+   "text": "@minasha00 https://t.co/FSzoQGoBak",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 593
+   }
+  },
+  {
+   "id": "2128578723146596843",
+   "url": "https://x.com/traderstewie/status/2128578723146596843",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T19:54:49Z",
+   "created_at_ct": "2026-12-03T13:54:49-06:00",
+   "text": "@gmonday31 Much appreciated mate",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 615
+   }
+  },
+  {
+   "id": "2128578690284179621",
+   "url": "https://x.com/traderstewie/status/2128578690284179621",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T19:54:41Z",
+   "created_at_ct": "2026-12-03T13:54:41-06:00",
+   "text": "@minasha00 My pleasure",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 602
+   }
+  },
+  {
+   "id": "2128578579415933228",
+   "url": "https://x.com/gvstrader/status/2128578579415933228",
+   "handle": "gvstrader",
+   "name": "Gtrader",
+   "created_at": "2026-12-03T19:54:15Z",
+   "created_at_ct": "2026-12-03T13:54:15-06:00",
+   "text": "just wow! https://t.co/MLRIGOsCid",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 360
+   }
+  },
+  {
+   "id": "2128576581673312695",
+   "url": "https://x.com/traderstewie/status/2128576581673312695",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-03T19:46:18Z",
+   "created_at_ct": "2026-12-03T13:46:18-06:00",
+   "text": "$CRWV up over +25% since the highlighted 2b reversal pattern in last weekend's Charts Requests session... \n\nHit its 1st and 2nd targets! https://t.co/s5i2n7pTpe https://t.co/Hw0TSk9PZx",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "recap: +25% since 2B reversal, hit T1 and T2 (trade result)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 41,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 13263
+   }
+  },
+  {
+   "id": "2128575806381445174",
+   "url": "https://x.com/traderstewie/status/2128575806381445174",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-03T19:43:13Z",
+   "created_at_ct": "2026-12-03T13:43:13-06:00",
+   "text": "$AMD shot up a nice +14% since the highlighted 2B Reversal pattern during last weekend's Charts Requests session! https://t.co/y43L0V8DJR https://t.co/QZXZ05MiWT",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "recap: +14% since highlighted 2B reversal (trade result)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 32,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 12896
+   }
+  },
+  {
+   "id": "2128572996243861726",
+   "url": "https://x.com/kpak82/status/2128572996243861726",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T19:32:03Z",
+   "created_at_ct": "2026-12-03T13:32:03-06:00",
+   "text": "$SNDK (daily): parabolic +53% rally in 5 days into the 20ema/sma.\n\nIf you somehow decided to go long here (no setup, all FOMO) and somehow get paid/rewarded, \nyou traded short-term gratification in exchange for giving up any chance of surviving in the market long term. https://t.co/WJkrrZy5rJ",
+   "tickers": [
+    "SNDK",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "parabolic +53% in 5 days, far extended from 20 EMA/SMA; no setup, don't chase"
+    },
+    "SPY": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 33,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5240
+   }
+  },
+  {
+   "id": "2128571764221649271",
+   "url": "https://x.com/SunriseTrader/status/2128571764221649271",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T19:27:10Z",
+   "created_at_ct": "2026-12-03T13:27:10-06:00",
+   "text": "Thank you,\nMost times it doesn't mean a lot based on the names I trade. They often have low float. \n  If I find one with a high short interest and the setup is there it may mean the name will get a short squeeze and offer the opportunity for quick profit.  \n5-10% less potential\n10-20% elevated and worth watching\nAbove 20% Meaningful short-squeeze potential\n25%-30% Extreme\n35%+ over this is rare but does happen and can be highly explosive. \nThese are my numbers and thoughts I am sure many other traders have % and thoughts.  Just one tool in the trader tool box.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3732
+   }
+  },
+  {
+   "id": "2128570635333087334",
+   "url": "https://x.com/alphatrends/status/2128570635333087334",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-03T19:22:41Z",
+   "created_at_ct": "2026-12-03T13:22:41-06:00",
+   "text": "@SPYJared great chart Jared!",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 872
+   }
+  }
+ ]
+}

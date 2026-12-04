@@ -1,0 +1,358 @@
+{
+ "scan_at_utc": "2026-11-24T21:00:00Z",
+ "scan_at_ct": "2026-11-24T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-24T20:00:00Z",
+  "until_utc": "2026-11-24T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 10,
+ "posts": [
+  {
+   "id": "2125333238231237024",
+   "url": "https://x.com/kpak82/status/2125333238231237024",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T20:58:25Z",
+   "created_at_ct": "2026-11-24T14:58:25-06:00",
+   "text": "I alerted members Friday afternoon that $NVDA was at major supports on weekly and monthly timeframes.\nWhile most people panic, I chart and share relevant information that could make the uncertain stock market experience a little more manageable. https://t.co/ZfjuNOpQ2g",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap of Friday alert that it sat at weekly/monthly support, no new call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 43,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 8613
+   }
+  },
+  {
+   "id": "2125332079198306504",
+   "url": "https://x.com/3PeaksTrading/status/2125332079198306504",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T20:53:49Z",
+   "created_at_ct": "2026-11-24T14:53:49-06:00",
+   "text": "$ANT hammer candle today off 75.61 low print. Maybe 4 red candles is enough for now and bounce back setup in play now https://t.co/lVkJ9uhMxn",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "hammer candle off $75.61 low after 4 red candles, bounce setup in play"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3824
+   }
+  },
+  {
+   "id": "2125329336056381679",
+   "url": "https://x.com/DrewsCapital/status/2125329336056381679",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-24T20:42:55Z",
+   "created_at_ct": "2026-11-24T14:42:55-06:00",
+   "text": "Criteo $CRTO unusual 2300 December $22.50 calls bought $0.63, recent M&amp;A talk with AppLovin",
+   "tickers": [
+    "CRTO"
+   ],
+   "themes": [],
+   "stance": {
+    "CRTO": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "2,300 Dec $22.50 calls bought at $0.63 on recent M&A talk with AppLovin"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 642
+   }
+  },
+  {
+   "id": "2125329317571731796",
+   "url": "https://x.com/kpak82/status/2125329317571731796",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T20:42:50Z",
+   "created_at_ct": "2026-11-24T14:42:50-06:00",
+   "text": "$NVDA was up +38% yesterday. \nWe may never see a one day move like that by one of the top companies in the world ever in our lifetime.\n\nSo today's -8% (very gentle) pullback was absolutely necessary, meaning it could not possibly print another green day due to extreme intraday",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "pullback after +38% day framed as normal, no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 257,
+    "reposts": 5,
+    "replies": 17,
+    "quotes": 2,
+    "bookmarks": 24,
+    "impressions": 24996
+   }
+  },
+  {
+   "id": "2125328848845983767",
+   "url": "https://x.com/3PeaksTrading/status/2125328848845983767",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T20:40:58Z",
+   "created_at_ct": "2026-11-24T14:40:58-06:00",
+   "text": "$MU and $SNDK continue to look nasty. Ugly thing about the MU chart is that not much support til 450.\n\nIdeally market will rise with new leaders in the next up leg. Tends to be how things work. Which is why stock picking is hard and futile.",
+   "tickers": [
+    "MU",
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bearish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "chart looks nasty, little support until $450"
+    },
+    "SNDK": {
+     "stance": "bearish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "chart continues to look nasty with MU, AI memory names getting sold"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 46,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 7281
+   }
+  },
+  {
+   "id": "2125328667022897486",
+   "url": "https://x.com/SunriseTrader/status/2125328667022897486",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-24T20:40:15Z",
+   "created_at_ct": "2026-11-24T14:40:15-06:00",
+   "text": "$WMT moving up let it ride stops",
+   "tickers": [
+    "WMT"
+   ],
+   "themes": [],
+   "stance": {
+    "WMT": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "high",
+     "reason": "long and moving up, letting it ride with stops raised"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 5625
+   }
+  },
+  {
+   "id": "2125325515821289753",
+   "url": "https://x.com/SunriseTrader/status/2125325515821289753",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-24T20:27:44Z",
+   "created_at_ct": "2026-11-24T14:27:44-06:00",
+   "text": "$TGT longer time let it ride from $88 area moved up the stops with today's move higher",
+   "tickers": [
+    "TGT"
+   ],
+   "themes": [],
+   "stance": {
+    "TGT": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "high",
+     "reason": "long from $88 area, letting it ride, stops raised after today's move higher"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1384
+   }
+  },
+  {
+   "id": "2125323819971924285",
+   "url": "https://x.com/SunriseTrader/status/2125323819971924285",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-24T20:20:59Z",
+   "created_at_ct": "2026-11-24T14:20:59-06:00",
+   "text": "$SMH daily...High volatility chop with a bearish bias for now. Semi's still under pressure and not yet showing a recovery.  $400 continues as a level of importance.  Holdings at the bottom of the list were as of end of October https://t.co/ejG2yhsCPg",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bearish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "daily high-volatility chop with bearish bias, semis not recovering, $400 key level"
+    },
+    "THEME_SEMI": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1586
+   }
+  },
+  {
+   "id": "2125323422339354769",
+   "url": "https://x.com/kpak82/status/2125323422339354769",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T20:19:25Z",
+   "created_at_ct": "2026-11-24T14:19:25-06:00",
+   "text": "$NVDA puts out a long earnings report every quarter. You can save time from most of the reading. Earnings Hub on @moomoo puts expected vs. actual side by side and pulls out the key takeaways.\n\nNew users who deposit get up to $1,000 in ANT stock + up to $200 in trading coupons.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "promo",
+     "confidence": "low",
+     "reason": "broker promo, no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2847
+   }
+  },
+  {
+   "id": "2125321585490047192",
+   "url": "https://x.com/SunriseTrader/status/2125321585490047192",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-24T20:12:07Z",
+   "created_at_ct": "2026-11-24T14:12:07-06:00",
+   "text": "$SCHW sitting in a long base on the daily.",
+   "tickers": [
+    "SCHW"
+   ],
+   "themes": [],
+   "stance": {
+    "SCHW": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "sitting in a long daily base"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1764
+   }
+  }
+ ]
+}

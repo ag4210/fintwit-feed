@@ -1,0 +1,337 @@
+{
+ "scan_at_utc": "2026-11-24T18:00:00Z",
+ "scan_at_ct": "2026-11-24T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-24T17:00:00Z",
+  "until_utc": "2026-11-24T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2125284794305274288",
+   "url": "https://x.com/ohiain/status/2125284794305274288",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-24T17:45:55Z",
+   "created_at_ct": "2026-11-24T11:45:55-06:00",
+   "text": "There's been opportunity in retail/transportation if you've been looking beyond the beaten down growth names.\n\ncharts: $UPS, $WMT, $HD, $COST.\n\nthese names are turtles compared to what I typically trade.\n\nbut there's opportunity out there if you're willing to broaden scans!! https://t.co/fiXyIjlWIk",
+   "tickers": [
+    "COST",
+    "HD",
+    "UPS",
+    "WMT"
+   ],
+   "themes": [
+    "THEME_RETAIL"
+   ],
+   "stance": {
+    "UPS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "retail/transport opportunity beyond beaten-down growth"
+    },
+    "WMT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "retail/transport opportunity beyond beaten-down growth"
+    },
+    "HD": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "retail/transport opportunity beyond beaten-down growth"
+    },
+    "COST": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "retail/transport opportunity beyond beaten-down growth"
+    },
+    "THEME_RETAIL": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 3850
+   }
+  },
+  {
+   "id": "2125281734199857293",
+   "url": "https://x.com/SunriseTrader/status/2125281734199857293",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-24T17:33:45Z",
+   "created_at_ct": "2026-11-24T11:33:45-06:00",
+   "text": "$HUM daily upgrades today. https://t.co/TQFEJBLDyD",
+   "tickers": [
+    "HUM"
+   ],
+   "themes": [],
+   "stance": {
+    "HUM": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "analyst upgrades today"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2440
+   }
+  },
+  {
+   "id": "2125281629169971441",
+   "url": "https://x.com/ohiain/status/2125281629169971441",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-24T17:33:20Z",
+   "created_at_ct": "2026-11-24T11:33:20-06:00",
+   "text": "$RKT is showing early signs of a character change off the lows.\n\n...big move up on vol, low-vol PB into EMAs + increase in volume off the right V.\n\nA close &gt;&gt; the swing high AVWAP/200day would be a healthy sign.\n\nThis is the type of bottoming structure I look for.\n\nChart: $RKT. https://t.co/wkppP5yhw7",
+   "tickers": [
+    "RKT",
+    "V"
+   ],
+   "themes": [],
+   "stance": {
+    "RKT": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "bottoming structure: big up move on volume, low-vol pullback into EMAs; close over swing-high AVWAP/200-day confirms, targets 16.39/17.35"
+    },
+    "V": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 18,
+    "impressions": 3868
+   }
+  },
+  {
+   "id": "2125281115791565207",
+   "url": "https://x.com/3PeaksTrading/status/2125281115791565207",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T17:31:18Z",
+   "created_at_ct": "2026-11-24T11:31:18-06:00",
+   "text": "$VIX now red on the day... oh boy! Felt like that was coming",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX turned red on the day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 6299
+   }
+  },
+  {
+   "id": "2125281021944082667",
+   "url": "https://x.com/3PeaksTrading/status/2125281021944082667",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T17:30:56Z",
+   "created_at_ct": "2026-11-24T11:30:56-06:00",
+   "text": "took a bit more than year but buyout for $INSM done.. stovck was 68 when saw the big insider buying summer of 2025 https://t.co/MqGt0441f4",
+   "tickers": [
+    "INSM"
+   ],
+   "themes": [],
+   "stance": {
+    "INSM": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "buyout completed, trade result"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2377
+   }
+  },
+  {
+   "id": "2125276268539392451",
+   "url": "https://x.com/3PeaksTrading/status/2125276268539392451",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T17:12:02Z",
+   "created_at_ct": "2026-11-24T11:12:02-06:00",
+   "text": "$RSP and $IWM highs of day staying impressive here today.. if $QQQ gets above 642 then gets interesting for a broader market squeeze into tmrw",
+   "tickers": [
+    "IWM",
+    "QQQ",
+    "RSP"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "equal-weight holding highs of day"
+    },
+    "IWM": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "small caps holding highs of day"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "level",
+     "confidence": "low",
+     "reason": "above 642 would open a broader squeeze into tomorrow"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2689
+   }
+  },
+  {
+   "id": "2125276002662433118",
+   "url": "https://x.com/3PeaksTrading/status/2125276002662433118",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T17:10:59Z",
+   "created_at_ct": "2026-11-24T11:10:59-06:00",
+   "text": "The headlines today will say $NVDA is down 8% but also will likely forget to note its still up 25% on the week lol.. bottoms are processes sometimes.\n\nFwiw, think this stock will be stuck in a range between 150-200 for months with the upper end of that being a likely ceiling into",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "expects 150-200 range for months, 200 a ceiling"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3168
+   }
+  },
+  {
+   "id": "2125274030504841502",
+   "url": "https://x.com/ohiain/status/2125274030504841502",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-24T17:03:09Z",
+   "created_at_ct": "2026-11-24T11:03:09-06:00",
+   "text": "@SixSigmaCapital Interesting! it's cool to see how others see things... the weekly bearish engulfing candle close last week is a warning, but healthy to see $LLY back above 1400.\n\nIt will be fun to see how they close $XLV &amp; $LLY into the end of the week!",
+   "tickers": [
+    "LLY",
+    "XLV"
+   ],
+   "themes": [],
+   "stance": {
+    "LLY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "back above 1400 despite weekly bearish engulfing warning"
+    },
+    "XLV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "watching weekly close"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 350
+   }
+  }
+ ]
+}

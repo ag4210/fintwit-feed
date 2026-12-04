@@ -1,0 +1,101 @@
+{
+ "scan_at_utc": "2026-11-05T18:00:00Z",
+ "scan_at_ct": "2026-11-05T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-05T17:00:00Z",
+  "until_utc": "2026-11-05T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2118398974176698543",
+   "url": "https://x.com/3PeaksTrading/status/2118398974176698543",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T17:44:08Z",
+   "created_at_ct": "2026-11-05T11:44:08-06:00",
+   "text": "$IEF 10 yr bonds ETF with 20,000 Sept 2027 $98 calls bought at $0.79 for $1.6M... continue to look great",
+   "tickers": [
+    "IEF"
+   ],
+   "themes": [],
+   "stance": {
+    "IEF": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "20,000 Sep-2027 98 calls bought ($1.6M)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4531
+   }
+  },
+  {
+   "id": "2118397663049855144",
+   "url": "https://x.com/3PeaksTrading/status/2118397663049855144",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T17:38:55Z",
+   "created_at_ct": "2026-11-05T11:38:55-06:00",
+   "text": "$INTC buyer of 20,000 Sept 2027 $100 calls at $3.74 into this move\n\n$NVDA 29,000 March $210/230 call spreads also trading",
+   "tickers": [
+    "INTC",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "INTC": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 46,
+    "reposts": 4,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 14,
+    "impressions": 6938
+   }
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "scan_at_utc": "2026-11-12T21:00:00Z",
+ "scan_at_ct": "2026-11-12T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-12T20:00:00Z",
+  "until_utc": "2026-11-12T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 13,
+ "posts": [
+  {
+   "id": "2120984977689153796",
+   "url": "https://x.com/JasonP138/status/2120984977689153796",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-12T20:59:59Z",
+   "created_at_ct": "2026-11-12T14:59:59-06:00",
+   "text": "$NG_F https://t.co/wJcTIADj5c",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1445
+   }
+  },
+  {
+   "id": "2120984551644426613",
+   "url": "https://x.com/3PeaksTrading/status/2120984551644426613",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T20:58:17Z",
+   "created_at_ct": "2026-11-12T14:58:17-06:00",
+   "text": "$NVDA closing strong above 165 and big bull candle right off 150 support.. will be interesting how this trades into earnings next week and year end but great price action after washout",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "big bull candle off 150 support, closing above 165 after washout"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 34,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5099
+   }
+  },
+  {
+   "id": "2120984461093327033",
+   "url": "https://x.com/kpak82/status/2120984461093327033",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T20:57:56Z",
+   "created_at_ct": "2026-11-12T14:57:56-06:00",
+   "text": "$AAPL failed back below prior ATHs level. \nFailed breakout.",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "failed back below prior ATHs; failed breakout"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 0,
+    "replies": 10,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 8239
+   }
+  },
+  {
+   "id": "2120982992067936394",
+   "url": "https://x.com/SunriseTrader/status/2120982992067936394",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-12T20:52:05Z",
+   "created_at_ct": "2026-11-12T14:52:05-06:00",
+   "text": "$CME a small slice did sell from my let it rides.  made excellent coin.  Still own plenty of shares with variety of stops.",
+   "tickers": [
+    "CME"
+   ],
+   "themes": [],
+   "stance": {
+    "CME": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5106
+   }
+  },
+  {
+   "id": "2120981319681269911",
+   "url": "https://x.com/kpak82/status/2120981319681269911",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T20:45:27Z",
+   "created_at_ct": "2026-11-12T14:45:27-06:00",
+   "text": "$GOOGL (daily) there will be breakout traders entering this long setup.\nNo, I would not take it. High probability that it's a bull trap.\nCould I be wrong? Yes, of course but it's a weak setup imo. https://t.co/mmSrT2AINg",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 63,
+    "reposts": 0,
+    "replies": 9,
+    "quotes": 1,
+    "bookmarks": 9,
+    "impressions": 22484
+   }
+  },
+  {
+   "id": "2120978840461754733",
+   "url": "https://x.com/kpak82/status/2120978840461754733",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T20:35:36Z",
+   "created_at_ct": "2026-11-12T14:35:36-06:00",
+   "text": "$MAGS close below daily 5/9ema would be very bad.\nDo they hold it slightly above (more hope) or do they give us a clear bearish signal?",
+   "tickers": [
+    "MAGS"
+   ],
+   "themes": [],
+   "stance": {
+    "MAGS": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "watching close below daily 5/9 EMA"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 6673
+   }
+  },
+  {
+   "id": "2120977233598877954",
+   "url": "https://x.com/DrewsCapital/status/2120977233598877954",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-12T20:29:12Z",
+   "created_at_ct": "2026-11-12T14:29:12-06:00",
+   "text": "$TSLA at highs of day on the merger report, trying to move back over $400",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "at highs on the merger report, trying to retake $400"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 504
+   }
+  },
+  {
+   "id": "2120975877962072083",
+   "url": "https://x.com/3PeaksTrading/status/2120975877962072083",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T20:23:49Z",
+   "created_at_ct": "2026-11-12T14:23:49-06:00",
+   "text": "$TSLA hitting 400 key level now to highs on that merger headline..sweet rally since last week continues",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4482
+   }
+  },
+  {
+   "id": "2120975556242280688",
+   "url": "https://x.com/SunriseTrader/status/2120975556242280688",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-12T20:22:33Z",
+   "created_at_ct": "2026-11-12T14:22:33-06:00",
+   "text": "$TSLA $400 roll on deck",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5913
+   }
+  },
+  {
+   "id": "2120974644685734123",
+   "url": "https://x.com/SunriseTrader/status/2120974644685734123",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-12T20:18:55Z",
+   "created_at_ct": "2026-11-12T14:18:55-06:00",
+   "text": "$CME new highs have me up the stops also filled black on the daily has me inch the stop real tight on a slice",
+   "tickers": [
+    "CME"
+   ],
+   "themes": [],
+   "stance": {
+    "CME": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "new highs; raised stops"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5421
+   }
+  },
+  {
+   "id": "2120973535883764096",
+   "url": "https://x.com/SunriseTrader/status/2120973535883764096",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-12T20:14:31Z",
+   "created_at_ct": "2026-11-12T14:14:31-06:00",
+   "text": "Took a slice off potential temp top.  I have a variety of stops some tight, some not so much.  $AFL https://t.co/d8iasG0n6J",
+   "tickers": [
+    "AFL"
+   ],
+   "themes": [],
+   "stance": {
+    "AFL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4961
+   }
+  },
+  {
+   "id": "2120973486315471214",
+   "url": "https://x.com/kpak82/status/2120973486315471214",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T20:14:19Z",
+   "created_at_ct": "2026-11-12T14:14:19-06:00",
+   "text": "$DJI lol",
+   "tickers": [
+    "DJI"
+   ],
+   "themes": [],
+   "stance": {
+    "DJI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5816
+   }
+  },
+  {
+   "id": "2120972190975938827",
+   "url": "https://x.com/DrewsCapital/status/2120972190975938827",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-12T20:09:10Z",
+   "created_at_ct": "2026-11-12T14:09:10-06:00",
+   "text": "$TSLA $SPCX SPACEX-TESLA MERGER COULD BE ANNOUNCED AS EARLY AS DECEMBER",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "SpaceX-Tesla merger could be announced as early as December"
+    },
+    "SPCX": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "SpaceX-Tesla merger could be announced as early as December"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 4395
+   }
+  }
+ ]
+}

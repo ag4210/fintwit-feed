@@ -1,0 +1,162 @@
+{
+ "scan_at_utc": "2026-11-10T20:00:00Z",
+ "scan_at_ct": "2026-11-10T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-10T19:00:00Z",
+  "until_utc": "2026-11-10T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2120237343869383152",
+   "url": "https://x.com/traderstewie/status/2120237343869383152",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-10T19:29:09Z",
+   "created_at_ct": "2026-11-10T13:29:09-06:00",
+   "text": "$GDYN \n\n#18 on @IBDinvestors IBD Top 50 list! \n\nhttps://t.co/LR6NDu1r39\n\nOne of the rare few stocks that actually printed a PEG candle recently and continued to act well afterwards. Actually bull flagging quite nicely here. \n\nWorth watching \n\nTargets $15 to $16\n\n#IBDpartner https://t.co/quW1TT4no9",
+   "tickers": [
+    "GDYN"
+   ],
+   "themes": [],
+   "stance": {
+    "GDYN": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "medium",
+     "reason": "IBD Top 50 #18; held up after a power-earnings-gap candle, bull flag; targets $15-16"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 86,
+    "reposts": 8,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 28,
+    "impressions": 33479
+   }
+  },
+  {
+   "id": "2120236244399460689",
+   "url": "https://x.com/kpak82/status/2120236244399460689",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T19:24:47Z",
+   "created_at_ct": "2026-11-10T13:24:47-06:00",
+   "text": "$ARKK very serious reversal at a very important spot. Usually not a good sign for the market.",
+   "tickers": [
+    "ARKK",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "ARKK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 3,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 7324
+   }
+  },
+  {
+   "id": "2120235840337326099",
+   "url": "https://x.com/3PeaksTrading/status/2120235840337326099",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T19:23:11Z",
+   "created_at_ct": "2026-11-10T13:23:11-06:00",
+   "text": "$VIX is going to close red isn't it?\n\nGreat day for short premium trades overall https://t.co/3z4gLaS56k",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "closing red; short premium working"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4033
+   }
+  },
+  {
+   "id": "2120234710085611650",
+   "url": "https://x.com/kpak82/status/2120234710085611650",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T19:18:41Z",
+   "created_at_ct": "2026-11-10T13:18:41-06:00",
+   "text": "$NVDA bulls: https://t.co/oARgSWA8QT https://t.co/exMSq53mxv",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 44,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7869
+   }
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "scan_at_utc": "2026-11-10T19:00:00Z",
+ "scan_at_ct": "2026-11-10T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-10T18:00:00Z",
+  "until_utc": "2026-11-10T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2120225838339670104",
+   "url": "https://x.com/kpak82/status/2120225838339670104",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T18:43:26Z",
+   "created_at_ct": "2026-11-10T12:43:26-06:00",
+   "text": "$SMH When youre long semiconductor stocks and some guy on X posts a bear flag https://t.co/xTmRgkqrJV",
+   "tickers": [
+    "SMH",
+    "X"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "meme"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 92,
+    "reposts": 4,
+    "replies": 6,
+    "quotes": 2,
+    "bookmarks": 11,
+    "impressions": 20901
+   }
+  },
+  {
+   "id": "2120223846037180815",
+   "url": "https://x.com/3PeaksTrading/status/2120223846037180815",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T18:35:31Z",
+   "created_at_ct": "2026-11-10T12:35:31-06:00",
+   "text": "$SPY nice sneaky rally off that midday low.. noted that dealer hedging divergence really standing out. \n\nDoesnt mean we zoom higher into close but would not be caught short in the hole here \n\nStill very notable to me that VIX barely up today..",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "rally off midday low; dealer hedging divergence"
+    },
+    "VIX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 4,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 7394
+   }
+  },
+  {
+   "id": "2120223464414191628",
+   "url": "https://x.com/OptionsHawk/status/2120223464414191628",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-10T18:34:00Z",
+   "created_at_ct": "2026-11-10T12:34:00-06:00",
+   "text": "Semis $SMH 3500 June $400 short puts open for $25.45",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "3,500 June 400 puts sold to open"
+    },
+    "THEME_SEMI": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 3,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7203
+   }
+  }
+ ]
+}

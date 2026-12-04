@@ -1,0 +1,154 @@
+{
+ "scan_at_utc": "2026-11-20T21:00:00Z",
+ "scan_at_ct": "2026-11-20T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-20T20:00:00Z",
+  "until_utc": "2026-11-20T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2123881473866690813",
+   "url": "https://x.com/kpak82/status/2123881473866690813",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T20:49:37Z",
+   "created_at_ct": "2026-11-20T14:49:37-06:00",
+   "text": "$VIX is at major resistance. okie dokie",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 47,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6824
+   }
+  },
+  {
+   "id": "2123880114844762364",
+   "url": "https://x.com/kpak82/status/2123880114844762364",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T20:44:13Z",
+   "created_at_ct": "2026-11-20T14:44:13-06:00",
+   "text": "$VIX (daily) +49% yeap I called it 🥹 https://t.co/utyASzAt70",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6938
+   }
+  },
+  {
+   "id": "2123878149985648802",
+   "url": "https://x.com/gvstrader/status/2123878149985648802",
+   "handle": "gvstrader",
+   "name": "gvstrader",
+   "created_at": "2026-11-20T20:36:25Z",
+   "created_at_ct": "2026-11-20T14:36:25-06:00",
+   "text": "$VIX at the highest level since APR-2025",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 899
+   }
+  },
+  {
+   "id": "2123869973265436932",
+   "url": "https://x.com/kpak82/status/2123869973265436932",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T20:03:55Z",
+   "created_at_ct": "2026-11-20T14:03:55-06:00",
+   "text": "Manage to close $AAPL near breakeven after it dipped to -72% to .62 this morning. \nSometimes even the best setups dont cooperate. I would not short anything right now so Im glad to have the opportunity to get out and use the capital for a better situation/setup.\nGoing into next https://t.co/lIxwz2D9Nl https://t.co/QxvF7td51F",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6441
+   }
+  }
+ ]
+}

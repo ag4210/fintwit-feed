@@ -1,0 +1,107 @@
+{
+ "scan_at_utc": "2026-11-10T21:30:00Z",
+ "scan_at_ct": "2026-11-10T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-10T21:00:00Z",
+  "until_utc": "2026-11-10T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2120262777365483607",
+   "url": "https://x.com/3PeaksTrading/status/2120262777365483607",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T21:10:13Z",
+   "created_at_ct": "2026-11-10T15:10:13-06:00",
+   "text": "$CRWV good report there and guiding positive so pops to 54 and fading some now.. how it trades tmrw will be telling for AI group \n\nRevs $3.66 bln vs $3.54 bln\n\nSees FY26 revs $13.0-13.3 mln vs $12.82 bln; raises capex guidance to $37-$39 bln from $35-$39 bln",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5154
+   }
+  },
+  {
+   "id": "2120260680305762698",
+   "url": "https://x.com/3PeaksTrading/status/2120260680305762698",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T21:01:53Z",
+   "created_at_ct": "2026-11-10T15:01:53-06:00",
+   "text": "$SPX range day closing as a inside candle.. the premiums were ripe for selling early on and just waiting with stops in place.. 3 different IC's going out at max profit https://t.co/ucLxaoi7M8",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3854
+   }
+  }
+ ]
+}

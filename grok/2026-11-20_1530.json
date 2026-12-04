@@ -1,0 +1,147 @@
+{
+ "scan_at_utc": "2026-11-20T21:30:00Z",
+ "scan_at_ct": "2026-11-20T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-20T21:00:00Z",
+  "until_utc": "2026-11-20T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2123886784555696228",
+   "url": "https://x.com/ohiain/status/2123886784555696228",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-20T21:10:44Z",
+   "created_at_ct": "2026-11-20T15:10:44-06:00",
+   "text": "Mom thinks I'm coming home for quality family time.\n\nDad's asking when to buy, Grandma's worried about retirement, my uncle wants $NVDA advice, and my cousins wanna turn $500 into $50K.\n\nlittle does Mom know Thanksgiving dinner is about to become a hedge fund meeting this year!! https://t.co/tojwnCVooQ",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 150,
+    "reposts": 2,
+    "replies": 13,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 11202
+   }
+  },
+  {
+   "id": "2123885366960931084",
+   "url": "https://x.com/DrewsCapital/status/2123885366960931084",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-20T21:05:06Z",
+   "created_at_ct": "2026-11-20T15:05:06-06:00",
+   "text": "$CRWD $ZS CROWDSTRIKE IS SAID IN TALKS TO BUY CYBERSECURITY FIRM ZSCALER",
+   "tickers": [
+    "CRWD",
+    "ZS"
+   ],
+   "themes": [
+    "THEME_CYBER"
+   ],
+   "stance": {
+    "ZS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "CrowdStrike said to be in talks to buy Zscaler"
+    },
+    "CRWD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "acquirer in Zscaler talks"
+    },
+    "THEME_CYBER": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 2,
+    "bookmarks": 0,
+    "impressions": 1829
+   }
+  },
+  {
+   "id": "2123884354082353181",
+   "url": "https://x.com/kpak82/status/2123884354082353181",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T21:01:04Z",
+   "created_at_ct": "2026-11-20T15:01:04-06:00",
+   "text": "$SPY $QQQ Now everyone is scared. Anyone want to buy the dip now? :)\nMuch better place to do it than the last few days.",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "fear high; better place to buy the dip"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "fear high; better place to buy the dip"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 153,
+    "reposts": 0,
+    "replies": 16,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 12062
+   }
+  }
+ ]
+}

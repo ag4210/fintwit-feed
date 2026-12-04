@@ -1,0 +1,561 @@
+{
+ "scan_at_utc": "2026-11-27T15:00:00Z",
+ "scan_at_ct": "2026-11-27T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-27T14:00:00Z",
+  "until_utc": "2026-11-27T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 15,
+ "posts": [
+  {
+   "id": "2126330137314738512",
+   "url": "https://x.com/3PeaksTrading/status/2126330137314738512",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T14:59:44Z",
+   "created_at_ct": "2026-11-27T08:59:44-06:00",
+   "text": "@options_insight yea just hard for most retail folks",
+   "tickers": [],
+   "themes": [
+    "THEME_RETAIL"
+   ],
+   "stance": {
+    "THEME_RETAIL": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 462
+   }
+  },
+  {
+   "id": "2126327881852977563",
+   "url": "https://x.com/3PeaksTrading/status/2126327881852977563",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T14:50:46Z",
+   "created_at_ct": "2026-11-27T08:50:46-06:00",
+   "text": "NYSE breadth is 5 to 1 positive while Nasdaq fading more but still about 2 to 1 +\n\nGap filling partially but breadth staying strong overall could push things back higher by the midday close. \n\nAll about the 7250 line in sand on SPX into next week but above gives the bulls edge I",
+   "tickers": [
+    "QQQ",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5719
+   }
+  },
+  {
+   "id": "2126327617473147106",
+   "url": "https://x.com/kpak82/status/2126327617473147106",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T14:49:43Z",
+   "created_at_ct": "2026-11-27T08:49:43-06:00",
+   "text": "@lemonana2008 Robinhood and most brokers now allow premarket option trading https://t.co/zxat888XR2",
+   "tickers": [
+    "HOOD"
+   ],
+   "themes": [],
+   "stance": {
+    "HOOD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 538
+   }
+  },
+  {
+   "id": "2126327050395115584",
+   "url": "https://x.com/ohiain/status/2126327050395115584",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T14:47:28Z",
+   "created_at_ct": "2026-11-27T08:47:28-06:00",
+   "text": "@Venu_7_ similar concept, but loved your additional value. Happy 1/2 day, Venu!!\n\nhttps://t.co/J1CBa1bt4u",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2116
+   }
+  },
+  {
+   "id": "2126326608726487268",
+   "url": "https://x.com/3PeaksTrading/status/2126326608726487268",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T14:45:43Z",
+   "created_at_ct": "2026-11-27T08:45:43-06:00",
+   "text": "$TSLA relative strength staying at highs above 390 https://t.co/VMirPQHdII",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "relative strength holding at highs above 390"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3550
+   }
+  },
+  {
+   "id": "2126326589738906100",
+   "url": "https://x.com/ohiain/status/2126326589738906100",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T14:45:38Z",
+   "created_at_ct": "2026-11-27T08:45:38-06:00",
+   "text": "@Remzztrades ... meanwhile I'm out Black Friday shopping w/ the family, we are not the same, haha.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1758
+   }
+  },
+  {
+   "id": "2126326520310333718",
+   "url": "https://x.com/kpak82/status/2126326520310333718",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-27T14:45:22Z",
+   "created_at_ct": "2026-11-27T08:45:22-06:00",
+   "text": "$SPY $ES_F\nI called out the exit at the exact lower high top 5min candle 😅\nThat's why you set an approximate target and take your profits when target is met. Never get too greedy. https://t.co/Y0Zi1WPguk https://t.co/pwyNsSFofJ",
+   "tickers": [
+    "F",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "high",
+     "reason": "exit called at the lower-high 5-min top; trade closed"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 49,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 6986
+   }
+  },
+  {
+   "id": "2126326263971520735",
+   "url": "https://x.com/3PeaksTrading/status/2126326263971520735",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T14:44:21Z",
+   "created_at_ct": "2026-11-27T08:44:21-06:00",
+   "text": "Everything between 7200-7350 is pure negative gamma so price can move freely around that range both up and down.. seeing how that works in a low volume session. \n\nCan just as easily see SPX fly back up to 7300 today too with breadth very strong to start day.. just getting gap https://t.co/67bcmt5NGE",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 10741
+   }
+  },
+  {
+   "id": "2126324566872191044",
+   "url": "https://x.com/3PeaksTrading/status/2126324566872191044",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T14:37:36Z",
+   "created_at_ct": "2026-11-27T08:37:36-06:00",
+   "text": "SPX retesting 7250 from above and some natural profit taking off those highs. Still elevated VIX curve as noted so have to expect two sided action but the tell will be if this fade off highs gets bought\n\nQQQ up to 650 overnight from 610 two days ago is wild",
+   "tickers": [
+    "QQQ",
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "VIX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4917
+   }
+  },
+  {
+   "id": "2126321831917289671",
+   "url": "https://x.com/kpak82/status/2126321831917289671",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T14:26:44Z",
+   "created_at_ct": "2026-11-27T08:26:44-06:00",
+   "text": "Good exit is like an extra win. Few understand.\nIf you let a +180% win into a +80% exit that's one position that you lost.\nAnd if you let the +180% turn into a total loss, that's like losing 3 positions that you could have save for another few rounds.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 59,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 14834
+   }
+  },
+  {
+   "id": "2126321761864294427",
+   "url": "https://x.com/3PeaksTrading/status/2126321761864294427",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T14:26:27Z",
+   "created_at_ct": "2026-11-27T08:26:27-06:00",
+   "text": "$ES_F hourly high up at 7343 and small fade so far from that volume profile zone with 7360's the bigger POC this week. \n\nShort session today pricing in a SPX move of +/- 55 points rest of day which is still sizeable. \n\nThese short day low volume days can often get pushed around https://t.co/HFYxC7JbQr",
+   "tickers": [
+    "F",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3295
+   }
+  },
+  {
+   "id": "2126320981514051838",
+   "url": "https://x.com/ohiain/status/2126320981514051838",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T14:23:21Z",
+   "created_at_ct": "2026-11-27T08:23:21-06:00",
+   "text": "@Stnxbt great post, Stein!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 516
+   }
+  },
+  {
+   "id": "2126319089463468344",
+   "url": "https://x.com/3PeaksTrading/status/2126319089463468344",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T14:15:50Z",
+   "created_at_ct": "2026-11-27T08:15:50-06:00",
+   "text": "Awesome rally up overnight in many asset classes but especially Nasdaq. This should have been expected with the holiday week but the path has been bumpy no doubt due to implied vols inverted\n\nWorth noting VIX futures curve still inverted and need to watch into next week but this rally can keep going if wants based on negative gamma in play",
+   "tickers": [
+    "QQQ",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4818
+   }
+  },
+  {
+   "id": "2126318081647759557",
+   "url": "https://x.com/3PeaksTrading/status/2126318081647759557",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T14:11:50Z",
+   "created_at_ct": "2026-11-27T08:11:50-06:00",
+   "text": "@SwetalP41290270 TD in first game but yes all at end is amazing",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 195
+   }
+  },
+  {
+   "id": "2126317794069491774",
+   "url": "https://x.com/DrewsCapital/status/2126317794069491774",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-27T14:10:41Z",
+   "created_at_ct": "2026-11-27T08:10:41-06:00",
+   "text": "$BBD and $XP up 22% premarket, $NU up 12%, after Lula picked Bradesco's chairman Luiz Carlos Trabuco as finance minister. \n\nChina's pushing its \"national team\" to step in and steady stocks too, Shanghai closed up 3.7%.",
+   "tickers": [
+    "BBD",
+    "NU",
+    "XP"
+   ],
+   "themes": [],
+   "stance": {
+    "BBD": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "up 22% premarket on Lula naming Bradesco chairman finance minister; news relay"
+    },
+    "XP": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "up 22% premarket on Brazil finance-minister pick; news relay"
+    },
+    "NU": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "up 12% premarket on Brazil finance-minister pick; news relay"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 784
+   }
+  }
+ ]
+}

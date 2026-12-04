@@ -1,0 +1,689 @@
+{
+ "scan_at_utc": "2026-12-01T21:00:00Z",
+ "scan_at_ct": "2026-12-01T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-01T20:00:00Z",
+  "until_utc": "2026-12-01T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 20,
+ "posts": [
+  {
+   "id": "2127869950539042865",
+   "url": "https://x.com/3PeaksTrading/status/2127869950539042865",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T20:58:24Z",
+   "created_at_ct": "2026-12-01T14:58:24-06:00",
+   "text": "$SNDK strong close +4.5% and $MU +6%",
+   "tickers": [
+    "MU",
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "strong close +6%"
+    },
+    "SNDK": {
+     "stance": "bullish",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "strong close +4.5%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3782
+   }
+  },
+  {
+   "id": "2127869844863533267",
+   "url": "https://x.com/3PeaksTrading/status/2127869844863533267",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T20:57:59Z",
+   "created_at_ct": "2026-12-01T14:57:59-06:00",
+   "text": "Awesome close here around 7405-10 for our iron fly play late in day we added on SPX!",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3827
+   }
+  },
+  {
+   "id": "2127869240321699932",
+   "url": "https://x.com/SunriseTrader/status/2127869240321699932",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T20:55:35Z",
+   "created_at_ct": "2026-12-01T14:55:35-06:00",
+   "text": "@theoptpremium WTG",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 125
+   }
+  },
+  {
+   "id": "2127868597146128718",
+   "url": "https://x.com/SunriseTrader/status/2127868597146128718",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T20:53:02Z",
+   "created_at_ct": "2026-12-01T14:53:02-06:00",
+   "text": "@fundmyfund Ty for this chart/info.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 145
+   }
+  },
+  {
+   "id": "2127868012900581717",
+   "url": "https://x.com/SunriseTrader/status/2127868012900581717",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T20:50:42Z",
+   "created_at_ct": "2026-12-01T14:50:42-06:00",
+   "text": "Trade the size where conviction in your process is not questioned.  Your eyes see it, your brain knows it and your hands do the work.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5359
+   }
+  },
+  {
+   "id": "2127867447630090742",
+   "url": "https://x.com/SunriseTrader/status/2127867447630090742",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T20:48:28Z",
+   "created_at_ct": "2026-12-01T14:48:28-06:00",
+   "text": "So many charts on 4th day up makes new entry much harder.  Day one reversal day, day 2 confirmation, day 3 follow thru and day 4 more upside.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "high"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5364
+   }
+  },
+  {
+   "id": "2127865629663510855",
+   "url": "https://x.com/alphatrends/status/2127865629663510855",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-12-01T20:41:14Z",
+   "created_at_ct": "2026-12-01T14:41:14-06:00",
+   "text": "From @traderTVLIVE today\n\n$WMT $IREN $ANT $DCTH $GOOGL poetry readings and more\n\nthanks @tradertvshawn and @tradertvneal https://t.co/7kxEoZHyEm",
+   "tickers": [
+    "ANT",
+    "DCTH",
+    "GOOGL",
+    "IREN",
+    "WMT"
+   ],
+   "themes": [],
+   "stance": {
+    "WMT": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "IREN": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "ANT": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "DCTH": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "GOOGL": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3926
+   }
+  },
+  {
+   "id": "2127864894800462120",
+   "url": "https://x.com/alphatrends/status/2127864894800462120",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T20:38:19Z",
+   "created_at_ct": "2026-12-01T14:38:19-06:00",
+   "text": "@alphacharts365 thank you Jack",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1054
+   }
+  },
+  {
+   "id": "2127863473556402194",
+   "url": "https://x.com/3PeaksTrading/status/2127863473556402194",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T20:32:40Z",
+   "created_at_ct": "2026-12-01T14:32:40-06:00",
+   "text": "$TQQQ buyer of 2000 January 2029 $69 calls at $14.51 for $3M\n\n🧐",
+   "tickers": [
+    "TQQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "TQQQ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "2,000 Jan 2029 $69 calls bought at $14.51 for $3M"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 1640
+   }
+  },
+  {
+   "id": "2127861931235291172",
+   "url": "https://x.com/DrewsCapital/status/2127861931235291172",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-01T20:26:32Z",
+   "created_at_ct": "2026-12-01T14:26:32-06:00",
+   "text": "$PINS jumps to highs of the day",
+   "tickers": [
+    "PINS"
+   ],
+   "themes": [],
+   "stance": {
+    "PINS": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "jumps to highs of the day"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 208
+   }
+  },
+  {
+   "id": "2127861653475889653",
+   "url": "https://x.com/3PeaksTrading/status/2127861653475889653",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T20:25:26Z",
+   "created_at_ct": "2026-12-01T14:25:26-06:00",
+   "text": "$VIX futures vaporized, you gotta love it https://t.co/oycd0W8Dll",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "market",
+     "confidence": "medium",
+     "reason": "VIX futures collapsing (volatility crush)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 2057
+   }
+  },
+  {
+   "id": "2127861148519432270",
+   "url": "https://x.com/DefenseTrades/status/2127861148519432270",
+   "handle": "DefenseTrades",
+   "name": "Ice Cream Capital",
+   "created_at": "2026-12-01T20:23:26Z",
+   "created_at_ct": "2026-12-01T14:23:26-06:00",
+   "text": "@algoflows Bedrock, more like Bedcrock, amiright?",
+   "tickers": [],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 39
+   }
+  },
+  {
+   "id": "2127860776744739081",
+   "url": "https://x.com/ohiain/status/2127860776744739081",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T20:21:57Z",
+   "created_at_ct": "2026-12-01T14:21:57-06:00",
+   "text": "I buy the reaction, not the retracement.\n\nin other words... I don't buy the pullback. I buy the strength after the PB.\n\nhuge freakin' difference bc I have no interest in guessing where sellers will exhaust themselves. I like to be wrong cheaply &amp; quickly.\n\nbookmark this post! https://t.co/707eclf72g",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 418,
+    "reposts": 38,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 523,
+    "impressions": 30473
+   }
+  },
+  {
+   "id": "2127859365004640691",
+   "url": "https://x.com/ohiain/status/2127859365004640691",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T20:16:20Z",
+   "created_at_ct": "2026-12-01T14:16:20-06:00",
+   "text": "@RealSimpleAriel https://t.co/SOPZkNo1Rv",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1203
+   }
+  },
+  {
+   "id": "2127859130321051689",
+   "url": "https://x.com/alphatrends/status/2127859130321051689",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T20:15:25Z",
+   "created_at_ct": "2026-12-01T14:15:25-06:00",
+   "text": "@alphacharts365 👊 https://t.co/rPljC9j7iQ",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 44,
+    "reposts": 3,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 15,
+    "impressions": 4846
+   }
+  },
+  {
+   "id": "2127859109630550065",
+   "url": "https://x.com/3PeaksTrading/status/2127859109630550065",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T20:15:20Z",
+   "created_at_ct": "2026-12-01T14:15:20-06:00",
+   "text": "@mrtoptick @optionsbbq very accurate lol",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 261
+   }
+  },
+  {
+   "id": "2127858258660782527",
+   "url": "https://x.com/kpak82/status/2127858258660782527",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T20:11:57Z",
+   "created_at_ct": "2026-12-01T14:11:57-06:00",
+   "text": "Likely going to see lot of people entering $META long today.\nClosing above daily 5/9/20/50/200ema. \nHigh risk of being a bull trap.",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "close above daily 5/9/20/50/200 EMAs flagged as high risk of a bull trap"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4041
+   }
+  },
+  {
+   "id": "2127857486619160717",
+   "url": "https://x.com/ohiain/status/2127857486619160717",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T20:08:53Z",
+   "created_at_ct": "2026-12-01T14:08:53-06:00",
+   "text": "It means to me entering as close to a meaningful risk pivot as possible (9/21EMA, prior low, etc.) after price has compressed + volatility has contracted. I want to give myself the most upside potential while being able to prove myself wrong quickly & cheaply. This isn't gospel, btw!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 464
+   }
+  },
+  {
+   "id": "2127856944337572154",
+   "url": "https://x.com/ohiain/status/2127856944337572154",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T20:06:43Z",
+   "created_at_ct": "2026-12-01T14:06:43-06:00",
+   "text": "@RealSimpleAriel really well written post here, more eyes need to see it!",
+   "tickers": [
+    "ARKK"
+   ],
+   "themes": [],
+   "stance": {
+    "ARKK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2082
+   }
+  },
+  {
+   "id": "2127855582648443003",
+   "url": "https://x.com/ohiain/status/2127855582648443003",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-12-01T20:01:19Z",
+   "created_at_ct": "2026-12-01T14:01:19-06:00",
+   "text": "This is a must-read from @RealSimpleAriel ^!!\n\nI always tell myself setups, setups, setups.\n\nI don't care if $QQQ & $SPY rip to ATHs. If the individual stocks aren't presenting constructive setups with favorable risk/reward, I'm not taking a single trade. I see all the time that people are more concerned with where the indices are going that they've completely forgotten to ask whether there's anything actually worth buying TIGHT.\n\nI don't chase 3-4 day extensions off lows... this took me years to develop that level of restraint.\n\n\"buying tight\" is something I consider before taking any entry on a stock.",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "opinion",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "opinion",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 43,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 14,
+    "impressions": 4100
+   }
+  }
+ ]
+}

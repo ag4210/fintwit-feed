@@ -1,0 +1,134 @@
+{
+ "scan_at_utc": "2026-11-24T16:00:00Z",
+ "scan_at_ct": "2026-11-24T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-24T15:00:00Z",
+  "until_utc": "2026-11-24T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2125256171770839156",
+   "url": "https://x.com/3PeaksTrading/status/2125256171770839156",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T15:52:11Z",
+   "created_at_ct": "2026-11-24T09:52:11-06:00",
+   "text": "$TLT into 82 now up about 5 pts on that bounce play from oversold low recently. \n\nTempting to take another tier of profits there as was really just a snapback play for me (which no one liked lol) reminds me of stocks currently.",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "taking more profit on oversold snapback into 82, an exit not a call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 2764
+   }
+  },
+  {
+   "id": "2125245514157637838",
+   "url": "https://x.com/3PeaksTrading/status/2125245514157637838",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T15:09:50Z",
+   "created_at_ct": "2026-11-24T09:09:50-06:00",
+   "text": "$SPY tapped daily value area at 721 and faded so far right from where it should as a first test. \n\n$QQQ the laggard today so will be hard to get a full retrace higher if that holds under 640. \n\nBifurcated day so far with Tech weak but Small caps and Dow stronger\n\nEvery hourly",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "tapped daily value area at 721 and faded on first test"
+    },
+    "QQQ": {
+     "stance": "bearish",
+     "type": "levels",
+     "confidence": "low",
+     "reason": "tech laggard; holding under 640 makes a full retrace hard"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3737
+   }
+  },
+  {
+   "id": "2125243609276637395",
+   "url": "https://x.com/3PeaksTrading/status/2125243609276637395",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T15:02:16Z",
+   "created_at_ct": "2026-11-24T09:02:16-06:00",
+   "text": "Monday was a day to sell calls.. covered or credit spreads.. it was opportunity to overwrite. \n\nEven just the $QQQ covered calls I sold up at 740 strike were offering $6 of premium.. \n\nGladly will take that vs shares I would not mind being called away 100 pts higher in Feb. https://t.co/CXjiGAPZpB",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "options",
+     "confidence": "low",
+     "reason": "sold 740 covered calls to overwrite on Monday's rally, income not direction"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3155
+   }
+  }
+ ]
+}

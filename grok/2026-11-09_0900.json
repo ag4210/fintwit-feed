@@ -1,0 +1,560 @@
+{
+ "scan_at_utc": "2026-11-09T15:00:00Z",
+ "scan_at_ct": "2026-11-09T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-09T14:00:00Z",
+  "until_utc": "2026-11-09T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 15,
+ "posts": [
+  {
+   "id": "2119806921066893816",
+   "url": "https://x.com/3PeaksTrading/status/2119806921066893816",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:58:48Z",
+   "created_at_ct": "2026-11-09T08:58:48-06:00",
+   "text": "CPI/PPI this week as key events but also earnings from the neoclouds $CRWV $NBIS plus $AMAT $CSCO should be important.",
+   "tickers": [
+    "AMAT",
+    "CRWV",
+    "CSCO",
+    "NBIS"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "NBIS": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "AMAT": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "CSCO": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3933
+   }
+  },
+  {
+   "id": "2119805900605325761",
+   "url": "https://x.com/JMVala_Trades/status/2119805900605325761",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-09T14:54:45Z",
+   "created_at_ct": "2026-11-09T08:54:45-06:00",
+   "text": "$NQ_F Resistance 1 test. https://t.co/ode5pLHO8c https://t.co/me3uDzPJXs",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 936
+   }
+  },
+  {
+   "id": "2119805768220164389",
+   "url": "https://x.com/ohiain/status/2119805768220164389",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-09T14:54:13Z",
+   "created_at_ct": "2026-11-09T08:54:13-06:00",
+   "text": "@ZaStocks Nobody knows, but that ORB entry off 170 this AM on $NVDA was a buttah. tight spot here, lets see how she closes today.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1130
+   }
+  },
+  {
+   "id": "2119805301972967487",
+   "url": "https://x.com/kpak82/status/2119805301972967487",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T14:52:22Z",
+   "created_at_ct": "2026-11-09T08:52:22-06:00",
+   "text": "$AMZN said F U to anyone that shorted the bearish engulfing reversal last week on the failed breakout.\nPushed it above that candle and into news highs to load more into the bus.",
+   "tickers": [
+    "AMZN",
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "squeezed shorts above bearish engulfing to new highs"
+    },
+    "F": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 11488
+   }
+  },
+  {
+   "id": "2119804438886088844",
+   "url": "https://x.com/3PeaksTrading/status/2119804438886088844",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:48:56Z",
+   "created_at_ct": "2026-11-09T08:48:56-06:00",
+   "text": "Both $SPCX and $TSLA up 5% on day now and well off those lows last week when liquidations gave you good prices",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "up 5%, off liquidation lows"
+    },
+    "TSLA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "up 5%, off liquidation lows"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3732
+   }
+  },
+  {
+   "id": "2119804123860353428",
+   "url": "https://x.com/3PeaksTrading/status/2119804123860353428",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:47:41Z",
+   "created_at_ct": "2026-11-09T08:47:41-06:00",
+   "text": "Pretty wild that $NVDA in 170s just because the CEO cant zip up his pants.. \n\nbut some big levels to hold at 170 which is near April lows. Otherwise would have room to 150 and not good for market",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4428
+   }
+  },
+  {
+   "id": "2119802576925577541",
+   "url": "https://x.com/3PeaksTrading/status/2119802576925577541",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:41:33Z",
+   "created_at_ct": "2026-11-09T08:41:33-06:00",
+   "text": "$TSLA over 30 points off last weeks capitulation low.. after some clever call buyers last Friday! https://t.co/TmmCkQjwIC",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "30 points off capitulation low after call buyers"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3624
+   }
+  },
+  {
+   "id": "2119802113333325943",
+   "url": "https://x.com/3PeaksTrading/status/2119802113333325943",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:39:42Z",
+   "created_at_ct": "2026-11-09T08:39:42-06:00",
+   "text": "Closed out $ETHA puts for 50% gain over weekend after posted idea for X subs Friday, not too bad for first time playing ETHA in months https://t.co/0S8NnzYMO6",
+   "tickers": [
+    "ETHA",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "ETHA": {
+     "stance": "bullish",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "closed short puts for 50%"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3434
+   }
+  },
+  {
+   "id": "2119802062565437664",
+   "url": "https://x.com/DrewsCapital/status/2119802062565437664",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-09T14:39:30Z",
+   "created_at_ct": "2026-11-09T08:39:30-06:00",
+   "text": "$CAT up 4% after the reports of a $3.4B Anthropic order for Caterpillar gas generators",
+   "tickers": [
+    "CAT"
+   ],
+   "themes": [],
+   "stance": {
+    "CAT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "reported $3.4B Anthropic order for Caterpillar gas generators"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1060
+   }
+  },
+  {
+   "id": "2119801672587514044",
+   "url": "https://x.com/3PeaksTrading/status/2119801672587514044",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:37:57Z",
+   "created_at_ct": "2026-11-09T08:37:57-06:00",
+   "text": "Very nice opening range surge for $QQQ into 668 now.. seeing that negative gamma fuel upside and now alot of MAG7 names higher besides NVDA",
+   "tickers": [
+    "NVDA",
+    "QQQ"
+   ],
+   "themes": [
+    "THEME_MAG7"
+   ],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "opening range surge on negative gamma fuel"
+    },
+    "NVDA": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_MAG7": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3822
+   }
+  },
+  {
+   "id": "2119800182942650828",
+   "url": "https://x.com/3PeaksTrading/status/2119800182942650828",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:32:02Z",
+   "created_at_ct": "2026-11-09T08:32:02-06:00",
+   "text": "$AMZN and $AAPL just so strong still extending recent gains to highs",
+   "tickers": [
+    "AAPL",
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "extending gains to highs"
+    },
+    "AAPL": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "extending gains to highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3547
+   }
+  },
+  {
+   "id": "2119799467444752521",
+   "url": "https://x.com/3PeaksTrading/status/2119799467444752521",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:29:11Z",
+   "created_at_ct": "2026-11-09T08:29:11-06:00",
+   "text": "WIll be interesting week ahead and with $NVDA report next week amid all this mess with CEO. But its quite a tell/signal that markets and Tech overall is green with 2nd biggest stock down hard",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4132
+   }
+  },
+  {
+   "id": "2119799356337635647",
+   "url": "https://x.com/JMVala_Trades/status/2119799356337635647",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-09T14:28:45Z",
+   "created_at_ct": "2026-11-09T08:28:45-06:00",
+   "text": "$NQ_F now with a lower node of support. While price remains above 27,245 option to fill the short-term structure above, 27790 and 28310.  Loss of 27,770 starts one time framing back down. https://t.co/b85WZClzDv",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 1260
+   }
+  },
+  {
+   "id": "2119794578526179717",
+   "url": "https://x.com/3PeaksTrading/status/2119794578526179717",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:09:46Z",
+   "created_at_ct": "2026-11-09T08:09:46-06:00",
+   "text": "$ES_F nice rally but just back to 7475 so far and staying inside a wide weekly value area. Of course continued implied vol selling would be ideal for move back up to Nov monthly VWAP at 7560 while under 7400 would target 7310 https://t.co/9NWQz39RN9",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4030
+   }
+  },
+  {
+   "id": "2119794067546779782",
+   "url": "https://x.com/3PeaksTrading/status/2119794067546779782",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T14:07:44Z",
+   "created_at_ct": "2026-11-09T08:07:44-06:00",
+   "text": "$VIX -10% and futures curve still inverted so risk still exists. Plenty of negative gamma for SPX today so can see whippy moves up/down. https://t.co/13cRaV4ZAG",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4189
+   }
+  }
+ ]
+}

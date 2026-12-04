@@ -1,0 +1,304 @@
+{
+ "scan_at_utc": "2026-11-11T18:00:00Z",
+ "scan_at_ct": "2026-11-11T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-11T17:00:00Z",
+  "until_utc": "2026-11-11T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2120577258910106079",
+   "url": "https://x.com/3PeaksTrading/status/2120577258910106079",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T17:59:51Z",
+   "created_at_ct": "2026-11-11T11:59:51-06:00",
+   "text": "Jensen island bottom! $SMH https://t.co/lMvBvzCFWK",
+   "tickers": [
+    "NVDA",
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4515
+   }
+  },
+  {
+   "id": "2120572499599774197",
+   "url": "https://x.com/RandomTrade/status/2120572499599774197",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-11-11T17:40:56Z",
+   "created_at_ct": "2026-11-11T11:40:56-06:00",
+   "text": "$MU beast",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 152
+   }
+  },
+  {
+   "id": "2120569786191196645",
+   "url": "https://x.com/3PeaksTrading/status/2120569786191196645",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T17:30:09Z",
+   "created_at_ct": "2026-11-11T11:30:09-06:00",
+   "text": "$TLT bonds now race back to flat and crude oil sinking..",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [
+    "THEME_ENERGY"
+   ],
+   "stance": {
+    "TLT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_ENERGY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 4093
+   }
+  },
+  {
+   "id": "2120568110298419247",
+   "url": "https://x.com/SunriseTrader/status/2120568110298419247",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T17:23:30Z",
+   "created_at_ct": "2026-11-11T11:23:30-06:00",
+   "text": "@Trader685 $FIGR ER in the morning.  None here at this time",
+   "tickers": [
+    "FIGR"
+   ],
+   "themes": [],
+   "stance": {
+    "FIGR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 293
+   }
+  },
+  {
+   "id": "2120564162166456614",
+   "url": "https://x.com/OptionsHawk/status/2120564162166456614",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T17:07:49Z",
+   "created_at_ct": "2026-11-11T11:07:49-06:00",
+   "text": "$QQQ buy-write sold 6000 September 2027 $1000 calls for $2.63, think many would be fine with a call away there",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "buy-write sold Sep-2027 1000 calls"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6953
+   }
+  },
+  {
+   "id": "2120563999171596546",
+   "url": "https://x.com/OptionsHawk/status/2120563999171596546",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T17:07:10Z",
+   "created_at_ct": "2026-11-11T11:07:10-06:00",
+   "text": "$SPY getting up to that first target from pre-market https://t.co/wOQZyw8s1U",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "target",
+     "confidence": "low",
+     "reason": "hit first target"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5983
+   }
+  },
+  {
+   "id": "2120562884078174334",
+   "url": "https://x.com/ohiain/status/2120562884078174334",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-11T17:02:44Z",
+   "created_at_ct": "2026-11-11T11:02:44-06:00",
+   "text": "@RealSimpleAriel These have all been on my watch for the last few days. Thankfully, I'm looking in the right places, as you! I'd also add $APPN.",
+   "tickers": [
+    "APPN"
+   ],
+   "themes": [],
+   "stance": {
+    "APPN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 2398
+   }
+  },
+  {
+   "id": "2120562202197328212",
+   "url": "https://x.com/SRxTrades/status/2120562202197328212",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-11T17:00:01Z",
+   "created_at_ct": "2026-11-11T11:00:01-06:00",
+   "text": "Today is Day 4 of the rally attempt off last week's lows...\n\nTechnically within the follow through day count\n\n$QQQ is up about 2.5% and back over the 200 SMA\n\n$SPY is up about 1.2%, right under the typical 1.25% threshold\n\nBUT\n\nAn FTD also needs volume higher than yesterday\n\nIt's https://t.co/cYY1nbrRG4",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "day 4 of rally attempt; follow-through window"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "day 4 of rally attempt; follow-through window"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 181,
+    "reposts": 6,
+    "replies": 16,
+    "quotes": 2,
+    "bookmarks": 64,
+    "impressions": 29387
+   }
+  }
+ ]
+}

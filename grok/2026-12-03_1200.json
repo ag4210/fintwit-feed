@@ -1,0 +1,334 @@
+{
+ "scan_at_utc": "2026-12-03T18:00:00Z",
+ "scan_at_ct": "2026-12-03T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-03T17:00:00Z",
+  "until_utc": "2026-12-03T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 9,
+ "posts": [
+  {
+   "id": "2128547403754287173",
+   "url": "https://x.com/3PeaksTrading/status/2128547403754287173",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T17:50:22Z",
+   "created_at_ct": "2026-12-03T11:50:22-06:00",
+   "text": "$SNDK weekly candle a strong bullish one after last weeks bull hammer candle. \n\nWeekly candlesticks matter most https://t.co/oCJRAnhhT7",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "strong bullish weekly candle after last week's bull hammer"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2391
+   }
+  },
+  {
+   "id": "2128545109620953104",
+   "url": "https://x.com/3PeaksTrading/status/2128545109620953104",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T17:41:15Z",
+   "created_at_ct": "2026-12-03T11:41:15-06:00",
+   "text": "@alihobbalah software name down based on CRM report",
+   "tickers": [
+    "CRM"
+   ],
+   "themes": [
+    "THEME_SOFTWARE"
+   ],
+   "stance": {
+    "CRM": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SOFTWARE": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 202
+   }
+  },
+  {
+   "id": "2128544377484259484",
+   "url": "https://x.com/DrewsCapital/status/2128544377484259484",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-03T17:38:20Z",
+   "created_at_ct": "2026-12-03T11:38:20-06:00",
+   "text": "$PINS more bull flow as 5000 February 2027 $25 calls bought $1.44",
+   "tickers": [
+    "PINS"
+   ],
+   "themes": [],
+   "stance": {
+    "PINS": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "5000 Feb 2027 25 calls bought at 1.44"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 192
+   }
+  },
+  {
+   "id": "2128543229071216888",
+   "url": "https://x.com/3PeaksTrading/status/2128543229071216888",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T17:33:46Z",
+   "created_at_ct": "2026-12-03T11:33:46-06:00",
+   "text": "$AMD already almost back to 500 where it was before the dumb Hunterbrook short report pounded it",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "nearly back to 500, recovering the short-report drop"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2657
+   }
+  },
+  {
+   "id": "2128541671147352383",
+   "url": "https://x.com/3PeaksTrading/status/2128541671147352383",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T17:27:35Z",
+   "created_at_ct": "2026-12-03T11:27:35-06:00",
+   "text": "$SPX bullish engulfing candle would need to clear 7427 and feels possible with VIX now red on day. \n\nWhat a market, but imagine being short this.. and trapped https://t.co/qYc96ue3n9",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "bullish engulfing needs to clear 7427; VIX red; shorts trapped"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2798
+   }
+  },
+  {
+   "id": "2128541350350254418",
+   "url": "https://x.com/SunriseTrader/status/2128541350350254418",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T17:26:18Z",
+   "created_at_ct": "2026-12-03T11:26:18-06:00",
+   "text": "@ashzz63 ty",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 84
+   }
+  },
+  {
+   "id": "2128537995930145182",
+   "url": "https://x.com/kpak82/status/2128537995930145182",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T17:12:59Z",
+   "created_at_ct": "2026-12-03T11:12:59-06:00",
+   "text": "$ANT (daily) are you going for a bearish shooting star close? Maybe",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "possible bearish shooting star daily close"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5159
+   }
+  },
+  {
+   "id": "2128537504186023959",
+   "url": "https://x.com/SunriseTrader/status/2128537504186023959",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T17:11:01Z",
+   "created_at_ct": "2026-12-03T11:11:01-06:00",
+   "text": "@GregS_Montreal MRVL",
+   "tickers": [
+    "MRVL"
+   ],
+   "themes": [],
+   "stance": {
+    "MRVL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 84
+   }
+  },
+  {
+   "id": "2128535290088456381",
+   "url": "https://x.com/3PeaksTrading/status/2128535290088456381",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T17:02:14Z",
+   "created_at_ct": "2026-12-03T11:02:14-06:00",
+   "text": "Very strong market it seems but SPX still being held down somewhat by the 7400-10 gamma area past hour since getting there but buyers in control if see any of that 0DTE gamma close out",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4747
+   }
+  }
+ ]
+}

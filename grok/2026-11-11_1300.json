@@ -1,0 +1,283 @@
+{
+ "scan_at_utc": "2026-11-11T19:00:00Z",
+ "scan_at_ct": "2026-11-11T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-11T18:00:00Z",
+  "until_utc": "2026-11-11T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2120589759823364203",
+   "url": "https://x.com/3PeaksTrading/status/2120589759823364203",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T18:49:32Z",
+   "created_at_ct": "2026-11-11T12:49:32-06:00",
+   "text": "$SPY also buyers into this move for over 1700 April 2027 $815 calls at $10 to $11\n\nLong term bull seeing upside continuing",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "1,700 April-2027 815 calls bought"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 6425
+   }
+  },
+  {
+   "id": "2120589581473231067",
+   "url": "https://x.com/OptionsHawk/status/2120589581473231067",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T18:48:49Z",
+   "created_at_ct": "2026-11-11T12:48:49-06:00",
+   "text": "$SPY \nSPY wild 4- day bounce right of 200MA, lower value support and quickly retook AVWAP from March lows, now jamming higher into major value resistance and vol. stop level, 765-773 a big hurdle https://t.co/Ibdu1XXAN2",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "stop",
+     "confidence": "low",
+     "reason": "bounce off 200MA retook March AVWAP; 765-773 resistance hurdle"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6377
+   }
+  },
+  {
+   "id": "2120589336358035952",
+   "url": "https://x.com/DrewsCapital/status/2120589336358035952",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-11T18:47:51Z",
+   "created_at_ct": "2026-11-11T12:47:51-06:00",
+   "text": "Good to see memory and neocloud strength continuing all day. $CRWV up 26%, $NBIS 19%, $SNDK 17%, $MU 14%",
+   "tickers": [
+    "CRWV",
+    "MU",
+    "NBIS",
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "memory and neocloud group strength"
+    },
+    "NBIS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "memory and neocloud group strength"
+    },
+    "CRWV": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "memory and neocloud group strength"
+    },
+    "SNDK": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "memory and neocloud group strength"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 748
+   }
+  },
+  {
+   "id": "2120588706327494992",
+   "url": "https://x.com/3PeaksTrading/status/2120588706327494992",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T18:45:20Z",
+   "created_at_ct": "2026-11-11T12:45:20-06:00",
+   "text": "$SPX is less than 3% from new all time highs and everyone bearish as hell. Its just amazing.\n\nNo reason why cant be 8000 by Christmas which is why we were buying December call fly's yesterday!",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4698
+   }
+  },
+  {
+   "id": "2120586660924813789",
+   "url": "https://x.com/3PeaksTrading/status/2120586660924813789",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T18:37:13Z",
+   "created_at_ct": "2026-11-11T12:37:13-06:00",
+   "text": "$QQQ Nasdaq up 3% on day and now +7.5% in 4 days lol. \n\nMaybe time to chill for a few days now but closing above 690 is strong signal based on gamma flipping positive",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "+7.5% in 4 days; close above 690 strong on gamma flip"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 10892
+   }
+  },
+  {
+   "id": "2120586358259691574",
+   "url": "https://x.com/OptionsHawk/status/2120586358259691574",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T18:36:01Z",
+   "created_at_ct": "2026-11-11T12:36:01-06:00",
+   "text": "$SPY \nThis 5-month chop looks hideous, but its been fantastic for active traders https://t.co/QLvWsuaPce",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "5-month chop"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6443
+   }
+  },
+  {
+   "id": "2120577429270073826",
+   "url": "https://x.com/3PeaksTrading/status/2120577429270073826",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T18:00:32Z",
+   "created_at_ct": "2026-11-11T12:00:32-06:00",
+   "text": "@askslim $SMH textbook island reversal bottom likely in place",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 619
+   }
+  }
+ ]
+}

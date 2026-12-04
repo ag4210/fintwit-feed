@@ -1,0 +1,289 @@
+{
+ "scan_at_utc": "2026-11-18T19:00:00Z",
+ "scan_at_ct": "2026-11-18T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-18T18:00:00Z",
+  "until_utc": "2026-11-18T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2123125329846042783",
+   "url": "https://x.com/3PeaksTrading/status/2123125329846042783",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T18:44:59Z",
+   "created_at_ct": "2026-11-18T12:44:59-06:00",
+   "text": "$QQQ looking ripe to move into that 670 next resistance and then gap fill into 680 key gamma for next week would be the objective https://t.co/BgR8iZnPzq",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 6497
+   }
+  },
+  {
+   "id": "2123124673290567878",
+   "url": "https://x.com/3PeaksTrading/status/2123124673290567878",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T18:42:22Z",
+   "created_at_ct": "2026-11-18T12:42:22-06:00",
+   "text": "Market breadth less stinky today and into highs of day now.. $RSP also +0.5% https://t.co/vXquKqlZfP",
+   "tickers": [
+    "RSP"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3910
+   }
+  },
+  {
+   "id": "2123123837592297640",
+   "url": "https://x.com/ohiain/status/2123123837592297640",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-18T18:39:03Z",
+   "created_at_ct": "2026-11-18T12:39:03-06:00",
+   "text": "now... do you see why I pay attention to names respecting their 9weeks?\n\nif institutions are supporting these names while the market falls, what do you think happens when the indexes turn higher?\n\nChart: $FROG. https://t.co/fADcDmK1pm https://t.co/8t6LQAyqo0",
+   "tickers": [
+    "FROG",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "FROG": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 162,
+    "reposts": 10,
+    "replies": 14,
+    "quotes": 0,
+    "bookmarks": 68,
+    "impressions": 12689
+   }
+  },
+  {
+   "id": "2123123341255180372",
+   "url": "https://x.com/OptionsHawk/status/2123123341255180372",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-18T18:37:04Z",
+   "created_at_ct": "2026-11-18T12:37:04-06:00",
+   "text": "$VIK big continuation day https://t.co/zkzxM5fb03",
+   "tickers": [
+    "VIK"
+   ],
+   "themes": [],
+   "stance": {
+    "VIK": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "big continuation day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5710
+   }
+  },
+  {
+   "id": "2123121793305309638",
+   "url": "https://x.com/3PeaksTrading/status/2123121793305309638",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T18:30:55Z",
+   "created_at_ct": "2026-11-18T12:30:55-06:00",
+   "text": "Will keep saying this but $VIX futures curve is staying in contango here with Dec below Jan by nearly 40 cents now. \n\nThe SPY can chop around rest of today if wants but this VIX action is what you want to see for a rally into next week. https://t.co/naGfM8CSEm",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 105,
+    "reposts": 5,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 24,
+    "impressions": 7486
+   }
+  },
+  {
+   "id": "2123121089685692917",
+   "url": "https://x.com/OptionsHawk/status/2123121089685692917",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-18T18:28:08Z",
+   "created_at_ct": "2026-11-18T12:28:08-06:00",
+   "text": "Based on my discussions, with myself, Anthropic $ANT IPO is closer to 25X oversubscribed",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "joke about IPO demand, no reason"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7443
+   }
+  },
+  {
+   "id": "2123115432303645166",
+   "url": "https://x.com/3PeaksTrading/status/2123115432303645166",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T18:05:39Z",
+   "created_at_ct": "2026-11-18T12:05:39-06:00",
+   "text": "$TLT https://t.co/zuTzXNRVWF",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3997
+   }
+  },
+  {
+   "id": "2123114605358817637",
+   "url": "https://x.com/RandomTrade/status/2123114605358817637",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-11-18T18:02:22Z",
+   "created_at_ct": "2026-11-18T12:02:22-06:00",
+   "text": "In this ocean of shitty price action, $DIS stands out with a multi year range breakout here if we can get above 123. https://t.co/KHsXbG5vcl",
+   "tickers": [
+    "DIS"
+   ],
+   "themes": [],
+   "stance": {
+    "DIS": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "multi-year range breakout if it clears 123"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 294
+   }
+  }
+ ]
+}

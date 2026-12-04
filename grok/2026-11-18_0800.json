@@ -1,0 +1,643 @@
+{
+ "scan_at_utc": "2026-11-18T14:00:00Z",
+ "scan_at_ct": "2026-11-18T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-17T21:30:00Z",
+  "until_utc": "2026-11-18T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 19,
+ "posts": [
+  {
+   "id": "2122929891729707507",
+   "url": "https://x.com/ChartsJavi/status/2122929891729707507",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-18T05:48:22Z",
+   "created_at_ct": "2026-11-17T23:48:22-06:00",
+   "text": "$TGT nice ema re-test but earnings tomorrow morning https://t.co/jLP3zL2z7O",
+   "tickers": [
+    "TGT"
+   ],
+   "themes": [],
+   "stance": {
+    "TGT": {
+     "stance": "neutral",
+     "type": "target",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5863
+   }
+  },
+  {
+   "id": "2122928622914965853",
+   "url": "https://x.com/ChartsJavi/status/2122928622914965853",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-18T05:43:20Z",
+   "created_at_ct": "2026-11-17T23:43:20-06:00",
+   "text": "$ZEC https://t.co/4wgK5CcxNP",
+   "tickers": [
+    "ZEC"
+   ],
+   "themes": [],
+   "stance": {
+    "ZEC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6051
+   }
+  },
+  {
+   "id": "2122895141786837192",
+   "url": "https://x.com/alphatrends/status/2122895141786837192",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-18T03:30:17Z",
+   "created_at_ct": "2026-11-17T21:30:17-06:00",
+   "text": "Gold continues to be in a bear market, making new YTD lows\n\n$GC_F $GLD \nweekend notes on chart \n\ndaily on left, 4 hr detail on right https://t.co/w6OEd7KlHh",
+   "tickers": [
+    "F",
+    "GLD"
+   ],
+   "themes": [],
+   "stance": {
+    "GLD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 123,
+    "reposts": 10,
+    "replies": 17,
+    "quotes": 0,
+    "bookmarks": 19,
+    "impressions": 27829
+   }
+  },
+  {
+   "id": "2122877072595189825",
+   "url": "https://x.com/traderstewie/status/2122877072595189825",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-18T02:18:29Z",
+   "created_at_ct": "2026-11-17T20:18:29-06:00",
+   "text": "@moomoo Claude is Anthropic. Anthropic is going public! \nThat's it. That's the setup. Moomoo is giving away up to $1k in Anthropic / $ANT stock to new users right now! Click below to claim your shares",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "Anthropic IPO promo post (sponsored, no thesis)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 33,
+    "reposts": 5,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 144825
+   }
+  },
+  {
+   "id": "2122856171451335124",
+   "url": "https://x.com/traderstewie/status/2122856171451335124",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-18T00:55:26Z",
+   "created_at_ct": "2026-11-17T18:55:26-06:00",
+   "text": "@NirAoo7 Very reasonable target 👌 \n$180 on $NVDA",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "target",
+     "confidence": "high",
+     "reason": "$180 target (\"very reasonable\")"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2727
+   }
+  },
+  {
+   "id": "2122855339020148841",
+   "url": "https://x.com/kpak82/status/2122855339020148841",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-18T00:52:08Z",
+   "created_at_ct": "2026-11-17T18:52:08-06:00",
+   "text": "$BTC chop chop chop as expected. https://t.co/2sJvTsqHC9 https://t.co/aP4ddpMRnR",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 8283
+   }
+  },
+  {
+   "id": "2122853375612244220",
+   "url": "https://x.com/traderstewie/status/2122853375612244220",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-18T00:44:20Z",
+   "created_at_ct": "2026-11-17T18:44:20-06:00",
+   "text": "It's down 40% from Summer highs \n\nRSI in extreme oversold \n\nCEO's affair scandal can literally become a Hollywood movie\n\nDown over 18% YTD \n\n$NVDA has literally been priced in for almost everything except Armageddon coming into today's earnings report! https://t.co/ztrlAeUor9",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "down 40% from highs with RSI extremely oversold; priced for disaster into earnings"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 389,
+    "reposts": 19,
+    "replies": 33,
+    "quotes": 4,
+    "bookmarks": 34,
+    "impressions": 129143
+   }
+  },
+  {
+   "id": "2122853031985189249",
+   "url": "https://x.com/kpak82/status/2122853031985189249",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-18T00:42:58Z",
+   "created_at_ct": "2026-11-17T18:42:58-06:00",
+   "text": "$JNJ major bearish reversal today.",
+   "tickers": [
+    "JNJ"
+   ],
+   "themes": [],
+   "stance": {
+    "JNJ": {
+     "stance": "bearish",
+     "type": "pattern",
+     "confidence": "medium",
+     "reason": "major bearish reversal candle"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 8133
+   }
+  },
+  {
+   "id": "2122848626711884195",
+   "url": "https://x.com/kpak82/status/2122848626711884195",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-18T00:25:27Z",
+   "created_at_ct": "2026-11-17T18:25:27-06:00",
+   "text": "$SPCX refuses to move. Same price level as last Monday 1 week ago.",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "flat for a week, refuses to move"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 40,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 10120
+   }
+  },
+  {
+   "id": "2122837839562047847",
+   "url": "https://x.com/DrewsCapital/status/2122837839562047847",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-17T23:42:36Z",
+   "created_at_ct": "2026-11-17T17:42:36-06:00",
+   "text": "$NVDA record quarter, with revenue of $115.8B, up 103% from a year ago and well above the $108B they guided to. Data Center did $107.6B, up 110%, and networking alone was over $21B.\n\nVera Rubin did nearly $20B in its first quarter of shipments, the fastest product ramp in the https://t.co/uqKXCiXgXW",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "record quarter: revenue $115.8B (+103%) vs $108B guide; data center $107.6B; Vera Rubin ~$20B first quarter"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 806
+   }
+  },
+  {
+   "id": "2122836957029863517",
+   "url": "https://x.com/kpak82/status/2122836957029863517",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-17T23:39:05Z",
+   "created_at_ct": "2026-11-17T17:39:05-06:00",
+   "text": "$NVDA  up +4.7% following earnings.\nExpected a green reaction as we had the lowest daily close today at the bottom of the extreme 6 week selloff. https://t.co/W1Vd6nLc6J https://t.co/KHTIhEuIeL",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 42,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 10866
+   }
+  },
+  {
+   "id": "2122829859940671917",
+   "url": "https://x.com/traderstewie/status/2122829859940671917",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-17T23:10:53Z",
+   "created_at_ct": "2026-11-17T17:10:53-06:00",
+   "text": "Strong upside reactions thus far to $NVDA earnings driving $TQQQ, $QQQ higher with it ... given the oversold conditions, successful retest with strong MACD/RSI divergences and high levels of investor/trader pessimism(Fear/Greed index). \n\nAlmost all of my indicators are signaling https://t.co/VmGrAr9Var https://t.co/y9VMAg5lWC",
+   "tickers": [
+    "NVDA",
+    "QQQ",
+    "TQQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "strong earnings reaction plus oversold retest with MACD/RSI divergences and extreme pessimism"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "oversold retest with MACD/RSI divergences and extreme pessimism; NVDA earnings lift"
+    },
+    "TQQQ": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 305,
+    "reposts": 22,
+    "replies": 21,
+    "quotes": 2,
+    "bookmarks": 40,
+    "impressions": 42935
+   }
+  },
+  {
+   "id": "2122828039709204888",
+   "url": "https://x.com/3PeaksTrading/status/2122828039709204888",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T23:03:39Z",
+   "created_at_ct": "2026-11-17T17:03:39-06:00",
+   "text": "$ES_F reopens up +55 pts and hitting 7420 thus far.. 100 pts off that low today. See how they trade tomorrow but now with $NVDA moving above 162 and $QQQ over 666 its decent price action. They are gonna crush alot of puts premiums tmrw if this holds\n\nYou really can cut the",
+   "tickers": [
+    "F",
+    "NVDA",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 58,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 7669
+   }
+  },
+  {
+   "id": "2122822460135678103",
+   "url": "https://x.com/3PeaksTrading/status/2122822460135678103",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T22:41:29Z",
+   "created_at_ct": "2026-11-17T16:41:29-06:00",
+   "text": "$QQQ up over 663 and 15 points off today’s low",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4598
+   }
+  },
+  {
+   "id": "2122816523194806427",
+   "url": "https://x.com/kpak82/status/2122816523194806427",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-17T22:17:53Z",
+   "created_at_ct": "2026-11-17T16:17:53-06:00",
+   "text": "If you want a really long term outlook, check out the quarterly candles.\n$NVDA (quarterly) working on bearish engulfing reversal at lifetime channel top. https://t.co/R0NvyVOOBn",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "pattern",
+     "confidence": "low",
+     "reason": "quarterly bearish engulfing at the lifetime channel top"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 206,
+    "reposts": 17,
+    "replies": 15,
+    "quotes": 4,
+    "bookmarks": 63,
+    "impressions": 29062
+   }
+  },
+  {
+   "id": "2122812831720726786",
+   "url": "https://x.com/3PeaksTrading/status/2122812831720726786",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T22:03:13Z",
+   "created_at_ct": "2026-11-17T16:03:13-06:00",
+   "text": "See how it looks in the morning but so far $NVDA trading softer than would expect based on that report. \n\nOption sellers may end up big winners if you sold any premiums",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4896
+   }
+  },
+  {
+   "id": "2122808134767112428",
+   "url": "https://x.com/kpak82/status/2122808134767112428",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-17T21:44:33Z",
+   "created_at_ct": "2026-11-17T15:44:33-06:00",
+   "text": "$IWM closed below 19 month uptrend line support and  closed below 7 month range.",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 7285
+   }
+  },
+  {
+   "id": "2122806261842588155",
+   "url": "https://x.com/3PeaksTrading/status/2122806261842588155",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T21:37:07Z",
+   "created_at_ct": "2026-11-17T15:37:07-06:00",
+   "text": "$VIX futures topping right as November options expire? \n\nSure feels like it.. Dec contract now back to 22 after high of 23.20 and will be the front month contract tmrw https://t.co/ewZSrMBEcZ",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4538
+   }
+  },
+  {
+   "id": "2122804493616378051",
+   "url": "https://x.com/3PeaksTrading/status/2122804493616378051",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T21:30:05Z",
+   "created_at_ct": "2026-11-17T15:30:05-06:00",
+   "text": "In 2019, Nvidia was worth roughly $144 billion as a whole. $NVDA share buyback now exceeds that https://t.co/t1Clk0Uxk0",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4564
+   }
+  }
+ ]
+}

@@ -1,0 +1,564 @@
+{
+ "scan_at_utc": "2026-11-25T18:00:00Z",
+ "scan_at_ct": "2026-11-25T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-25T17:00:00Z",
+  "until_utc": "2026-11-25T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 16,
+ "posts": [
+  {
+   "id": "2125650148353253549",
+   "url": "https://x.com/3PeaksTrading/status/2125650148353253549",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T17:57:42Z",
+   "created_at_ct": "2026-11-25T11:57:42-06:00",
+   "text": "Amazing that 7150 gamma flip level nearly hit now! SPX quite the move off that low which felt like despair sentiment on fintwit https://t.co/9PwFWDSTyy",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 17,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4290
+   }
+  },
+  {
+   "id": "2125648696947978496",
+   "url": "https://x.com/DefenseTrades/status/2125648696947978496",
+   "handle": "DefenseTrades",
+   "name": "Ice Cream Capital",
+   "created_at": "2026-11-25T17:51:56Z",
+   "created_at_ct": "2026-11-25T11:51:56-06:00",
+   "text": "Can't wait for the second battle of TaraIowa. Be ready Marines.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 189
+   }
+  },
+  {
+   "id": "2125648387827499174",
+   "url": "https://x.com/kpak82/status/2125648387827499174",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-25T17:50:42Z",
+   "created_at_ct": "2026-11-25T11:50:42-06:00",
+   "text": "$ES_F +80 points. If you like gambling at the casino and want to bet on setups that have actually have chance to work, give my subscription a try.\nFor the price of one coffee a day, I worked my butt off this morning and sharing everything that could be relevant while others watch https://t.co/h0qA38Wvbo",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 39,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 4895
+   }
+  },
+  {
+   "id": "2125646890972684447",
+   "url": "https://x.com/gvstrader/status/2125646890972684447",
+   "handle": "gvstrader",
+   "name": "Gtrader",
+   "created_at": "2026-11-25T17:44:46Z",
+   "created_at_ct": "2026-11-25T11:44:46-06:00",
+   "text": "@AOTtrades Beauty! Got some nice day trades. Thank you!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 65
+   }
+  },
+  {
+   "id": "2125645512699191597",
+   "url": "https://x.com/ohiain/status/2125645512699191597",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-25T17:39:17Z",
+   "created_at_ct": "2026-11-25T11:39:17-06:00",
+   "text": "Encouraging to see $QQQ's Friday gap-fill pivot hold to the T, with 2 resistance gaps above potentially acting as magnets.\n\nAs long as this support gap holds, we could continue chopping within Friday's kill candle or begin filling the gaps above.\n\nIf Friday's lows give way into https://t.co/G2pj2IWbge",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "Friday gap-fill pivot held to the tick; two resistance gaps above can act as magnets while support gap holds"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 49,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 4685
+   }
+  },
+  {
+   "id": "2125645005767487920",
+   "url": "https://x.com/kpak82/status/2125645005767487920",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-25T17:37:16Z",
+   "created_at_ct": "2026-11-25T11:37:16-06:00",
+   "text": "New trade entry today up +30% with 1 month to go. https://t.co/jqleoCcBiB",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 26,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 7345
+   }
+  },
+  {
+   "id": "2125644590048825637",
+   "url": "https://x.com/kpak82/status/2125644590048825637",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-25T17:35:37Z",
+   "created_at_ct": "2026-11-25T11:35:37-06:00",
+   "text": "In 17 years, $VIX has 3 instances where it had monthly close above 35. (Still failed in the ensuing month)\n14 other times? it failed to close above it.\n\nPeople on X:  \"I am bearish. Going to bet this month will be the 4th time VIX closes above\"",
+   "tickers": [
+    "VIX",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX hard to get under 25 near term given realized vol, but should ease if calm persists"
+    },
+    "X": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 5156
+   }
+  },
+  {
+   "id": "2125643868305793121",
+   "url": "https://x.com/3PeaksTrading/status/2125643868305793121",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T17:32:45Z",
+   "created_at_ct": "2026-11-25T11:32:45-06:00",
+   "text": "HIRO dealer hedging flows going nuts to upside the past few hours and now over $7.5 Bil positive on SPX... 150 points off that low is wild https://t.co/avsXq1PziQ",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 5,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4391
+   }
+  },
+  {
+   "id": "2125641244034634026",
+   "url": "https://x.com/3PeaksTrading/status/2125641244034634026",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T17:22:19Z",
+   "created_at_ct": "2026-11-25T11:22:19-06:00",
+   "text": "Those SPX call flies and SPY Dec calls we entered earlier are looking swell already..",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4548
+   }
+  },
+  {
+   "id": "2125640610023374878",
+   "url": "https://x.com/ohiain/status/2125640610023374878",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-25T17:19:48Z",
+   "created_at_ct": "2026-11-25T11:19:48-06:00",
+   "text": "$DOCU is a great example of compression → expansion.\n\nCharacter change off the swing low + tight, low vol. PB into the EMAs, followed by expansion off the right side.\n\nThis is how I find \"low risk\" entries in the RS names I'm stalking.\n\nLet the strength reveal itself first. https://t.co/Yfx2vhoToM https://t.co/sbWgByvpWA",
+   "tickers": [
+    "DOCU"
+   ],
+   "themes": [],
+   "stance": {
+    "DOCU": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "compression to expansion: character change off swing low, tight PB into EMAs then expansion"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 3810
+   }
+  },
+  {
+   "id": "2125639033888092198",
+   "url": "https://x.com/3PeaksTrading/status/2125639033888092198",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T17:13:32Z",
+   "created_at_ct": "2026-11-25T11:13:32-06:00",
+   "text": "+1378 extreme hi TICK there is very strong buy program.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3909
+   }
+  },
+  {
+   "id": "2125638390087299187",
+   "url": "https://x.com/ohiain/status/2125638390087299187",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-25T17:10:59Z",
+   "created_at_ct": "2026-11-25T11:10:59-06:00",
+   "text": "$SPOT is another great example of the same concept I highlighted on $MCD yesterday.\n\nTight PB into support + intraday 9EMA reclaim, and now we're seeing aggressive buyers step in.\n\nThis is how I trade liquid RS names at tight spots where I can define risk.\n\nTrain your eyes! https://t.co/OzUUad8Loi https://t.co/J1XNnV2lGZ",
+   "tickers": [
+    "MCD",
+    "SPOT"
+   ],
+   "themes": [],
+   "stance": {
+    "SPOT": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "tight PB into support + intraday 9 EMA reclaim, aggressive buyers stepping in"
+    },
+    "MCD": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "referenced as yesterday's example"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 30,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 8,
+    "impressions": 5482
+   }
+  },
+  {
+   "id": "2125637723096834127",
+   "url": "https://x.com/3PeaksTrading/status/2125637723096834127",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T17:08:20Z",
+   "created_at_ct": "2026-11-25T11:08:20-06:00",
+   "text": "$SPY now over 705 quickly into new high of day and bull hammer candle forming.. Hmm https://t.co/R244OGRdQI",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "reclaimed 705 into new high of day with a bull hammer forming"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 1702
+   }
+  },
+  {
+   "id": "2125637051119001764",
+   "url": "https://x.com/3PeaksTrading/status/2125637051119001764",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T17:05:40Z",
+   "created_at_ct": "2026-11-25T11:05:40-06:00",
+   "text": "$RSP only down -0.3%\n\n$QQQ quick rip back over 615.. if can clear 621.50 could get interesting. \n\nVIX futures slipping off that high as well but all about where she closes.",
+   "tickers": [
+    "QQQ",
+    "RSP",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "quick rip back over 615; a clear of 621.50 could get interesting"
+    },
+    "RSP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "equal-weight only -0.3%, breadth context"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2970
+   }
+  },
+  {
+   "id": "2125635837467435428",
+   "url": "https://x.com/JC_ParetsX/status/2125635837467435428",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-25T17:00:50Z",
+   "created_at_ct": "2026-11-25T11:00:50-06:00",
+   "text": "Anyone care about the relative strength in Home Construction stocks? Or should we all just obsess over other underperforming assets instead?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 126,
+    "reposts": 3,
+    "replies": 10,
+    "quotes": 1,
+    "bookmarks": 15,
+    "impressions": 13560
+   }
+  },
+  {
+   "id": "2125635763547128150",
+   "url": "https://x.com/ohiain/status/2125635763547128150",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T17:00:33Z",
+   "created_at_ct": "2026-11-25T11:00:33-06:00",
+   "text": "1/2 of FinTwit trades some variation of the same setups.\n\nMy edge lies in knowing when those setups deserve aggressive capital allocation and when they deserve absolutely nothing.\n\nFunny how the year I've spent the most time doing nothing is also the year I've made the most $$. https://t.co/rAb7S6pY5e",
+   "tickers": [
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "X": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 39,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 6039
+   }
+  }
+ ]
+}

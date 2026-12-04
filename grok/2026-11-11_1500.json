@@ -1,0 +1,548 @@
+{
+ "scan_at_utc": "2026-11-11T21:00:00Z",
+ "scan_at_ct": "2026-11-11T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-11T20:00:00Z",
+  "until_utc": "2026-11-11T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 15,
+ "posts": [
+  {
+   "id": "2120622057881001998",
+   "url": "https://x.com/3PeaksTrading/status/2120622057881001998",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T20:57:52Z",
+   "created_at_ct": "2026-11-11T14:57:52-06:00",
+   "text": "$AAPL closing at new all time high 355... going to force dealers to buy stock above call wall if continues this week",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "new ATH close at 355; dealers forced to buy above call wall"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5370
+   }
+  },
+  {
+   "id": "2120620956037390687",
+   "url": "https://x.com/DrewsCapital/status/2120620956037390687",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-11T20:53:29Z",
+   "created_at_ct": "2026-11-11T14:53:29-06:00",
+   "text": "$SKM working on a close back over the 200 day",
+   "tickers": [
+    "SKM"
+   ],
+   "themes": [],
+   "stance": {
+    "SKM": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "working on close back over 200-day"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 561
+   }
+  },
+  {
+   "id": "2120620559914696718",
+   "url": "https://x.com/3PeaksTrading/status/2120620559914696718",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T20:51:55Z",
+   "created_at_ct": "2026-11-11T14:51:55-06:00",
+   "text": "$IBIT Bitcoin closing on highs of day after the big Dec 2027 bull spreads",
+   "tickers": [
+    "BTC",
+    "IBIT"
+   ],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "IBIT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "closing on highs after big Dec-2027 bull spreads"
+    },
+    "BTC": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3899
+   }
+  },
+  {
+   "id": "2120619422792716701",
+   "url": "https://x.com/3PeaksTrading/status/2120619422792716701",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T20:47:24Z",
+   "created_at_ct": "2026-11-11T14:47:24-06:00",
+   "text": "$NBIS earnings tonight after a huge move on $CRWV report.. then tmrw have $CSCO and $AMAT as other key tech reports",
+   "tickers": [
+    "AMAT",
+    "CRWV",
+    "CSCO",
+    "NBIS"
+   ],
+   "themes": [],
+   "stance": {
+    "NBIS": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "CRWV": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "CSCO": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "AMAT": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5071
+   }
+  },
+  {
+   "id": "2120618156209344861",
+   "url": "https://x.com/kpak82/status/2120618156209344861",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T20:42:22Z",
+   "created_at_ct": "2026-11-11T14:42:22-06:00",
+   "text": "Market summary:\nSo you got $MSFT $AMZN $META $SPCX telling us market is smelling doo doo 💩\nWhile others are green at the top of extensive frothy rallies with everyone cheering that the bottom is in.",
+   "tickers": [
+    "AMZN",
+    "META",
+    "MSFT",
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weakness signals market risk"
+    },
+    "MSFT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weakness signals market risk"
+    },
+    "AMZN": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weakness signals market risk"
+    },
+    "META": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weakness signals market risk"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 87,
+    "reposts": 3,
+    "replies": 13,
+    "quotes": 2,
+    "bookmarks": 6,
+    "impressions": 20942
+   }
+  },
+  {
+   "id": "2120616437035462715",
+   "url": "https://x.com/SunriseTrader/status/2120616437035462715",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T20:35:32Z",
+   "created_at_ct": "2026-11-11T14:35:32-06:00",
+   "text": "Observation $SMH back over 10ema daily",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6294
+   }
+  },
+  {
+   "id": "2120616243841355949",
+   "url": "https://x.com/kpak82/status/2120616243841355949",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T20:34:46Z",
+   "created_at_ct": "2026-11-11T14:34:46-06:00",
+   "text": "$META gap up and push above 2 weeks highs earlier.\nNow green to red back below 200ema.\nBearish engulfing reversal. https://t.co/LVPtjOubJX",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "green to red below 200 EMA; bearish engulfing"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 26,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 12493
+   }
+  },
+  {
+   "id": "2120615133168955899",
+   "url": "https://x.com/SunriseTrader/status/2120615133168955899",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T20:30:21Z",
+   "created_at_ct": "2026-11-11T14:30:21-06:00",
+   "text": "$CME with today's high I up all let it ride stops.  Ride 'em till they show otherwise.",
+   "tickers": [
+    "CME"
+   ],
+   "themes": [],
+   "stance": {
+    "CME": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4751
+   }
+  },
+  {
+   "id": "2120612990643019975",
+   "url": "https://x.com/kpak82/status/2120612990643019975",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T20:21:50Z",
+   "created_at_ct": "2026-11-11T14:21:50-06:00",
+   "text": "$BABA lower https://t.co/w12F0iJrLC https://t.co/5e3WZJ1dl1",
+   "tickers": [
+    "BABA"
+   ],
+   "themes": [],
+   "stance": {
+    "BABA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 8295
+   }
+  },
+  {
+   "id": "2120612299283235160",
+   "url": "https://x.com/3PeaksTrading/status/2120612299283235160",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T20:19:05Z",
+   "created_at_ct": "2026-11-11T14:19:05-06:00",
+   "text": "$SPY with 57,000 Nov 27th $775/$800 call spreads trading today even too.. \n\nSounds crazy to think but 11/27 options have a near 20 point move pricing in so why not a rally to 780? \n\nFew expect rally to sustain into Thanksgiving",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 2,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 5246
+   }
+  },
+  {
+   "id": "2120611960295502322",
+   "url": "https://x.com/SunriseTrader/status/2120611960295502322",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T20:17:45Z",
+   "created_at_ct": "2026-11-11T14:17:45-06:00",
+   "text": "$AMD filled the gap today and so far holding above the 50ma daily.   Close to putting some into let it ride.",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5517
+   }
+  },
+  {
+   "id": "2120611271447920936",
+   "url": "https://x.com/kpak82/status/2120611271447920936",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T20:15:00Z",
+   "created_at_ct": "2026-11-11T14:15:00-06:00",
+   "text": "$AAOI Congrats to everyone that continue to hold.\n+16% day.\nBack to last Thursday's highs. https://t.co/mAeFIoutaM https://t.co/GWkAih1BaY",
+   "tickers": [
+    "AAOI"
+   ],
+   "themes": [],
+   "stance": {
+    "AAOI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 23,
+    "reposts": 2,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7738
+   }
+  },
+  {
+   "id": "2120611039075315719",
+   "url": "https://x.com/SunriseTrader/status/2120611039075315719",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T20:14:05Z",
+   "created_at_ct": "2026-11-11T14:14:05-06:00",
+   "text": "$DDOG took my paydays off for OK payday %.  I now settle into the full swing with cushion",
+   "tickers": [
+    "DDOG"
+   ],
+   "themes": [],
+   "stance": {
+    "DDOG": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5158
+   }
+  },
+  {
+   "id": "2120609576739656133",
+   "url": "https://x.com/kpak82/status/2120609576739656133",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T20:08:16Z",
+   "created_at_ct": "2026-11-11T14:08:16-06:00",
+   "text": "$MSFT below 5 day range and daily 20ema/sma.",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6799
+   }
+  },
+  {
+   "id": "2120608484240846939",
+   "url": "https://x.com/3PeaksTrading/status/2120608484240846939",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T20:03:56Z",
+   "created_at_ct": "2026-11-11T14:03:56-06:00",
+   "text": "$SPY with 57,000 Nov 27th $770/$800 call spreads trading today even too.. \n\nSounds crazy to think but 11/27 options have a near 20 point move pricing in so why not a rally to 780? \n\nFew expect rally to sustain into Thanksgiving",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 3613
+   }
+  }
+ ]
+}

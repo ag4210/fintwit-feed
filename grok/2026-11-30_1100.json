@@ -1,0 +1,729 @@
+{
+ "scan_at_utc": "2026-11-30T17:00:00Z",
+ "scan_at_ct": "2026-11-30T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-30T16:00:00Z",
+  "until_utc": "2026-11-30T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 21,
+ "posts": [
+  {
+   "id": "2127447561749549436",
+   "url": "https://x.com/JasonP138/status/2127447561749549436",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-30T16:59:59Z",
+   "created_at_ct": "2026-11-30T10:59:59-06:00",
+   "text": "Semis have a lot of work to do still.  $SMH https://t.co/GtTjwjp0v4",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bearish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "semis still have a lot of work to do"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 812
+   }
+  },
+  {
+   "id": "2127447243108266435",
+   "url": "https://x.com/SunriseTrader/status/2127447243108266435",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T16:58:43Z",
+   "created_at_ct": "2026-11-30T10:58:43-06:00",
+   "text": "It only takes one.   Back later.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4662
+   }
+  },
+  {
+   "id": "2127447002070048911",
+   "url": "https://x.com/OptionsHawk/status/2127447002070048911",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-30T16:57:46Z",
+   "created_at_ct": "2026-11-30T10:57:46-06:00",
+   "text": "Alibaba $BABA 1000 September $90 short puts open ITM at $13.80 bid",
+   "tickers": [
+    "BABA"
+   ],
+   "themes": [],
+   "stance": {
+    "BABA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "1,000 Sept $90 short puts opened ITM at $13.80"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4025
+   }
+  },
+  {
+   "id": "2127445963941822610",
+   "url": "https://x.com/kpak82/status/2127445963941822610",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-30T16:53:38Z",
+   "created_at_ct": "2026-11-30T10:53:38-06:00",
+   "text": "Why is trading hard?\nIt takes discipline and patience which most people dont have.\nI had a member that canceled last week despite me not having a loss (bad call) in 2 months.\n\nPeople dont even stick to a system that's working for 2 straight months, hand feeding them wins, giving https://t.co/8o4IxBtQEr",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 93,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 12319
+   }
+  },
+  {
+   "id": "2127445572521202174",
+   "url": "https://x.com/3PeaksTrading/status/2127445572521202174",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T16:52:05Z",
+   "created_at_ct": "2026-11-30T10:52:05-06:00",
+   "text": "SPX intraday range only 45 points through the first two hours. \n\nOnly one day of course of small range but if that continues then realized volatility should compress but for now 1 month RV is still 32% while implied vol (VIX) is back to 23%. \n\nThis is why VIX cant just tank to",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4403
+   }
+  },
+  {
+   "id": "2127444196483326047",
+   "url": "https://x.com/SunriseTrader/status/2127444196483326047",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T16:46:37Z",
+   "created_at_ct": "2026-11-30T10:46:37-06:00",
+   "text": "$GLW with follow thru today 111 area next on my radar. https://t.co/stOnWR8iWb",
+   "tickers": [
+    "GLW"
+   ],
+   "themes": [],
+   "stance": {
+    "GLW": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "follow-through today; 111 area next"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2552
+   }
+  },
+  {
+   "id": "2127442686374522970",
+   "url": "https://x.com/JasonP138/status/2127442686374522970",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-30T16:40:37Z",
+   "created_at_ct": "2026-11-30T10:40:37-06:00",
+   "text": "@be_rosebee Yes! Shattered at times but never broken",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 76
+   }
+  },
+  {
+   "id": "2127441875972112578",
+   "url": "https://x.com/SunriseTrader/status/2127441875972112578",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T16:37:23Z",
+   "created_at_ct": "2026-11-30T10:37:23-06:00",
+   "text": "Stay nimble if trading.   Are we just getting an oversold bounce or is this a new uptrend?  No one knows.  What we do have = our stops.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5015
+   }
+  },
+  {
+   "id": "2127441166593585582",
+   "url": "https://x.com/SunriseTrader/status/2127441166593585582",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T16:34:34Z",
+   "created_at_ct": "2026-11-30T10:34:34-06:00",
+   "text": "$DELL with a gap up over 10ema.  Next level on my radar is 339ish https://t.co/h6wZJUjMLp",
+   "tickers": [
+    "DELL"
+   ],
+   "themes": [],
+   "stance": {
+    "DELL": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "gap up over the 10 EMA; next level 339"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1195
+   }
+  },
+  {
+   "id": "2127440137558904913",
+   "url": "https://x.com/OptionsHawk/status/2127440137558904913",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-30T16:30:29Z",
+   "created_at_ct": "2026-11-30T10:30:29-06:00",
+   "text": "Funny enough, Claude and OpenAI the only AI never used\n\nI sub to Muse, Grok, Perplexity, Gemini, no idea if need all of those lol",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 7819
+   }
+  },
+  {
+   "id": "2127439764555276570",
+   "url": "https://x.com/3PeaksTrading/status/2127439764555276570",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T16:29:00Z",
+   "created_at_ct": "2026-11-30T10:29:00-06:00",
+   "text": "$QQQ into 660 today and is also the +1 standard deviation from 20 day mean. So may stall out a bit but if closed above would be quite bullish. https://t.co/ENfFtIPySa",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "at 660, the +1 std dev from the 20-day mean; may stall, a close above would be quite bullish"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1486
+   }
+  },
+  {
+   "id": "2127439121123835934",
+   "url": "https://x.com/JasonP138/status/2127439121123835934",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-30T16:26:27Z",
+   "created_at_ct": "2026-11-30T10:26:27-06:00",
+   "text": "Only 5 groups are above their 50 day MA and just 3 are above their 200 day MA.\n\nSemiconductors are 37% off their highs. Bitcoin is 40% off its highs.\n\nThis is an environment to do your homework, not force trades. https://t.co/POr7FihtIM",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [
+    "THEME_CRYPTO",
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 3,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 1458
+   }
+  },
+  {
+   "id": "2127438919042298210",
+   "url": "https://x.com/3PeaksTrading/status/2127438919042298210",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T16:25:38Z",
+   "created_at_ct": "2026-11-30T10:25:38-06:00",
+   "text": "Those SPX Dec 7500/7600/7700 call flys up to $14 now from sub $6 last Wednesday after the gap down low. \n\nReally could turn into a bigger win if grind up into 7600 the next two weeks with contracting vol's but would also likely take most the risk off into 7500 test. https://t.co/xeo8U6rwrU",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3847
+   }
+  },
+  {
+   "id": "2127437866137747614",
+   "url": "https://x.com/SunriseTrader/status/2127437866137747614",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T16:21:27Z",
+   "created_at_ct": "2026-11-30T10:21:27-06:00",
+   "text": "$CRWD putting shares into let it ride and so far keeping some in the trade pile.  Need bit more cushion and I will put more into let it ride",
+   "tickers": [
+    "CRWD"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWD": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "high",
+     "reason": "still holding; moved shares to let-it-ride after the gap up, wants more cushion"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1533
+   }
+  },
+  {
+   "id": "2127437781668598013",
+   "url": "https://x.com/3PeaksTrading/status/2127437781668598013",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T16:21:07Z",
+   "created_at_ct": "2026-11-30T10:21:07-06:00",
+   "text": "Had closed out last half of the Nov 30th call flys earlier at $4.00 but its back at those prices now again if any X subs missed earlier note.\n\nTempting to let one ride but would need a move to 7370+ into the close and thats possible but still a coin flip with time running out. https://t.co/WrPCwC651G",
+   "tickers": [
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "X": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3497
+   }
+  },
+  {
+   "id": "2127436836146684409",
+   "url": "https://x.com/3PeaksTrading/status/2127436836146684409",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T16:17:22Z",
+   "created_at_ct": "2026-11-30T10:17:22-06:00",
+   "text": "SPX low of day so far 7305... and right back up to highs. \n\nIf you are a bear you gotta be hating this tape action as dips hold up",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4221
+   }
+  },
+  {
+   "id": "2127435937126965431",
+   "url": "https://x.com/ohiain/status/2127435937126965431",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T16:13:47Z",
+   "created_at_ct": "2026-11-30T10:13:47-06:00",
+   "text": "@marco_thefirst1 I'm all cash currently.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 562
+   }
+  },
+  {
+   "id": "2127434518965744114",
+   "url": "https://x.com/3PeaksTrading/status/2127434518965744114",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T16:08:09Z",
+   "created_at_ct": "2026-11-30T10:08:09-06:00",
+   "text": "$NVDA jumps to highs on this news https://t.co/7mDrgc2WCK",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "jumps to highs on board-shakeup news headline"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2373
+   }
+  },
+  {
+   "id": "2127433805837283464",
+   "url": "https://x.com/kpak82/status/2127433805837283464",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-30T16:05:19Z",
+   "created_at_ct": "2026-11-30T10:05:19-06:00",
+   "text": "$SPY calls (if you held) are now 6.70\nThe problem with anyone that is holding long still isnt about gains or losses, it's that you are expecting more after a +7% rally in 5 days.\nRemember when $SPY moved less than 0.5% down for nearly 3 months from August to Oct?\nNow people are not satisfied (greed) with +7% move.\n\nDont get married to one trade. Move on to a fresh setup.\nUnless you are a one trick pony and this one trade is all you have going for you.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "SPY calls trade recap; says move on after +7% in 5 days"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 21,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3921
+   }
+  },
+  {
+   "id": "2127432874488168861",
+   "url": "https://x.com/3PeaksTrading/status/2127432874488168861",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T16:01:37Z",
+   "created_at_ct": "2026-11-30T10:01:37-06:00",
+   "text": "SPX balancing session so far around this 7335 gamma strike that stands out as resistance so far with positive gamma there https://t.co/720so8R0es",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3879
+   }
+  },
+  {
+   "id": "2127432519067005300",
+   "url": "https://x.com/ohiain/status/2127432519067005300",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T16:00:12Z",
+   "created_at_ct": "2026-11-30T10:00:12-06:00",
+   "text": "my ideal job is to do the big lifting &amp; bring y'all the strongest liquid RS names.\n\nyour job is to find a tight entry.\n\nVWAP reclaim, 30min pivot, ORB... it doesn't matter. Find a pivot to risk against + execute.\n\nstock selection is FAR more important than your entry tactic.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "high"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 208,
+    "reposts": 5,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 74,
+    "impressions": 12409
+   }
+  }
+ ]
+}

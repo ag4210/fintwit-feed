@@ -1,0 +1,821 @@
+{
+ "scan_at_utc": "2026-12-04T19:00:00Z",
+ "scan_at_ct": "2026-12-04T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-04T18:00:00Z",
+  "until_utc": "2026-12-04T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 23,
+ "posts": [
+  {
+   "id": "2128926335280308668",
+   "url": "https://x.com/alphatrends/status/2128926335280308668",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T18:56:06Z",
+   "created_at_ct": "2026-12-04T12:56:06-06:00",
+   "text": "@RealSimpleAriel you will rarely see a short seller act this way when their position works in their favor, cold unemotional professionalism",
+   "tickers": [
+    "MSTR",
+    "STRC"
+   ],
+   "themes": [],
+   "stance": {
+    "MSTR": {
+     "stance": "bearish",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "reply on MSTR/STRC losses; bearish read of crypto treasury names"
+    },
+    "STRC": {
+     "stance": "bearish",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "bearish read of crypto treasury names"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 1951
+   }
+  },
+  {
+   "id": "2128925651591651817",
+   "url": "https://x.com/JC_ParetsX/status/2128925651591651817",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-12-04T18:53:23Z",
+   "created_at_ct": "2026-12-04T12:53:23-06:00",
+   "text": "Small caps keep outperforming. And no one cares.",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "IWM": {
+     "stance": "bullish",
+     "type": "breadth",
+     "confidence": "low",
+     "reason": "small caps keep outperforming"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 87,
+    "reposts": 4,
+    "replies": 11,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 7352
+   }
+  },
+  {
+   "id": "2128925166751412471",
+   "url": "https://x.com/alphatrends/status/2128925166751412471",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T18:51:27Z",
+   "created_at_ct": "2026-12-04T12:51:27-06:00",
+   "text": "there is a lot of pain in crypto land, I do not mean to make light of that",
+   "tickers": [],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "THEME_CRYPTO": {
+     "stance": "bearish",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "lot of pain in crypto"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4385
+   }
+  },
+  {
+   "id": "2128924522934136937",
+   "url": "https://x.com/alphatrends/status/2128924522934136937",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T18:48:54Z",
+   "created_at_ct": "2026-12-04T12:48:54-06:00",
+   "text": "all the way up we see\n78K\n79K\n80K etc\n\nno one does the \n51K\n50K\n49K \netc",
+   "tickers": [
+    "BTC",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "X": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "not a ticker"
+    },
+    "BTC": {
+     "stance": "bearish",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "BTC falling through 51K-49K"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6046
+   }
+  },
+  {
+   "id": "2128923732999880746",
+   "url": "https://x.com/alphatrends/status/2128923732999880746",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T18:45:46Z",
+   "created_at_ct": "2026-12-04T12:45:46-06:00",
+   "text": "@hellahungry78 😅",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 0
+   }
+  },
+  {
+   "id": "2128923047126319495",
+   "url": "https://x.com/alphatrends/status/2128923047126319495",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T18:43:02Z",
+   "created_at_ct": "2026-12-04T12:43:02-06:00",
+   "text": "@MikeWShell I see what u did there  🐚",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 96
+   }
+  },
+  {
+   "id": "2128922058210033906",
+   "url": "https://x.com/alphatrends/status/2128922058210033906",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T18:39:06Z",
+   "created_at_ct": "2026-12-04T12:39:06-06:00",
+   "text": "@IncredibleTrade 🤣  great additions!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 225
+   }
+  },
+  {
+   "id": "2128921956582060328",
+   "url": "https://x.com/SunriseTrader/status/2128921956582060328",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T18:38:42Z",
+   "created_at_ct": "2026-12-04T12:38:42-06:00",
+   "text": "2027 my new goal.  Trade doji reversals later in the day for swings as confirmation can change. https://t.co/cRuuQKghBZ",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 974
+   }
+  },
+  {
+   "id": "2128921686116552724",
+   "url": "https://x.com/alphatrends/status/2128921686116552724",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T18:37:38Z",
+   "created_at_ct": "2026-12-04T12:37:38-06:00",
+   "text": "Things that seem to be missing from X \n\nHODL\n🚀🚀\nPnL\n\nwhat else?",
+   "tickers": [
+    "X"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "not a ticker mention"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 1,
+    "replies": 10,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4173
+   }
+  },
+  {
+   "id": "2128920719647990057",
+   "url": "https://x.com/kpak82/status/2128920719647990057",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T18:33:47Z",
+   "created_at_ct": "2026-12-04T12:33:47-06:00",
+   "text": "$AAPL bearish engulfing weekly reversal at ATHs at mother of all resistances.\nSo if youre a long term holder or buying now expecting big gains, top is likely in until proven otherwise https://t.co/02zMyqQvyY",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "bearish engulfing weekly reversal at all-time highs into major resistance; top likely in"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 19,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2163
+   }
+  },
+  {
+   "id": "2128920141165641808",
+   "url": "https://x.com/3PeaksTrading/status/2128920141165641808",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T18:31:29Z",
+   "created_at_ct": "2026-12-04T12:31:29-06:00",
+   "text": "Looking at next weeks SPX expected move in the Dec 11 options shows +/- 170 points of range priced in. \n\nThat seems fair with FOMC the main event and realized vol staying elevated but a few vol crush days from here can help support things. \n\nSomewhat notable to me with this scary",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "next week's SPX expected move +/-170 pts priced into FOMC; vol crush days could support"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "next week's SPX expected move +/-170 pts priced into FOMC; vol crush days could support"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 1666
+   }
+  },
+  {
+   "id": "2128919957610418618",
+   "url": "https://x.com/kpak82/status/2128919957610418618",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T18:30:45Z",
+   "created_at_ct": "2026-12-04T12:30:45-06:00",
+   "text": "@Mike_Hawk_N_You oh my 🤣 too cute",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 100
+   }
+  },
+  {
+   "id": "2128919809484288321",
+   "url": "https://x.com/3PeaksTrading/status/2128919809484288321",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T18:30:10Z",
+   "created_at_ct": "2026-12-04T12:30:10-06:00",
+   "text": "SPX 7300 put wall of gamma support holding tough still for now.. close below would be less bueno for Monday with that negative gamma below.\n\nWonder if get some Trump posts into the close as you know hes watching the porfolio.. https://t.co/JbmIUisDfw",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "7300 put wall gamma support holding; a close below opens negative gamma into Monday"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "7300 put wall gamma support holding; a close below opens negative gamma into Monday"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 1546
+   }
+  },
+  {
+   "id": "2128918717857759611",
+   "url": "https://x.com/kpak82/status/2128918717857759611",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T18:25:50Z",
+   "created_at_ct": "2026-12-04T12:25:50-06:00",
+   "text": "Thanks Leo for all the help this week. Good call on $TSLA \nI knew I had to short it when you gave me the blank 5 second stare.\n\nPlease share your furry trading buddies in the comments and show your appreciation. https://t.co/LIxO0O4uBR",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bearish",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "says he shorted TSLA this week (joke post)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2736
+   }
+  },
+  {
+   "id": "2128918296212934958",
+   "url": "https://x.com/OptionsHawk/status/2128918296212934958",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-04T18:24:09Z",
+   "created_at_ct": "2026-12-04T12:24:09-06:00",
+   "text": "These ones were sold to open tho https://t.co/TSuGsdS8zD",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "the ANT 116c Dec-31 prints at the daily low were sold to open, not bought"
+    },
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2684
+   }
+  },
+  {
+   "id": "2128917762613604585",
+   "url": "https://x.com/3PeaksTrading/status/2128917762613604585",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T18:22:02Z",
+   "created_at_ct": "2026-12-04T12:22:02-06:00",
+   "text": "@Speedster070707 no thats not what selling puts would mean, think I noted the implication is willingness to own stock at that price",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 113
+   }
+  },
+  {
+   "id": "2128916474848845843",
+   "url": "https://x.com/kpak82/status/2128916474848845843",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T18:16:55Z",
+   "created_at_ct": "2026-12-04T12:16:55-06:00",
+   "text": "$TSLA always listen to your cat. \nIf you trade and dont have a cat, go get one. https://t.co/yUmzjfRHlh https://t.co/66rbT8PqGp",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "joke post"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3097
+   }
+  },
+  {
+   "id": "2128915856919048282",
+   "url": "https://x.com/3PeaksTrading/status/2128915856919048282",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T18:14:28Z",
+   "created_at_ct": "2026-12-04T12:14:28-06:00",
+   "text": "SPX closed last Friday at 7297... currently at 7297... quiet week :)",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "flat week vs last Friday close 7297"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "flat week vs last Friday close 7297"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2218
+   }
+  },
+  {
+   "id": "2128915653226790989",
+   "url": "https://x.com/3PeaksTrading/status/2128915653226790989",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T18:13:39Z",
+   "created_at_ct": "2026-12-04T12:13:39-06:00",
+   "text": "Someone selling to open 3700 $COIN September 2027 $75 puts today at $14.45 for over $5.3M in premium.. willing to own close to $60/share.\n\nHard to believe COIN is under 100 now",
+   "tickers": [
+    "COIN"
+   ],
+   "themes": [],
+   "stance": {
+    "COIN": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "3,700 Sep-2027 $75 puts sold to open for $5.3M premium, willing to own near $60"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 2184
+   }
+  },
+  {
+   "id": "2128914414384648207",
+   "url": "https://x.com/3PeaksTrading/status/2128914414384648207",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T18:08:44Z",
+   "created_at_ct": "2026-12-04T12:08:44-06:00",
+   "text": "These $IBIT put ratios already up nicely if took those ideas.. just wild how elevated put skews are in the options market there, pure fear now in BTC https://t.co/EAKVXxC5ho",
+   "tickers": [
+    "BTC",
+    "IBIT"
+   ],
+   "themes": [],
+   "stance": {
+    "IBIT": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "put ratios working; put skew extremely elevated, pure fear in BTC"
+    },
+    "BTC": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "put ratios working; put skew extremely elevated, pure fear in BTC"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2130
+   }
+  },
+  {
+   "id": "2128913900871766062",
+   "url": "https://x.com/3PeaksTrading/status/2128913900871766062",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T18:06:41Z",
+   "created_at_ct": "2026-12-04T12:06:41-06:00",
+   "text": "$ANT staying at highs is pretty impressive https://t.co/0WLDXr6fi0",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "holding at highs after $1.3M into Jan-27 $124 calls"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2184
+   }
+  },
+  {
+   "id": "2128913563356139741",
+   "url": "https://x.com/kpak82/status/2128913563356139741",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T18:05:21Z",
+   "created_at_ct": "2026-12-04T12:05:21-06:00",
+   "text": "I've paid for a $1500 course my first year. I thought more expensive the better.\nI regretted it after 2 hours into it. Lots of junk/fillers and things that dont actually work or make sense.\nYou wont get anything worthwhile in most courses. \nMost basics elements/concept, you can https://t.co/tr5GOObFnj",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3346
+   }
+  },
+  {
+   "id": "2128912778820022717",
+   "url": "https://x.com/3PeaksTrading/status/2128912778820022717",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T18:02:14Z",
+   "created_at_ct": "2026-12-04T12:02:14-06:00",
+   "text": "Under 7300 gets slippery if get that down move into close today as not much gamma support til 7270 then 7250..",
+   "tickers": [
+    "SPX"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "under 7300 gets slippery; little gamma support until 7270 then 7250"
+    },
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2282
+   }
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+ "scan_at_utc": "2026-11-06T15:00:00Z",
+ "scan_at_ct": "2026-11-06T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-06T14:00:00Z",
+  "until_utc": "2026-11-06T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 6,
+ "posts": [
+  {
+   "id": "2118719899799359661",
+   "url": "https://x.com/kpak82/status/2118719899799359661",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T14:59:22Z",
+   "created_at_ct": "2026-11-06T08:59:22-06:00",
+   "text": "$NVDA You know what this means?\nweekly candle body now looks pretty much the same as before yesterday's drop. https://t.co/OvcMbrpA4X https://t.co/iIfeEQPSbU",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6663
+   }
+  },
+  {
+   "id": "2118717415487889409",
+   "url": "https://x.com/kpak82/status/2118717415487889409",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T14:49:30Z",
+   "created_at_ct": "2026-11-06T08:49:30-06:00",
+   "text": "$TSLA exited near the bottom. Never let a good win turn sour. Be grateful for the gift from the market and dont overstay your welcome. https://t.co/IrWu810lTB",
+   "tickers": [
+    "SPY",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 36,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6648
+   }
+  },
+  {
+   "id": "2118716875832258650",
+   "url": "https://x.com/3PeaksTrading/status/2118716875832258650",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T14:47:21Z",
+   "created_at_ct": "2026-11-06T08:47:21-06:00",
+   "text": "$SPCX back up to 132 and up +7% today.. was thrown out with the bath water like so many names that will be higher in 3-4 months",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "thrown out with the bath water; higher in 3-4 months"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4633
+   }
+  },
+  {
+   "id": "2118716293842886791",
+   "url": "https://x.com/JMVala_Trades/status/2118716293842886791",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-06T14:45:02Z",
+   "created_at_ct": "2026-11-06T08:45:02-06:00",
+   "text": "We cleaned up most of the $NQ_F structure yesterday. Ultimately, from this look alone we are in for wide ranging, unresolved chop between the lower distribution at 25000/25500 and the upper node at 29000/29500. https://t.co/qpimvAldAO https://t.co/MCDb8OtqFj",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 976
+   }
+  },
+  {
+   "id": "2118713521659940878",
+   "url": "https://x.com/3PeaksTrading/status/2118713521659940878",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T14:34:02Z",
+   "created_at_ct": "2026-11-06T08:34:02-06:00",
+   "text": "$NVDA up 6.5% a pretty solid bounce off that low.. earnings in 10 days there",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "low",
+     "reason": "solid bounce off low into earnings"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4257
+   }
+  },
+  {
+   "id": "2118713100098744515",
+   "url": "https://x.com/3PeaksTrading/status/2118713100098744515",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T14:32:21Z",
+   "created_at_ct": "2026-11-06T08:32:21-06:00",
+   "text": "$XLP staples group own hard -2.3% is a good thing to see but alot of work to do for SPX beyond that",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "XLP"
+   ],
+   "themes": [
+    "THEME_STAPLES"
+   ],
+   "stance": {
+    "XLP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_STAPLES": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3851
+   }
+  }
+ ]
+}

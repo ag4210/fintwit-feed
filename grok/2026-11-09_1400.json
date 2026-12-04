@@ -1,0 +1,267 @@
+{
+ "scan_at_utc": "2026-11-09T20:00:00Z",
+ "scan_at_ct": "2026-11-09T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-09T19:00:00Z",
+  "until_utc": "2026-11-09T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2119882060395377029",
+   "url": "https://x.com/kpak82/status/2119882060395377029",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T19:57:23Z",
+   "created_at_ct": "2026-11-09T13:57:23-06:00",
+   "text": "People on X:\n\"been waiting for $QQQ to get back over daily 5ema to go long.  Paytience will pay\"\n\nAlso $QQQ :  right at 200ema and 9ema resistance.",
+   "tickers": [
+    "QQQ",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 59,
+    "reposts": 2,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 10242
+   }
+  },
+  {
+   "id": "2119880556238491700",
+   "url": "https://x.com/DrewsCapital/status/2119880556238491700",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-09T19:51:24Z",
+   "created_at_ct": "2026-11-09T13:51:24-06:00",
+   "text": "Gold and silver miners ripping today with $CDE up 7.9%, $AU 7.5%, $WPM 6.1%",
+   "tickers": [
+    "AU",
+    "CDE",
+    "WPM"
+   ],
+   "themes": [],
+   "stance": {
+    "CDE": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "miners ripping +7.9%"
+    },
+    "AU": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "miners ripping +7.5%"
+    },
+    "WPM": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "miners ripping +6.1%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 827
+   }
+  },
+  {
+   "id": "2119877751918453028",
+   "url": "https://x.com/3PeaksTrading/status/2119877751918453028",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T19:40:16Z",
+   "created_at_ct": "2026-11-09T13:40:16-06:00",
+   "text": "News spike to highs now lol just insane strength from buy side today continues $QQQ 680 hitting",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4635
+   }
+  },
+  {
+   "id": "2119877529188397371",
+   "url": "https://x.com/SunriseTrader/status/2119877529188397371",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-09T19:39:23Z",
+   "created_at_ct": "2026-11-09T13:39:23-06:00",
+   "text": "$TSLA day high and back over 10/21ma's  watching the 200ma next daily chart",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5182
+   }
+  },
+  {
+   "id": "2119874907714490725",
+   "url": "https://x.com/kpak82/status/2119874907714490725",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T19:28:58Z",
+   "created_at_ct": "2026-11-09T13:28:58-06:00",
+   "text": "$SPCX Gandolf is back. https://t.co/I7dNCIoD91 https://t.co/VBZPyNUfUC",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "resistance overhead (Gandalf)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 50,
+    "reposts": 3,
+    "replies": 12,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 28163
+   }
+  },
+  {
+   "id": "2119873089496613230",
+   "url": "https://x.com/3PeaksTrading/status/2119873089496613230",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T19:21:44Z",
+   "created_at_ct": "2026-11-09T13:21:44-06:00",
+   "text": "Interesting how much strength in $GDX gold miners today +4% nearly even with gold up just 1%...usually means miners are leading gold itself higher. \n\nGDX chart clearing a big level at 1 year VWAP of 90",
+   "tickers": [
+    "GDX"
+   ],
+   "themes": [],
+   "stance": {
+    "GDX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4492
+   }
+  },
+  {
+   "id": "2119871840927793604",
+   "url": "https://x.com/3PeaksTrading/status/2119871840927793604",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T19:16:46Z",
+   "created_at_ct": "2026-11-09T13:16:46-06:00",
+   "text": "$AAPL back over 350 now and the earnings dip was clearly bought near 325 as expected. Imagine if this chart is just a cup and handle nearing breakout https://t.co/9DhvXzuEfu",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "earnings dip bought near 325, back over 350; possible cup and handle"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4593
+   }
+  }
+ ]
+}

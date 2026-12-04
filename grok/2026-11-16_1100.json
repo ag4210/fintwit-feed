@@ -1,0 +1,189 @@
+{
+ "scan_at_utc": "2026-11-16T17:00:00Z",
+ "scan_at_ct": "2026-11-16T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-16T16:00:00Z",
+  "until_utc": "2026-11-16T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 5,
+ "posts": [
+  {
+   "id": "2122367101524750426",
+   "url": "https://x.com/3PeaksTrading/status/2122367101524750426",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T16:32:03Z",
+   "created_at_ct": "2026-11-16T10:32:03-06:00",
+   "text": "$NVDA December call butterflies dont suck here if think get a IV crush into a bounce at some point by mid Dec...",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "December call butterflies for IV crush into a bounce"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4674
+   }
+  },
+  {
+   "id": "2122364642064543954",
+   "url": "https://x.com/3PeaksTrading/status/2122364642064543954",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T16:22:16Z",
+   "created_at_ct": "2026-11-16T10:22:16-06:00",
+   "text": "$COST making new all time highs today above 1110... and monthly chart MACD bull cross. https://t.co/WZB4x1NBmQ",
+   "tickers": [
+    "COST"
+   ],
+   "themes": [],
+   "stance": {
+    "COST": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "new ATHs above 1110; monthly MACD bull cross"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4163
+   }
+  },
+  {
+   "id": "2122363512471380055",
+   "url": "https://x.com/DrewsCapital/status/2122363512471380055",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-16T16:17:47Z",
+   "created_at_ct": "2026-11-16T10:17:47-06:00",
+   "text": "$AMZN bouncing off the 21 day with 975 December 11th $250 calls bought for $1.5M, following the 15,000 February $295/$350 call spreads bought earlier this morning",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "bounce off 21-day with 975 Dec-11 $250 calls ($1.5M) after 15,000 Feb $295/$350 call spreads"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 629
+   }
+  },
+  {
+   "id": "2122360391527432533",
+   "url": "https://x.com/3PeaksTrading/status/2122360391527432533",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T16:05:23Z",
+   "created_at_ct": "2026-11-16T10:05:23-06:00",
+   "text": "$UPS buyer 5000 Feb $120 calls at $3.25 for $1.6M.. transport name acting strong since the Oct lows..",
+   "tickers": [
+    "UPS"
+   ],
+   "themes": [],
+   "stance": {
+    "UPS": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "5,000 Feb 120 calls bought ($1.6M); strong since Oct lows"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 4196
+   }
+  },
+  {
+   "id": "2122359659419840900",
+   "url": "https://x.com/ohiain/status/2122359659419840900",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-16T16:02:28Z",
+   "created_at_ct": "2026-11-16T10:02:28-06:00",
+   "text": "$APP +52% in 3 days following a positive ER reaction, followed by a tight 5day flag into the 200day reclaim. \n\nToday we're holding near highs intraday, with an actionable entry through the 15m pivot highs + a tight stop beneath the prior bar lows.\n\nIn a healthy market, this is https://t.co/HO7dRQ4uGP",
+   "tickers": [
+    "APP"
+   ],
+   "themes": [],
+   "stance": {
+    "APP": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "+52% in 3 days on earnings, tight 5-day flag into 200-day reclaim; entry through 15-min pivot"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 128,
+    "reposts": 4,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 38,
+    "impressions": 12848
+   }
+  }
+ ]
+}

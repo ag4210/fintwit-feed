@@ -1,0 +1,495 @@
+{
+ "scan_at_utc": "2026-11-19T16:00:00Z",
+ "scan_at_ct": "2026-11-19T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-19T15:00:00Z",
+  "until_utc": "2026-11-19T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 14,
+ "posts": [
+  {
+   "id": "2123446190830408023",
+   "url": "https://x.com/3PeaksTrading/status/2123446190830408023",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T15:59:58Z",
+   "created_at_ct": "2026-11-19T09:59:58-06:00",
+   "text": "The volatility should continue but its notable that $QQQ is still making higher lows the past 3 days.. \n\nLets see how the weekly candle closes but still hammer candle potential there\n\nOPEX week is just famous for these wild moves both up and down so trend traders get smoked",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "higher lows 3 days; weekly hammer"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4305
+   }
+  },
+  {
+   "id": "2123446149390753898",
+   "url": "https://x.com/kpak82/status/2123446149390753898",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T15:59:48Z",
+   "created_at_ct": "2026-11-19T09:59:48-06:00",
+   "text": "$SPCX Dont mess with Gandalf. Dont say he didnt warn you. https://t.co/9UXq77wbF0",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "resistance (\"Gandalf\") rejected it again"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6002
+   }
+  },
+  {
+   "id": "2123442581266706446",
+   "url": "https://x.com/kpak82/status/2123442581266706446",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T15:45:37Z",
+   "created_at_ct": "2026-11-19T09:45:37-06:00",
+   "text": "$AMZN crazy. Guess what it did?\nRallied +8% V bounce in 2 days right back into the major resistance zone.\nSo if you held on to your shorts too long, you got fked.\nAnd if you waited until now to go long again?\nYes, again fked.\nWild market fking both sides. https://t.co/lQ5VB5TUUq",
+   "tickers": [
+    "AMZN",
+    "V"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "8% V-bounce right back into the major resistance zone"
+    },
+    "V": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 10012
+   }
+  },
+  {
+   "id": "2123441975764611236",
+   "url": "https://x.com/3PeaksTrading/status/2123441975764611236",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T15:43:13Z",
+   "created_at_ct": "2026-11-19T09:43:13-06:00",
+   "text": "Negative gamma cuts both ways so can just as easily revert back up with this thin liquidity...\n\n$SPY big buyer in Dec 31st $775 calls now for $17 million maybe calling a bottom https://t.co/Wql1LrEBRJ",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 32,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 5042
+   }
+  },
+  {
+   "id": "2123441586713268295",
+   "url": "https://x.com/kpak82/status/2123441586713268295",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T15:41:40Z",
+   "created_at_ct": "2026-11-19T09:41:40-06:00",
+   "text": "$AAPL if you chased the bull flag breakout this morning, yes, you are likely fked.",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "chasing the bull-flag breakout was a trap"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 41,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 10110
+   }
+  },
+  {
+   "id": "2123440197081969000",
+   "url": "https://x.com/ohiain/status/2123440197081969000",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-19T15:36:09Z",
+   "created_at_ct": "2026-11-19T09:36:09-06:00",
+   "text": "shorting the pops has worked the last month or 2, so why would today be any different? think ab it...\n\n- $SPY &lt; 200day, failed March low AVWAP/9EMA.\n- $QQQ &lt; 200day, failed 9EMA/resistance gap.\n\nhow could anyone look at these charts and want to trade this mess of a market? https://t.co/3LGGvkXGVf",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "short",
+     "confidence": "high",
+     "reason": "below 200-day, failed March-low AVWAP/9 EMA; shorting pops"
+    },
+    "QQQ": {
+     "stance": "bearish",
+     "type": "short",
+     "confidence": "high",
+     "reason": "below 200-day, failed 9 EMA/resistance gap"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 61,
+    "reposts": 2,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 9002
+   }
+  },
+  {
+   "id": "2123439897906389259",
+   "url": "https://x.com/kpak82/status/2123439897906389259",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-19T15:34:57Z",
+   "created_at_ct": "2026-11-19T09:34:57-06:00",
+   "text": "Looking at the market this morning with the gap up with $ANT IPO https://t.co/rMdugV5z2r",
+   "tickers": [
+    "ANT",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 42,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 10293
+   }
+  },
+  {
+   "id": "2123439044772368662",
+   "url": "https://x.com/OptionsHawk/status/2123439044772368662",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-19T15:31:34Z",
+   "created_at_ct": "2026-11-19T09:31:34-06:00",
+   "text": "S&amp;P $SPY Dec. 31st (W) end of year $775 calls being bought 55,000X for $15M this morning in some odd trading\n\nMy guy....he is coming to town https://t.co/CE2eil9oA3",
+   "tickers": [
+    "S",
+    "SPY",
+    "W"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "55,000 Dec 31 775 calls bought ($15M)"
+    },
+    "S": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    },
+    "W": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 61,
+    "reposts": 5,
+    "replies": 7,
+    "quotes": 3,
+    "bookmarks": 16,
+    "impressions": 8597
+   }
+  },
+  {
+   "id": "2123439025696698876",
+   "url": "https://x.com/gvstrader/status/2123439025696698876",
+   "handle": "gvstrader",
+   "name": "gvstrader",
+   "created_at": "2026-11-19T15:31:29Z",
+   "created_at_ct": "2026-11-19T09:31:29-06:00",
+   "text": "@AOTtrades Would $NVDA be a good gap fill candidate?",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 79
+   }
+  },
+  {
+   "id": "2123438077024805328",
+   "url": "https://x.com/DrewsCapital/status/2123438077024805328",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-19T15:27:43Z",
+   "created_at_ct": "2026-11-19T09:27:43-06:00",
+   "text": "Generac $GNRC stock replacement buys 700 February 2027 $280 calls $7.80",
+   "tickers": [
+    "GNRC"
+   ],
+   "themes": [],
+   "stance": {
+    "GNRC": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "stock-replacement buys of 700 Feb-2027 $280 calls"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 313
+   }
+  },
+  {
+   "id": "2123437271496159570",
+   "url": "https://x.com/OptionsHawk/status/2123437271496159570",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-19T15:24:31Z",
+   "created_at_ct": "2026-11-19T09:24:31-06:00",
+   "text": "$SPY faded right at 8MA as tends to be the case in bull trend rebounds",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "faded at 8MA in rebound"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 8371
+   }
+  },
+  {
+   "id": "2123436033782272441",
+   "url": "https://x.com/DrewsCapital/status/2123436033782272441",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-19T15:19:36Z",
+   "created_at_ct": "2026-11-19T09:19:36-06:00",
+   "text": "$INSM up 20% on a report that Sanofi is weighing a takeover https://t.co/Eto5t6OtTK",
+   "tickers": [
+    "INSM"
+   ],
+   "themes": [],
+   "stance": {
+    "INSM": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "Sanofi weighing takeover; up 20%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 771
+   }
+  },
+  {
+   "id": "2123433577543307292",
+   "url": "https://x.com/OptionsHawk/status/2123433577543307292",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-19T15:09:51Z",
+   "created_at_ct": "2026-11-19T09:09:51-06:00",
+   "text": "$INSM M&amp;A talks, nice! https://t.co/vufNw9ftZV",
+   "tickers": [
+    "INSM"
+   ],
+   "themes": [],
+   "stance": {
+    "INSM": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "M&A talks"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7357
+   }
+  },
+  {
+   "id": "2123433471788146795",
+   "url": "https://x.com/3PeaksTrading/status/2123433471788146795",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T15:09:25Z",
+   "created_at_ct": "2026-11-19T09:09:25-06:00",
+   "text": "$ANT indicated at $104 now",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3742
+   }
+  }
+ ]
+}

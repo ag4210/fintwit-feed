@@ -1,0 +1,447 @@
+{
+ "scan_at_utc": "2026-11-20T15:00:00Z",
+ "scan_at_ct": "2026-11-20T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-20T14:00:00Z",
+  "until_utc": "2026-11-20T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 13,
+ "posts": [
+  {
+   "id": "2123792930456694813",
+   "url": "https://x.com/OptionsHawk/status/2123792930456694813",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-20T14:57:47Z",
+   "created_at_ct": "2026-11-20T08:57:47-06:00",
+   "text": "$ES_F 70 point bounce off that 50% retrace level\n\n1/2 the time it works every time https://t.co/sBa72Mn1HB",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5391
+   }
+  },
+  {
+   "id": "2123791830512988572",
+   "url": "https://x.com/3PeaksTrading/status/2123791830512988572",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T14:53:25Z",
+   "created_at_ct": "2026-11-20T08:53:25-06:00",
+   "text": "$VIX futures about to go red and never really were up much premarket.. vanna fuel into OPEX can build",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4056
+   }
+  },
+  {
+   "id": "2123791649302278360",
+   "url": "https://x.com/SunriseTrader/status/2123791649302278360",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-20T14:52:41Z",
+   "created_at_ct": "2026-11-20T08:52:41-06:00",
+   "text": "$SNDK split trading started today",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3393
+   }
+  },
+  {
+   "id": "2123790295821340825",
+   "url": "https://x.com/3PeaksTrading/status/2123790295821340825",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T14:47:19Z",
+   "created_at_ct": "2026-11-20T08:47:19-06:00",
+   "text": "$ANT back over $90 here after retest of 83 handle... options start Monday https://t.co/AjpIKtHXzv",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3582
+   }
+  },
+  {
+   "id": "2123789908439658592",
+   "url": "https://x.com/kpak82/status/2123789908439658592",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T14:45:46Z",
+   "created_at_ct": "2026-11-20T08:45:46-06:00",
+   "text": "$SPCX (daily) Gandalf wins. Thanks for playing. https://t.co/mLGEpE5Mxw https://t.co/9UXq77wbF0",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "daily: resistance won, rejected"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 29,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6620
+   }
+  },
+  {
+   "id": "2123789479530098759",
+   "url": "https://x.com/3PeaksTrading/status/2123789479530098759",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T14:44:04Z",
+   "created_at_ct": "2026-11-20T08:44:04-06:00",
+   "text": "Breadth is actaully rising off the open and about to go green on NYSE.. can see $RSP stronger than SPY",
+   "tickers": [
+    "RSP",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3974
+   }
+  },
+  {
+   "id": "2123788948711637341",
+   "url": "https://x.com/SunriseTrader/status/2123788948711637341",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-20T14:41:58Z",
+   "created_at_ct": "2026-11-20T08:41:58-06:00",
+   "text": "Some stops hitting today some making great coin on long time let it ride $PLTR and loss on $DELL and $CRWV  account gathering more and more cash.",
+   "tickers": [
+    "CRWV",
+    "DELL",
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "stop hit on a long (exit)"
+    },
+    "DELL": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "stop hit on a long (exit)"
+    },
+    "PLTR": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "long-time let-it-ride stopped for a big gain"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3646
+   }
+  },
+  {
+   "id": "2123788497651974215",
+   "url": "https://x.com/OptionsHawk/status/2123788497651974215",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-20T14:40:10Z",
+   "created_at_ct": "2026-11-20T08:40:10-06:00",
+   "text": "Energizer $ENR odd strength all week sees unusual 850 May $30 calls buy $3\n\nAAA batteries the future data center power provider!",
+   "tickers": [
+    "ENR"
+   ],
+   "themes": [],
+   "stance": {
+    "ENR": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "850 May 30 calls bought; odd strength; data center batteries"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5408
+   }
+  },
+  {
+   "id": "2123786983302688902",
+   "url": "https://x.com/3PeaksTrading/status/2123786983302688902",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T14:34:09Z",
+   "created_at_ct": "2026-11-20T08:34:09-06:00",
+   "text": "$TLT nearly back to 81 and rates falling this week.. may trim some more of this trade still holding from 77 bottom",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "neutral",
+     "type": "trim",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3836
+   }
+  },
+  {
+   "id": "2123785693214175288",
+   "url": "https://x.com/JMVala_Trades/status/2123785693214175288",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-20T14:29:01Z",
+   "created_at_ct": "2026-11-20T08:29:01-06:00",
+   "text": "As of globex low we are near 26,000 and the 61.8% of the cycle. While there is potential for a new low set into the HVN below price at 25,000, easy money is over with to downside, and option IV% is far to inflated to be bias directionally. $NDX https://t.co/DSFs7YINgs https://t.co/suJl8qBm5p",
+   "tickers": [
+    "NDX"
+   ],
+   "themes": [],
+   "stance": {
+    "NDX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 782
+   }
+  },
+  {
+   "id": "2123785149649432587",
+   "url": "https://x.com/alphatrends/status/2123785149649432587",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T14:26:52Z",
+   "created_at_ct": "2026-11-20T08:26:52-06:00",
+   "text": "ATR vs ATR% $NVDA  \n\nATR- average true POINT range\nATR%- average true PERCENT range\n\nATR= NVDA has never seen a higher daily range\nATR% = hold on there, the 14 day (standard measure) percentage range is at 8.15% right now. It was higher in August 2024 and April 2025 https://t.co/9RFzVLU34g",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 97,
+    "reposts": 7,
+    "replies": 12,
+    "quotes": 1,
+    "bookmarks": 97,
+    "impressions": 18184
+   }
+  },
+  {
+   "id": "2123785074122555478",
+   "url": "https://x.com/kpak82/status/2123785074122555478",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T14:26:34Z",
+   "created_at_ct": "2026-11-20T08:26:34-06:00",
+   "text": "$MSFT Solid win. \nWhy close it? I wouldnt enter the trade at full price right now so I'll wait for fresh one that is worth my money. https://t.co/QqjNvTuAg3",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5317
+   }
+  },
+  {
+   "id": "2123785015301746903",
+   "url": "https://x.com/JMVala_Trades/status/2123785015301746903",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-20T14:26:20Z",
+   "created_at_ct": "2026-11-20T08:26:20-06:00",
+   "text": "$SNDK getting close to the HVN in range at ~80. Likely absorption and then rally off that node. https://t.co/vodmxBOvBd",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 922
+   }
+  }
+ ]
+}

@@ -1,0 +1,680 @@
+{
+ "scan_at_utc": "2026-11-10T14:00:00Z",
+ "scan_at_ct": "2026-11-10T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-09T21:30:00Z",
+  "until_utc": "2026-11-10T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 16,
+ "posts": [
+  {
+   "id": "2120154165733400858",
+   "url": "https://x.com/3PeaksTrading/status/2120154165733400858",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T13:58:38Z",
+   "created_at_ct": "2026-11-10T07:58:38-06:00",
+   "text": "$SPX hitting near the upper bound implied move level yesterday was a good signal to reduce some risk into CPI.. see if this holds a higher low today but glad we took some hedges yesterday into that move.\n\nUse 7,575 on S&amp;P futures and 4.63% on the 2-year as the pre-CPI reference",
+   "tickers": [
+    "S",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "trim",
+     "confidence": "low",
+     "reason": "reduced risk at upper implied move into CPI"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "S": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4266
+   }
+  },
+  {
+   "id": "2120149639454196092",
+   "url": "https://x.com/pharris667/status/2120149639454196092",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-10T13:40:39Z",
+   "created_at_ct": "2026-11-10T07:40:39-06:00",
+   "text": "JPMorgan Says Broadcom Remains Central to Google’s AI  Roadmap\nFor Broadcom Inc. $AVGO , however, the  announcement offers something more important than another Google $GOOG chip launch:  validation of its custom silicon opportunity.",
+   "tickers": [
+    "AVGO",
+    "GOOG",
+    "GOOGL",
+    "JPM"
+   ],
+   "themes": [
+    "THEME_AI",
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "AVGO": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "GOOG": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "JPM": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "GOOGL": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 755
+   }
+  },
+  {
+   "id": "2120140256523460948",
+   "url": "https://x.com/pharris667/status/2120140256523460948",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-10T13:03:22Z",
+   "created_at_ct": "2026-11-10T07:03:22-06:00",
+   "text": "$RKLB Twin Satellites Built by Rocket Lab for NASA's ESCAPADE Mission Complete  Successful Trans-Mars Injection Burns, Setting Course for the Red PlanetTwin  spacecraft Blue and Gold successfully execute critical burns, putting them on  track for Mars arrival in 2027",
+   "tickers": [
+    "RKLB"
+   ],
+   "themes": [],
+   "stance": {
+    "RKLB": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 622
+   }
+  },
+  {
+   "id": "2120112272706343110",
+   "url": "https://x.com/pharris667/status/2120112272706343110",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-10T11:12:10Z",
+   "created_at_ct": "2026-11-10T05:12:10-06:00",
+   "text": "All day - Adobe's $ADBE three-day flagship Adobe MAX event begins. \nInvestor events today Cohu $COHU , the FactSet $FDS , and the Worthington Enterprises $WOR.\n Taiwan Semiconductor $TSM releases its monthly revenue report.",
+   "tickers": [
+    "ADBE",
+    "COHU",
+    "FDS",
+    "TSM",
+    "WOR"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "ADBE": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "COHU": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "FDS": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "WOR": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "TSM": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 801
+   }
+  },
+  {
+   "id": "2119996332320739497",
+   "url": "https://x.com/kpak82/status/2119996332320739497",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T03:31:27Z",
+   "created_at_ct": "2026-11-09T21:31:27-06:00",
+   "text": "$AMZN just fkign around with everyone. \n\"Bearrrrish engulfing reversal. Its so over\"\nto\n\"Huge gap up into new highs\"\nAnd then \n\"nope, bearish shooting star back in range\"\n\nSo in conclusion, everyone got fked and it's more bearish now. https://t.co/cQCc59ewXd",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "bearish shooting star back in range"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 33,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 2,
+    "bookmarks": 3,
+    "impressions": 15058
+   }
+  },
+  {
+   "id": "2119994551309926742",
+   "url": "https://x.com/kpak82/status/2119994551309926742",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T03:24:23Z",
+   "created_at_ct": "2026-11-09T21:24:23-06:00",
+   "text": "$SPY I expected a bounce to start this week (smaller than this).\nSo how did it go from a small bounce to the biggest daily candle in $ES_F since April bottom?\nCharts that could not afford to go higher joined the oversold ones that desperately needed this bounce.\n\nAggressive V",
+   "tickers": [
+    "F",
+    "SPY",
+    "V"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "expected bounce became biggest daily candle since April"
+    },
+    "F": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "V": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 189,
+    "reposts": 6,
+    "replies": 11,
+    "quotes": 1,
+    "bookmarks": 17,
+    "impressions": 23412
+   }
+  },
+  {
+   "id": "2119973315066450231",
+   "url": "https://x.com/SRxTrades/status/2119973315066450231",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-10T02:00:00Z",
+   "created_at_ct": "2026-11-09T20:00:00-06:00",
+   "text": "Stocks I'm accumulating if we continue to pullback in 2026:\n\n$MRVL\n$TSLA\n$NBIS\n$RKLB\n$SOFI\n$TEM \n$VST \n$OUST \n$BE \n$COHR\n\nLower prices on great companies should be used as opportunities to accumulate shares    \n\nGo big or go home.",
+   "tickers": [
+    "BE",
+    "COHR",
+    "MRVL",
+    "NBIS",
+    "OUST",
+    "RKLB",
+    "SOFI",
+    "TEM",
+    "TSLA",
+    "VST"
+   ],
+   "themes": [],
+   "stance": {
+    "MRVL": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    },
+    "TSLA": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    },
+    "NBIS": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    },
+    "RKLB": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    },
+    "SOFI": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    },
+    "TEM": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    },
+    "VST": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    },
+    "OUST": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    },
+    "BE": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    },
+    "COHR": {
+     "stance": "bullish",
+     "type": "accumulate",
+     "confidence": "medium",
+     "reason": "accumulating on further pullbacks (\"great companies\", no stock-specific reason)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 238,
+    "reposts": 11,
+    "replies": 12,
+    "quotes": 2,
+    "bookmarks": 162,
+    "impressions": 28640
+   }
+  },
+  {
+   "id": "2119973231784575125",
+   "url": "https://x.com/alphatrends/status/2119973231784575125",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-10T01:59:40Z",
+   "created_at_ct": "2026-11-09T19:59:40-06:00",
+   "text": "@CryptoPhoenix6 I did not say (or hope I implied that)  I mentioned 24 hour trading.  The example was from this Sunday thru today.  That was chosen because there was a big event that shifted supply/demand in $NVDA",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 698
+   }
+  },
+  {
+   "id": "2119972849511432438",
+   "url": "https://x.com/SRxTrades/status/2119972849511432438",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-10T01:58:09Z",
+   "created_at_ct": "2026-11-09T19:58:09-06:00",
+   "text": "$MS\n\nSetting up in a tight bear flag right under the 200 SMA\n\nConsolidating within the kill bar range as the moving averages stack above \n\nBreak under 184, can get this moving lower https://t.co/RJAo6fohWX",
+   "tickers": [
+    "MS"
+   ],
+   "themes": [],
+   "stance": {
+    "MS": {
+     "stance": "bearish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "tight bear flag under 200 SMA within kill bar range"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 16553
+   }
+  },
+  {
+   "id": "2119972359146770671",
+   "url": "https://x.com/SRxTrades/status/2119972359146770671",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-10T01:56:12Z",
+   "created_at_ct": "2026-11-09T19:56:12-06:00",
+   "text": "$TEM \n\nProbably one of the best weekly setups in the market right now \n\nMassive IPO base \n\nStrong theme + catalyst \n\nLong and looking to add through $89 https://t.co/K1d5Ml76Jw",
+   "tickers": [
+    "SPY",
+    "TEM"
+   ],
+   "themes": [],
+   "stance": {
+    "TEM": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "massive IPO base with strong theme and catalyst; long, adding through $89"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 132,
+    "reposts": 9,
+    "replies": 6,
+    "quotes": 2,
+    "bookmarks": 40,
+    "impressions": 21369
+   }
+  },
+  {
+   "id": "2119971653912301577",
+   "url": "https://x.com/SRxTrades/status/2119971653912301577",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-10T01:53:24Z",
+   "created_at_ct": "2026-11-09T19:53:24-06:00",
+   "text": "Failed base breakdowns often lead to the beginning of a new trend \n\n$SOFI is setting up right off the 200 week SMA\n\nUndercut of the stage 1 base being built\n\nThrough 17.5 can get some momentum https://t.co/Pb7Vyr0TYN",
+   "tickers": [
+    "SOFI"
+   ],
+   "themes": [],
+   "stance": {
+    "SOFI": {
+     "stance": "bullish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "failed base breakdown at the 200-week SMA can start a new trend; through 17.5"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 150,
+    "reposts": 4,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 39,
+    "impressions": 22511
+   }
+  },
+  {
+   "id": "2119967417556431223",
+   "url": "https://x.com/SRxTrades/status/2119967417556431223",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-10T01:36:34Z",
+   "created_at_ct": "2026-11-09T19:36:34-06:00",
+   "text": "$VST\n\nBuilding a massive weekly base\n\nComing right into the 200 Week SMA and undercutting the previous breakdown level\n\nReported strong earnings\n\nThis is how incredible reversals form\n\nLeaps can work well here https://t.co/4ZTULKUIm8",
+   "tickers": [
+    "VST"
+   ],
+   "themes": [],
+   "stance": {
+    "VST": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "massive weekly base into the 200-week SMA undercutting the breakdown; strong earnings; LEAPS"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 126,
+    "reposts": 7,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 49,
+    "impressions": 22960
+   }
+  },
+  {
+   "id": "2119966242224083266",
+   "url": "https://x.com/SRxTrades/status/2119966242224083266",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-10T01:31:53Z",
+   "created_at_ct": "2026-11-09T19:31:53-06:00",
+   "text": "$FROG\n\nMassive all time high and IPO base breakout\n\nGearing up to be a new market leader\n\nDon't take your eyes off this name. https://t.co/mujvKhj3LJ https://t.co/TBlQmlu7Q8",
+   "tickers": [
+    "FROG"
+   ],
+   "themes": [],
+   "stance": {
+    "FROG": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "high",
+     "reason": "ATH and IPO base breakout; new leader"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 98,
+    "reposts": 7,
+    "replies": 2,
+    "quotes": 2,
+    "bookmarks": 36,
+    "impressions": 18354
+   }
+  },
+  {
+   "id": "2119965299042644346",
+   "url": "https://x.com/SRxTrades/status/2119965299042644346",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-10T01:28:08Z",
+   "created_at_ct": "2026-11-09T19:28:08-06:00",
+   "text": "In trading its important to be as unbiased as possible...\n\nThis is coming from someone who is generally always long biased\n\nWhen you notice a stock is not acting right, there is no reason to force it\n\nIn July I posted about how $MU was likely forming a longer term top \n\nMany https://t.co/fYUjDOW6xC https://t.co/PiWWoGCtnM",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "not acting right; no reason to force a long"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 64,
+    "reposts": 4,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 12,
+    "impressions": 20012
+   }
+  },
+  {
+   "id": "2119932974322094440",
+   "url": "https://x.com/3PeaksTrading/status/2119932974322094440",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T23:19:42Z",
+   "created_at_ct": "2026-11-09T17:19:42-06:00",
+   "text": "$NVDA highest volume day since April 2025 Tariff tantrum lows. Capitulation? \n\nAlso closed at highs of day and right at AVWAP from April 2025. And RSI of 27. \n\nPretty big level here to hold and put in a bottom potentially into earnings next week. https://t.co/iePRYxrRS8",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 3,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 8,
+    "impressions": 5123
+   }
+  },
+  {
+   "id": "2119930365527929153",
+   "url": "https://x.com/3PeaksTrading/status/2119930365527929153",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T23:09:20Z",
+   "created_at_ct": "2026-11-09T17:09:20-06:00",
+   "text": "$QQQ selloff tested some key fibonacci levels of support last weke wiht the 50% retracement from the March lows coming in at 659 and the 127.2% fib extension at 651 of its symmery from the early summer dip. \n\nMain point is that cluster of fibonacci support at 650-650 could be https://t.co/2lGmpC0wjc",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 12,
+    "impressions": 5144
+   }
+  }
+ ]
+}

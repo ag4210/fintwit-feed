@@ -1,0 +1,455 @@
+{
+ "scan_at_utc": "2026-11-25T21:00:00Z",
+ "scan_at_ct": "2026-11-25T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-25T20:00:00Z",
+  "until_utc": "2026-11-25T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 13,
+ "posts": [
+  {
+   "id": "2125695324757143923",
+   "url": "https://x.com/3PeaksTrading/status/2125695324757143923",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T20:57:13Z",
+   "created_at_ct": "2026-11-25T14:57:13-06:00",
+   "text": "SPX pinning at 7200 two days in a row? AFTER opening 200 ppints lower today. Wow",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2649
+   }
+  },
+  {
+   "id": "2125694439880622224",
+   "url": "https://x.com/JC_ParetsX/status/2125694439880622224",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-25T20:53:42Z",
+   "created_at_ct": "2026-11-25T14:53:42-06:00",
+   "text": "People get visibly upset at me when I tell them about an upcoming housing boom in the U.S. \n\nIt's great.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 391,
+    "reposts": 16,
+    "replies": 13,
+    "quotes": 4,
+    "bookmarks": 23,
+    "impressions": 33883
+   }
+  },
+  {
+   "id": "2125693733035503793",
+   "url": "https://x.com/3PeaksTrading/status/2125693733035503793",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T20:50:54Z",
+   "created_at_ct": "2026-11-25T14:50:54-06:00",
+   "text": "Big buy imbalance MOC $4.3B on S&amp;P plus $1.75B on Nasdaq",
+   "tickers": [
+    "QQQ",
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 37,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5600
+   }
+  },
+  {
+   "id": "2125692994338865271",
+   "url": "https://x.com/3PeaksTrading/status/2125692994338865271",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T20:47:57Z",
+   "created_at_ct": "2026-11-25T14:47:57-06:00",
+   "text": "@TheRomanTrader both really",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 265
+   }
+  },
+  {
+   "id": "2125691760986980705",
+   "url": "https://x.com/ChartsJavi/status/2125691760986980705",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-11-25T20:43:03Z",
+   "created_at_ct": "2026-11-25T14:43:03-06:00",
+   "text": "@Ampersannd smart, maybe the algo picks up that you dont want to see that kinda junk",
+   "tickers": [
+    "XYZ"
+   ],
+   "themes": [],
+   "stance": {
+    "XYZ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 159
+   }
+  },
+  {
+   "id": "2125689535115956397",
+   "url": "https://x.com/3PeaksTrading/status/2125689535115956397",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T20:34:13Z",
+   "created_at_ct": "2026-11-25T14:34:13-06:00",
+   "text": "7200 SPX gamma resistance holding as ceiling for today but sweet rally no doubt off that low. \n\nVIX staying green but has to with realized vol this cranked.. 230 point range intraday today is bonkers",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4654
+   }
+  },
+  {
+   "id": "2125688813532115094",
+   "url": "https://x.com/traderstewie/status/2125688813532115094",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-25T20:31:21Z",
+   "created_at_ct": "2026-11-25T14:31:21-06:00",
+   "text": "@joeruss77 Cheers. Happy Thanksgiving!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1332
+   }
+  },
+  {
+   "id": "2125687049508548935",
+   "url": "https://x.com/3PeaksTrading/status/2125687049508548935",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T20:24:20Z",
+   "created_at_ct": "2026-11-25T14:24:20-06:00",
+   "text": "Biggest amount of insider buying in stocks this year the past week into the multi standard deviation correction.\n\nExecs may be early but rarely wrong.. so if you think recession is coming then why are insiders so aggressively buying? https://t.co/l5kKmSkEGX",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 163,
+    "reposts": 18,
+    "replies": 10,
+    "quotes": 1,
+    "bookmarks": 32,
+    "impressions": 12443
+   }
+  },
+  {
+   "id": "2125684865643499953",
+   "url": "https://x.com/MDTrades12/status/2125684865643499953",
+   "handle": "MDTrades12",
+   "name": "MD",
+   "created_at": "2026-11-25T20:15:39Z",
+   "created_at_ct": "2026-11-25T14:15:39-06:00",
+   "text": "That would be cinema https://t.co/HQBvTD4WKF",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 632
+   }
+  },
+  {
+   "id": "2125683782669766745",
+   "url": "https://x.com/ohiain/status/2125683782669766745",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T20:11:21Z",
+   "created_at_ct": "2026-11-25T14:11:21-06:00",
+   "text": "@Remzztrades https://t.co/mCvOXHpjB3",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 634
+   }
+  },
+  {
+   "id": "2125683357027537219",
+   "url": "https://x.com/ohiain/status/2125683357027537219",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-25T20:09:40Z",
+   "created_at_ct": "2026-11-25T14:09:40-06:00",
+   "text": "@iTradeCharts $NTSK loving the look!",
+   "tickers": [
+    "NTSK"
+   ],
+   "themes": [],
+   "stance": {
+    "NTSK": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "\"loving the look\", no reason given"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 143
+   }
+  },
+  {
+   "id": "2125683252627435634",
+   "url": "https://x.com/ohiain/status/2125683252627435634",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T20:09:15Z",
+   "created_at_ct": "2026-11-25T14:09:15-06:00",
+   "text": "@AP_stocks You too! Love you G, eat some good grub.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 373
+   }
+  },
+  {
+   "id": "2125683012667089062",
+   "url": "https://x.com/ohiain/status/2125683012667089062",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T20:08:18Z",
+   "created_at_ct": "2026-11-25T14:08:18-06:00",
+   "text": "@NickSchmidt Agreed!! Enjoy your Thanksgiving week, Nick.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1066
+   }
+  }
+ ]
+}

@@ -1,0 +1,368 @@
+{
+ "scan_at_utc": "2026-11-17T17:00:00Z",
+ "scan_at_ct": "2026-11-17T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-17T16:00:00Z",
+  "until_utc": "2026-11-17T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 10,
+ "posts": [
+  {
+   "id": "2122733814241956020",
+   "url": "https://x.com/3PeaksTrading/status/2122733814241956020",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T16:49:14Z",
+   "created_at_ct": "2026-11-17T10:49:14-06:00",
+   "text": "Going to be interesting to see if that large $SPX Nov 27th 7550/7650 call spread buyer ends up correct..  he added more in /ES options as well and is wrong so far but 10 days of time til expy.\n\nAlot is setting up for a wild V shaped snapback but need to get beyond this VIX",
+   "tickers": [
+    "ES",
+    "SPX",
+    "SPY",
+    "V",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "add",
+     "confidence": "low",
+     "reason": "large Nov 27 7550/7650 call spread buyer wrong so far"
+    },
+    "ES": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "V": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 5308
+   }
+  },
+  {
+   "id": "2122730979081203917",
+   "url": "https://x.com/OptionsHawk/status/2122730979081203917",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T16:37:58Z",
+   "created_at_ct": "2026-11-17T10:37:58-06:00",
+   "text": "$BILL Buyout!\n\nI strike again! https://t.co/TwPSIeIOT8",
+   "tickers": [
+    "BILL"
+   ],
+   "themes": [],
+   "stance": {
+    "BILL": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "buyout"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7396
+   }
+  },
+  {
+   "id": "2122728506144497889",
+   "url": "https://x.com/kpak82/status/2122728506144497889",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-17T16:28:08Z",
+   "created_at_ct": "2026-11-17T10:28:08-06:00",
+   "text": "$MSFT shared the top reversal with everyone for free.\nShared technical details and put entry with members in the private feed.\nMaking money while learning and taking the proper setup is the best type of win as you build mental capital to be patient and disciplined to wait for the https://t.co/yqCFZSbV0D https://t.co/t54CDzG0Zx",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7240
+   }
+  },
+  {
+   "id": "2122726911738790142",
+   "url": "https://x.com/3PeaksTrading/status/2122726911738790142",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T16:21:48Z",
+   "created_at_ct": "2026-11-17T10:21:48-06:00",
+   "text": "$NVDA retaking prior day lows above 155 here is notable if can sustain and form bull hammer candle",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4314
+   }
+  },
+  {
+   "id": "2122725460421513392",
+   "url": "https://x.com/ohiain/status/2122725460421513392",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-17T16:16:02Z",
+   "created_at_ct": "2026-11-17T10:16:02-06:00",
+   "text": "Remember what I said yesterday? $SPY flushed into the 200day, $VIX spiked into the 27s, and even RS leaders got hit.\n\nA close below the 200day today will be telling... I'm watching for $VIX 30+ and capitulation for a potential interim bottom- otherwise, we see June lows. https://t.co/8KpfQ7iTi6 https://t.co/DtY0GwoxPg",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "breakdown",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "breakdown",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 86,
+    "reposts": 2,
+    "replies": 12,
+    "quotes": 2,
+    "bookmarks": 17,
+    "impressions": 30083
+   }
+  },
+  {
+   "id": "2122724863987351684",
+   "url": "https://x.com/DrewsCapital/status/2122724863987351684",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-17T16:13:40Z",
+   "created_at_ct": "2026-11-17T10:13:40-06:00",
+   "text": "$OKLO massive opening sale of 17,500 June 2027 $25 puts for $12.3M",
+   "tickers": [
+    "OKLO"
+   ],
+   "themes": [],
+   "stance": {
+    "OKLO": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "17,500 June-2027 25 puts sold to open ($12.3M)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 709
+   }
+  },
+  {
+   "id": "2122723243488588277",
+   "url": "https://x.com/SunriseTrader/status/2122723243488588277",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-17T16:07:14Z",
+   "created_at_ct": "2026-11-17T10:07:14-06:00",
+   "text": "Long time let it ride $SNOW stop hit today all out made really good coin.  The name goes back on go-to list",
+   "tickers": [
+    "SNOW"
+   ],
+   "themes": [],
+   "stance": {
+    "SNOW": {
+     "stance": "neutral",
+     "type": "stop",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4624
+   }
+  },
+  {
+   "id": "2122722485762416795",
+   "url": "https://x.com/3PeaksTrading/status/2122722485762416795",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T16:04:13Z",
+   "created_at_ct": "2026-11-17T10:04:13-06:00",
+   "text": "$SPCX still up 2% today in this market continues to impress",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "relative strength: up 2% in a weak market"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3741
+   }
+  },
+  {
+   "id": "2122722247408488542",
+   "url": "https://x.com/3PeaksTrading/status/2122722247408488542",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T16:03:16Z",
+   "created_at_ct": "2026-11-17T10:03:16-06:00",
+   "text": "$VIX futures down 2 points from the high spike there.. may have been the move needed with today the final day to trade November VIX",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3871
+   }
+  },
+  {
+   "id": "2122721936900079950",
+   "url": "https://x.com/kpak82/status/2122721936900079950",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-17T16:02:02Z",
+   "created_at_ct": "2026-11-17T10:02:02-06:00",
+   "text": "$MSFT Good win. Free ride now. https://t.co/sbgtOjiPAR",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6003
+   }
+  }
+ ]
+}

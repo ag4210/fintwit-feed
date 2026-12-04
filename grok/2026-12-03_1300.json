@@ -1,0 +1,641 @@
+{
+ "scan_at_utc": "2026-12-03T19:00:00Z",
+ "scan_at_ct": "2026-12-03T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-03T18:00:00Z",
+  "until_utc": "2026-12-03T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 19,
+ "posts": [
+  {
+   "id": "2128562560471593119",
+   "url": "https://x.com/SunriseTrader/status/2128562560471593119",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T18:50:35Z",
+   "created_at_ct": "2026-12-03T12:50:35-06:00",
+   "text": "@BearDown_66 TY for info.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 83
+   }
+  },
+  {
+   "id": "2128561979094946015",
+   "url": "https://x.com/OptionsHawk/status/2128561979094946015",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T18:48:17Z",
+   "created_at_ct": "2026-12-03T12:48:17-06:00",
+   "text": "$TENB +11% , the amount of front-running I saw into this Encryption catalyst was insane https://t.co/I3hyvD7SQ9",
+   "tickers": [
+    "TENB"
+   ],
+   "themes": [],
+   "stance": {
+    "TENB": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "recap: +11% on encryption catalyst after heavy call front-running"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4407
+   }
+  },
+  {
+   "id": "2128561975554961829",
+   "url": "https://x.com/3PeaksTrading/status/2128561975554961829",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T18:48:16Z",
+   "created_at_ct": "2026-12-03T12:48:16-06:00",
+   "text": "Someone keeps buying $GME calls.. about 30,000 March $35 calls buying today",
+   "tickers": [
+    "GME"
+   ],
+   "themes": [],
+   "stance": {
+    "GME": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "about 30,000 March $35 calls bought today"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3435
+   }
+  },
+  {
+   "id": "2128560511428202622",
+   "url": "https://x.com/OptionsHawk/status/2128560511428202622",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-03T18:42:27Z",
+   "created_at_ct": "2026-12-03T12:42:27-06:00",
+   "text": "https://t.co/A59Qw7gTpr",
+   "tickers": [
+    "IONQ"
+   ],
+   "themes": [],
+   "stance": {
+    "IONQ": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2205
+   }
+  },
+  {
+   "id": "2128560490133725238",
+   "url": "https://x.com/SunriseTrader/status/2128560490133725238",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T18:42:22Z",
+   "created_at_ct": "2026-12-03T12:42:22-06:00",
+   "text": "If new to following me this will give you an idea of how I trade. https://t.co/IdkBCQB60X",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4023
+   }
+  },
+  {
+   "id": "2128560329554796757",
+   "url": "https://x.com/OptionsHawk/status/2128560329554796757",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T18:41:43Z",
+   "created_at_ct": "2026-12-03T12:41:43-06:00",
+   "text": "$IONQ up 20% on highs - they bought a shit ton of calls all morning as well https://t.co/JFYVtdsqWk",
+   "tickers": [
+    "IONQ"
+   ],
+   "themes": [],
+   "stance": {
+    "IONQ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "up 20% on highs after heavy call buying all morning"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 845
+   }
+  },
+  {
+   "id": "2128559417008566780",
+   "url": "https://x.com/SunriseTrader/status/2128559417008566780",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T18:38:06Z",
+   "created_at_ct": "2026-12-03T12:38:06-06:00",
+   "text": "NO I own full swing trade.  I only sold my paydays shares. https://t.co/84TvwE3XHf",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4127
+   }
+  },
+  {
+   "id": "2128558412397195548",
+   "url": "https://x.com/DrewsCapital/status/2128558412397195548",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-03T18:34:06Z",
+   "created_at_ct": "2026-12-03T12:34:06-06:00",
+   "text": "Edgewise $EWTX January 2027 $50 calls now 7000X",
+   "tickers": [
+    "EWTX"
+   ],
+   "themes": [],
+   "stance": {
+    "EWTX": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "January 2027 50 calls now 7000X volume"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 224
+   }
+  },
+  {
+   "id": "2128558384232505406",
+   "url": "https://x.com/OptionsHawk/status/2128558384232505406",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T18:34:00Z",
+   "created_at_ct": "2026-12-03T12:34:00-06:00",
+   "text": "S&amp;P $SPY big buyer 21,500 March $770 calls at $12.88",
+   "tickers": [
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "big buyer 21,500 March 770 calls at 12.88"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 1753
+   }
+  },
+  {
+   "id": "2128557562178031920",
+   "url": "https://x.com/JC_ParetsX/status/2128557562178031920",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-12-03T18:30:44Z",
+   "created_at_ct": "2026-12-03T12:30:44-06:00",
+   "text": "Great deck of charts From Citadel https://t.co/TV8ypXpb93 https://t.co/8tVHZofCVJ",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 491,
+    "reposts": 56,
+    "replies": 9,
+    "quotes": 4,
+    "bookmarks": 430,
+    "impressions": 56362
+   }
+  },
+  {
+   "id": "2128556284379296145",
+   "url": "https://x.com/3PeaksTrading/status/2128556284379296145",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T18:25:39Z",
+   "created_at_ct": "2026-12-03T12:25:39-06:00",
+   "text": "SPX call fly idea from first hour post to X subs went from $2.80 to near $9 on that push.. still at $7.50 here if anyone wanted to take the win and avoid end of day risk. https://t.co/l3f5RpuLNq",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    },
+    "X": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2252
+   }
+  },
+  {
+   "id": "2128556005256802586",
+   "url": "https://x.com/OptionsHawk/status/2128556005256802586",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T18:24:32Z",
+   "created_at_ct": "2026-12-03T12:24:32-06:00",
+   "text": "$TSLA 4000 Jan. 2029 $810 calls bought for $15M\n\nYour guess is as good as mine...",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "4000 Jan 2029 810 calls bought for 15M"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 1,
+    "bookmarks": 6,
+    "impressions": 2596
+   }
+  },
+  {
+   "id": "2128555848268161299",
+   "url": "https://x.com/alphatrends/status/2128555848268161299",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-03T18:23:55Z",
+   "created_at_ct": "2026-12-03T12:23:55-06:00",
+   "text": "@jempyemo @BaconButtyMan certainly possible, the key is to manage risk tightly in a key area and let the market tell us",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 344
+   }
+  },
+  {
+   "id": "2128555751438471619",
+   "url": "https://x.com/SunriseTrader/status/2128555751438471619",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-03T18:23:32Z",
+   "created_at_ct": "2026-12-03T12:23:32-06:00",
+   "text": "$MRVL paydays sold for good coin.  I now settle into the full swing with cushion.",
+   "tickers": [
+    "MRVL"
+   ],
+   "themes": [],
+   "stance": {
+    "MRVL": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "sold partial paydays, holding the full swing with a cushion"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1500
+   }
+  },
+  {
+   "id": "2128554956278190416",
+   "url": "https://x.com/3PeaksTrading/status/2128554956278190416",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T18:20:22Z",
+   "created_at_ct": "2026-12-03T12:20:22-06:00",
+   "text": "SPX 7400 magnet still winning here as that gamma holds strong.. they wouldnt pin at 7400 for three straight days right?",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4246
+   }
+  },
+  {
+   "id": "2128553331333497319",
+   "url": "https://x.com/alphatrends/status/2128553331333497319",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-03T18:13:55Z",
+   "created_at_ct": "2026-12-03T12:13:55-06:00",
+   "text": "@BaconButtyMan beauty, run the uneducated stops, suck in short sellers and reverse it hard!",
+   "tickers": [
+    "P"
+   ],
+   "themes": [],
+   "stance": {
+    "P": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1544
+   }
+  },
+  {
+   "id": "2128552182664536277",
+   "url": "https://x.com/3PeaksTrading/status/2128552182664536277",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T18:09:21Z",
+   "created_at_ct": "2026-12-03T12:09:21-06:00",
+   "text": "TICK readings still could be stronger today with the high at just +627 but steadily higher since opening hour making higher lows.\n\nCumulative TICK reading still under zero so bulls would prefer that higher into close https://t.co/PLdL4ug3oJ",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3619
+   }
+  },
+  {
+   "id": "2128551679125762072",
+   "url": "https://x.com/3PeaksTrading/status/2128551679125762072",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T18:07:21Z",
+   "created_at_ct": "2026-12-03T12:07:21-06:00",
+   "text": "@realwallyg @JC_ParetsX yes that too",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 191
+   }
+  },
+  {
+   "id": "2128551621449949616",
+   "url": "https://x.com/3PeaksTrading/status/2128551621449949616",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T18:07:07Z",
+   "created_at_ct": "2026-12-03T12:07:07-06:00",
+   "text": "Title of new Taylor Swift single coming out soon.. https://t.co/SwcwNgbZxC",
+   "tickers": [
+    "NVDA",
+    "S"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 26,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5013
+   }
+  }
+ ]
+}

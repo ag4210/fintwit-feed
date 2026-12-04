@@ -1,0 +1,173 @@
+{
+ "scan_at_utc": "2026-11-27T21:30:00Z",
+ "scan_at_ct": "2026-11-27T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-27T21:00:00Z",
+  "until_utc": "2026-11-27T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2126427467632218351",
+   "url": "https://x.com/3PeaksTrading/status/2126427467632218351",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T21:26:30Z",
+   "created_at_ct": "2026-11-27T15:26:30-06:00",
+   "text": "One more chart for today showing the ratio of VIX to VXV back to 1.0 after peaking at 1.16 and now potential to slip back into contango for the VIX futures curve. \n\nStill needs to confirm but a good start if this continues to fall below 1.0 and ideally 0.90.\n\nVIX to VXV measures the spread between 1 month and 3 month implied volatility on S&P",
+   "tickers": [
+    "S",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 64,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 27,
+    "impressions": 7328
+   }
+  },
+  {
+   "id": "2126426960985518285",
+   "url": "https://x.com/3PeaksTrading/status/2126426960985518285",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T21:24:29Z",
+   "created_at_ct": "2026-11-27T15:24:29-06:00",
+   "text": "@aynirealtor @greatsamson ah yea some folks say dont reset the count so it may be 12/2",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 215
+   }
+  },
+  {
+   "id": "2126426700364104000",
+   "url": "https://x.com/3PeaksTrading/status/2126426700364104000",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T21:23:27Z",
+   "created_at_ct": "2026-11-27T15:23:27-06:00",
+   "text": "$SPX percent of stocks above 200 day MA at 62.2% now after bouncing from the key 50% level that tends to define bull trends medium to long term.\n\nBreadth improving each day this week so still has some to prove but a good start for year end rebound after the clearing event the https://t.co/vtWjCYVTCV",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "breadth",
+     "confidence": "medium",
+     "reason": "% of stocks above 200-day bounced off the key 50% bull-trend level to 62.2%, breadth improving daily"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 5728
+   }
+  },
+  {
+   "id": "2126425543147147304",
+   "url": "https://x.com/3PeaksTrading/status/2126425543147147304",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T21:18:51Z",
+   "created_at_ct": "2026-11-27T15:18:51-06:00",
+   "text": "AAII sentiment this week showed bearish responses at 45.4%. Now at 7 straight weeks above 40% bears and 12 of the last 13 weeks.\n\nThe last time AAII bearish sentiment exceeded 40% for seven consecutive weeks was March 20, 2025. That particular streak began on February 6, 2025, and ultimately lasted 15 consecutive weeks, through May 15. \n\nThe historical data suggests a more constructive outlook over the next three months than over the next month. \n\nMedian 3 month returns after have been +2.11% while the 2025 example having a stronger +5.38% return post tariff correction.\n\nHowever 2008 crisis significantly distorts the results. Excluding 2008, the historical results become considerably more constructive.\n\nWhat this implies for December and February:\n\nOne month forward — neutral to cautiously bullish. History suggests that elevated pessimism does not prevent additional selling or volatility. The most recent historical occurrence in March 2025 actually preceded a 7% decline over the following four weeks.\n\nThree months forward — conditional bullish bias. Seven of the eight historical occurrences outside 2008 produced positive three-month returns, with an average gain of approximately 4%. That suggests a potentially favorable environment for a sustained recovery, provided financial conditions do not deteriorate significantly.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6304
+   }
+  }
+ ]
+}

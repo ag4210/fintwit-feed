@@ -1,0 +1,486 @@
+{
+ "scan_at_utc": "2026-11-25T16:00:00Z",
+ "scan_at_ct": "2026-11-25T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-25T15:00:00Z",
+  "until_utc": "2026-11-25T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 14,
+ "posts": [
+  {
+   "id": "2125618111990906990",
+   "url": "https://x.com/3PeaksTrading/status/2125618111990906990",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T15:50:24Z",
+   "created_at_ct": "2026-11-25T09:50:24-06:00",
+   "text": "Interesting to see some put sellers today into that low.. worth monitoring here as HIRO dealer flows turn up now.. https://t.co/jeLrJw2CIb",
+   "tickers": [
+    "SPX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4845
+   }
+  },
+  {
+   "id": "2125617342424211560",
+   "url": "https://x.com/3PeaksTrading/status/2125617342424211560",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T15:47:21Z",
+   "created_at_ct": "2026-11-25T09:47:21-06:00",
+   "text": "100 point rip off that low for SPX but VIX staying too perky here still near highs so need that to shift before any rally holds. \n\nAll about watching for Vol sellers to step in first which shifts the dealer hedging dynamic",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3953
+   }
+  },
+  {
+   "id": "2125617062139822576",
+   "url": "https://x.com/3PeaksTrading/status/2125617062139822576",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T15:46:14Z",
+   "created_at_ct": "2026-11-25T09:46:14-06:00",
+   "text": "Will be around til midday but less coverage from me today and rest of week as going to try to enjoy Thanksgiving with family and plus my sons first Turkey day\n\nHappy Thanksgiving to everyone who follows (now over 35K!) and thanks for the conversation even if disagree on stuff.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 71,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5344
+   }
+  },
+  {
+   "id": "2125614566596100471",
+   "url": "https://x.com/JasonP138/status/2125614566596100471",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-25T15:36:19Z",
+   "created_at_ct": "2026-11-25T09:36:19-06:00",
+   "text": "@ProTrader_Mike It’s the best! I had the same thing happen. If you need any help or have questions let me know. ❤️",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 24
+   }
+  },
+  {
+   "id": "2125613906551087228",
+   "url": "https://x.com/DrewsCapital/status/2125613906551087228",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-25T15:33:41Z",
+   "created_at_ct": "2026-11-25T09:33:41-06:00",
+   "text": "Expand $EXE relative strength today, size buyers 15200 January 2027 $90 calls $2.14, $3.2M",
+   "tickers": [
+    "EXE"
+   ],
+   "themes": [],
+   "stance": {
+    "EXE": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "15,200 Jan 2027 $90 calls bought at $2.14 ($3.2M) with relative strength on a down day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 413
+   }
+  },
+  {
+   "id": "2125613484755054716",
+   "url": "https://x.com/3PeaksTrading/status/2125613484755054716",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T15:32:01Z",
+   "created_at_ct": "2026-11-25T09:32:01-06:00",
+   "text": "Have to imagine after this brutal November (probably the weakest ever) that alot of funds used Mondays move to exit bags. Was a good day to at least add collar hedges, etc \n\nBut if the funds are selling into month end today then very curious how the weekly candle closes Friday",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 6287
+   }
+  },
+  {
+   "id": "2125612879840002354",
+   "url": "https://x.com/3PeaksTrading/status/2125612879840002354",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T15:29:37Z",
+   "created_at_ct": "2026-11-25T09:29:37-06:00",
+   "text": "@LeverageMonkey lol well I hope you're right but yes EW can be murky until confirmed",
+   "tickers": [
+    "QQQ",
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "TLT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 457
+   }
+  },
+  {
+   "id": "2125611751366349241",
+   "url": "https://x.com/ohiain/status/2125611751366349241",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T15:25:08Z",
+   "created_at_ct": "2026-11-25T09:25:08-06:00",
+   "text": "@Remzztrades No time for that!\n\nHero or 0… no in between haha.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 949
+   }
+  },
+  {
+   "id": "2125611193339715662",
+   "url": "https://x.com/3PeaksTrading/status/2125611193339715662",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T15:22:55Z",
+   "created_at_ct": "2026-11-25T09:22:55-06:00",
+   "text": "$ANT marching higher.. held 75 level again for now.",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "held the $75 level again and marching higher"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3128
+   }
+  },
+  {
+   "id": "2125610970345299968",
+   "url": "https://x.com/3PeaksTrading/status/2125610970345299968",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T15:22:01Z",
+   "created_at_ct": "2026-11-25T09:22:01-06:00",
+   "text": "Back ratio call spreads could really be in play here into December but butterfly's easier for most https://t.co/kpuxbwQNGX",
+   "tickers": [
+    "ES",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "ES": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6726
+   }
+  },
+  {
+   "id": "2125610535911866681",
+   "url": "https://x.com/3PeaksTrading/status/2125610535911866681",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T15:20:18Z",
+   "created_at_ct": "2026-11-25T09:20:18-06:00",
+   "text": "Gamma map all red which points to wild moves both sides. 7050-70 a key zone today so far besides the obvious 7k level.\n\nBigger zero day GEX flip level for today at 7150 but may take some headlines to get up there. https://t.co/t76j9JmGV3",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 2,
+    "bookmarks": 0,
+    "impressions": 6947
+   }
+  },
+  {
+   "id": "2125609571179978930",
+   "url": "https://x.com/3PeaksTrading/status/2125609571179978930",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T15:16:28Z",
+   "created_at_ct": "2026-11-25T09:16:28-06:00",
+   "text": "Whether its a bull or bear market, option traders just trade probability of what is being implied by the market and managing your BP is what matters.\n\nI get that its different for stock traders who can only buy or sell and hope.. but options are far better for a reason. \n\nYou are",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 4337
+   }
+  },
+  {
+   "id": "2125606727294890029",
+   "url": "https://x.com/kpak82/status/2125606727294890029",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-25T15:05:10Z",
+   "created_at_ct": "2026-11-25T09:05:10-06:00",
+   "text": "😅 $ES_F 1H closed with a bullish hammer with 80 point bottom wick.\nIf your stop on long entry was -79 pt, yes, you were stopped out. Crazy. https://t.co/7u4zi4zDtc",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "high"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 37,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6859
+   }
+  },
+  {
+   "id": "2125605955316687226",
+   "url": "https://x.com/3PeaksTrading/status/2125605955316687226",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T15:02:06Z",
+   "created_at_ct": "2026-11-25T09:02:06-06:00",
+   "text": "ES_F with 90 point rally off lows there is wild.. such an unstable market but if that can build higher today.. hmmm call flies attractive",
+   "tickers": [
+    "ES",
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "ES": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4389
+   }
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "scan_at_utc": "2026-11-13T21:00:00Z",
+ "scan_at_ct": "2026-11-13T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-13T20:00:00Z",
+  "until_utc": "2026-11-13T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 5,
+ "posts": [
+  {
+   "id": "2121345239265001858",
+   "url": "https://x.com/3PeaksTrading/status/2121345239265001858",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T20:51:32Z",
+   "created_at_ct": "2026-11-13T14:51:32-06:00",
+   "text": "MOC imbalance strong buy side $2.4B $SPY",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "$2.4B buy-side MOC imbalance"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4446
+   }
+  },
+  {
+   "id": "2121343246425112672",
+   "url": "https://x.com/ohiain/status/2121343246425112672",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-13T20:43:37Z",
+   "created_at_ct": "2026-11-13T14:43:37-06:00",
+   "text": "please listen to me... you MUST build a PEG list every quarter.\n\ntrack the strongest names.\nlet them flag + consolidate into their 9/21EMAs.\nwait for an actionable entry.\nexecute with defined risk.\n\nex: $U, $XYZ, $CVNA, $FROG, $ZETA, $APP, $GKOS, $REGN, etc...\n\nrinse + repeat!!",
+   "tickers": [
+    "APP",
+    "CVNA",
+    "FROG",
+    "GKOS",
+    "REGN",
+    "U",
+    "XYZ",
+    "ZETA"
+   ],
+   "themes": [],
+   "stance": {
+    "U": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "XYZ": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "CVNA": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "FROG": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "ZETA": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "APP": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "GKOS": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "REGN": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 439,
+    "reposts": 27,
+    "replies": 23,
+    "quotes": 3,
+    "bookmarks": 428,
+    "impressions": 46426
+   }
+  },
+  {
+   "id": "2121342734632190277",
+   "url": "https://x.com/kpak82/status/2121342734632190277",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T20:41:35Z",
+   "created_at_ct": "2026-11-13T14:41:35-06:00",
+   "text": "$AVGO denied at 200sma and channel resistance.\nConfirming final stop with the failed breakouts. https://t.co/XXGm7FbKSs https://t.co/cWVnccssqS",
+   "tickers": [
+    "AVGO"
+   ],
+   "themes": [],
+   "stance": {
+    "AVGO": {
+     "stance": "bearish",
+     "type": "stop",
+     "confidence": "medium",
+     "reason": "denied at 200 SMA and channel resistance; failed breakouts"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 32,
+    "reposts": 5,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 9206
+   }
+  },
+  {
+   "id": "2121338050563170576",
+   "url": "https://x.com/kpak82/status/2121338050563170576",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T20:22:58Z",
+   "created_at_ct": "2026-11-13T14:22:58-06:00",
+   "text": "$NVDA Mr hard nipples is back. https://t.co/OgmJ1zZ0m0 https://t.co/sp1D1QM2pf",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 15101
+   }
+  },
+  {
+   "id": "2121333839381626938",
+   "url": "https://x.com/3PeaksTrading/status/2121333839381626938",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T20:06:14Z",
+   "created_at_ct": "2026-11-13T14:06:14-06:00",
+   "text": "$MU quietly climbing since that low at 750 with Feb call buyer. now over 770 https://t.co/PMyiwSolhE",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "climbing off 750 low with Feb call buyer"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4688
+   }
+  }
+ ]
+}

@@ -1,0 +1,866 @@
+{
+ "scan_at_utc": "2026-12-01T15:00:00Z",
+ "scan_at_ct": "2026-12-01T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-01T14:00:00Z",
+  "until_utc": "2026-12-01T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 25,
+ "posts": [
+  {
+   "id": "2127779651833757893",
+   "url": "https://x.com/SunriseTrader/status/2127779651833757893",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T14:59:35Z",
+   "created_at_ct": "2026-12-01T08:59:35-06:00",
+   "text": "@m_rivera_trades smart",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 78
+   }
+  },
+  {
+   "id": "2127778926340821004",
+   "url": "https://x.com/3PeaksTrading/status/2127778926340821004",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T14:56:42Z",
+   "created_at_ct": "2026-12-01T08:56:42-06:00",
+   "text": "$QQQ up 55 points from last Wednesdays low\n\nThe Burry bottom",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "market",
+     "confidence": "low",
+     "reason": "up 55 points from last Wednesday's low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2739
+   }
+  },
+  {
+   "id": "2127778522630660246",
+   "url": "https://x.com/ohiain/status/2127778522630660246",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T14:55:06Z",
+   "created_at_ct": "2026-12-01T08:55:06-06:00",
+   "text": "@RyanTriesStonks Exactly the scenario I want... however, they haven't been making it that easy in this environment.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 382
+   }
+  },
+  {
+   "id": "2127778489738907798",
+   "url": "https://x.com/3PeaksTrading/status/2127778489738907798",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T14:54:58Z",
+   "created_at_ct": "2026-12-01T08:54:58-06:00",
+   "text": "That sound you hear is everyone who sold under the 200 day moving average now buying as it gets back above.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 63,
+    "reposts": 3,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5035
+   }
+  },
+  {
+   "id": "2127778323291931029",
+   "url": "https://x.com/ohiain/status/2127778323291931029",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T14:54:19Z",
+   "created_at_ct": "2026-12-01T08:54:19-06:00",
+   "text": "@stevenpetnia give him my number, haha.\n\nwhat do they said?? great minds think alike... sum like that!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 338
+   }
+  },
+  {
+   "id": "2127777950900892080",
+   "url": "https://x.com/3PeaksTrading/status/2127777950900892080",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T14:52:50Z",
+   "created_at_ct": "2026-12-01T08:52:50-06:00",
+   "text": "7408 high of day so far, very close to that Nov VWAP of 7418 so will be curious if rejects here or gets above and holds. $ES_F https://t.co/UwoDOlrrjJ",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2484
+   }
+  },
+  {
+   "id": "2127777237890113753",
+   "url": "https://x.com/JasonP138/status/2127777237890113753",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-12-01T14:50:00Z",
+   "created_at_ct": "2026-12-01T08:50:00-06:00",
+   "text": "Biotech is giving it the old college try.\n\nAbove $167, we're in price discovery. $XBI https://t.co/xHGpv9ibhR",
+   "tickers": [
+    "XBI"
+   ],
+   "themes": [
+    "THEME_BIO"
+   ],
+   "stance": {
+    "XBI": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "above $167 is price discovery for biotech"
+    },
+    "THEME_BIO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 1046
+   }
+  },
+  {
+   "id": "2127777039977746482",
+   "url": "https://x.com/3PeaksTrading/status/2127777039977746482",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T14:49:13Z",
+   "created_at_ct": "2026-12-01T08:49:13-06:00",
+   "text": "SPY/QQQ into fresh highs with Tech again leading breadth overall https://t.co/G54ohR9dfc",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3302
+   }
+  },
+  {
+   "id": "2127776992426913961",
+   "url": "https://x.com/ohiain/status/2127776992426913961",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-12-01T14:49:01Z",
+   "created_at_ct": "2026-12-01T08:49:01-06:00",
+   "text": "A close above the 21ema/200day on $SPY + $QQQ 21ema would be a big character shift &amp; add confirmation to this bottom.\n\n...lots of overhead supply, but a reclaim could fuel a quick breakaway move via a short squeeze.\n\nI'm just spitballing scenarios here, not predicting anything.",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "a close above 21 EMA would confirm the bottom (conditional)"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "a close above 21 EMA/200-day would confirm the bottom (conditional)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 65,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 6264
+   }
+  },
+  {
+   "id": "2127775456661487718",
+   "url": "https://x.com/3PeaksTrading/status/2127775456661487718",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T14:42:55Z",
+   "created_at_ct": "2026-12-01T08:42:55-06:00",
+   "text": "The wild thing is everyone is bearish and not allocated into growth stocks after derisking the past few months so the case for the year end chase is still on table. All about FOMC next week really",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1407
+   }
+  },
+  {
+   "id": "2127775204730642793",
+   "url": "https://x.com/3PeaksTrading/status/2127775204730642793",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T14:41:55Z",
+   "created_at_ct": "2026-12-01T08:41:55-06:00",
+   "text": "$PLTR strong +4% rally so far after some big insider buying past week",
+   "tickers": [
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "PLTR": {
+     "stance": "bullish",
+     "type": "fundamental",
+     "confidence": "low",
+     "reason": "+4% rally after big insider buying last week"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2502
+   }
+  },
+  {
+   "id": "2127775104570692016",
+   "url": "https://x.com/3PeaksTrading/status/2127775104570692016",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T14:41:31Z",
+   "created_at_ct": "2026-12-01T08:41:31-06:00",
+   "text": "This VIX crush is even more than I was expecting before jobs report Friday.. Back under 21 already so need to watch to see if that is a floor area as 19-20 nears. \n\nFind it hard to see alot more vol crush before jobs and Fed next week but if stays in contango thats all that https://t.co/YXHiIDkBpc",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 4425
+   }
+  },
+  {
+   "id": "2127774761153703938",
+   "url": "https://x.com/3PeaksTrading/status/2127774761153703938",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T14:40:09Z",
+   "created_at_ct": "2026-12-01T08:40:09-06:00",
+   "text": "$BE crazy squeeze up another 25 points after that $SPCX news yesterday",
+   "tickers": [
+    "BE",
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "BE": {
+     "stance": "bullish",
+     "type": "fundamental",
+     "confidence": "medium",
+     "reason": "squeeze up another 25 points after SpaceX news yesterday"
+    },
+    "SPCX": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "cited as the catalyst for BE"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2448
+   }
+  },
+  {
+   "id": "2127773849555218786",
+   "url": "https://x.com/3PeaksTrading/status/2127773849555218786",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T14:36:32Z",
+   "created_at_ct": "2026-12-01T08:36:32-06:00",
+   "text": "$TSLA 420 print incoming.. you knew it was coming",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "420 print incoming"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2641
+   }
+  },
+  {
+   "id": "2127773601172685305",
+   "url": "https://x.com/3PeaksTrading/status/2127773601172685305",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T14:35:33Z",
+   "created_at_ct": "2026-12-01T08:35:33-06:00",
+   "text": "$NVDA negative gamma above 155 which can fuel more upside into 175-180 in December if that persists https://t.co/Im9WojL0xn",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "market",
+     "confidence": "medium",
+     "reason": "negative gamma above 155 can fuel upside to 175-180 in December"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 2688
+   }
+  },
+  {
+   "id": "2127772561182474260",
+   "url": "https://x.com/DrewsCapital/status/2127772561182474260",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-01T14:31:25Z",
+   "created_at_ct": "2026-12-01T08:31:25-06:00",
+   "text": "$BE strong, up 13%",
+   "tickers": [
+    "BE"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "BE": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "strong, up 13%"
+    },
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 221
+   }
+  },
+  {
+   "id": "2127770473605845040",
+   "url": "https://x.com/ohiain/status/2127770473605845040",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T14:23:07Z",
+   "created_at_ct": "2026-12-01T08:23:07-06:00",
+   "text": "@BlogJulianKomar I'm not a fan of this market either! However, the behavior is what I tried to emphasize in this post, the environment is #1 for me always:)",
+   "tickers": [
+    "BB"
+   ],
+   "themes": [],
+   "stance": {
+    "BB": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 749
+   }
+  },
+  {
+   "id": "2127769396458230207",
+   "url": "https://x.com/kpak82/status/2127769396458230207",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-01T14:18:50Z",
+   "created_at_ct": "2026-12-01T08:18:50-06:00",
+   "text": "If youre a trader, you should have rules to keep you safe (from doing dumb things you will regret)\nOne of my rules:\nNever enter long after an extensive 3 day rally with a few open gaps.\nIf you go long, you are now a fomo chaser.\nAnd if you get rewarded for that with a win, you",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 145,
+    "reposts": 9,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 33,
+    "impressions": 12960
+   }
+  },
+  {
+   "id": "2127768222024057209",
+   "url": "https://x.com/SunriseTrader/status/2127768222024057209",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T14:14:10Z",
+   "created_at_ct": "2026-12-01T08:14:10-06:00",
+   "text": "My stops are seldom so tight that a quick wick down would take me out.  I give plenty of room for price movement.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5129
+   }
+  },
+  {
+   "id": "2127768183264391310",
+   "url": "https://x.com/3PeaksTrading/status/2127768183264391310",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T14:14:01Z",
+   "created_at_ct": "2026-12-01T08:14:01-06:00",
+   "text": "Fantastic rally the past week back to 7400 now so would make sense to see a pause or stalling here or even dip for turnaround tuesday but its also first of the new month.\n\nOddly enough 1st trading day of December is often less bullish, down 7 of the last 13 years.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 41,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5114
+   }
+  },
+  {
+   "id": "2127767933040628123",
+   "url": "https://x.com/SunriseTrader/status/2127767933040628123",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T14:13:01Z",
+   "created_at_ct": "2026-12-01T08:13:01-06:00",
+   "text": "@m_rivera_trades good way to do it.  I am only moving let it rides that have lots of cushion and need to be inched up.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 90
+   }
+  },
+  {
+   "id": "2127767042371768734",
+   "url": "https://x.com/ohiain/status/2127767042371768734",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T14:09:29Z",
+   "created_at_ct": "2026-12-01T08:09:29-06:00",
+   "text": "@Zrada1234 yes, it's been refreshing for the mental.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 304
+   }
+  },
+  {
+   "id": "2127766415843479965",
+   "url": "https://x.com/3PeaksTrading/status/2127766415843479965",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T14:07:00Z",
+   "created_at_ct": "2026-12-01T08:07:00-06:00",
+   "text": "Nice rebound in $NVDA back towards 160 with Jensen testimony today\n\nHelping boost the Semi's further this morning and ES_F futures tapped above 7400 overnight. \n\n$VIX futures back to under 21 now as well a big development which is also reducing net negative gamma in the $SPX complex. This stabilizes price action with todays implied move under $50 points priced",
+   "tickers": [
+    "ES",
+    "F",
+    "NVDA",
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "medium",
+     "reason": "rebounding toward 160 with Jensen testimony today, lifting semis"
+    },
+    "SPX": {
+     "stance": "bullish",
+     "type": "market",
+     "confidence": "low",
+     "reason": "VIX futures back under 21, reducing net negative gamma"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "market",
+     "confidence": "low",
+     "reason": "VIX futures back under 21"
+    },
+    "ES": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 691
+   }
+  },
+  {
+   "id": "2127766155771220066",
+   "url": "https://x.com/JC_ParetsX/status/2127766155771220066",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-12-01T14:05:58Z",
+   "created_at_ct": "2026-12-01T08:05:58-06:00",
+   "text": "Retail stocks historically do well during bull markets. https://t.co/AeugvUSpps",
+   "tickers": [],
+   "themes": [
+    "THEME_RETAIL"
+   ],
+   "stance": {
+    "THEME_RETAIL": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 103,
+    "reposts": 5,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 9977
+   }
+  },
+  {
+   "id": "2127765790606995951",
+   "url": "https://x.com/ohiain/status/2127765790606995951",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T14:04:31Z",
+   "created_at_ct": "2026-12-01T08:04:31-06:00",
+   "text": "@Traders_girl agreed. needs another session or 2 of digestion IMO.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 398
+   }
+  }
+ ]
+}

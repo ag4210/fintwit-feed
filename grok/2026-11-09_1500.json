@@ -1,0 +1,309 @@
+{
+ "scan_at_utc": "2026-11-09T21:00:00Z",
+ "scan_at_ct": "2026-11-09T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-09T20:00:00Z",
+  "until_utc": "2026-11-09T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 9,
+ "posts": [
+  {
+   "id": "2119896237348643254",
+   "url": "https://x.com/SunriseTrader/status/2119896237348643254",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-09T20:53:43Z",
+   "created_at_ct": "2026-11-09T14:53:43-06:00",
+   "text": "$QQQ tapping right up to the 680ish area.   CPI in the morning.",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6285
+   }
+  },
+  {
+   "id": "2119893721072443821",
+   "url": "https://x.com/3PeaksTrading/status/2119893721072443821",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T20:43:43Z",
+   "created_at_ct": "2026-11-09T14:43:43-06:00",
+   "text": "$SLV silver strong with gold today and buyer of over 35,000 Dec 4th $50 calls earlier for good sized buys",
+   "tickers": [
+    "SLV"
+   ],
+   "themes": [],
+   "stance": {
+    "SLV": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "35,000+ Dec 4 50 calls bought; strong with gold"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4055
+   }
+  },
+  {
+   "id": "2119893110050431222",
+   "url": "https://x.com/ohiain/status/2119893110050431222",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-09T20:41:17Z",
+   "created_at_ct": "2026-11-09T14:41:17-06:00",
+   "text": "$QQQ is flirting with the 200day into close.\n\nbut look around... we're seeing a bunch of beaten-down, overextended names catching relief bounces off their lows. Does that mean we'll get follow-through tomorrow? I have no clue.\n\nWhat I do know is that shorting these pops has been https://t.co/A1FXPMWK1m",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "flirting with 200-day; beaten-down names bouncing"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 133,
+    "reposts": 11,
+    "replies": 11,
+    "quotes": 1,
+    "bookmarks": 38,
+    "impressions": 17453
+   }
+  },
+  {
+   "id": "2119893107651256329",
+   "url": "https://x.com/3PeaksTrading/status/2119893107651256329",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T20:41:17Z",
+   "created_at_ct": "2026-11-09T14:41:17-06:00",
+   "text": "$AAPL buyer of 5000 Nov 23rd $360 calls at $2.53 late in day here playing for further upside this month",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "5,000 Nov 23 360 calls bought"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 7326
+   }
+  },
+  {
+   "id": "2119888659369353370",
+   "url": "https://x.com/kpak82/status/2119888659369353370",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T20:23:36Z",
+   "created_at_ct": "2026-11-09T14:23:36-06:00",
+   "text": "$INTC was so oversold and extended that even after a 2 day +15% rally, 5ema still has not caught up. https://t.co/tWAAJkcl24",
+   "tickers": [
+    "INTC"
+   ],
+   "themes": [],
+   "stance": {
+    "INTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 33,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 10595
+   }
+  },
+  {
+   "id": "2119888193604772259",
+   "url": "https://x.com/DrewsCapital/status/2119888193604772259",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-09T20:21:45Z",
+   "created_at_ct": "2026-11-09T14:21:45-06:00",
+   "text": "Cameco $CCJ out over 8MA at highs of day, December $85 calls up to 15,000X",
+   "tickers": [
+    "CCJ"
+   ],
+   "themes": [],
+   "stance": {
+    "CCJ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "Dec 85 calls 15,000X; over 8MA at HOD"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 735
+   }
+  },
+  {
+   "id": "2119886320738983966",
+   "url": "https://x.com/3PeaksTrading/status/2119886320738983966",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T20:14:19Z",
+   "created_at_ct": "2026-11-09T14:14:19-06:00",
+   "text": "$VIX term structure big change today with the flattening out of that inversion. \n\nGrey line was Fridays VIX curve.. and now deflating nicely lower with todays blue line current https://t.co/CC05T11H1K",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 4,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4151
+   }
+  },
+  {
+   "id": "2119886123153674586",
+   "url": "https://x.com/DrewsCapital/status/2119886123153674586",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-09T20:13:31Z",
+   "created_at_ct": "2026-11-09T14:13:31-06:00",
+   "text": "$RBLX impressive move the past week, up 22% for a full post earnings gap fill",
+   "tickers": [
+    "RBLX"
+   ],
+   "themes": [],
+   "stance": {
+    "RBLX": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "up 22% for full post-earnings gap fill"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 765
+   }
+  },
+  {
+   "id": "2119883784661209580",
+   "url": "https://x.com/JasonP138/status/2119883784661209580",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-09T20:04:14Z",
+   "created_at_ct": "2026-11-09T14:04:14-06:00",
+   "text": "$XME https://t.co/rSTXLBUPuI",
+   "tickers": [
+    "XME"
+   ],
+   "themes": [],
+   "stance": {
+    "XME": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 63,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 3881
+   }
+  }
+ ]
+}

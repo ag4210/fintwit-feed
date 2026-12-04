@@ -1,0 +1,325 @@
+{
+ "scan_at_utc": "2026-11-20T17:00:00Z",
+ "scan_at_ct": "2026-11-20T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-20T16:00:00Z",
+  "until_utc": "2026-11-20T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 9,
+ "posts": [
+  {
+   "id": "2123822542024806542",
+   "url": "https://x.com/kpak82/status/2123822542024806542",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T16:55:27Z",
+   "created_at_ct": "2026-11-20T10:55:27-06:00",
+   "text": "$AAPL \"fked\" confirming.\nBreakdown down below the bull flag, 7 day range, and 20ema. https://t.co/jPgVgyJ7u0",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "breakdown",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5478
+   }
+  },
+  {
+   "id": "2123820212893954154",
+   "url": "https://x.com/JMVala_Trades/status/2123820212893954154",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-20T16:46:12Z",
+   "created_at_ct": "2026-11-20T10:46:12-06:00",
+   "text": "$SPX about through the null as well now. Getting close to back testing the breakout from back in April in ~50pts. Volume below offers demand through 6,800. https://t.co/id8iL6kbWV",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "through the null; ~50 pts from backtesting April breakout; demand through 6800"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1094
+   }
+  },
+  {
+   "id": "2123818679372833073",
+   "url": "https://x.com/JMVala_Trades/status/2123818679372833073",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-20T16:40:06Z",
+   "created_at_ct": "2026-11-20T10:40:06-06:00",
+   "text": "$JPM nearing support https://t.co/Pt2AJBqVoG",
+   "tickers": [
+    "JPM"
+   ],
+   "themes": [],
+   "stance": {
+    "JPM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 751
+   }
+  },
+  {
+   "id": "2123816932759699925",
+   "url": "https://x.com/kpak82/status/2123816932759699925",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T16:33:10Z",
+   "created_at_ct": "2026-11-20T10:33:10-06:00",
+   "text": "$SPCX Gandalf prevailed again. Back to the underworld Balrog.\nI put lots of time and effort into my meme game (newbie but improving).\nIf you enjoy the content, please like, comment, and share for more. https://t.co/dk0U1ZkxTD https://t.co/M0KZQGxxdx",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "resistance held again"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 48,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5630
+   }
+  },
+  {
+   "id": "2123815705946853817",
+   "url": "https://x.com/3PeaksTrading/status/2123815705946853817",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T16:28:17Z",
+   "created_at_ct": "2026-11-20T10:28:17-06:00",
+   "text": "$NVDA at the 200 week EMA.. first time at that level since late 2022 when ChatGPT came out. \n\nWeekly RSI at 26. Just nutty stuff https://t.co/EfthYRTGAs",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 45,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5842
+   }
+  },
+  {
+   "id": "2123811384840609805",
+   "url": "https://x.com/SunriseTrader/status/2123811384840609805",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-20T16:11:07Z",
+   "created_at_ct": "2026-11-20T10:11:07-06:00",
+   "text": "$VXN over 38  don't see this often.   shorter time frame and longer time frame charts. https://t.co/IDjyQ314N1",
+   "tickers": [
+    "VXN"
+   ],
+   "themes": [],
+   "stance": {
+    "VXN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 3218
+   }
+  },
+  {
+   "id": "2123809985981518303",
+   "url": "https://x.com/OptionsHawk/status/2123809985981518303",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-20T16:05:33Z",
+   "created_at_ct": "2026-11-20T10:05:33-06:00",
+   "text": "If you liked $NVDA at 150, you will LOVE it at 135",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "\"if you liked it at 150 you'll love it at 135\""
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6955
+   }
+  },
+  {
+   "id": "2123809045371134045",
+   "url": "https://x.com/SunriseTrader/status/2123809045371134045",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-20T16:01:49Z",
+   "created_at_ct": "2026-11-20T10:01:49-06:00",
+   "text": "$VIX over 30 observation",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3211
+   }
+  },
+  {
+   "id": "2123808785550782822",
+   "url": "https://x.com/SunriseTrader/status/2123808785550782822",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-20T16:00:47Z",
+   "created_at_ct": "2026-11-20T10:00:47-06:00",
+   "text": "$COMPQ and $SPX weekly going for a full reset.",
+   "tickers": [
+    "COMPQ",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "COMPQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3030
+   }
+  }
+ ]
+}

@@ -1,0 +1,957 @@
+{
+ "scan_at_utc": "2026-12-04T16:00:00Z",
+ "scan_at_ct": "2026-12-04T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-04T15:00:00Z",
+  "until_utc": "2026-12-04T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 28,
+ "posts": [
+  {
+   "id": "2128880214289899692",
+   "url": "https://x.com/OptionsHawk/status/2128880214289899692",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-04T15:52:50Z",
+   "created_at_ct": "2026-12-04T09:52:50-06:00",
+   "text": "I started getting uncomfortable owning $100K of $CLX calls, so I started reducing position, which means we are certain it gets bought out this weekend https://t.co/QfYs4w8Ssf",
+   "tickers": [
+    "CLX"
+   ],
+   "themes": [],
+   "stance": {
+    "CLX": {
+     "stance": "neutral",
+     "type": "trim",
+     "confidence": "medium",
+     "reason": "reducing calls position on buyout speculation"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3609
+   }
+  },
+  {
+   "id": "2128879832251641908",
+   "url": "https://x.com/OptionsHawk/status/2128879832251641908",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-04T15:51:19Z",
+   "created_at_ct": "2026-12-04T09:51:19-06:00",
+   "text": "$BOX remains on fire, dove into this in Oct for subs https://t.co/gh7tRgdTW1",
+   "tickers": [
+    "BOX"
+   ],
+   "themes": [],
+   "stance": {
+    "BOX": {
+     "stance": "bullish",
+     "type": "trend",
+     "confidence": "medium",
+     "reason": "remains strong; held since October"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3122
+   }
+  },
+  {
+   "id": "2128877557093425577",
+   "url": "https://x.com/3PeaksTrading/status/2128877557093425577",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T15:42:16Z",
+   "created_at_ct": "2026-12-04T09:42:16-06:00",
+   "text": "@john_yazek you must own some consumer staples ha but yes overall breadth is holding",
+   "tickers": [],
+   "themes": [
+    "THEME_STAPLES"
+   ],
+   "stance": {
+    "THEME_STAPLES": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 146
+   }
+  },
+  {
+   "id": "2128877386087403819",
+   "url": "https://x.com/3PeaksTrading/status/2128877386087403819",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T15:41:36Z",
+   "created_at_ct": "2026-12-04T09:41:36-06:00",
+   "text": "$SPX really trying to hold this 7300 key put wall and seeing some more gamma build there from 0DTE flow. \n\nNeed mega caps to turn but see if that London market closing next hour helps mark a reversal.. \n\nHonestly getting a pullback before FOMC meeting is not the worst scenario as a straight up rally into Fed would probably be a selling opp",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "levels",
+     "confidence": "low",
+     "reason": "trying to hold 7300 put wall with 0DTE gamma build"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3496
+   }
+  },
+  {
+   "id": "2128877238032503236",
+   "url": "https://x.com/kpak82/status/2128877238032503236",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-04T15:41:00Z",
+   "created_at_ct": "2026-12-04T09:41:00-06:00",
+   "text": "$AAPL spreads hit +67% yesterday",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "low",
+     "reason": "spreads hit +67% (trade result)"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1283
+   }
+  },
+  {
+   "id": "2128876086960291902",
+   "url": "https://x.com/kpak82/status/2128876086960291902",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T15:36:26Z",
+   "created_at_ct": "2026-12-04T09:36:26-06:00",
+   "text": "Likely will have a winning December as well which will give me my first 3 month win streak. I've had a few 2 month wins streaks in the past.\nDont care either way. All the setups were strong, and I have no regrets.\n3 out of 4 alerted the past 1 week hit decent profit with over a https://t.co/A2zLqeK0Lo https://t.co/rcx2qy8JZs",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 38,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5700
+   }
+  },
+  {
+   "id": "2128875999089864730",
+   "url": "https://x.com/SunriseTrader/status/2128875999089864730",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-04T15:36:05Z",
+   "created_at_ct": "2026-12-04T09:36:05-06:00",
+   "text": "$AMD a rung sold for just shy of $17 a share profit. Stop on rest to make a little coin.",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "sold a rung for profit, stop on rest"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2182
+   }
+  },
+  {
+   "id": "2128875655228228084",
+   "url": "https://x.com/OptionsHawk/status/2128875655228228084",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-04T15:34:43Z",
+   "created_at_ct": "2026-12-04T09:34:43-06:00",
+   "text": "Trump Media (DJT) 10K Jan. 22nd (W) $3.50 puts bought",
+   "tickers": [
+    "W"
+   ],
+   "themes": [],
+   "stance": {
+    "W": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 3778
+   }
+  },
+  {
+   "id": "2128874270994596191",
+   "url": "https://x.com/OptionsHawk/status/2128874270994596191",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-04T15:29:13Z",
+   "created_at_ct": "2026-12-04T09:29:13-06:00",
+   "text": "$ORCL 5K Sep. 2027 $55 puts trading w/ buys https://t.co/I4CrWCJlt7",
+   "tickers": [
+    "ORCL"
+   ],
+   "themes": [],
+   "stance": {
+    "ORCL": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "5K Sep 2027 55 puts bought"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4016
+   }
+  },
+  {
+   "id": "2128873772430270671",
+   "url": "https://x.com/3PeaksTrading/status/2128873772430270671",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T15:27:14Z",
+   "created_at_ct": "2026-12-04T09:27:14-06:00",
+   "text": "$SMH under 440 not ideal and staying heavy so far for todays intraday trend.\n\nJust one day down after a huge rally and everyone jumps off buildings its amazing",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bearish",
+     "type": "intraday",
+     "confidence": "low",
+     "reason": "under 440 and heavy intraday"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2673
+   }
+  },
+  {
+   "id": "2128873340014362705",
+   "url": "https://x.com/SunriseTrader/status/2128873340014362705",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-04T15:25:31Z",
+   "created_at_ct": "2026-12-04T09:25:31-06:00",
+   "text": "$CRWV my stop hit today I am all out for a bit over $2 a share profit.",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "stop hit, out with profit"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2169
+   }
+  },
+  {
+   "id": "2128873115291914696",
+   "url": "https://x.com/OptionsHawk/status/2128873115291914696",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-04T15:24:37Z",
+   "created_at_ct": "2026-12-04T09:24:37-06:00",
+   "text": "$INTC near-term put buyers into today 8% drop, from yesterday, and now... INTC 6K Dec 2027 75 puts buying here 24.65 https://t.co/XvZEo0Z9po",
+   "tickers": [
+    "INTC"
+   ],
+   "themes": [],
+   "stance": {
+    "INTC": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "6K Dec 2027 75 puts bought after 8% drop"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4107
+   }
+  },
+  {
+   "id": "2128873000003142034",
+   "url": "https://x.com/3PeaksTrading/status/2128873000003142034",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T15:24:10Z",
+   "created_at_ct": "2026-12-04T09:24:10-06:00",
+   "text": "Noted that big AVWAP level midweek and ES_F so far unable to clear it. Was a good spot to lighten up overall short term exposure but next weeks FOMC meeting should decide if we get above that line into Dec OPEX and year end or not. https://t.co/SV26IBcSA4",
+   "tickers": [
+    "ES",
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "ES": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "F": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2896
+   }
+  },
+  {
+   "id": "2128872623761461312",
+   "url": "https://x.com/SunriseTrader/status/2128872623761461312",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-04T15:22:40Z",
+   "created_at_ct": "2026-12-04T09:22:40-06:00",
+   "text": "$ANT being added to the Nasdaq 100 Dec 21, 2026.  Still own full here.",
+   "tickers": [
+    "ANT",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "medium",
+     "reason": "added to Nasdaq 100 Dec 21; still holds full position"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2227
+   }
+  },
+  {
+   "id": "2128871952425312275",
+   "url": "https://x.com/OptionsHawk/status/2128871952425312275",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-04T15:20:00Z",
+   "created_at_ct": "2026-12-04T09:20:00-06:00",
+   "text": "$CCK looking great and should close valuation gap to BALL https://t.co/4Kfh5mjDus",
+   "tickers": [
+    "BALL",
+    "CCK"
+   ],
+   "themes": [],
+   "stance": {
+    "CCK": {
+     "stance": "bullish",
+     "type": "fundamental",
+     "confidence": "medium",
+     "reason": "should close valuation gap to BALL"
+    },
+    "BALL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3503
+   }
+  },
+  {
+   "id": "2128871867478139200",
+   "url": "https://x.com/SunriseTrader/status/2128871867478139200",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-04T15:19:40Z",
+   "created_at_ct": "2026-12-04T09:19:40-06:00",
+   "text": "$GLW a rung of the swing trade ladder sold for good coin. Still own shares.",
+   "tickers": [
+    "GLW"
+   ],
+   "themes": [],
+   "stance": {
+    "GLW": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "sold a ladder rung, still holds shares"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2149
+   }
+  },
+  {
+   "id": "2128871400614322479",
+   "url": "https://x.com/3PeaksTrading/status/2128871400614322479",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T15:17:49Z",
+   "created_at_ct": "2026-12-04T09:17:49-06:00",
+   "text": "Lowest TICK reading today is only -649\n\nAnd NYSE advance/decline line is positive. \n\nMaybe one of the more interestiong bullish divergence with SPY -1% I can remember but tends to be a market you dont want to short imo",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 42,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3601
+   }
+  },
+  {
+   "id": "2128871148356239364",
+   "url": "https://x.com/SunriseTrader/status/2128871148356239364",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T15:16:48Z",
+   "created_at_ct": "2026-12-04T09:16:48-06:00",
+   "text": "@Tradr_G #respect",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 78
+   }
+  },
+  {
+   "id": "2128870983427854657",
+   "url": "https://x.com/OptionsHawk/status/2128870983427854657",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-04T15:16:09Z",
+   "created_at_ct": "2026-12-04T09:16:09-06:00",
+   "text": "Feb. Mag 7 too https://t.co/A7xKphpye6 https://t.co/mRWKVWM7CX",
+   "tickers": [
+    "AVGO",
+    "LRCX",
+    "QQQ",
+    "TSM",
+    "XLK"
+   ],
+   "themes": [
+    "THEME_MAG7"
+   ],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "XLK": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "LRCX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "AVGO": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "TSM": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "THEME_MAG7": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 4524
+   }
+  },
+  {
+   "id": "2128870929229033476",
+   "url": "https://x.com/SunriseTrader/status/2128870929229033476",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-04T15:15:56Z",
+   "created_at_ct": "2026-12-04T09:15:56-06:00",
+   "text": "$CRM yesterday ER stick potential reversal stick confirms so far today.  191 next on my radar if price wants higher. https://t.co/QTe2OqMHyT",
+   "tickers": [
+    "CRM"
+   ],
+   "themes": [],
+   "stance": {
+    "CRM": {
+     "stance": "bullish",
+     "type": "reversal",
+     "confidence": "medium",
+     "reason": "post-earnings reversal candle confirming; 191 next"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2221
+   }
+  },
+  {
+   "id": "2128870840028860763",
+   "url": "https://x.com/3PeaksTrading/status/2128870840028860763",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T15:15:35Z",
+   "created_at_ct": "2026-12-04T09:15:35-06:00",
+   "text": "@PAtoNC1973 yep negative gamma will do that for sure",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 147
+   }
+  },
+  {
+   "id": "2128870778691375551",
+   "url": "https://x.com/3PeaksTrading/status/2128870778691375551",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T15:15:20Z",
+   "created_at_ct": "2026-12-04T09:15:20-06:00",
+   "text": "@PatientThesis I am talking about today lol",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 128
+   }
+  },
+  {
+   "id": "2128870270886977593",
+   "url": "https://x.com/3PeaksTrading/status/2128870270886977593",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T15:13:19Z",
+   "created_at_ct": "2026-12-04T09:13:19-06:00",
+   "text": "SPX testing that 7300 gamma put wall here and lined up with the @Spotgamma 1 day implied move low. \n\nOften can be the fade spot to look for bounce but need to see HIRO dealer flows turn up https://t.co/1s7gDfc1U4",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3061
+   }
+  },
+  {
+   "id": "2128869990631960757",
+   "url": "https://x.com/JasonP138/status/2128869990631960757",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-04T15:12:12Z",
+   "created_at_ct": "2026-12-04T09:12:12-06:00",
+   "text": "We are live! https://t.co/GH5hEz5CHf",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 648
+   }
+  },
+  {
+   "id": "2128868673934782571",
+   "url": "https://x.com/kpak82/status/2128868673934782571",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-04T15:06:58Z",
+   "created_at_ct": "2026-12-04T09:06:58-06:00",
+   "text": "$TSLA puts now 3.85. Another winner. Keep the streak alive.\nProvided analysis/chart along with the alert so that members can decide on their own. https://t.co/3wQIzv86x4",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "low",
+     "reason": "puts alert winner (trade result)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5420
+   }
+  },
+  {
+   "id": "2128868400722313582",
+   "url": "https://x.com/3PeaksTrading/status/2128868400722313582",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T15:05:53Z",
+   "created_at_ct": "2026-12-04T09:05:53-06:00",
+   "text": "VIX futures staying too bid here now over 20 again so caution there... just a ugly day for Mega caps dragging indexes",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3066
+   }
+  },
+  {
+   "id": "2128867761325494331",
+   "url": "https://x.com/kpak82/status/2128867761325494331",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-04T15:03:21Z",
+   "created_at_ct": "2026-12-04T09:03:21-06:00",
+   "text": "$TSLA https://t.co/LOLKgO2IGp",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "chart only"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4704
+   }
+  },
+  {
+   "id": "2128867668845293789",
+   "url": "https://x.com/JasonP138/status/2128867668845293789",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-04T15:02:59Z",
+   "created_at_ct": "2026-12-04T09:02:59-06:00",
+   "text": "The Revenge of Hard Assets | Holy Macro https://t.co/fDtq4KKOEz",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 952
+   }
+  }
+ ]
+}

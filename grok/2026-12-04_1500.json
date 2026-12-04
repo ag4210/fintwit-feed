@@ -1,0 +1,762 @@
+{
+ "scan_at_utc": "2026-12-04T21:00:00Z",
+ "scan_at_ct": "2026-12-04T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-04T20:00:00Z",
+  "until_utc": "2026-12-04T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 21,
+ "posts": [
+  {
+   "id": "2128953760932335701",
+   "url": "https://x.com/SunriseTrader/status/2128953760932335701",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:45:05Z",
+   "created_at_ct": "2026-12-04T14:45:05-06:00",
+   "text": "$COMPQ holds the 24000 level and $SPX the 7200 level.  See what next week brings.",
+   "tickers": [
+    "COMPQ",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "Nasdaq held 24000 and SPX held 7200 into the weekly close"
+    },
+    "COMPQ": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "Nasdaq held 24000 into the weekly close"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 306
+   }
+  },
+  {
+   "id": "2128953427669704875",
+   "url": "https://x.com/SunriseTrader/status/2128953427669704875",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:43:45Z",
+   "created_at_ct": "2026-12-04T14:43:45-06:00",
+   "text": "When looking at a chart, no matter the time frame you trade, ask yourself, where has price been?  Where is price likely to go?  Look left to plan right.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 573
+   }
+  },
+  {
+   "id": "2128952749018734768",
+   "url": "https://x.com/SunriseTrader/status/2128952749018734768",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:41:04Z",
+   "created_at_ct": "2026-12-04T14:41:04-06:00",
+   "text": "$ZS took a baby slice off made really good profit. Still own lots of shares.",
+   "tickers": [
+    "ZS"
+   ],
+   "themes": [],
+   "stance": {
+    "ZS": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "trimmed a small slice for profit, still holds lots of shares"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 862
+   }
+  },
+  {
+   "id": "2128952584258163151",
+   "url": "https://x.com/3PeaksTrading/status/2128952584258163151",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T20:40:24Z",
+   "created_at_ct": "2026-12-04T14:40:24-06:00",
+   "text": "Such an unstable market with negative gamma in charge but 0DTE flys in either direction today have worked if focused on taking gains into these key gamma nodes... \n\nEven these down moves not really holding shows how different this move is from mid November selloff",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "negative gamma in charge, but down moves not holding, unlike the mid-Nov selloff"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1114
+   }
+  },
+  {
+   "id": "2128951348561670265",
+   "url": "https://x.com/3PeaksTrading/status/2128951348561670265",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T20:35:30Z",
+   "created_at_ct": "2026-12-04T14:35:30-06:00",
+   "text": "BTC sub 48K now is wild.. $IBIT put ratios now up to $0.93 from $0.36 yesterday when noted the idea.. just crazy liquidation spiking put skews there.\n\nIBIT Jan $20 puts at 110% IV while the $10 puts at 170% IV\n\n like a biotech lol",
+   "tickers": [
+    "BTC",
+    "IBIT"
+   ],
+   "themes": [
+    "THEME_BIO"
+   ],
+   "stance": {
+    "IBIT": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "BTC under 48K; IBIT put ratios up to 0.93 from 0.36, put skew spiking on liquidations"
+    },
+    "BTC": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "BTC under 48K; liquidation spiking put skews"
+    },
+    "THEME_BIO": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "not a biotech call (IV comparison only)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1484
+   }
+  },
+  {
+   "id": "2128950956339745088",
+   "url": "https://x.com/SunriseTrader/status/2128950956339745088",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:33:56Z",
+   "created_at_ct": "2026-12-04T14:33:56-06:00",
+   "text": "$MNST moved up all stops",
+   "tickers": [
+    "MNST"
+   ],
+   "themes": [],
+   "stance": {
+    "MNST": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "low",
+     "reason": "moved up all stops on his long"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1157
+   }
+  },
+  {
+   "id": "2128950678148329773",
+   "url": "https://x.com/SunriseTrader/status/2128950678148329773",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:32:50Z",
+   "created_at_ct": "2026-12-04T14:32:50-06:00",
+   "text": "$MDT will confirm here near the end of the day.",
+   "tickers": [
+    "MDT"
+   ],
+   "themes": [],
+   "stance": {
+    "MDT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "waiting for end-of-day confirmation"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1171
+   }
+  },
+  {
+   "id": "2128950454759653839",
+   "url": "https://x.com/SunriseTrader/status/2128950454759653839",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:31:57Z",
+   "created_at_ct": "2026-12-04T14:31:57-06:00",
+   "text": "$MCD moved up all let it ride stops.  This one been a good one if you are still in form the October buy.",
+   "tickers": [
+    "MCD"
+   ],
+   "themes": [],
+   "stance": {
+    "MCD": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "low",
+     "reason": "raised let-it-ride stops on the October long"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1170
+   }
+  },
+  {
+   "id": "2128950262601769139",
+   "url": "https://x.com/SunriseTrader/status/2128950262601769139",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:31:11Z",
+   "created_at_ct": "2026-12-04T14:31:11-06:00",
+   "text": "$HUM  took a rung of the ladder for good coin.  I still own shares with all stops set to make $",
+   "tickers": [
+    "HUM"
+   ],
+   "themes": [],
+   "stance": {
+    "HUM": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "took a rung of profits, still owns shares"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1170
+   }
+  },
+  {
+   "id": "2128949738028650592",
+   "url": "https://x.com/SunriseTrader/status/2128949738028650592",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:29:06Z",
+   "created_at_ct": "2026-12-04T14:29:06-06:00",
+   "text": "$HD moved up all let it ride stops.",
+   "tickers": [
+    "HD"
+   ],
+   "themes": [],
+   "stance": {
+    "HD": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "low",
+     "reason": "raised let-it-ride stops on his long"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1207
+   }
+  },
+  {
+   "id": "2128948291014668667",
+   "url": "https://x.com/SunriseTrader/status/2128948291014668667",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:23:21Z",
+   "created_at_ct": "2026-12-04T14:23:21-06:00",
+   "text": "$AMZN all out made OK coin on the remaining shares held.  The name goes back on go to list.",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "all out with profit on remaining shares; back on his watch list"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1531
+   }
+  },
+  {
+   "id": "2128947379747553765",
+   "url": "https://x.com/alphatrends/status/2128947379747553765",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T20:19:43Z",
+   "created_at_ct": "2026-12-04T14:19:43-06:00",
+   "text": "@DougKass @TheJudgeCNBC Thanks for trying to encourage some basic standards of decency",
+   "tickers": [
+    "CRM",
+    "NVDA"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "CRM": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 266
+   }
+  },
+  {
+   "id": "2128945771705979240",
+   "url": "https://x.com/alphatrends/status/2128945771705979240",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T20:13:20Z",
+   "created_at_ct": "2026-12-04T14:13:20-06:00",
+   "text": "@WealthyMovesHQ yes but those participants are typically as obnoxious as the crypto crowd",
+   "tickers": [],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 140
+   }
+  },
+  {
+   "id": "2128945667339141442",
+   "url": "https://x.com/3PeaksTrading/status/2128945667339141442",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T20:12:55Z",
+   "created_at_ct": "2026-12-04T14:12:55-06:00",
+   "text": "@Xj96p6 the one I reposted",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 152
+   }
+  },
+  {
+   "id": "2128945625026957740",
+   "url": "https://x.com/3PeaksTrading/status/2128945625026957740",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T20:12:45Z",
+   "created_at_ct": "2026-12-04T14:12:45-06:00",
+   "text": "Crazy there is still almost an hour til the close.. feels like a long day Friday already no doubt lol.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2438
+   }
+  },
+  {
+   "id": "2128945617238163966",
+   "url": "https://x.com/SunriseTrader/status/2128945617238163966",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:12:43Z",
+   "created_at_ct": "2026-12-04T14:12:43-06:00",
+   "text": "I have been reviewing some of my trades that failed in 2026 is why I said the doji confirmation line for 2027.  Always ways to improve",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1745
+   }
+  },
+  {
+   "id": "2128945206456467694",
+   "url": "https://x.com/SunriseTrader/status/2128945206456467694",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T20:11:05Z",
+   "created_at_ct": "2026-12-04T14:11:05-06:00",
+   "text": "@Unicorntartan MSFT 2 days ago  had a doji and reversal potential.  No confirmation",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "doji 2 days ago had reversal potential but no confirmation"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 44
+   }
+  },
+  {
+   "id": "2128945102248984794",
+   "url": "https://x.com/TraderMentality/status/2128945102248984794",
+   "handle": "TraderMentality",
+   "name": "TM",
+   "created_at": "2026-12-04T20:10:40Z",
+   "created_at_ct": "2026-12-04T14:10:40-06:00",
+   "text": "Good luck with your crypto ✌️",
+   "tickers": [],
+   "themes": [
+    "MKT",
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 581
+   }
+  },
+  {
+   "id": "2128944646541676600",
+   "url": "https://x.com/TraderMentality/status/2128944646541676600",
+   "handle": "TraderMentality",
+   "name": "TM",
+   "created_at": "2026-12-04T20:08:52Z",
+   "created_at_ct": "2026-12-04T14:08:52-06:00",
+   "text": "Nibbling here on some $IREN $NVDA $SPCX https://t.co/AkIsqANKjJ",
+   "tickers": [
+    "IREN",
+    "NVDA",
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "IREN": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "low",
+     "reason": "nibbling a starter"
+    },
+    "NVDA": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "low",
+     "reason": "nibbling a starter"
+    },
+    "SPCX": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "low",
+     "reason": "nibbling a starter"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 513
+   }
+  },
+  {
+   "id": "2128944242462793954",
+   "url": "https://x.com/3PeaksTrading/status/2128944242462793954",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T20:07:15Z",
+   "created_at_ct": "2026-12-04T14:07:15-06:00",
+   "text": "Nasty break there under 7300 on that Chinese hacker headline.. straight to 7270 first gamma target. https://t.co/iQK9dBlqVd",
+   "tickers": [
+    "SPX"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "SPX": {
+     "stance": "bearish",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "broke under the 7300 put wall on a Chinese-hacker headline, straight to the 7270 gamma target"
+    },
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2479
+   }
+  },
+  {
+   "id": "2128942770257789371",
+   "url": "https://x.com/TraderMentality/status/2128942770257789371",
+   "handle": "TraderMentality",
+   "name": "TM",
+   "created_at": "2026-12-04T20:01:24Z",
+   "created_at_ct": "2026-12-04T14:01:24-06:00",
+   "text": "$U daily bull flag breakout and retest at .50 retracement, followed by a smaller .50 retracement at the 21d ema👀 I like it for higher if it holds above the 21d https://t.co/R085IqqyqX",
+   "tickers": [
+    "U"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "U": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "daily bull-flag breakout and retest at the .50 retracement and 21d EMA; higher if it holds the 21d"
+    },
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 470
+   }
+  }
+ ]
+}

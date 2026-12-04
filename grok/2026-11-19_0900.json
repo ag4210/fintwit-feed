@@ -1,0 +1,482 @@
+{
+ "scan_at_utc": "2026-11-19T15:00:00Z",
+ "scan_at_ct": "2026-11-19T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-19T14:00:00Z",
+  "until_utc": "2026-11-19T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 14,
+ "posts": [
+  {
+   "id": "2123430802444996947",
+   "url": "https://x.com/traderstewie/status/2123430802444996947",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-19T14:58:49Z",
+   "created_at_ct": "2026-11-19T08:58:49-06:00",
+   "text": "The force is strong with this one \n$ANT https://t.co/0OdY4vUxZb",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "\"the force is strong\" (no reason)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 49,
+    "reposts": 2,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 31108
+   }
+  },
+  {
+   "id": "2123430471094956529",
+   "url": "https://x.com/3PeaksTrading/status/2123430471094956529",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T14:57:30Z",
+   "created_at_ct": "2026-11-19T08:57:30-06:00",
+   "text": "Market seems like it will move around based on each $ANT headline today and the IPO likely will still be a few more hours so buckle up!",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4044
+   }
+  },
+  {
+   "id": "2123428643137614021",
+   "url": "https://x.com/DrewsCapital/status/2123428643137614021",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-19T14:50:14Z",
+   "created_at_ct": "2026-11-19T08:50:14-06:00",
+   "text": "$RIOT big move higher, up 7%, following yesterday's short term call buying and moving above the 200 day https://t.co/71hzPwbXuH",
+   "tickers": [
+    "RIOT"
+   ],
+   "themes": [],
+   "stance": {
+    "RIOT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "up 7% after short-term call buying, moving above the 200-day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 612
+   }
+  },
+  {
+   "id": "2123427729119084573",
+   "url": "https://x.com/SunriseTrader/status/2123427729119084573",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-19T14:46:36Z",
+   "created_at_ct": "2026-11-19T08:46:36-06:00",
+   "text": "$FFIV with follow thru off reversal none here but have trading pals in the name.",
+   "tickers": [
+    "FFIV"
+   ],
+   "themes": [],
+   "stance": {
+    "FFIV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3817
+   }
+  },
+  {
+   "id": "2123427499568935129",
+   "url": "https://x.com/SunriseTrader/status/2123427499568935129",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-19T14:45:41Z",
+   "created_at_ct": "2026-11-19T08:45:41-06:00",
+   "text": "$PLTR gap up off 200ma potential reversal confirmation (position)",
+   "tickers": [
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "PLTR": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "high",
+     "reason": "gap up off the 200-day MA as potential reversal confirmation; in a position"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4458
+   }
+  },
+  {
+   "id": "2123427018721333662",
+   "url": "https://x.com/3PeaksTrading/status/2123427018721333662",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T14:43:47Z",
+   "created_at_ct": "2026-11-19T08:43:47-06:00",
+   "text": "$PLTR big surge +6.5% above 165 now again as a top software play with these tech issues around country",
+   "tickers": [
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "PLTR": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "+6.5% above 165 as the top software play amid nationwide tech outages"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3858
+   }
+  },
+  {
+   "id": "2123426490964754604",
+   "url": "https://x.com/3PeaksTrading/status/2123426490964754604",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T14:41:41Z",
+   "created_at_ct": "2026-11-19T08:41:41-06:00",
+   "text": "$QQQ 675 a bigger gamma level would expect some back and forth against that today with $SPY 740 also similar.. so far fade from that zone but everyone expecting a down fade which will likely not be the case today\n\nBreadth rock solid on Nasdaq at 3 to 1 positive also",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4173
+   }
+  },
+  {
+   "id": "2123425628670382412",
+   "url": "https://x.com/traderstewie/status/2123425628670382412",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-19T14:38:15Z",
+   "created_at_ct": "2026-11-19T08:38:15-06:00",
+   "text": "Impressive +2% gap up in $Nasdaq and +7% gap up in $TQQQ here of this Thursday open .... \n\n#GiddyUp horsey https://t.co/LqffOP102x https://t.co/4wZ7lQAfrU",
+   "tickers": [
+    "NASDAQ",
+    "QQQ",
+    "TQQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "NASDAQ": {
+     "stance": "bullish",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "+2% gap up"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "gap up"
+    },
+    "TQQQ": {
+     "stance": "bullish",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "+7% gap up"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 125,
+    "reposts": 8,
+    "replies": 28,
+    "quotes": 4,
+    "bookmarks": 3,
+    "impressions": 37962
+   }
+  },
+  {
+   "id": "2123425421077409987",
+   "url": "https://x.com/3PeaksTrading/status/2123425421077409987",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T14:37:26Z",
+   "created_at_ct": "2026-11-19T08:37:26-06:00",
+   "text": "lmao so they will have to chase in open market above $100 $ANT https://t.co/Biiun7tK0v",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4975
+   }
+  },
+  {
+   "id": "2123425193502892098",
+   "url": "https://x.com/traderstewie/status/2123425193502892098",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-19T14:36:32Z",
+   "created_at_ct": "2026-11-19T08:36:32-06:00",
+   "text": "Strong +4% open in $NVDA here https://t.co/KemPzLQIcj https://t.co/HZQ3qgCuO7",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "\"strong +4% open\" (no new reason)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 115,
+    "reposts": 9,
+    "replies": 18,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 32317
+   }
+  },
+  {
+   "id": "2123425003677118869",
+   "url": "https://x.com/3PeaksTrading/status/2123425003677118869",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T14:35:46Z",
+   "created_at_ct": "2026-11-19T08:35:46-06:00",
+   "text": "$NVDA ripper +4% after those bullish option buys yday",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "up 4% after the prior day's bullish option buys"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4317
+   }
+  },
+  {
+   "id": "2123424818255302725",
+   "url": "https://x.com/3PeaksTrading/status/2123424818255302725",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T14:35:02Z",
+   "created_at_ct": "2026-11-19T08:35:02-06:00",
+   "text": "$QQQ into 675 just like that! 5 more pts for 680 short term targets, prob heading to 700 by next week at this rate https://t.co/7Poe2TotAd",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3410
+   }
+  },
+  {
+   "id": "2123422042087469275",
+   "url": "https://x.com/DrewsCapital/status/2123422042087469275",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-19T14:24:00Z",
+   "created_at_ct": "2026-11-19T08:24:00-06:00",
+   "text": "Alphabet $GOOGL very strong premarket, up 4%, following its release of Gemini 4 Neon, and owns just under 14% of Anthropic ahead of today's debut",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "Gemini 4 Neon release; owns ~14% of Anthropic ahead of IPO"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 653
+   }
+  },
+  {
+   "id": "2123418202239902163",
+   "url": "https://x.com/alphatrends/status/2123418202239902163",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-19T14:08:45Z",
+   "created_at_ct": "2026-11-19T08:08:45-06:00",
+   "text": "The only technical analysis tool of value on IPO day is the VWAP.   \n$ANT  \n\nI wrote a full chapter about it in Maximum Trading Gains with Anchored VWAP\n\nhttps://t.co/u190jnmFSz https://t.co/HRHtg161NR https://t.co/gQkIKkTQuX",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 285,
+    "reposts": 24,
+    "replies": 13,
+    "quotes": 2,
+    "bookmarks": 96,
+    "impressions": 31448
+   }
+  }
+ ]
+}

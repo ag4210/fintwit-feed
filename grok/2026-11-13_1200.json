@@ -1,0 +1,281 @@
+{
+ "scan_at_utc": "2026-11-13T18:00:00Z",
+ "scan_at_ct": "2026-11-13T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-13T17:00:00Z",
+  "until_utc": "2026-11-13T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2121297466632900735",
+   "url": "https://x.com/kpak82/status/2121297466632900735",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T17:41:42Z",
+   "created_at_ct": "2026-11-13T11:41:42-06:00",
+   "text": "$TSLA bear flag https://t.co/l1bVqnR7KW",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "bear flag"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 41,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 13450
+   }
+  },
+  {
+   "id": "2121294428459720851",
+   "url": "https://x.com/3PeaksTrading/status/2121294428459720851",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T17:29:38Z",
+   "created_at_ct": "2026-11-13T11:29:38-06:00",
+   "text": "$SPX retesting 7500 today was 50% retrace of the rally the past 4 days.. pretty normal stuff and based on fintwit posts you would think we broke last weeks lows. \n\nNot even close.. now watch if today was 'higher low' printed..",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "7500 retest is normal 50% retrace"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 33,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4808
+   }
+  },
+  {
+   "id": "2121291761200910832",
+   "url": "https://x.com/SRxTrades/status/2121291761200910832",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-13T17:19:02Z",
+   "created_at_ct": "2026-11-13T11:19:02-06:00",
+   "text": "4 impressive names I'm paying attention to:\n\n$SPOT\n-Above the 8/21 EMA\n-Tight flag off the 8 EMA\n-Volume drying up\n\n$U\n-Big gap on 4x volume\n-Holding the gap\n-8 EMA catching up\n\n$APP\n-30%+ gap on huge volume\n-Holding near the highs\n-Tightening at the 200 SMA\n\n$FROG\n-35% gap up https://t.co/rJfQq3Gi6Z",
+   "tickers": [
+    "APP",
+    "FROG",
+    "SPOT",
+    "U"
+   ],
+   "themes": [],
+   "stance": {
+    "SPOT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "above 8/21 EMAs, tight flag off the 8 EMA, volume drying up"
+    },
+    "U": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "big gap on 4x volume, holding the gap"
+    },
+    "APP": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "impressive post-earnings setup"
+    },
+    "FROG": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "impressive setup on his watch list"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 199,
+    "reposts": 11,
+    "replies": 15,
+    "quotes": 0,
+    "bookmarks": 116,
+    "impressions": 24242
+   }
+  },
+  {
+   "id": "2121290285833703674",
+   "url": "https://x.com/kpak82/status/2121290285833703674",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T17:13:10Z",
+   "created_at_ct": "2026-11-13T11:13:10-06:00",
+   "text": "$IBIT all out at +360%\nThis helps pay for 2 more fresh setups. https://t.co/07U5q1XKqf",
+   "tickers": [
+    "IBIT"
+   ],
+   "themes": [],
+   "stance": {
+    "IBIT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 34,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6585
+   }
+  },
+  {
+   "id": "2121290041708458422",
+   "url": "https://x.com/ohiain/status/2121290041708458422",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-13T17:12:12Z",
+   "created_at_ct": "2026-11-13T11:12:12-06:00",
+   "text": "$NBIS down -30% in 2 days... where did all the folks screaming the bottom was in go? investing and/or trading a -30% fall in 2 days is brutal.\n\nThe first close below the 50EMA was your warning sign, and a stupidly simple rule of mine that could've saved you a lot of pain is to https://t.co/S8nGSGq8g1",
+   "tickers": [
+    "NBIS"
+   ],
+   "themes": [],
+   "stance": {
+    "NBIS": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "down 30% in 2 days; bottom callers wrong"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 172,
+    "reposts": 9,
+    "replies": 26,
+    "quotes": 2,
+    "bookmarks": 71,
+    "impressions": 25150
+   }
+  },
+  {
+   "id": "2121289238092341627",
+   "url": "https://x.com/3PeaksTrading/status/2121289238092341627",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T17:09:00Z",
+   "created_at_ct": "2026-11-13T11:09:00-06:00",
+   "text": "$VIX futures quickly slip to 19.50 after London markets close hmmm",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4357
+   }
+  },
+  {
+   "id": "2121287432683565340",
+   "url": "https://x.com/3PeaksTrading/status/2121287432683565340",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T17:01:50Z",
+   "created_at_ct": "2026-11-13T11:01:50-06:00",
+   "text": "$SPX seems to be building value at this 7500 strike now but forming a \"b\" liquidation style day on market profile. Just retesting Tuesdays Point of Control",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3932
+   }
+  }
+ ]
+}

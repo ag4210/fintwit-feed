@@ -1,0 +1,1093 @@
+{
+ "scan_at_utc": "2026-12-03T16:00:00Z",
+ "scan_at_ct": "2026-12-03T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-03T15:00:00Z",
+  "until_utc": "2026-12-03T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 32,
+ "posts": [
+  {
+   "id": "2128519573632590316",
+   "url": "https://x.com/alphatrends/status/2128519573632590316",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-12-03T15:59:46Z",
+   "created_at_ct": "2026-12-03T09:59:46-06:00",
+   "text": "2 days in a row overnight weakness was quickly absorbed in the RTH\n\nrefusal to go lower at the decl 🔵20sma is a sign of strength\n\n$SPY $QQQ $SMH likely to reach for 🔴AVWP from recent  (all time for SPY and QQQ) high https://t.co/pKiuPnUXxX",
+   "tickers": [
+    "QQQ",
+    "SMH",
+    "SPY"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "overnight weakness absorbed at declining 20sma two days; likely reaches AVWAP from ATH"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "refusal to go lower at 20sma; likely reaches AVWAP from ATH"
+    },
+    "SMH": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "refusal to go lower at 20sma; likely reaches AVWAP from recent high"
+    },
+    "THEME_SEMI": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 34,
+    "reposts": 4,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 7861
+   }
+  },
+  {
+   "id": "2128519456511168560",
+   "url": "https://x.com/traderstewie/status/2128519456511168560",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-03T15:59:19Z",
+   "created_at_ct": "2026-12-03T09:59:19-06:00",
+   "text": "Movement $NVDA https://t.co/MwRleJUBbr",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "movement (chart)"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3990
+   }
+  },
+  {
+   "id": "2128519010690236637",
+   "url": "https://x.com/3PeaksTrading/status/2128519010690236637",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T15:57:32Z",
+   "created_at_ct": "2026-12-03T09:57:32-06:00",
+   "text": "$SMH Semi's highs of day now +2.5% so impressive",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bullish",
+     "type": "momentum",
+     "confidence": "low",
+     "reason": "semis HOD +2.5%"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2048
+   }
+  },
+  {
+   "id": "2128518558498042282",
+   "url": "https://x.com/DrewsCapital/status/2128518558498042282",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-03T15:55:44Z",
+   "created_at_ct": "2026-12-03T09:55:44-06:00",
+   "text": "$FTNT HOD, up 13%, still eyeing earnings gap fill",
+   "tickers": [
+    "FTNT"
+   ],
+   "themes": [],
+   "stance": {
+    "FTNT": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "HOD up 13%, eyeing earnings gap fill"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 138
+   }
+  },
+  {
+   "id": "2128518311776518617",
+   "url": "https://x.com/3PeaksTrading/status/2128518311776518617",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T15:54:46Z",
+   "created_at_ct": "2026-12-03T09:54:46-06:00",
+   "text": "SPX options today still pricing about +/- 35 points of movement and implied move through tomorrow sits at just about 73 pts. Seems low based on the realized vol still \n\nOne thing that is clear is that Nasdaq is going higher without $NVDA and thats healthy but what if the biggest stock in market starts to rally now after the Jensen testimony passes..",
+   "tickers": [
+    "NVDA",
+    "QQQ",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "market",
+     "confidence": "low",
+     "reason": "SPX implied move low vs realized vol; Nasdaq higher without NVDA"
+    },
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2751
+   }
+  },
+  {
+   "id": "2128518042103820718",
+   "url": "https://x.com/kpak82/status/2128518042103820718",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T15:53:41Z",
+   "created_at_ct": "2026-12-03T09:53:41-06:00",
+   "text": "$ANT popped higher into new ATH breakout. \nNo, it's not bullish (if youre thinking of holding 2-3 weeks out).\nBearish ascending wedge. https://t.co/1nYgi0w6qQ",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "ATH pop is a bearish ascending wedge for a 2-3 week hold"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 32,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4492
+   }
+  },
+  {
+   "id": "2128517401679712541",
+   "url": "https://x.com/DrewsCapital/status/2128517401679712541",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-03T15:51:09Z",
+   "created_at_ct": "2026-12-03T09:51:09-06:00",
+   "text": "Alnylam $ALNY nice break higher, up 7% today, moving over 21MA",
+   "tickers": [
+    "ALNY"
+   ],
+   "themes": [],
+   "stance": {
+    "ALNY": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "break higher, up 7%, moving over 21MA"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 146
+   }
+  },
+  {
+   "id": "2128516270916280401",
+   "url": "https://x.com/OptionsHawk/status/2128516270916280401",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T15:46:39Z",
+   "created_at_ct": "2026-12-03T09:46:39-06:00",
+   "text": "$ANT back to highs and buyers 3K Feb. 150 calls",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "buyers 3K Feb 150 calls at highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3249
+   }
+  },
+  {
+   "id": "2128515807441494234",
+   "url": "https://x.com/3PeaksTrading/status/2128515807441494234",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T15:44:49Z",
+   "created_at_ct": "2026-12-03T09:44:49-06:00",
+   "text": "$ANT just non stop bid continues over 120 and another 1500 February $150 calls bought here for $1.1M",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "non-stop bid over 120; 1500 Feb 150 calls bought for 1.1M"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2425
+   }
+  },
+  {
+   "id": "2128515679959814193",
+   "url": "https://x.com/OptionsHawk/status/2128515679959814193",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T15:44:18Z",
+   "created_at_ct": "2026-12-03T09:44:18-06:00",
+   "text": "$LASR odd buy 2K Dec 50 calls for 0.35",
+   "tickers": [
+    "LASR"
+   ],
+   "themes": [],
+   "stance": {
+    "LASR": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "odd buy 2K Dec 50 calls for 0.35"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2926
+   }
+  },
+  {
+   "id": "2128514846559982047",
+   "url": "https://x.com/traderstewie/status/2128514846559982047",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T15:40:59Z",
+   "created_at_ct": "2026-12-03T09:40:59-06:00",
+   "text": "@viralhysteria I love the Brits. 😆 \n\nBut not that fake A.I. voice doing the British accent",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 592
+   }
+  },
+  {
+   "id": "2128514060723667316",
+   "url": "https://x.com/3PeaksTrading/status/2128514060723667316",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T15:37:52Z",
+   "created_at_ct": "2026-12-03T09:37:52-06:00",
+   "text": "Nice rally for $QQQ into 670 but thats zero gamma line today so maybe tough to get much above that for now.",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "rally into 670 zero-gamma line may cap for now"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2479
+   }
+  },
+  {
+   "id": "2128513390759059615",
+   "url": "https://x.com/traderstewie/status/2128513390759059615",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T15:35:12Z",
+   "created_at_ct": "2026-12-03T09:35:12-06:00",
+   "text": "When I click on a YouTube video and it starts off with that A.I. voice over guy with the British accent.... https://t.co/cGcIJ8Pd2j",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 58,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 23579
+   }
+  },
+  {
+   "id": "2128511696985854317",
+   "url": "https://x.com/3PeaksTrading/status/2128511696985854317",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T15:28:29Z",
+   "created_at_ct": "2026-12-03T09:28:29-06:00",
+   "text": "Breadth rising steadily isnt a bad thing, still negative but clear strength in Nasdaq up/down volume ratios https://t.co/1oTT9QxX9z",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3154
+   }
+  },
+  {
+   "id": "2128511566400434422",
+   "url": "https://x.com/OptionsHawk/status/2128511566400434422",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T15:27:57Z",
+   "created_at_ct": "2026-12-03T09:27:57-06:00",
+   "text": "Always buy $NET dips, potentially the greatest Tech stock out there https://t.co/IZgQU7m7Jt",
+   "tickers": [
+    "NET"
+   ],
+   "themes": [],
+   "stance": {
+    "NET": {
+     "stance": "bullish",
+     "type": "conviction",
+     "confidence": "medium",
+     "reason": "always buy dips, potentially greatest tech stock"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3459
+   }
+  },
+  {
+   "id": "2128511334212059529",
+   "url": "https://x.com/traderstewie/status/2128511334212059529",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T15:27:02Z",
+   "created_at_ct": "2026-12-03T09:27:02-06:00",
+   "text": "@turfbrothers1 Just did",
+   "tickers": [
+    "NTSK"
+   ],
+   "themes": [],
+   "stance": {
+    "NTSK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 550
+   }
+  },
+  {
+   "id": "2128511223453106527",
+   "url": "https://x.com/traderstewie/status/2128511223453106527",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-03T15:26:36Z",
+   "created_at_ct": "2026-12-03T09:26:36-06:00",
+   "text": "Added $NTSK to the PEG watchlist \n\nWe haven't seen a PEG candle of this quality in a long while! \n\nA must watch name going forward https://t.co/7C40aWlBwg",
+   "tickers": [
+    "NTSK"
+   ],
+   "themes": [],
+   "stance": {
+    "NTSK": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "high-quality PEG candle added to PEG watchlist"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 57,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 14,
+    "impressions": 12360
+   }
+  },
+  {
+   "id": "2128510964832334005",
+   "url": "https://x.com/3PeaksTrading/status/2128510964832334005",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T15:25:34Z",
+   "created_at_ct": "2026-12-03T09:25:34-06:00",
+   "text": "$SPX 7400 gamma is growing in size now $1.8B so resistance there likely for now if gets tested should be a ceiling based on current Spotgamma Trace map https://t.co/ZYkHmBMPDb",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bearish",
+     "type": "gamma",
+     "confidence": "low",
+     "reason": "7400 gamma 1.8B growing; ceiling if tested"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2699
+   }
+  },
+  {
+   "id": "2128510541169856829",
+   "url": "https://x.com/RandomTrade/status/2128510541169856829",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-12-03T15:23:53Z",
+   "created_at_ct": "2026-12-03T09:23:53-06:00",
+   "text": "When $FSLR queeze? If only because those stupid space datacenters gonna need panels... \n....... and also -2 ATR on weekly",
+   "tickers": [
+    "FSLR"
+   ],
+   "themes": [],
+   "stance": {
+    "FSLR": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "-2 ATR on weekly, squeeze potential; space datacenter panels joke"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 185
+   }
+  },
+  {
+   "id": "2128510435095912581",
+   "url": "https://x.com/OptionsHawk/status/2128510435095912581",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-03T15:23:28Z",
+   "created_at_ct": "2026-12-03T09:23:28-06:00",
+   "text": "AVPT unusual 2500 July 24 calls bought $1",
+   "tickers": [
+    "AVPT"
+   ],
+   "themes": [],
+   "stance": {
+    "AVPT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1243
+   }
+  },
+  {
+   "id": "2128510336517230657",
+   "url": "https://x.com/3PeaksTrading/status/2128510336517230657",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T15:23:04Z",
+   "created_at_ct": "2026-12-03T09:23:04-06:00",
+   "text": "$NVDA fixed strike IV's higher today into the testimony for Jensen. \n\nCurious to see when its done does the options market crush IV's similar to a passing earnings report event? \n\nCould benefit the stock if see implied vols sink in coming days https://t.co/rbj41I0YFG",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "options",
+     "confidence": "low",
+     "reason": "IV higher into Jensen testimony; IV crush afterwards could help"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2614
+   }
+  },
+  {
+   "id": "2128510225091281030",
+   "url": "https://x.com/traderstewie/status/2128510225091281030",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-03T15:22:38Z",
+   "created_at_ct": "2026-12-03T09:22:38-06:00",
+   "text": "Added $NLSK to the PEG watchlist \n\nWe haven't seen a PEG candle of this quality in a long while! \n\nA must watch name going forward https://t.co/ZehHJsj2fJ",
+   "tickers": [
+    "NLSK"
+   ],
+   "themes": [],
+   "stance": {
+    "NLSK": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "high-quality PEG candle added to PEG watchlist"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 9656
+   }
+  },
+  {
+   "id": "2128509196681593212",
+   "url": "https://x.com/3PeaksTrading/status/2128509196681593212",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T15:18:32Z",
+   "created_at_ct": "2026-12-03T09:18:32-06:00",
+   "text": "well said https://t.co/2zXlXpdece",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3817
+   }
+  },
+  {
+   "id": "2128509178318852462",
+   "url": "https://x.com/traderstewie/status/2128509178318852462",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-03T15:18:28Z",
+   "created_at_ct": "2026-12-03T09:18:28-06:00",
+   "text": "@Sean91926537 I do",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 818
+   }
+  },
+  {
+   "id": "2128509089177387097",
+   "url": "https://x.com/3PeaksTrading/status/2128509089177387097",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T15:18:07Z",
+   "created_at_ct": "2026-12-03T09:18:07-06:00",
+   "text": "Love how well the memory names are holding that opening gap higher.. \n\nJust alot to like about the Tech sector here leading market into year end but need to see a solid weekly candle close also",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3916
+   }
+  },
+  {
+   "id": "2128508741385670892",
+   "url": "https://x.com/3PeaksTrading/status/2128508741385670892",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T15:16:44Z",
+   "created_at_ct": "2026-12-03T09:16:44-06:00",
+   "text": "$IEF 7-10 yr bonds with a buyer of 30,000 December 18th $91.50 calls at $0.22 ahead of jobs Friday",
+   "tickers": [
+    "IEF"
+   ],
+   "themes": [],
+   "stance": {
+    "IEF": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "buyer of 30K Dec 18 91.50 calls ahead of jobs Friday"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2149
+   }
+  },
+  {
+   "id": "2128506291870117997",
+   "url": "https://x.com/OptionsHawk/status/2128506291870117997",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T15:07:00Z",
+   "created_at_ct": "2026-12-03T09:07:00-06:00",
+   "text": "$LSCC now up over 20% https://t.co/7EWV3icnVk",
+   "tickers": [
+    "LSCC"
+   ],
+   "themes": [],
+   "stance": {
+    "LSCC": {
+     "stance": "bullish",
+     "type": "momentum",
+     "confidence": "low",
+     "reason": "now up over 20%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3577
+   }
+  },
+  {
+   "id": "2128505728168263975",
+   "url": "https://x.com/DefenseTrades/status/2128505728168263975",
+   "handle": "DefenseTrades",
+   "name": "Ice Cream Capital",
+   "created_at": "2026-12-03T15:04:45Z",
+   "created_at_ct": "2026-12-03T09:04:45-06:00",
+   "text": "@nequalonetrader The 4 digit passcode on my sons safe in his room is 0000, so it clearly runs in the family.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 98
+   }
+  },
+  {
+   "id": "2128505554054303759",
+   "url": "https://x.com/3PeaksTrading/status/2128505554054303759",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T15:04:04Z",
+   "created_at_ct": "2026-12-03T09:04:04-06:00",
+   "text": "Market breadth after 30 mins pretty weak overall so this bounce may fade if that doesnt change\n\nAD line -970 and TICK readings mostly sub zero for now. Tech stocks kind of saving things in first hour",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3421
+   }
+  },
+  {
+   "id": "2128505540955238868",
+   "url": "https://x.com/kpak82/status/2128505540955238868",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T15:04:01Z",
+   "created_at_ct": "2026-12-03T09:04:01-06:00",
+   "text": "$SMH semiconductor and $IGV tech software sector \ndoing their best to hold the market up.\nBoth charts look frothy so it's the equivalent of the drug addicts driving the bus.\nNot very reassuring if youre a bull in this market.",
+   "tickers": [
+    "IGV",
+    "SMH",
+    "SPY"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "frothy chart holding market up; not reassuring for bulls"
+    },
+    "IGV": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "frothy chart holding market up; not reassuring for bulls"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 50,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 5463
+   }
+  },
+  {
+   "id": "2128505524148957207",
+   "url": "https://x.com/traderstewie/status/2128505524148957207",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-03T15:03:57Z",
+   "created_at_ct": "2026-12-03T09:03:57-06:00",
+   "text": "$SNDK +9% and a wedge breakout to boot https://t.co/z638XEGTM7 https://t.co/mGCyK3ZToQ",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "+9% and wedge breakout"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 125,
+    "reposts": 9,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 9,
+    "impressions": 18168
+   }
+  },
+  {
+   "id": "2128504685044912613",
+   "url": "https://x.com/3PeaksTrading/status/2128504685044912613",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T15:00:37Z",
+   "created_at_ct": "2026-12-03T09:00:37-06:00",
+   "text": "SPY running into some gamma resistance at 737-738 but QQQ very strong clearly so will be interesting if Tech drags everything up https://t.co/D2SiEoKiBm",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3308
+   }
+  }
+ ]
+}

@@ -1,0 +1,346 @@
+{
+ "scan_at_utc": "2026-11-06T21:00:00Z",
+ "scan_at_ct": "2026-11-06T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-06T20:00:00Z",
+  "until_utc": "2026-11-06T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 9,
+ "posts": [
+  {
+   "id": "2118809112553132514",
+   "url": "https://x.com/kpak82/status/2118809112553132514",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T20:53:52Z",
+   "created_at_ct": "2026-11-06T14:53:52-06:00",
+   "text": "$SPY $QQQ $IWM $DJI  \nI dont think the market misery ends after this week.\nIf you are holding long term positions, get some protection or lock in some profits.\nSo many vulnerable charts.\nUnless proven otherwise, things are still very dangerous.",
+   "tickers": [
+    "DJI",
+    "IWM",
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "IWM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "DJI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 155,
+    "reposts": 7,
+    "replies": 15,
+    "quotes": 0,
+    "bookmarks": 13,
+    "impressions": 11266
+   }
+  },
+  {
+   "id": "2118807178148540504",
+   "url": "https://x.com/kpak82/status/2118807178148540504",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T20:46:11Z",
+   "created_at_ct": "2026-11-06T14:46:11-06:00",
+   "text": "$JPM No, I dont get everything right. https://t.co/3V6J2nH9Hp https://t.co/7OoNzl4rBO",
+   "tickers": [
+    "JPM"
+   ],
+   "themes": [],
+   "stance": {
+    "JPM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 46,
+    "reposts": 3,
+    "replies": 10,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 9271
+   }
+  },
+  {
+   "id": "2118803958231679300",
+   "url": "https://x.com/kpak82/status/2118803958231679300",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T20:33:23Z",
+   "created_at_ct": "2026-11-06T14:33:23-06:00",
+   "text": "Very basic but could be important:\n$GOOGL close below monthly 20ema in October.\nSo far this month relief bounce (peekaboo) above it and now back below.\nPrior support, now resistance until proven otherwise.",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "monthly 20 EMA prior support now resistance"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 53,
+    "reposts": 4,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7126
+   }
+  },
+  {
+   "id": "2118800093323170182",
+   "url": "https://x.com/kpak82/status/2118800093323170182",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T20:18:02Z",
+   "created_at_ct": "2026-11-06T14:18:02-06:00",
+   "text": "$SMH closing below weekly 50ema for the first time since March lows.",
+   "tickers": [
+    "SMH"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 56,
+    "reposts": 6,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 6505
+   }
+  },
+  {
+   "id": "2118797864528925068",
+   "url": "https://x.com/3PeaksTrading/status/2118797864528925068",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T20:09:10Z",
+   "created_at_ct": "2026-11-06T14:09:10-06:00",
+   "text": "$CRWV spike down midday went red for a split second and buyers came in.. very good clue there maybe sellers dried up yday.\n\nAlso $ORCL now back to 116 where it was before that headline",
+   "tickers": [
+    "CRWV",
+    "ORCL"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ORCL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": 3,
+    "replies": 10,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5624
+   }
+  },
+  {
+   "id": "2118797665488314699",
+   "url": "https://x.com/DrewsCapital/status/2118797665488314699",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-06T20:08:23Z",
+   "created_at_ct": "2026-11-06T14:08:23-06:00",
+   "text": "CG Oncology $CGON big move today after those call buys on 11/4, now sees 2000 November $80 short puts open $14.90 https://t.co/c1jlleua9U",
+   "tickers": [
+    "CGON"
+   ],
+   "themes": [],
+   "stance": {
+    "CGON": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "big move after call buys; 2,000 Nov 80 puts sold to open"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 1582
+   }
+  },
+  {
+   "id": "2118797563474383237",
+   "url": "https://x.com/3PeaksTrading/status/2118797563474383237",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T20:07:59Z",
+   "created_at_ct": "2026-11-06T14:07:59-06:00",
+   "text": "$TSLA and $SPCX just keep chugging higher taking the shorts for a loop",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "chugging higher, squeezing shorts"
+    },
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "chugging higher, squeezing shorts"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 5,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4458
+   }
+  },
+  {
+   "id": "2118797099022381516",
+   "url": "https://x.com/3PeaksTrading/status/2118797099022381516",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T20:06:08Z",
+   "created_at_ct": "2026-11-06T14:06:08-06:00",
+   "text": "$SPY still stuck in that opening range.. classic Vol crush inside day.. Aka NORB day (no opening range breakout)",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "vol crush inside day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4403
+   }
+  },
+  {
+   "id": "2118795835274117134",
+   "url": "https://x.com/kpak82/status/2118795835274117134",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T20:01:07Z",
+   "created_at_ct": "2026-11-06T14:01:07-06:00",
+   "text": "$BTC working on first close below weekly 20ema since August lows. \nCould be important.",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 3,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 14350
+   }
+  }
+ ]
+}

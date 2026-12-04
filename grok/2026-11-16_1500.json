@@ -1,0 +1,95 @@
+{
+ "scan_at_utc": "2026-11-16T21:00:00Z",
+ "scan_at_ct": "2026-11-16T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-16T20:00:00Z",
+  "until_utc": "2026-11-16T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2122434522306187378",
+   "url": "https://x.com/kpak82/status/2122434522306187378",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T20:59:57Z",
+   "created_at_ct": "2026-11-16T14:59:57-06:00",
+   "text": "$AMZN fk around major resistance zone and you find out why that is a bad place to go long. https://t.co/ppqvXX31Oi https://t.co/8N7tJHOmvJ",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 10790
+   }
+  },
+  {
+   "id": "2122433062558663087",
+   "url": "https://x.com/3PeaksTrading/status/2122433062558663087",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-16T20:54:09Z",
+   "created_at_ct": "2026-11-16T14:54:09-06:00",
+   "text": "$SPCX trying to close green on the day in this mess is impressive",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "relative strength: trying to close green in a weak market"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5441
+   }
+  }
+ ]
+}

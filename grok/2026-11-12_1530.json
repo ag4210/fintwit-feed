@@ -1,0 +1,134 @@
+{
+ "scan_at_utc": "2026-11-12T21:30:00Z",
+ "scan_at_ct": "2026-11-12T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-12T21:00:00Z",
+  "until_utc": "2026-11-12T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2120991987742474376",
+   "url": "https://x.com/SRxTrades/status/2120991987742474376",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-12T21:27:50Z",
+   "created_at_ct": "2026-11-12T15:27:50-06:00",
+   "text": "$NVDA gave a nice overextension reversal this morning off previous all time highs\n\nSold some puts but should of definitely got more aggressive there as the r/r was great\n\nAdded $SPOT today through 609.. no follow through but was worth a shot\n\nAction was promising in the morning https://t.co/YahDv8mvyg",
+   "tickers": [
+    "NVDA",
+    "SPOT"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "trim",
+     "confidence": "high",
+     "reason": "overextension reversal off prior all-time highs; sold puts"
+    },
+    "SPOT": {
+     "stance": "bullish",
+     "type": "trim",
+     "confidence": "high",
+     "reason": "added through the morning focus-list trigger"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 94,
+    "reposts": 5,
+    "replies": 15,
+    "quotes": 1,
+    "bookmarks": 12,
+    "impressions": 24543
+   }
+  },
+  {
+   "id": "2120988862860366153",
+   "url": "https://x.com/DrewsCapital/status/2120988862860366153",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-12T21:15:25Z",
+   "created_at_ct": "2026-11-12T15:15:25-06:00",
+   "text": "$CBRS good reaction so far after a record quarter, with core revenue up 70% and a new cloud deal with a top three hyperscaler. They raised the full year guide and guided Q4 well ahead of what analysts were expecting.",
+   "tickers": [
+    "CBRS"
+   ],
+   "themes": [],
+   "stance": {
+    "CBRS": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "high",
+     "reason": "record quarter: core revenue +70%, hyperscaler cloud deal, raised guide"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 944
+   }
+  },
+  {
+   "id": "2120987766871765023",
+   "url": "https://x.com/kpak82/status/2120987766871765023",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T21:11:04Z",
+   "created_at_ct": "2026-11-12T15:11:04-06:00",
+   "text": "$VIX printed a bullish reversal at FAFO zone.\nWe'll find out tomorrow.",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "bullish reversal at key zone"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 119,
+    "reposts": 1,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 6,
+    "impressions": 18714
+   }
+  }
+ ]
+}

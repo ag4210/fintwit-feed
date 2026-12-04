@@ -1,0 +1,259 @@
+{
+ "scan_at_utc": "2026-11-10T21:00:00Z",
+ "scan_at_ct": "2026-11-10T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-10T20:00:00Z",
+  "until_utc": "2026-11-10T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 6,
+ "posts": [
+  {
+   "id": "2120255805681222078",
+   "url": "https://x.com/kpak82/status/2120255805681222078",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T20:42:31Z",
+   "created_at_ct": "2026-11-10T14:42:31-06:00",
+   "text": "$AMZN highest daily close since August.  \nWhat happened the last time we were at this price? \nWe went down -11% in a choppy 1 month downtrend.",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7599
+   }
+  },
+  {
+   "id": "2120255622109421868",
+   "url": "https://x.com/alphatrends/status/2120255622109421868",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-10T20:41:47Z",
+   "created_at_ct": "2026-11-10T14:41:47-06:00",
+   "text": "From TraderTV Live today\n\nIs Jensen Huang a double agent?\n\n$NVDA $AMD $SPY $QQQ $XBI $SNDK etc https://t.co/pDHRL24krR",
+   "tickers": [
+    "AMD",
+    "NVDA",
+    "QQQ",
+    "SNDK",
+    "SPY",
+    "XBI"
+   ],
+   "themes": [
+    "THEME_BIO"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "XBI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SNDK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_BIO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 44,
+    "reposts": 1,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 18111
+   }
+  },
+  {
+   "id": "2120250757501087770",
+   "url": "https://x.com/3PeaksTrading/status/2120250757501087770",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T20:22:27Z",
+   "created_at_ct": "2026-11-10T14:22:27-06:00",
+   "text": "$SPCX staying above 140 and saw a few notable short term bull option trades today \n\nStarship Flight 15 could launch as soon as Friday, November 13 so a clear catalyst here into end of week. \n\nRest of list shows events into year end for the stock curated by AI https://t.co/oNQJruv7x4",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "Starship Flight 15 catalyst; bull option trades; holding above 140"
+    },
+    "THEME_AI": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 26,
+    "reposts": 3,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4549
+   }
+  },
+  {
+   "id": "2120250378520600841",
+   "url": "https://x.com/SunriseTrader/status/2120250378520600841",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-10T20:20:57Z",
+   "created_at_ct": "2026-11-10T14:20:57-06:00",
+   "text": "$XLE observation daily up 2x",
+   "tickers": [
+    "XLE"
+   ],
+   "themes": [],
+   "stance": {
+    "XLE": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4543
+   }
+  },
+  {
+   "id": "2120250210882658533",
+   "url": "https://x.com/SunriseTrader/status/2120250210882658533",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-10T20:20:17Z",
+   "created_at_ct": "2026-11-10T14:20:17-06:00",
+   "text": "$ZS I was wrong so far on this name took a loss of 2.9%  back on watch",
+   "tickers": [
+    "ZS"
+   ],
+   "themes": [],
+   "stance": {
+    "ZS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4935
+   }
+  },
+  {
+   "id": "2120249293202481457",
+   "url": "https://x.com/SunriseTrader/status/2120249293202481457",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-10T20:16:38Z",
+   "created_at_ct": "2026-11-10T14:16:38-06:00",
+   "text": "$TTWO holding nicely above the 200ma as we head to the close. A hold over 100ma would be better.",
+   "tickers": [
+    "TTWO"
+   ],
+   "themes": [],
+   "stance": {
+    "TTWO": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4652
+   }
+  }
+ ]
+}

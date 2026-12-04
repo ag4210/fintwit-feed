@@ -1,0 +1,645 @@
+{
+ "scan_at_utc": "2026-11-12T15:00:00Z",
+ "scan_at_ct": "2026-11-12T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-12T14:00:00Z",
+  "until_utc": "2026-11-12T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 18,
+ "posts": [
+  {
+   "id": "2120893788579373338",
+   "url": "https://x.com/3PeaksTrading/status/2120893788579373338",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:57:38Z",
+   "created_at_ct": "2026-11-12T08:57:38-06:00",
+   "text": "Might take til next weeks earnings report to pass for full clarity and IV compression in the options on $NVDA but bouncing from 150 was first step.\n\nOn upside follow thru would look at first targets at 170 weekly VWAP and then 180 near 8 EMA.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "bounce from 150 first step; upside targets"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4130
+   }
+  },
+  {
+   "id": "2120893662171471874",
+   "url": "https://x.com/OptionsHawk/status/2120893662171471874",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-12T14:57:08Z",
+   "created_at_ct": "2026-11-12T08:57:08-06:00",
+   "text": "$AAPL at a record high",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "record high"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6097
+   }
+  },
+  {
+   "id": "2120892752150028783",
+   "url": "https://x.com/3PeaksTrading/status/2120892752150028783",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:53:31Z",
+   "created_at_ct": "2026-11-12T08:53:31-06:00",
+   "text": "$SPY getting into gap fill fast and zero gamma today is 758 so holding above would be positive. \n\n$QQQ would need to get over 691 for that same zero gamma flip to more stable gamma territory",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3702
+   }
+  },
+  {
+   "id": "2120892528375341076",
+   "url": "https://x.com/ohiain/status/2120892528375341076",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T14:52:37Z",
+   "created_at_ct": "2026-11-12T08:52:37-06:00",
+   "text": "Woke up this morning to the news that Jensen Huang has resigned as CEO of $NVDA, a company he spent 33 years building from the ground up.\n\nI've made my fair share of jokes about this situation, but the more I think about it, the sadder it gets. Imagine spending over three",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 272,
+    "reposts": 5,
+    "replies": 29,
+    "quotes": 5,
+    "bookmarks": 18,
+    "impressions": 18511
+   }
+  },
+  {
+   "id": "2120892294467645560",
+   "url": "https://x.com/3PeaksTrading/status/2120892294467645560",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:51:41Z",
+   "created_at_ct": "2026-11-12T08:51:41-06:00",
+   "text": "Another clue today could be watching $AMD to retrace some of this bid its seen as result of $NVDA downfall\n\nAMD up 100 pts this week is a bit much perhaps",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3414
+   }
+  },
+  {
+   "id": "2120891898818953587",
+   "url": "https://x.com/3PeaksTrading/status/2120891898818953587",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:50:07Z",
+   "created_at_ct": "2026-11-12T08:50:07-06:00",
+   "text": "Quick 10 point rebound there right where was hoping to see prices test 150.. now see how shallow pullbacks intraday are $NVDA https://t.co/XbhTfkXGvY",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3500
+   }
+  },
+  {
+   "id": "2120891556697915559",
+   "url": "https://x.com/3PeaksTrading/status/2120891556697915559",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:48:46Z",
+   "created_at_ct": "2026-11-12T08:48:46-06:00",
+   "text": "$NVDA Feb $175/200 call spreads at $6.00 are a nice risk defined way to play a move higher into next 3 months if you are bullish into this discount",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "Feb 175/200 call spreads risk-defined into discount"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3637
+   }
+  },
+  {
+   "id": "2120891401722634505",
+   "url": "https://x.com/ohiain/status/2120891401722634505",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T14:48:09Z",
+   "created_at_ct": "2026-11-12T08:48:09-06:00",
+   "text": "@TheProfInvestor $NBIS touched 120 today.",
+   "tickers": [
+    "NBIS"
+   ],
+   "themes": [],
+   "stance": {
+    "NBIS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 52,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5607
+   }
+  },
+  {
+   "id": "2120890303163121704",
+   "url": "https://x.com/OptionsHawk/status/2120890303163121704",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-12T14:43:47Z",
+   "created_at_ct": "2026-11-12T08:43:47-06:00",
+   "text": "Instead of playing the $NVDA debacle, you could have just bought $AMD 200MA test and be up 170 points in 5 sessions, where all the money been flowing",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "AMD": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "money flowing into AMD after its 200-day MA test, up 170 points in 5 sessions"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6693
+   }
+  },
+  {
+   "id": "2120889713494311117",
+   "url": "https://x.com/3PeaksTrading/status/2120889713494311117",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:41:26Z",
+   "created_at_ct": "2026-11-12T08:41:26-06:00",
+   "text": "$ES_F flying back to highs lol what a ripper after the open.. had that feeling of a trap today on this news which market has already heavily discounted",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3746
+   }
+  },
+  {
+   "id": "2120888841754267708",
+   "url": "https://x.com/3PeaksTrading/status/2120888841754267708",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:37:58Z",
+   "created_at_ct": "2026-11-12T08:37:58-06:00",
+   "text": "We just loaded the $NVDA boat here at 150 with stock and short puts... that was fast already back to 160 lol",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "loaded stock and short puts at 150 gamma support"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4139
+   }
+  },
+  {
+   "id": "2120888714738180158",
+   "url": "https://x.com/3PeaksTrading/status/2120888714738180158",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:37:28Z",
+   "created_at_ct": "2026-11-12T08:37:28-06:00",
+   "text": "$SPCX kaboooooom +5% with a strong opening drive",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "strong opening drive +5%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3463
+   }
+  },
+  {
+   "id": "2120887882483425468",
+   "url": "https://x.com/3PeaksTrading/status/2120887882483425468",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:34:10Z",
+   "created_at_ct": "2026-11-12T08:34:10-06:00",
+   "text": "Fast 5 point bounce here $NVDA as that 150 is a huge gamma support for now",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "150 huge gamma support bounce"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1641
+   }
+  },
+  {
+   "id": "2120887255317590480",
+   "url": "https://x.com/3PeaksTrading/status/2120887255317590480",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:31:40Z",
+   "created_at_ct": "2026-11-12T08:31:40-06:00",
+   "text": "Filled on $NVDA long stock 150.10\n\nWilling to dip toes in here and wait... risk/reward of washout on this clearing event just too good",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4474
+   }
+  },
+  {
+   "id": "2120885436897964146",
+   "url": "https://x.com/3PeaksTrading/status/2120885436897964146",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:24:26Z",
+   "created_at_ct": "2026-11-12T08:24:26-06:00",
+   "text": "$ES_F futures are up 180 points for the week still and people are bearish as hell...curious what NAAIM exposure sentiment reads today",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4124
+   }
+  },
+  {
+   "id": "2120884792019546440",
+   "url": "https://x.com/3PeaksTrading/status/2120884792019546440",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T14:21:53Z",
+   "created_at_ct": "2026-11-12T08:21:53-06:00",
+   "text": "$AAPL stronger to new highs this morning into 357.50 as been noting its heading higher regardless of AI silliness https://t.co/XCsgOjdpLw",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "AAPL": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "new highs into 357.50 regardless of AI noise"
+    },
+    "THEME_AI": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3661
+   }
+  },
+  {
+   "id": "2120879862479257934",
+   "url": "https://x.com/alphatrends/status/2120879862479257934",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-12T14:02:17Z",
+   "created_at_ct": "2026-11-12T08:02:17-06:00",
+   "text": "Getting close to capitulation in $NVDA \nsell the rumor buy the news?\n\nThis is the level pointed out in the @traderTVLIVE talk on Tuesday\n\nhttps://t.co/pKaYHvOPEV https://t.co/4OlkUDeWBG",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "near capitulation at highlighted level"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 161,
+    "reposts": 17,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 32,
+    "impressions": 28191
+   }
+  },
+  {
+   "id": "2120879293907497343",
+   "url": "https://x.com/SRxTrades/status/2120879293907497343",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-12T14:00:02Z",
+   "created_at_ct": "2026-11-12T08:00:02-06:00",
+   "text": "Focus list 11/12\n\n$SPOT break over 610, 620c Nov 20\n\n$MAR break over 430, 450c Dec 18\n\n$U 30m pivot off the 8 ema, 55c Dec 18\n\n$CVNA break over the inside day high or 30m pivot off the 8 ema\n\n$CRWD break under 228.3, 220p Nov 20\n\n$SPCX break under 138.62\n\n🫶If you want more of",
+   "tickers": [
+    "CRWD",
+    "CVNA",
+    "MAR",
+    "SPCX",
+    "SPOT",
+    "U"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "CVNA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "MAR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "SPCX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "U": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "SPOT": {
+     "stance": "bullish",
+     "type": "plan",
+     "confidence": "medium",
+     "reason": "focus list: break over 610, Nov 20 $620 calls"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 194,
+    "reposts": 5,
+    "replies": 15,
+    "quotes": 0,
+    "bookmarks": 34,
+    "impressions": 19452
+   }
+  }
+ ]
+}

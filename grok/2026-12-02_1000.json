@@ -1,0 +1,631 @@
+{
+ "scan_at_utc": "2026-12-02T16:00:00Z",
+ "scan_at_ct": "2026-12-02T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-02T15:00:00Z",
+  "until_utc": "2026-12-02T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 19,
+ "posts": [
+  {
+   "id": "2128156490532057270",
+   "url": "https://x.com/OptionsHawk/status/2128156490532057270",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-02T15:57:01Z",
+   "created_at_ct": "2026-12-02T09:57:01-06:00",
+   "text": "JD (JD) 8000 June 22 short puts open 1.26",
+   "tickers": [
+    "JD"
+   ],
+   "themes": [],
+   "stance": {
+    "JD": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5537
+   }
+  },
+  {
+   "id": "2128154512297005059",
+   "url": "https://x.com/3PeaksTrading/status/2128154512297005059",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T15:49:09Z",
+   "created_at_ct": "2026-12-02T09:49:09-06:00",
+   "text": "SPX range in first hour about 45 points so fairly wide.. maybe some volatility perking this morning after the weekly options expiration for VIX today at open.\n\nOverall 7400 seems to be a magnet thus far.. see if that lasts today for a rangebound day that sees premiums burn more..",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4010
+   }
+  },
+  {
+   "id": "2128153705816248500",
+   "url": "https://x.com/SunriseTrader/status/2128153705816248500",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-02T15:45:57Z",
+   "created_at_ct": "2026-12-02T09:45:57-06:00",
+   "text": "Like it, TY https://t.co/ZJWwS2dL2E",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4981
+   }
+  },
+  {
+   "id": "2128152424493760729",
+   "url": "https://x.com/kpak82/status/2128152424493760729",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-02T15:40:51Z",
+   "created_at_ct": "2026-12-02T09:40:51-06:00",
+   "text": "Invest in yourself.\nBe good to people that matter to you 🤝 https://t.co/rX1G67PXew",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 42,
+    "reposts": 3,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 19,
+    "impressions": 8773
+   }
+  },
+  {
+   "id": "2128149723211305296",
+   "url": "https://x.com/DrewsCapital/status/2128149723211305296",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-02T15:30:07Z",
+   "created_at_ct": "2026-12-02T09:30:07-06:00",
+   "text": "Pinterest $PINS now sees 5000 September 2027 $22 ITM short puts open $3.50",
+   "tickers": [
+    "PINS"
+   ],
+   "themes": [],
+   "stance": {
+    "PINS": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "5,000 Sep-2027 $22 ITM puts sold to open for $3.50"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 202
+   }
+  },
+  {
+   "id": "2128149409640915453",
+   "url": "https://x.com/SunriseTrader/status/2128149409640915453",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-02T15:28:53Z",
+   "created_at_ct": "2026-12-02T09:28:53-06:00",
+   "text": "$CME with todays new high I moved up let it ride stops.  Updated chart. https://t.co/Vsklr26SWJ",
+   "tickers": [
+    "CME"
+   ],
+   "themes": [],
+   "stance": {
+    "CME": {
+     "stance": "bullish",
+     "type": "trade",
+     "confidence": "high",
+     "reason": "new high, in position and raised let-it-ride stops"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1995
+   }
+  },
+  {
+   "id": "2128148904546046165",
+   "url": "https://x.com/3PeaksTrading/status/2128148904546046165",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T15:26:52Z",
+   "created_at_ct": "2026-12-02T09:26:52-06:00",
+   "text": "I know most traders just want straight up but a few days of rangebound between 7350-7425 would be healthy more than likely to pause and consolidate if VIX stays contained",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4366
+   }
+  },
+  {
+   "id": "2128148751927947696",
+   "url": "https://x.com/OptionsHawk/status/2128148751927947696",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T15:26:16Z",
+   "created_at_ct": "2026-12-02T09:26:16-06:00",
+   "text": "$SIRI bull flag breaking out, been impressive",
+   "tickers": [
+    "SIRI"
+   ],
+   "themes": [],
+   "stance": {
+    "SIRI": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "bull flag breaking out"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3301
+   }
+  },
+  {
+   "id": "2128148193603133843",
+   "url": "https://x.com/SunriseTrader/status/2128148193603133843",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-02T15:24:03Z",
+   "created_at_ct": "2026-12-02T09:24:03-06:00",
+   "text": "Breakout traders $SBUX high tight base breaking higher today.  None here observation only",
+   "tickers": [
+    "SBUX"
+   ],
+   "themes": [],
+   "stance": {
+    "SBUX": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "high tight base breaking higher (observation only, not in)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2119
+   }
+  },
+  {
+   "id": "2128147581960360195",
+   "url": "https://x.com/DrewsCapital/status/2128147581960360195",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-02T15:21:37Z",
+   "created_at_ct": "2026-12-02T09:21:37-06:00",
+   "text": "$PINS continues higher",
+   "tickers": [
+    "PINS"
+   ],
+   "themes": [],
+   "stance": {
+    "PINS": {
+     "stance": "bullish",
+     "type": "trade",
+     "confidence": "low",
+     "reason": "continues higher after earlier call"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 298
+   }
+  },
+  {
+   "id": "2128147079403106540",
+   "url": "https://x.com/3PeaksTrading/status/2128147079403106540",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T15:19:37Z",
+   "created_at_ct": "2026-12-02T09:19:37-06:00",
+   "text": "SPX rejected again right at the 7425-30 swath of pos gamma that came in past hour.. now breadth fading",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4670
+   }
+  },
+  {
+   "id": "2128146609783394506",
+   "url": "https://x.com/ohiain/status/2128146609783394506",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T15:17:45Z",
+   "created_at_ct": "2026-12-02T09:17:45-06:00",
+   "text": "@GnT_Trades it's funny how I can physically feel it... must be the spider senses in me, haha.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 876
+   }
+  },
+  {
+   "id": "2128146057049837721",
+   "url": "https://x.com/OptionsHawk/status/2128146057049837721",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T15:15:33Z",
+   "created_at_ct": "2026-12-02T09:15:33-06:00",
+   "text": "$SN , this still holds true, the goat in Consumer Products https://t.co/0WvcOqX5zI",
+   "tickers": [
+    "SN"
+   ],
+   "themes": [],
+   "stance": {
+    "SN": {
+     "stance": "bullish",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "the goat in consumer products, earlier thesis still holds"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3640
+   }
+  },
+  {
+   "id": "2128145667541627236",
+   "url": "https://x.com/ohiain/status/2128145667541627236",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T15:14:00Z",
+   "created_at_ct": "2026-12-02T09:14:00-06:00",
+   "text": "something I'm noticing off open is the sheer velocity at which individual names moved off support.\n\nI've talked about this extensively, but the faster price rejects lower levels, the more evident demand appears to be.\n\nthe tape \"feels\" different today... idk could just be me!",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 66,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 16,
+    "impressions": 12205
+   }
+  },
+  {
+   "id": "2128145070276919547",
+   "url": "https://x.com/3PeaksTrading/status/2128145070276919547",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-02T15:11:38Z",
+   "created_at_ct": "2026-12-02T09:11:38-06:00",
+   "text": "$MRVL already back up off lows and filled gap after earnings. \n\nFeels like that was a dip to buy but may need a few days to shake out.",
+   "tickers": [
+    "MRVL"
+   ],
+   "themes": [],
+   "stance": {
+    "MRVL": {
+     "stance": "bullish",
+     "type": "levels",
+     "confidence": "low",
+     "reason": "back up off lows and filled the post-earnings gap, dip to buy but may need days"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2907
+   }
+  },
+  {
+   "id": "2128144727774015766",
+   "url": "https://x.com/ohiain/status/2128144727774015766",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T15:10:16Z",
+   "created_at_ct": "2026-12-02T09:10:16-06:00",
+   "text": "@nicaqs I'm cash, idc what FinX says, imma be &amp; do me;)\n\nI need sum tightness ASAP before the FOMO kicks in, haha. (jokin')",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1402
+   }
+  },
+  {
+   "id": "2128144452409815498",
+   "url": "https://x.com/OptionsHawk/status/2128144452409815498",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T15:09:11Z",
+   "created_at_ct": "2026-12-02T09:09:11-06:00",
+   "text": "$TSLA 200-week marked the bottom again, big trend inflection week with Sep. 590 call buys odd here https://t.co/aj22batL7J",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "200-week MA marked the bottom again plus Sep $590 call buys"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4111
+   }
+  },
+  {
+   "id": "2128144234335387829",
+   "url": "https://x.com/alphatrends/status/2128144234335387829",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-02T15:08:19Z",
+   "created_at_ct": "2026-12-02T09:08:19-06:00",
+   "text": "@chriskemputah @marketsurge still not subscribed? 😂🤣",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 560
+   }
+  },
+  {
+   "id": "2128142446450405568",
+   "url": "https://x.com/alphatrends/status/2128142446450405568",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-12-02T15:01:12Z",
+   "created_at_ct": "2026-12-02T09:01:12-06:00",
+   "text": "Close eye on $TREX as it is tightening up above a rising 🔴20sma which is above rising 🔵50 and ⚫️200\n\nWorst case stop would go below yesterday low\nmake the trade your own\n\nchart from @marketsurge https://t.co/xJ4NYwh5k2",
+   "tickers": [
+    "TREX"
+   ],
+   "themes": [],
+   "stance": {
+    "TREX": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "tightening above rising 20 SMA over rising 50/200, stop under yesterday's low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 44,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 9623
+   }
+  }
+ ]
+}

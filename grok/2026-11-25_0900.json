@@ -1,0 +1,817 @@
+{
+ "scan_at_utc": "2026-11-25T15:00:00Z",
+ "scan_at_ct": "2026-11-25T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-25T14:00:00Z",
+  "until_utc": "2026-11-25T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 25,
+ "posts": [
+  {
+   "id": "2125605358177829295",
+   "url": "https://x.com/kpak82/status/2125605358177829295",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-25T14:59:43Z",
+   "created_at_ct": "2026-11-25T08:59:43-06:00",
+   "text": "Be greedy when others are fearful.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 150,
+    "reposts": 2,
+    "replies": 12,
+    "quotes": 2,
+    "bookmarks": 6,
+    "impressions": 21992
+   }
+  },
+  {
+   "id": "2125604357303681239",
+   "url": "https://x.com/3PeaksTrading/status/2125604357303681239",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:55:45Z",
+   "created_at_ct": "2026-11-25T08:55:45-06:00",
+   "text": "December call butterfly's I noted yesterday are a great play here.. risking the debit and can make 10x if right on the next 3 weeks stabilizing higher. https://t.co/xeo8U6rwrU",
+   "tickers": [
+    "SPX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3842
+   }
+  },
+  {
+   "id": "2125604035810197924",
+   "url": "https://x.com/3PeaksTrading/status/2125604035810197924",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:54:28Z",
+   "created_at_ct": "2026-11-25T08:54:28-06:00",
+   "text": "Also worth noting its a few days before month end which is Monday Nov 30. \n\nFunds dumping alot of losers usually 2-3 days before month end so may be partly this effect today/yesterday\n\nWould be interesting if todays scary selloff filled the Monday gap and formed a higher low no",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 5592
+   }
+  },
+  {
+   "id": "2125603964116975997",
+   "url": "https://x.com/kpak82/status/2125603964116975997",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-25T14:54:11Z",
+   "created_at_ct": "2026-11-25T08:54:11-06:00",
+   "text": "$NVDA what a crazy ride\nNow at .618fib retracement support. We'll see if it holds. https://t.co/xjiElPstpZ",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "down 18% in 2 days into the .618 fib retracement (~143.4); watching whether support holds"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6848
+   }
+  },
+  {
+   "id": "2125602503257722926",
+   "url": "https://x.com/3PeaksTrading/status/2125602503257722926",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:48:23Z",
+   "created_at_ct": "2026-11-25T08:48:23-06:00",
+   "text": "ES_F futures filling that sunday night gap perfectly here and bouncing from 6980 Friday close. A move back over todays opening print could get sneaky higher https://t.co/5xbsKgHcH7",
+   "tickers": [
+    "ES",
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "ES": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4232
+   }
+  },
+  {
+   "id": "2125601514412810309",
+   "url": "https://x.com/3PeaksTrading/status/2125601514412810309",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T14:44:27Z",
+   "created_at_ct": "2026-11-25T08:44:27-06:00",
+   "text": "This market probably just needs $CRWV to go under already.. clearly heading that direction with its debt burden",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "debt burden; expects it to break down and says the market needs it to"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3701
+   }
+  },
+  {
+   "id": "2125601147235045723",
+   "url": "https://x.com/3PeaksTrading/status/2125601147235045723",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T14:42:59Z",
+   "created_at_ct": "2026-11-25T08:42:59-06:00",
+   "text": "$TLT bonds just keep chugging higher with that safe haven effect in play still. Into 82.50 now",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "safe-haven bid keeps lifting bonds, into 82.50"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2867
+   }
+  },
+  {
+   "id": "2125601048798859534",
+   "url": "https://x.com/DefenseTrades/status/2125601048798859534",
+   "handle": "DefenseTrades",
+   "name": "DefenseTrades",
+   "created_at": "2026-11-25T14:42:36Z",
+   "created_at_ct": "2026-11-25T08:42:36-06:00",
+   "text": "Thanksgiving is going to be fun around the table lol $SPX $SPY",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "joke",
+     "confidence": "low",
+     "reason": "joke about the selloff, no call"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "joke",
+     "confidence": "low",
+     "reason": "joke about the selloff, no call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 202
+   }
+  },
+  {
+   "id": "2125599816919232696",
+   "url": "https://x.com/3PeaksTrading/status/2125599816919232696",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:37:42Z",
+   "created_at_ct": "2026-11-25T08:37:42-06:00",
+   "text": "@MaddenCapital def was not saying to buy lol, just pointing out the price action",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 231
+   }
+  },
+  {
+   "id": "2125599670277947696",
+   "url": "https://x.com/3PeaksTrading/status/2125599670277947696",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:37:07Z",
+   "created_at_ct": "2026-11-25T08:37:07-06:00",
+   "text": "@JayINJJ all about timeframe, but people react too much to one day moves, its human nature.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 241
+   }
+  },
+  {
+   "id": "2125599329373266314",
+   "url": "https://x.com/DrewsCapital/status/2125599329373266314",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-25T14:35:46Z",
+   "created_at_ct": "2026-11-25T08:35:46-06:00",
+   "text": "$TLT continuing higher following recent size call buying",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "continuing higher after recent size buys of Nov 2027 $84 calls"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 258
+   }
+  },
+  {
+   "id": "2125599154869301270",
+   "url": "https://x.com/3PeaksTrading/status/2125599154869301270",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:35:04Z",
+   "created_at_ct": "2026-11-25T08:35:04-06:00",
+   "text": "its pretty nutty for sure https://t.co/44gSG5EePu",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4180
+   }
+  },
+  {
+   "id": "2125599030445244851",
+   "url": "https://x.com/3PeaksTrading/status/2125599030445244851",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T14:34:35Z",
+   "created_at_ct": "2026-11-25T08:34:35-06:00",
+   "text": "$SPY back into 700 which is the gamma put wall today and clearly a must hold closing level, equating to SPX 7000",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "700 is today's gamma put wall and a must-hold closing level (SPX 7000)"
+    },
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3372
+   }
+  },
+  {
+   "id": "2125597479479738387",
+   "url": "https://x.com/JMVala_Trades/status/2125597479479738387",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-25T14:28:25Z",
+   "created_at_ct": "2026-11-25T08:28:25-06:00",
+   "text": "$AMD looks like the next one to move through the support shelf. While below 400/405 risk is washout, 255/265 https://t.co/Mi6donAVuJ",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "bearish",
+     "type": "chart",
+     "confidence": "medium",
+     "reason": "losing the weekly support shelf; below 400/405 risk is a washout to 255/265 (61.8% fib/LVN)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 694
+   }
+  },
+  {
+   "id": "2125597388832391487",
+   "url": "https://x.com/3PeaksTrading/status/2125597388832391487",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:28:03Z",
+   "created_at_ct": "2026-11-25T08:28:03-06:00",
+   "text": "Softbank down -14% in Asia is pretty wild.. they must be overleveraged as usual. \n\nFeels like every market top the past 10 years has something to do with Softbank holding too many tech stocks.. amazing they are still around.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3944
+   }
+  },
+  {
+   "id": "2125595418335805520",
+   "url": "https://x.com/alphatrends/status/2125595418335805520",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-25T14:20:14Z",
+   "created_at_ct": "2026-11-25T08:20:14-06:00",
+   "text": "Quick check in from vacation .  Looks like I have missed a full FF cycle and pretty happy about that\n\n$QQQ https://t.co/Mv8H0TiNPT",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "vacation check-in, no call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 431,
+    "reposts": 31,
+    "replies": 19,
+    "quotes": 7,
+    "bookmarks": 31,
+    "impressions": 22244
+   }
+  },
+  {
+   "id": "2125595265205981201",
+   "url": "https://x.com/3PeaksTrading/status/2125595265205981201",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:19:37Z",
+   "created_at_ct": "2026-11-25T08:19:37-06:00",
+   "text": "VIX futures curve staying pesky and been noting daily its the key to this market regime changing. \n\nOutside of Monday, the VIX is just not deflating as much as would expect into a holiday which is odd https://t.co/vmxwKe1Px8",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4302
+   }
+  },
+  {
+   "id": "2125594533119537383",
+   "url": "https://x.com/3PeaksTrading/status/2125594533119537383",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:16:42Z",
+   "created_at_ct": "2026-11-25T08:16:42-06:00",
+   "text": "Markets like this makes it so much more enjoyable to trade SPX levels and not worry about tons of other tickers which will be highly correlated anyway.",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4081
+   }
+  },
+  {
+   "id": "2125594091941711920",
+   "url": "https://x.com/3PeaksTrading/status/2125594091941711920",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:14:57Z",
+   "created_at_ct": "2026-11-25T08:14:57-06:00",
+   "text": "@ThompChester very surprised but its a negative gamma tape so anything is possible. just that weak VIX yesterday was weird",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 196
+   }
+  },
+  {
+   "id": "2125593959498150001",
+   "url": "https://x.com/3PeaksTrading/status/2125593959498150001",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:14:26Z",
+   "created_at_ct": "2026-11-25T08:14:26-06:00",
+   "text": "@BryanNewmC its just a stat but shouldnt be ignored around holidays",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 282
+   }
+  },
+  {
+   "id": "2125593814840779214",
+   "url": "https://x.com/3PeaksTrading/status/2125593814840779214",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:13:51Z",
+   "created_at_ct": "2026-11-25T08:13:51-06:00",
+   "text": "@SelzTrades not really how I read it, VIX weak gave a good bounce from lows yesterday",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 326
+   }
+  },
+  {
+   "id": "2125592529596776546",
+   "url": "https://x.com/kpak82/status/2125592529596776546",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-25T14:08:45Z",
+   "created_at_ct": "2026-11-25T08:08:45-06:00",
+   "text": "Lots of yesterday's signals didn't mean much.\nWe're basically in chop mode now.\nFear is back for sure. All I know is I dont short when there is extreme fear.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 121,
+    "reposts": 4,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 11968
+   }
+  },
+  {
+   "id": "2125592330606432657",
+   "url": "https://x.com/JC_ParetsX/status/2125592330606432657",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-25T14:07:57Z",
+   "created_at_ct": "2026-11-25T08:07:57-06:00",
+   "text": "The Orange Swan Risk is Real\nhttps://t.co/JMYCrowWQr",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 19,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 9269
+   }
+  },
+  {
+   "id": "2125592012137398551",
+   "url": "https://x.com/3PeaksTrading/status/2125592012137398551",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T14:06:41Z",
+   "created_at_ct": "2026-11-25T08:06:41-06:00",
+   "text": "Definitely a tough market to be holding much overnight.. and Mondays rally was a gift to reduce some risk. \n\nStill feels like retesting some of Fridays range is better for the market to establish some value. Going straight up vertical like Monday AM often will retrace at least half of the move. Just a bit odd its the day before Thanksgiving which has been higher about 70% of years historically.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 5844
+   }
+  },
+  {
+   "id": "2125590715719946300",
+   "url": "https://x.com/OptionsHawk/status/2125590715719946300",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-25T14:01:32Z",
+   "created_at_ct": "2026-11-25T08:01:32-06:00",
+   "text": "Yea that should calm the volatility 😂 https://t.co/b10HVDmks7",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 8001
+   }
+  }
+ ]
+}

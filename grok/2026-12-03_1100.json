@@ -1,0 +1,774 @@
+{
+ "scan_at_utc": "2026-12-03T17:00:00Z",
+ "scan_at_ct": "2026-12-03T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-03T16:00:00Z",
+  "until_utc": "2026-12-03T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 23,
+ "posts": [
+  {
+   "id": "2128534415307325815",
+   "url": "https://x.com/JasonP138/status/2128534415307325815",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-03T16:58:45Z",
+   "created_at_ct": "2026-12-03T10:58:45-06:00",
+   "text": "🫡 https://t.co/Tfiksohgy4",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1089
+   }
+  },
+  {
+   "id": "2128533643534708971",
+   "url": "https://x.com/3PeaksTrading/status/2128533643534708971",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T16:55:41Z",
+   "created_at_ct": "2026-12-03T10:55:41-06:00",
+   "text": "NAAIM exposure index comes in at 48.60 today, down from 54 last week. \n\nGood to see for sentiment to still not believe the recent rally past week.. https://t.co/IB3OcEcpsX",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3944
+   }
+  },
+  {
+   "id": "2128533298934940135",
+   "url": "https://x.com/3PeaksTrading/status/2128533298934940135",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T16:54:19Z",
+   "created_at_ct": "2026-12-03T10:54:19-06:00",
+   "text": "@jfahmy its coming but TSLA options will likely just convert to SPCX options after",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPCX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 777
+   }
+  },
+  {
+   "id": "2128532643293929642",
+   "url": "https://x.com/3PeaksTrading/status/2128532643293929642",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T16:51:43Z",
+   "created_at_ct": "2026-12-03T10:51:43-06:00",
+   "text": "SNL this weekend will be funny https://t.co/8TOzI0PunD",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 39,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4716
+   }
+  },
+  {
+   "id": "2128531482323071245",
+   "url": "https://x.com/traderstewie/status/2128531482323071245",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-03T16:47:06Z",
+   "created_at_ct": "2026-12-03T10:47:06-06:00",
+   "text": "$SOXL wedge breakout good for a +30% move higher this week... and still feels like there's more room above to move even higher! https://t.co/cSgJglkPFA https://t.co/f89PEfcKSx",
+   "tickers": [
+    "SOXL"
+   ],
+   "themes": [],
+   "stance": {
+    "SOXL": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "wedge breakout good for +30% this week, room above"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 90,
+    "reposts": 5,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 19608
+   }
+  },
+  {
+   "id": "2128531337934168522",
+   "url": "https://x.com/alphatrends/status/2128531337934168522",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-03T16:46:31Z",
+   "created_at_ct": "2026-12-03T10:46:31-06:00",
+   "text": "@austinsilverfx 👊respect\n\nSo tired of people who only show PnLs on up days, wks, months, YTD etc.   Where did all those people go?\n\nEither show all the time or never is my thought",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 1471
+   }
+  },
+  {
+   "id": "2128531242257887637",
+   "url": "https://x.com/3PeaksTrading/status/2128531242257887637",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T16:46:09Z",
+   "created_at_ct": "2026-12-03T10:46:09-06:00",
+   "text": "Its coming.. and if the likely scenario is $TSLA options get converted to $SPCX options then it may explain why have seen alot of long term 2027 far out of money calls bought in Tesla.. https://t.co/qeBDsCxbMv",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "long-dated OTM 2027 calls may reflect expected conversion into SPCX options"
+    },
+    "SPCX": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "speculation that TSLA options convert to SPCX options"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3146
+   }
+  },
+  {
+   "id": "2128528266520834409",
+   "url": "https://x.com/SunriseTrader/status/2128528266520834409",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T16:34:19Z",
+   "created_at_ct": "2026-12-03T10:34:19-06:00",
+   "text": "Great question.  \nDifferent technicians see things as they see them.  For me.  on bullish or bearish engulfing sticks I use the body only.  In this example the body on 12-1 = open 149.52 and close 153.67  on Dec 2 the body = open 144.70 and close 153.92 so body engulfed prior day body. FWIW I don't care when this happens in the base I care most when it happens as a reversal stick bullish or bearish.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3677
+   }
+  },
+  {
+   "id": "2128527181609578909",
+   "url": "https://x.com/OptionsHawk/status/2128527181609578909",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T16:30:00Z",
+   "created_at_ct": "2026-12-03T10:30:00-06:00",
+   "text": "Cisco $CSCO bit of a bull bias today lol (think many forget its Cyber-Sec exposure) https://t.co/bQ1IgqiHRa",
+   "tickers": [
+    "CSCO"
+   ],
+   "themes": [
+    "THEME_CYBER"
+   ],
+   "stance": {
+    "CSCO": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "bit of a bull bias in Cisco today; cybersecurity exposure"
+    },
+    "THEME_CYBER": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1785
+   }
+  },
+  {
+   "id": "2128524657280286809",
+   "url": "https://x.com/3PeaksTrading/status/2128524657280286809",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T16:19:59Z",
+   "created_at_ct": "2026-12-03T10:19:59-06:00",
+   "text": "Perfect fade from that spike above 7400 as SPX has a ton of 0DTE resistance there today at least, then maybe 7500 next few days if jobs report is favorable",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1360
+   }
+  },
+  {
+   "id": "2128524405588504749",
+   "url": "https://x.com/OptionsHawk/status/2128524405588504749",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-03T16:18:59Z",
+   "created_at_ct": "2026-12-03T10:18:59-06:00",
+   "text": "$SPY \n\nOur bloody knuckle matchup today is 8MA (support) vs. 740 (call wall and value node)",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "8MA support vs 740 call wall/value node battle"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2376
+   }
+  },
+  {
+   "id": "2128524316459622708",
+   "url": "https://x.com/DrewsCapital/status/2128524316459622708",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-03T16:18:37Z",
+   "created_at_ct": "2026-12-03T10:18:37-06:00",
+   "text": "$GNRC strength continues",
+   "tickers": [
+    "GNRC"
+   ],
+   "themes": [],
+   "stance": {
+    "GNRC": {
+     "stance": "bullish",
+     "type": "momentum",
+     "confidence": "low",
+     "reason": "strength continues"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 114
+   }
+  },
+  {
+   "id": "2128524285677351144",
+   "url": "https://x.com/kpak82/status/2128524285677351144",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-03T16:18:30Z",
+   "created_at_ct": "2026-12-03T10:18:30-06:00",
+   "text": "Trading is hard. \nSharing your trades with a few hundred people with full transparency, it could be extremely stressful.\nSimple solution is to really believe that you are trading by yourself in your own bubble. \nLet go of all burden and judgement. You are not their savior (drop",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 99,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 9364
+   }
+  },
+  {
+   "id": "2128524186566144088",
+   "url": "https://x.com/3PeaksTrading/status/2128524186566144088",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T16:18:06Z",
+   "created_at_ct": "2026-12-03T10:18:06-06:00",
+   "text": "$SNDK calls paying for Christmas if this keeps up..",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "neutral",
+     "type": "position",
+     "confidence": "low",
+     "reason": "calls paying (position update)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2057
+   }
+  },
+  {
+   "id": "2128523692540137509",
+   "url": "https://x.com/OptionsHawk/status/2128523692540137509",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-03T16:16:09Z",
+   "created_at_ct": "2026-12-03T10:16:09-06:00",
+   "text": "Incredible movers... https://t.co/LVJBCIktvZ",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 5706
+   }
+  },
+  {
+   "id": "2128522988815577133",
+   "url": "https://x.com/OptionsHawk/status/2128522988815577133",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-03T16:13:21Z",
+   "created_at_ct": "2026-12-03T10:13:21-06:00",
+   "text": "If it was not clear the past decade, cyber-security is an unstoppable thematic tech trade",
+   "tickers": [],
+   "themes": [
+    "THEME_CYBER"
+   ],
+   "stance": {
+    "THEME_CYBER": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5860
+   }
+  },
+  {
+   "id": "2128522679066222956",
+   "url": "https://x.com/3PeaksTrading/status/2128522679066222956",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T16:12:07Z",
+   "created_at_ct": "2026-12-03T10:12:07-06:00",
+   "text": "$SNDK over 100 now.. killer trade after those big call buyers past few days https://t.co/PHsJDGmxil",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "over 100 after big call buyers past few days"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2109
+   }
+  },
+  {
+   "id": "2128521827823833264",
+   "url": "https://x.com/DrewsCapital/status/2128521827823833264",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-03T16:08:44Z",
+   "created_at_ct": "2026-12-03T10:08:44-06:00",
+   "text": "Memory strong today with $SNDK up 11%, following yesterday's call buying https://t.co/Z5Zu4Fj31l",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "memory strong, up 11% following yesterday's call buying"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 323
+   }
+  },
+  {
+   "id": "2128521374939697267",
+   "url": "https://x.com/3PeaksTrading/status/2128521374939697267",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T16:06:56Z",
+   "created_at_ct": "2026-12-03T10:06:56-06:00",
+   "text": "$NVDA green",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "just \"green\""
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1956
+   }
+  },
+  {
+   "id": "2128521044625674245",
+   "url": "https://x.com/traderstewie/status/2128521044625674245",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-03T16:05:37Z",
+   "created_at_ct": "2026-12-03T10:05:37-06:00",
+   "text": "There goes that $NBIS wedge breakout \n\nKeep in mind, 22% short interest https://t.co/gnc9XTJdjJ https://t.co/49Iz9h9YKc",
+   "tickers": [
+    "NBIS"
+   ],
+   "themes": [],
+   "stance": {
+    "NBIS": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "high",
+     "reason": "wedge breakout with 22% short interest"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 58,
+    "reposts": 4,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 12558
+   }
+  },
+  {
+   "id": "2128520920390320144",
+   "url": "https://x.com/kpak82/status/2128520920390320144",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T16:05:08Z",
+   "created_at_ct": "2026-12-03T10:05:08-06:00",
+   "text": "$ES_F back into yesterday's range. Chop continues.",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3280
+   }
+  },
+  {
+   "id": "2128520597307310212",
+   "url": "https://x.com/3PeaksTrading/status/2128520597307310212",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T16:03:51Z",
+   "created_at_ct": "2026-12-03T10:03:51-06:00",
+   "text": "SPX nearing 7400 targets now into highs... sweet move overall and this gamma node growing in size acting as magnet but would expect initial resistance @spotgamma https://t.co/VhO8332AHQ",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4116
+   }
+  },
+  {
+   "id": "2128519881763033579",
+   "url": "https://x.com/kpak82/status/2128519881763033579",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T16:01:00Z",
+   "created_at_ct": "2026-12-03T10:01:00-06:00",
+   "text": "$AAPL alerted bearish entries in private feed right at the top on Friday and Monday.\nSold bearish call spreads (+55%) alerted Friday.\nLong $AAPD commons (+4%) alerted Monday.\nPressure free ride with stops raised. https://t.co/O9or4jFxe8",
+   "tickers": [
+    "AAPD",
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bearish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "bearish entries at the top Fri/Mon, call spreads sold, stops raised"
+    },
+    "AAPD": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "medium",
+     "reason": "long AAPD (inverse AAPL) from Monday, stops raised"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3502
+   }
+  }
+ ]
+}

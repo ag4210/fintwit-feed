@@ -1,0 +1,223 @@
+{
+ "scan_at_utc": "2026-11-17T18:00:00Z",
+ "scan_at_ct": "2026-11-17T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-17T17:00:00Z",
+  "until_utc": "2026-11-17T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 6,
+ "posts": [
+  {
+   "id": "2122750222409556237",
+   "url": "https://x.com/SunriseTrader/status/2122750222409556237",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-17T17:54:26Z",
+   "created_at_ct": "2026-11-17T11:54:26-06:00",
+   "text": "Strike 2 for me today I took a loss on $DDOG",
+   "tickers": [
+    "DDOG"
+   ],
+   "themes": [],
+   "stance": {
+    "DDOG": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4305
+   }
+  },
+  {
+   "id": "2122746616201220522",
+   "url": "https://x.com/kpak82/status/2122746616201220522",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-17T17:40:06Z",
+   "created_at_ct": "2026-11-17T11:40:06-06:00",
+   "text": "$BABA (weekly) much lower now after 2 weeks https://t.co/EUf2pDs0q5 https://t.co/5e3WZJ0Fvt",
+   "tickers": [
+    "BABA"
+   ],
+   "themes": [],
+   "stance": {
+    "BABA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 8121
+   }
+  },
+  {
+   "id": "2122744559717511477",
+   "url": "https://x.com/DrewsCapital/status/2122744559717511477",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-17T17:31:56Z",
+   "created_at_ct": "2026-11-17T11:31:56-06:00",
+   "text": "$SPY back over the 200 day after losing it this morning for the first time since April. Let's see if it can close over it",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "back over 200-day after losing it"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1024
+   }
+  },
+  {
+   "id": "2122741515999129964",
+   "url": "https://x.com/3PeaksTrading/status/2122741515999129964",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-17T17:19:50Z",
+   "created_at_ct": "2026-11-17T11:19:50-06:00",
+   "text": "$SPCX and $TSLA green and into highs..",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "green and into highs"
+    },
+    "TSLA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "green and into highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3876
+   }
+  },
+  {
+   "id": "2122737805378085199",
+   "url": "https://x.com/kpak82/status/2122737805378085199",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-17T17:05:06Z",
+   "created_at_ct": "2026-11-17T11:05:06-06:00",
+   "text": "$TSM (daily) now -15% from the highs and erased the entire move. https://t.co/zJSgSor9zz https://t.co/ychxtvLuE7",
+   "tickers": [
+    "TSM"
+   ],
+   "themes": [],
+   "stance": {
+    "TSM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6522
+   }
+  },
+  {
+   "id": "2122737571654684721",
+   "url": "https://x.com/SunriseTrader/status/2122737571654684721",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-17T17:04:10Z",
+   "created_at_ct": "2026-11-17T11:04:10-06:00",
+   "text": "$TSLA a rung of the swing trade ladder sold for just shy of $15 a share profit.  Stops on remainder of holding set to make some coin.",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4595
+   }
+  }
+ ]
+}

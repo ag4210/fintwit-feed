@@ -1,0 +1,420 @@
+{
+ "scan_at_utc": "2026-11-11T15:00:00Z",
+ "scan_at_ct": "2026-11-11T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-11T14:00:00Z",
+  "until_utc": "2026-11-11T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 12,
+ "posts": [
+  {
+   "id": "2120531034014130344",
+   "url": "https://x.com/3PeaksTrading/status/2120531034014130344",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T14:56:10Z",
+   "created_at_ct": "2026-11-11T08:56:10-06:00",
+   "text": "$CRWV acting strong with conference call ongoing.. above 57 now \n\nCEO says they do not see any impact on their ability to deliver data centres within the US, reports CNBC",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "CEO sees no impact on US data center delivery"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3830
+   }
+  },
+  {
+   "id": "2120530201549697257",
+   "url": "https://x.com/DrewsCapital/status/2120530201549697257",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-11T14:52:52Z",
+   "created_at_ct": "2026-11-11T08:52:52-06:00",
+   "text": "Memory and neoclouds strong, $MU clearing the 200 day",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "clearing the 200-day as memory group strengthens"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1029
+   }
+  },
+  {
+   "id": "2120530019080655084",
+   "url": "https://x.com/3PeaksTrading/status/2120530019080655084",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T14:52:08Z",
+   "created_at_ct": "2026-11-11T08:52:08-06:00",
+   "text": "$SPX up 250 points in 4 days.. its never a straight line up but if you sell premium it doesnt matter.\n\n$RSP strong with breadth today so far really standing out so this can continue but its good to buy when it looks the worst and not chase https://t.co/dsdrGztWOY",
+   "tickers": [
+    "RSP",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "up 250 points in 4 days"
+    },
+    "RSP": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "strong breadth"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 4048
+   }
+  },
+  {
+   "id": "2120529678507409506",
+   "url": "https://x.com/SunriseTrader/status/2120529678507409506",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T14:50:47Z",
+   "created_at_ct": "2026-11-11T08:50:47-06:00",
+   "text": "$TTWO took my paydays shares off for good/great payday %. I now settle into the full swing with cushion.",
+   "tickers": [
+    "TTWO"
+   ],
+   "themes": [],
+   "stance": {
+    "TTWO": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4358
+   }
+  },
+  {
+   "id": "2120529521220993323",
+   "url": "https://x.com/kpak82/status/2120529521220993323",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T14:50:10Z",
+   "created_at_ct": "2026-11-11T08:50:10-06:00",
+   "text": "$SPCX Gandalf holding his ground. https://t.co/M0KZQGxxdx",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "resistance holding (Gandalf)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 7501
+   }
+  },
+  {
+   "id": "2120528534418739512",
+   "url": "https://x.com/3PeaksTrading/status/2120528534418739512",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T14:46:14Z",
+   "created_at_ct": "2026-11-11T08:46:14-06:00",
+   "text": "$VIX now 10 points off that high of 28 last week.. and 18 area might be a zone where it stabilizes from here with catalysts on deck next week like NVDA and ANT IPO plus VIX expiration.\n\nSo may be tough for VIX to get alot lower short term but after next week its going lower",
+   "tickers": [
+    "NVDA",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4359
+   }
+  },
+  {
+   "id": "2120527976517476437",
+   "url": "https://x.com/kpak82/status/2120527976517476437",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T14:44:01Z",
+   "created_at_ct": "2026-11-11T08:44:01-06:00",
+   "text": "$QQQ tagged a major trend line resistance.",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7599
+   }
+  },
+  {
+   "id": "2120527074439946416",
+   "url": "https://x.com/kpak82/status/2120527074439946416",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T14:40:26Z",
+   "created_at_ct": "2026-11-11T08:40:26-06:00",
+   "text": "$QQQ filled the gap from last Thursday big dump.\nIf you shorted then, all gains gone.",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "filled gap from big dump"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 78,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 10854
+   }
+  },
+  {
+   "id": "2120526854583103569",
+   "url": "https://x.com/3PeaksTrading/status/2120526854583103569",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T14:39:34Z",
+   "created_at_ct": "2026-11-11T08:39:34-06:00",
+   "text": "$QQQ nearly into 690 highs here and thats a big zone of gamma between 688-691 so would expect some stalling now and maybe even pull back from here but breadth strong on Nasdaq today is good",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "688-691 gamma zone may stall; breadth strong"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3824
+   }
+  },
+  {
+   "id": "2120525195022848003",
+   "url": "https://x.com/3PeaksTrading/status/2120525195022848003",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T14:32:58Z",
+   "created_at_ct": "2026-11-11T08:32:58-06:00",
+   "text": "$TSLA already back over 390 and just like that 50 pts off that liquidation low. Should have never been sold last week like many others",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4033
+   }
+  },
+  {
+   "id": "2120525083475419271",
+   "url": "https://x.com/DrewsCapital/status/2120525083475419271",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-11T14:32:32Z",
+   "created_at_ct": "2026-11-11T08:32:32-06:00",
+   "text": "$COST nice move over the target from the Weekly Radar on news of a $30 special dividend and a $4B buyback reauthorization, with the calls doubling https://t.co/A8BywyQxo5",
+   "tickers": [
+    "COST"
+   ],
+   "themes": [],
+   "stance": {
+    "COST": {
+     "stance": "bullish",
+     "type": "target",
+     "confidence": "medium",
+     "reason": "$30 special dividend and $4B buyback; over target"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 638
+   }
+  },
+  {
+   "id": "2120518655176057184",
+   "url": "https://x.com/ohiain/status/2120518655176057184",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-11T14:06:59Z",
+   "created_at_ct": "2026-11-11T08:06:59-06:00",
+   "text": "So far, $QQQ has played out step by step how I drew it up late in October, and now we're gapping back above the 200day.\n\nThe big test today will be whether buyers can hold that pivot into the close, so let's see how this plays out, and I'll update y'all later! https://t.co/m6nIlWxhAQ https://t.co/TTOJtGRyrs",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 93,
+    "reposts": 3,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 14,
+    "impressions": 11901
+   }
+  }
+ ]
+}

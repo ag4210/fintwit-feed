@@ -1,0 +1,361 @@
+{
+ "scan_at_utc": "2026-12-03T21:30:00Z",
+ "scan_at_ct": "2026-12-03T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-12-03T21:00:00Z",
+  "until_utc": "2026-12-03T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 10,
+ "posts": [
+  {
+   "id": "2128601223167443214",
+   "url": "https://x.com/SunriseTrader/status/2128601223167443214",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T21:24:13Z",
+   "created_at_ct": "2026-12-03T15:24:13-06:00",
+   "text": "Leave with this --&gt; The discomfort of change is often easier to manage than the slow cost of staying the same.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4540
+   }
+  },
+  {
+   "id": "2128600175656775873",
+   "url": "https://x.com/SunriseTrader/status/2128600175656775873",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T21:20:04Z",
+   "created_at_ct": "2026-12-03T15:20:04-06:00",
+   "text": "Exercise time.  I am out cya tomorrow",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4126
+   }
+  },
+  {
+   "id": "2128598387029319792",
+   "url": "https://x.com/kpak82/status/2128598387029319792",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-03T21:12:57Z",
+   "created_at_ct": "2026-12-03T15:12:57-06:00",
+   "text": "$SPX if you held long since Tuesday's close, we closed 2 points higher today.\nCongrats. That's what you fought for.\nAnd by doing so, you might be missing out on something much better.",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "long since Tuesday closed flat"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 66,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 12371
+   }
+  },
+  {
+   "id": "2128598106401124448",
+   "url": "https://x.com/SunriseTrader/status/2128598106401124448",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T21:11:50Z",
+   "created_at_ct": "2026-12-03T15:11:50-06:00",
+   "text": "@ChartsJavi @rageside24 Agree",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 268
+   }
+  },
+  {
+   "id": "2128597964356788238",
+   "url": "https://x.com/ChartsJavi/status/2128597964356788238",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-12-03T21:11:16Z",
+   "created_at_ct": "2026-12-03T15:11:16-06:00",
+   "text": "@rageside24 Thank you! Trying to get back in the groove of things",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 325
+   }
+  },
+  {
+   "id": "2128597821217513759",
+   "url": "https://x.com/ChartsJavi/status/2128597821217513759",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-12-03T21:10:42Z",
+   "created_at_ct": "2026-12-03T15:10:42-06:00",
+   "text": "@1MDec2030 Thanks! Hope you are as well!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 139
+   }
+  },
+  {
+   "id": "2128597437149573487",
+   "url": "https://x.com/3PeaksTrading/status/2128597437149573487",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-03T21:09:11Z",
+   "created_at_ct": "2026-12-03T15:09:11-06:00",
+   "text": "$IBIT Bitcoin volatility skew showing pretty overpriced put skew here, makes selling puts attractive https://t.co/tKR247SrHy",
+   "tickers": [
+    "BTC",
+    "IBIT"
+   ],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "IBIT": {
+     "stance": "bullish",
+     "type": "options",
+     "confidence": "low",
+     "reason": "put skew overpriced, selling puts attractive"
+    },
+    "BTC": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3707
+   }
+  },
+  {
+   "id": "2128597258874802640",
+   "url": "https://x.com/SunriseTrader/status/2128597258874802640",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-03T21:08:28Z",
+   "created_at_ct": "2026-12-03T15:08:28-06:00",
+   "text": "Doji's must be confirmed as a temp top stick or a reversal bottoming stick.  In the middle of the base they mean next to zero to me.    Confirmation must hold by days end.... Sunrise are you reading this?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 4374
+   }
+  },
+  {
+   "id": "2128596563790610664",
+   "url": "https://x.com/3PeaksTrading/status/2128596563790610664",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-03T21:05:42Z",
+   "created_at_ct": "2026-12-03T15:05:42-06:00",
+   "text": "SPX settles at 7405 ish so a solid win on our iron fly idea especially if took 50% but so close to a perfect pin at 7400! \n\nTook 50% on a partial before MOC came out but not too bad and if any members held the original call fly from first hour.. thats the homerun play that closed at $16.60 after opening at $2.80 \n\nHoly cow I hope someone held that as I sold early..",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4039
+   }
+  },
+  {
+   "id": "2128595630260105392",
+   "url": "https://x.com/alphatrends/status/2128595630260105392",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-03T21:02:00Z",
+   "created_at_ct": "2026-12-03T15:02:00-06:00",
+   "text": "Such a cool bathroom sink https://t.co/LbySOqOVDY",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 107,
+    "reposts": 1,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 16499
+   }
+  }
+ ]
+}

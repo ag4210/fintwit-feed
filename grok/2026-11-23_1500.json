@@ -1,0 +1,102 @@
+{
+ "scan_at_utc": "2026-11-23T21:00:00Z",
+ "scan_at_ct": "2026-11-23T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-23T20:00:00Z",
+  "until_utc": "2026-11-23T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2124969214759084252",
+   "url": "https://x.com/traderstewie/status/2124969214759084252",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-23T20:51:55Z",
+   "created_at_ct": "2026-11-23T14:51:55-06:00",
+   "text": "AOT Top Pick Strategy YTD +44.46% \n\nWeek 46: $TQQQ -3.76% \n(Trade details in the link below)\n\n2026 YTD: +44.46% \n\n2025: +10.19%\n\n2024: +37.46%\n\n2023: +131.86%\n\n2022: +115.74%  (Bear market year)\n\nFor full strategy info and stats, click below:\nhttps://t.co/PNxyKwkZPw https://t.co/sgazC6M7Qk",
+   "tickers": [
+    "MSTR",
+    "TQQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "TQQQ": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "low",
+     "reason": "weekly Top Pick result (-3.76%), exit not a call"
+    },
+    "MSTR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 3,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 24555
+   }
+  },
+  {
+   "id": "2124961119274156287",
+   "url": "https://x.com/traderstewie/status/2124961119274156287",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-23T20:19:45Z",
+   "created_at_ct": "2026-11-23T14:19:45-06:00",
+   "text": "Seeing the way Wall Street analysts' ratings make 180° knee jerk reaction changes overnight in $NVDA stock truly shows how important Jensen is this major company https://t.co/No0f8V9ktP",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "comment on analysts flip-flopping ratings after Jensen news, no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 39,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 12284
+   }
+  }
+ ]
+}

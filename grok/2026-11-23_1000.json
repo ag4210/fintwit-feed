@@ -1,0 +1,309 @@
+{
+ "scan_at_utc": "2026-11-23T16:00:00Z",
+ "scan_at_ct": "2026-11-23T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-23T15:00:00Z",
+  "until_utc": "2026-11-23T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2124890680913007003",
+   "url": "https://x.com/3PeaksTrading/status/2124890680913007003",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T15:39:51Z",
+   "created_at_ct": "2026-11-23T09:39:51-06:00",
+   "text": "And that was the bottom at the 200 week EMA $NVDA hell of a level usually for most stocks long term investors should always know the 200 week EMA https://t.co/VHd5Mb3kuC https://t.co/w9GFp2Edah",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "opinion",
+     "confidence": "medium",
+     "reason": "bottomed at the 200-week EMA support"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2837
+   }
+  },
+  {
+   "id": "2124890037745852648",
+   "url": "https://x.com/RandomTrade/status/2124890037745852648",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-11-23T15:37:18Z",
+   "created_at_ct": "2026-11-23T09:37:18-06:00",
+   "text": "$NVDA https://t.co/PxiDWw2O1F",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 216
+   }
+  },
+  {
+   "id": "2124889340560220472",
+   "url": "https://x.com/3PeaksTrading/status/2124889340560220472",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T15:34:31Z",
+   "created_at_ct": "2026-11-23T09:34:31-06:00",
+   "text": "$NVDA now up +35% on day.. thats a lot of market cap.. \n\nThose December 31st 175/200 call spreads are up huge now https://t.co/Z98VBAKcNG",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "Dec 31 175/200 call spreads up big as NVDA rips 35%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 2753
+   }
+  },
+  {
+   "id": "2124889113199550647",
+   "url": "https://x.com/3PeaksTrading/status/2124889113199550647",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T15:33:37Z",
+   "created_at_ct": "2026-11-23T09:33:37-06:00",
+   "text": "$NVDA now up +35% on day.. thats a lot of market cap.. those December calls were a little early but it dont matter lol hitting $10 now https://t.co/Z98VBAKcNG",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "December calls now worth $10 on the 35% gap"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1508
+   }
+  },
+  {
+   "id": "2124885291634962538",
+   "url": "https://x.com/3PeaksTrading/status/2124885291634962538",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T15:18:26Z",
+   "created_at_ct": "2026-11-23T09:18:26-06:00",
+   "text": "$ANT options open today and big early trade sells to open 4000 January $90 puts for $11.74 or $4.7M in premium.. willing to own at near $78 basis",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "sold-to-open 4,000 Jan $90 puts for $4.7M premium, willing to own near $78"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 2675
+   }
+  },
+  {
+   "id": "2124883691151479288",
+   "url": "https://x.com/3PeaksTrading/status/2124883691151479288",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T15:12:05Z",
+   "created_at_ct": "2026-11-23T09:12:05-06:00",
+   "text": "Almost as good as govt stake when the Pres and richest man helps you get you back in power lol $NVDA https://t.co/KtRle5pOq3",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "opinion",
+     "confidence": "low",
+     "reason": "political backing after Jensen Huang reinstated as CEO"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2936
+   }
+  },
+  {
+   "id": "2124881707816124767",
+   "url": "https://x.com/traderstewie/status/2124881707816124767",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-23T15:04:12Z",
+   "created_at_ct": "2026-11-23T09:04:12-06:00",
+   "text": "@SimpleSwings I actually wasn't in NVDA(to be clear). \nWas using it as a guide for Nasdaq100/SMH. Since it's one of the biggest holdings in $QQQ, $TQQQ, $SMH",
+   "tickers": [
+    "NVDA",
+    "QQQ",
+    "SMH",
+    "TQQQ"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "TQQQ": {
+     "stance": "neutral",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2620
+   }
+  },
+  {
+   "id": "2124881305649504620",
+   "url": "https://x.com/SunriseTrader/status/2124881305649504620",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-23T15:02:36Z",
+   "created_at_ct": "2026-11-23T09:02:36-06:00",
+   "text": "$COMPQ 24000 was a big level that was broken Friday.  It is back over it today.  See if it holds by days end.",
+   "tickers": [
+    "COMPQ"
+   ],
+   "themes": [],
+   "stance": {
+    "COMPQ": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "reclaimed 24,000 level broken Friday, watch the close"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2298
+   }
+  }
+ ]
+}

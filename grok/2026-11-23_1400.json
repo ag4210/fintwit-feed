@@ -1,0 +1,115 @@
+{
+ "scan_at_utc": "2026-11-23T20:00:00Z",
+ "scan_at_ct": "2026-11-23T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-23T19:00:00Z",
+  "until_utc": "2026-11-23T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2124954871459897659",
+   "url": "https://x.com/RandomTrade/status/2124954871459897659",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-11-23T19:54:55Z",
+   "created_at_ct": "2026-11-23T13:54:55-06:00",
+   "text": "$SPX we did get a massive relief bounce triggered by NVDA news. \nWhile 4-5% move on indices is nothing to sneeze at, it is unclear to me if there's a follow thru or this gets faded. I'm still longer term bullish, just keeping an open mind on potential both sides here.",
+   "tickers": [
+    "NVDA",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "relief bounce on NVDA news but unsure if it follows through or fades; long-term bullish, open both ways"
+    },
+    "NVDA": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 365
+   }
+  },
+  {
+   "id": "2124946583976600022",
+   "url": "https://x.com/3PeaksTrading/status/2124946583976600022",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T19:21:59Z",
+   "created_at_ct": "2026-11-23T13:21:59-06:00",
+   "text": "Merger arbs back at it in $SPCX and $TSLA perhaps today? Selling the former to buy the latter.\n\nSomeone also taking a large stab at $TSLA April $470 calls today.\n\nWas a good open to sell covered calls in SPCX as each gap has been lately.",
+   "tickers": [
+    "SPCX",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "merger arbs selling SPCX to buy TSLA; author selling covered calls into SPCX gaps, no directional call"
+    },
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "large April $470 call buying plus merger arbs rotating out of SPCX into TSLA"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3505
+   }
+  }
+ ]
+}

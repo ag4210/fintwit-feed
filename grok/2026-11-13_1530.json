@@ -1,0 +1,132 @@
+{
+ "scan_at_utc": "2026-11-13T21:30:00Z",
+ "scan_at_ct": "2026-11-13T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-13T21:00:00Z",
+  "until_utc": "2026-11-13T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2121352367115534581",
+   "url": "https://x.com/traderstewie/status/2121352367115534581",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-13T21:19:51Z",
+   "created_at_ct": "2026-11-13T15:19:51-06:00",
+   "text": "Haven't taken a position in this $GDYN yet, still watching how this post-PEG consolidation pattern continues to take shape\n\nhttps://t.co/LR6NDu1r39\n\nAnother 1 or 2 days of mini range bound action in this spot here should it up for a new highs breakout next week! \n\n#IBDpartner https://t.co/R43SbiwXgu https://t.co/DPA6L7GkjH",
+   "tickers": [
+    "GDYN"
+   ],
+   "themes": [],
+   "stance": {
+    "GDYN": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "medium",
+     "reason": "post-PEG consolidation; waiting 1-2 more days of tight range (no position)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 68,
+    "reposts": 5,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 31,
+    "impressions": 41896
+   }
+  },
+  {
+   "id": "2121350074001428496",
+   "url": "https://x.com/DrewsCapital/status/2121350074001428496",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-13T21:10:45Z",
+   "created_at_ct": "2026-11-13T15:10:45-06:00",
+   "text": "Jensen Huang out as $NVDA CEO, a Microsoft 365 outage that ran more than 16 hours, and now the FAA has issued a nationwide ground stop citing \"extraordinary circumstances\". What's going on...",
+   "tickers": [
+    "MSFT",
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "stop",
+     "confidence": "low",
+     "reason": "CEO departure amid wider disruptions (no call)"
+    },
+    "MSFT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 3,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 2264
+   }
+  },
+  {
+   "id": "2121348219359670574",
+   "url": "https://x.com/kpak82/status/2121348219359670574",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T21:03:22Z",
+   "created_at_ct": "2026-11-13T15:03:22-06:00",
+   "text": "$TSLA bear porn. The boys are back. Expect to see some action next week. https://t.co/DZTOHdAfbd https://t.co/lDEoXrihMH",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 33,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 12622
+   }
+  }
+ ]
+}

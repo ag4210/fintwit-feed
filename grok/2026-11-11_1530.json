@@ -1,0 +1,65 @@
+{
+ "scan_at_utc": "2026-11-11T21:30:00Z",
+ "scan_at_ct": "2026-11-11T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-11T21:00:00Z",
+  "until_utc": "2026-11-11T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 1,
+ "posts": [
+  {
+   "id": "2120628055299522681",
+   "url": "https://x.com/kpak82/status/2120628055299522681",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T21:21:42Z",
+   "created_at_ct": "2026-11-11T15:21:42-06:00",
+   "text": "$SPCX Bearish dark cloud cover https://t.co/M0KZQGxxdx",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "bearish dark cloud cover"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7138
+   }
+  }
+ ]
+}

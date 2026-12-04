@@ -1,0 +1,420 @@
+{
+ "scan_at_utc": "2026-11-12T18:00:00Z",
+ "scan_at_ct": "2026-11-12T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-12T17:00:00Z",
+  "until_utc": "2026-11-12T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 11,
+ "posts": [
+  {
+   "id": "2120938326312308979",
+   "url": "https://x.com/DrewsCapital/status/2120938326312308979",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-12T17:54:36Z",
+   "created_at_ct": "2026-11-12T11:54:36-06:00",
+   "text": "$GOOGL strong, up 3% at highs of day and working back into the earnings gap, back over $300",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium",
+     "reason": "up 3% at highs, working back into the earnings gap over $300"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 870
+   }
+  },
+  {
+   "id": "2120937928201482389",
+   "url": "https://x.com/3PeaksTrading/status/2120937928201482389",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T17:53:01Z",
+   "created_at_ct": "2026-11-12T11:53:01-06:00",
+   "text": "$NVDA interesting trade today seees 5000x 10,000x February $170/$210 call ratios trade at net debit of $6.95.. expecting a rally that would likely stall near 210\n\nPlus the 42,000 March $175 calls buy for $60M as Dec spreads roll for more time.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 3,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 4935
+   }
+  },
+  {
+   "id": "2120936935053295696",
+   "url": "https://x.com/kpak82/status/2120936935053295696",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T17:49:05Z",
+   "created_at_ct": "2026-11-12T11:49:05-06:00",
+   "text": "$AAPL another new ATHs today.\nBut now green to red. https://t.co/lllauuXv59",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 47,
+    "reposts": 2,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7295
+   }
+  },
+  {
+   "id": "2120936378263654418",
+   "url": "https://x.com/3PeaksTrading/status/2120936378263654418",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T17:46:52Z",
+   "created_at_ct": "2026-11-12T11:46:52-06:00",
+   "text": "$SPCX been a nice name to buy when no one wants it (130 or lower last week) and then sell covered calls vs upside.\n\nHas some big buys today for Nov $144 calls over 3800x ahead of Starship flight tomorrow PM so a binary event of sorts but interesting to watch into Friday.\n\nOverall",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "3,800+ Nov 144 calls bought ahead of Starship flight; bought 130 dip"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4728
+   }
+  },
+  {
+   "id": "2120936375340138882",
+   "url": "https://x.com/ohiain/status/2120936375340138882",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T17:46:51Z",
+   "created_at_ct": "2026-11-12T11:46:51-06:00",
+   "text": "$BB is trying to reclaim its 52week high AVWAP + above the VPOC + the 9/21EMAs are starting to curl higher + price tightening up.\n\nLove the exposure to cybersecurity, secure comms + QNX/embedded software... could be a sneaky name if buyers step in &amp; we get some expansion here. https://t.co/eZpnna91dr",
+   "tickers": [
+    "BB"
+   ],
+   "themes": [
+    "THEME_CYBER"
+   ],
+   "stance": {
+    "BB": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "cybersecurity exposure; reclaiming 52-week AVWAP, above VPOC, 9/21 EMA curling, tightening"
+    },
+    "THEME_CYBER": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 113,
+    "reposts": 2,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 33,
+    "impressions": 11299
+   }
+  },
+  {
+   "id": "2120934770100289921",
+   "url": "https://x.com/alphatrends/status/2120934770100289921",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-12T17:40:28Z",
+   "created_at_ct": "2026-11-12T11:40:28-06:00",
+   "text": "I always use simple moving averages\n\nI understand the math, I can figure it out in my head, no complex complications.  I like that.\n\nI am often told the exponential MA &gt; than SMA because it is \"faster\"\n\nI asked AI why it appears slower on this $CHA chart ,  and saw nothing to https://t.co/VMYA3z1Oai",
+   "tickers": [
+    "CHA"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "CHA": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 311,
+    "reposts": 15,
+    "replies": 18,
+    "quotes": 2,
+    "bookmarks": 145,
+    "impressions": 37766
+   }
+  },
+  {
+   "id": "2120934672423436724",
+   "url": "https://x.com/alphatrends/status/2120934672423436724",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-12T17:40:05Z",
+   "created_at_ct": "2026-11-12T11:40:05-06:00",
+   "text": "I always use simple moving averages\n\nI understand the math, I can figure it out in my head, not complex complications.  I like that.\n\nI am often told the exponential MA &gt; than SMA because it is \"faster\"\n\nI asked AI why it appears slower on this $CHA chart ,  and saw nothing to https://t.co/ljK8YliEVx",
+   "tickers": [
+    "CHA"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "CHA": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 9353
+   }
+  },
+  {
+   "id": "2120929231639343406",
+   "url": "https://x.com/traderstewie/status/2120929231639343406",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-12T17:18:28Z",
+   "created_at_ct": "2026-11-12T11:18:28-06:00",
+   "text": "The New 52 Week Highs list \n\nStocks like\n$JNJ\n$COST\n$LLY\n$KO\n$BRK.B\n\nContinues to be a more defensive theme HOWEVER we are finally seeing some technology names make the list which is encouraging https://t.co/ReofBBMtBn",
+   "tickers": [
+    "BRK.B",
+    "COST",
+    "JNJ",
+    "KO",
+    "LLY"
+   ],
+   "themes": [],
+   "stance": {
+    "BRK.B": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "COST": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "JNJ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "KO": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "LLY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 95,
+    "reposts": 10,
+    "replies": 13,
+    "quotes": 0,
+    "bookmarks": 32,
+    "impressions": 30289
+   }
+  },
+  {
+   "id": "2120928861160620293",
+   "url": "https://x.com/SRxTrades/status/2120928861160620293",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-12T17:17:00Z",
+   "created_at_ct": "2026-11-12T11:17:00-06:00",
+   "text": "Grabbed some $SPOT this morning straight from the morning focus\n\nGreat relative strength and constructive daily flag off the 8 EMA\n\nTargeting: $630 area https://t.co/wsB5v8KYcd",
+   "tickers": [
+    "SPOT"
+   ],
+   "themes": [],
+   "stance": {
+    "SPOT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "high",
+     "reason": "bought from focus list: relative strength, tight daily flag off the 8 EMA; target $630"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 108,
+    "reposts": 4,
+    "replies": 12,
+    "quotes": 0,
+    "bookmarks": 22,
+    "impressions": 20066
+   }
+  },
+  {
+   "id": "2120927811753951527",
+   "url": "https://x.com/SRxTrades/status/2120927811753951527",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-12T17:12:49Z",
+   "created_at_ct": "2026-11-12T11:12:49-06:00",
+   "text": "$NVDA \n\nRetesting the previous all time high spot\n\nThis is always a good place to look to get involved in a prior leader\n\nLots of volume pouring in... https://t.co/aPxcldZdL2 https://t.co/n8JZSf4auT",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "retesting the prior all-time-high area on heavy volume"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 121,
+    "reposts": 3,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 14,
+    "impressions": 25400
+   }
+  },
+  {
+   "id": "2120924859052233179",
+   "url": "https://x.com/ohiain/status/2120924859052233179",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T17:01:05Z",
+   "created_at_ct": "2026-11-12T11:01:05-06:00",
+   "text": "18 days later, and so far this market has played out exactly how I drew it up.\n\n$QQQ reclaiming the 200day is a big step, but we're still missing that constructive higher low...could this be the turn? heck, maybe!\n\nI'm just waiting for confirmation, not trying to be a superhero. https://t.co/xjWkPoAKbJ https://t.co/g2Wv12FiBV",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "reclaimed 200-day but still missing constructive base"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 61,
+    "reposts": 1,
+    "replies": 11,
+    "quotes": 1,
+    "bookmarks": 10,
+    "impressions": 10581
+   }
+  }
+ ]
+}

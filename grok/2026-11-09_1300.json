@@ -1,0 +1,274 @@
+{
+ "scan_at_utc": "2026-11-09T19:00:00Z",
+ "scan_at_ct": "2026-11-09T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-09T18:00:00Z",
+  "until_utc": "2026-11-09T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2119866814612279307",
+   "url": "https://x.com/SunriseTrader/status/2119866814612279307",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-09T18:56:48Z",
+   "created_at_ct": "2026-11-09T12:56:48-06:00",
+   "text": "$XLE touching back to a gap from august. No fill yet hanging on 100ma and just above this gap showing some reversal on the daily.",
+   "tickers": [
+    "XLE"
+   ],
+   "themes": [],
+   "stance": {
+    "XLE": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4565
+   }
+  },
+  {
+   "id": "2119866790029529486",
+   "url": "https://x.com/traderstewie/status/2119866790029529486",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-09T18:56:42Z",
+   "created_at_ct": "2026-11-09T12:56:42-06:00",
+   "text": "Market acting like the huge $VIX spike up day(+50% in a single day) was most likely a major bottom. \nI'd love to see the indices retest Thursday's lows but I don't think that's going to happen(not anything soon at least). https://t.co/sEvgKRttkq",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6651
+   }
+  },
+  {
+   "id": "2119866158426026206",
+   "url": "https://x.com/SunriseTrader/status/2119866158426026206",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-09T18:54:12Z",
+   "created_at_ct": "2026-11-09T12:54:12-06:00",
+   "text": "$WING let it ride.  Look at your own daily set  with today's high I moved up stops. overbought can stay overbought.  Watching recent highs of 179ish for next level",
+   "tickers": [
+    "WING"
+   ],
+   "themes": [],
+   "stance": {
+    "WING": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4467
+   }
+  },
+  {
+   "id": "2119862839942975893",
+   "url": "https://x.com/SunriseTrader/status/2119862839942975893",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-09T18:41:00Z",
+   "created_at_ct": "2026-11-09T12:41:00-06:00",
+   "text": "$QCOM with follow thru.  Took my paydays off as price hits the 100ma and overhead gap.  Small gap so might not be as big of a temp resistance area.  My opinion and trade your wallet and trade plan all that counts. https://t.co/OqR3j3XrrR",
+   "tickers": [
+    "QCOM"
+   ],
+   "themes": [],
+   "stance": {
+    "QCOM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4252
+   }
+  },
+  {
+   "id": "2119861623401910341",
+   "url": "https://x.com/3PeaksTrading/status/2119861623401910341",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T18:36:10Z",
+   "created_at_ct": "2026-11-09T12:36:10-06:00",
+   "text": "$RSP equal weight nearly regained all of last weeks dip...breadth remains solid and Thursdays 85% down volume capitulation may have been what market needed to find a bottom https://t.co/M0TFHYRc1i",
+   "tickers": [
+    "RSP"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 4391
+   }
+  },
+  {
+   "id": "2119859800167333953",
+   "url": "https://x.com/kpak82/status/2119859800167333953",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T18:28:56Z",
+   "created_at_ct": "2026-11-09T12:28:56-06:00",
+   "text": "I know everyone is blaming the news but $NVDA's move if we look back at the chart a year from now, would be considered pretty reasonable and technical. https://t.co/WRPzzJS1xc",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 47,
+    "reposts": 3,
+    "replies": 9,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 21100
+   }
+  },
+  {
+   "id": "2119858639620231387",
+   "url": "https://x.com/SunriseTrader/status/2119858639620231387",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-09T18:24:19Z",
+   "created_at_ct": "2026-11-09T12:24:19-06:00",
+   "text": "$MCD upped the let it ride stops with today's highs.  Daily is overbought and basing back to the 10ema likely in time. Updated chart https://t.co/LTXhPxOiZv",
+   "tickers": [
+    "MCD"
+   ],
+   "themes": [],
+   "stance": {
+    "MCD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4379
+   }
+  },
+  {
+   "id": "2119854773927342203",
+   "url": "https://x.com/kpak82/status/2119854773927342203",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T18:08:57Z",
+   "created_at_ct": "2026-11-09T12:08:57-06:00",
+   "text": "$MU people love this ticker.\n\"we are so back\" https://t.co/MBiFCrtzHu https://t.co/9uVzp9eCU0",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 79,
+    "reposts": 8,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 13,
+    "impressions": 18436
+   }
+  }
+ ]
+}

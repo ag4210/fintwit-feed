@@ -1,0 +1,103 @@
+{
+ "scan_at_utc": "2026-11-17T21:30:00Z",
+ "scan_at_ct": "2026-11-17T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-17T21:00:00Z",
+  "until_utc": "2026-11-17T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2122798432129790149",
+   "url": "https://x.com/traderstewie/status/2122798432129790149",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-17T21:06:00Z",
+   "created_at_ct": "2026-11-17T15:06:00-06:00",
+   "text": "First decent close in $Nasdaq and $QQQ in last several days ... feels like a reversal is brewing off this retest. https://t.co/Lg20DblS1j",
+   "tickers": [
+    "NASDAQ",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "first decent close; reversal brewing off retest"
+    },
+    "NASDAQ": {
+     "stance": "bullish",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "first decent close; reversal brewing off retest"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 41,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 8851
+   }
+  },
+  {
+   "id": "2122797667575337191",
+   "url": "https://x.com/DrewsCapital/status/2122797667575337191",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-17T21:02:58Z",
+   "created_at_ct": "2026-11-17T15:02:58-06:00",
+   "text": "lol $SPY closed above the 200 day by a few cents",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed just above 200-day"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 408
+   }
+  }
+ ]
+}

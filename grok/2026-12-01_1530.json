@@ -1,0 +1,425 @@
+{
+ "scan_at_utc": "2026-12-01T21:30:00Z",
+ "scan_at_ct": "2026-12-01T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-12-01T21:00:00Z",
+  "until_utc": "2026-12-01T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 12,
+ "posts": [
+  {
+   "id": "2127877799398555937",
+   "url": "https://x.com/JasonP138/status/2127877799398555937",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-01T21:29:36Z",
+   "created_at_ct": "2026-12-01T15:29:36-06:00",
+   "text": "If it keeps contracting the long end should come down. But I don't have a signal to sell my bond shorts yet. But thats a long term trade that has been on the short side since 2020. If we are heading towards recession or contraction the long end should come down at some point. Timing it will be the only issue.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 25
+   }
+  },
+  {
+   "id": "2127877590417629513",
+   "url": "https://x.com/alphatrends/status/2127877590417629513",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T21:28:46Z",
+   "created_at_ct": "2026-12-01T15:28:46-06:00",
+   "text": "@RichardMoglen @alphacharts365 lol     https://t.co/OH7h2wqhIm",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6763
+   }
+  },
+  {
+   "id": "2127877406094684453",
+   "url": "https://x.com/JasonP138/status/2127877406094684453",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-01T21:28:02Z",
+   "created_at_ct": "2026-12-01T15:28:02-06:00",
+   "text": "@JayCHampton It's been wild but we will see where we end up brother!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 52
+   }
+  },
+  {
+   "id": "2127877350440534374",
+   "url": "https://x.com/alphatrends/status/2127877350440534374",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T21:27:49Z",
+   "created_at_ct": "2026-12-01T15:27:49-06:00",
+   "text": "@RichardMoglen @alphacharts365 haha, had to look it up! https://t.co/peYW1Y6tBS",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5417
+   }
+  },
+  {
+   "id": "2127875647758586249",
+   "url": "https://x.com/alphatrends/status/2127875647758586249",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T21:21:03Z",
+   "created_at_ct": "2026-12-01T15:21:03-06:00",
+   "text": "@DaSittloh got lucky!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 412
+   }
+  },
+  {
+   "id": "2127875589138997376",
+   "url": "https://x.com/alphatrends/status/2127875589138997376",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T21:20:49Z",
+   "created_at_ct": "2026-12-01T15:20:49-06:00",
+   "text": "@CPtte got lucky and went for a beach walk first morning in San Jose del Cabo last week.  It was the best sunrise all week",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 408
+   }
+  },
+  {
+   "id": "2127874345183949299",
+   "url": "https://x.com/traderstewie/status/2127874345183949299",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-01T21:15:52Z",
+   "created_at_ct": "2026-12-01T15:15:52-06:00",
+   "text": "If you missed the most recent 'State of The Market' AOT Educational Post from November 22nd! \n\nhttps://t.co/zypNIq9lTB\n\nMany good educational tidbits in that one in case you missed it when it was originally posted! https://t.co/abpSn1TxWG",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 72,
+    "reposts": 4,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 40,
+    "impressions": 25364
+   }
+  },
+  {
+   "id": "2127873595095515432",
+   "url": "https://x.com/3PeaksTrading/status/2127873595095515432",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T21:12:53Z",
+   "created_at_ct": "2026-12-01T15:12:53-06:00",
+   "text": "7450-7350 a pretty defined range next few days on SPX gamma map so wouldnt be surprised to see that zone hold into jobs Friday with VIX now closing at 19.25 and volatility crushed. \n\nAlthough also hard to see IV's sink much more ahead of FOMC so wouldnt rule out a dip to 7350 before Friday",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 2,
+    "bookmarks": 4,
+    "impressions": 6900
+   }
+  },
+  {
+   "id": "2127871857277944208",
+   "url": "https://x.com/3PeaksTrading/status/2127871857277944208",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T21:05:59Z",
+   "created_at_ct": "2026-12-01T15:05:59-06:00",
+   "text": "Whippy close but strong breadth surge overall and just 0DTE flows pushed SPX down into close but now futures already back up..\n\nAdvancers were not as high as would like today but overall up volume was positive https://t.co/CB0h8aiq1z",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4271
+   }
+  },
+  {
+   "id": "2127871468793127128",
+   "url": "https://x.com/3PeaksTrading/status/2127871468793127128",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T21:04:26Z",
+   "created_at_ct": "2026-12-01T15:04:26-06:00",
+   "text": "Nice trade! https://t.co/dOCDqioTP0",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3742
+   }
+  },
+  {
+   "id": "2127870921113579977",
+   "url": "https://x.com/3PeaksTrading/status/2127870921113579977",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T21:02:16Z",
+   "created_at_ct": "2026-12-01T15:02:16-06:00",
+   "text": "Max profit on this $SPX iron fly shared with X subs a few hours ago.. sweet choppy close made for alot of potential to pin around here... could have taken 50% profit  before MOC imbalance too if chose to https://t.co/Dt69kBaZEr",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3658
+   }
+  },
+  {
+   "id": "2127870854600286616",
+   "url": "https://x.com/alphatrends/status/2127870854600286616",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T21:02:00Z",
+   "created_at_ct": "2026-12-01T15:02:00-06:00",
+   "text": "Sunrise unfiltered https://t.co/4Z5qsuwFip",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 214,
+    "reposts": 2,
+    "replies": 12,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 21123
+   }
+  }
+ ]
+}

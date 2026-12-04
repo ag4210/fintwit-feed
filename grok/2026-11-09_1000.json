@@ -1,0 +1,428 @@
+{
+ "scan_at_utc": "2026-11-09T16:00:00Z",
+ "scan_at_ct": "2026-11-09T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-09T15:00:00Z",
+  "until_utc": "2026-11-09T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 12,
+ "posts": [
+  {
+   "id": "2119821544080003482",
+   "url": "https://x.com/3PeaksTrading/status/2119821544080003482",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T15:56:55Z",
+   "created_at_ct": "2026-11-09T09:56:55-06:00",
+   "text": "$AMD back to 500 and up 11% today on the upgrade...",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "up 11% on upgrade"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3631
+   }
+  },
+  {
+   "id": "2119820324053368975",
+   "url": "https://x.com/3PeaksTrading/status/2119820324053368975",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T15:52:04Z",
+   "created_at_ct": "2026-11-09T09:52:04-06:00",
+   "text": "$SPX +150 points... not many furu's had that on their card this today lol... imagine if last week was the panic low for rest of year\n\nNow we have OPEX week next week as a likely VIX crush event as well ahead of holiday week vol",
+   "tickers": [
+    "SPX",
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3976
+   }
+  },
+  {
+   "id": "2119820067391295929",
+   "url": "https://x.com/kpak82/status/2119820067391295929",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T15:51:03Z",
+   "created_at_ct": "2026-11-09T09:51:03-06:00",
+   "text": "$GOOGL finally caught up to 9ema. Chart still looks like shit.",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 41,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7257
+   }
+  },
+  {
+   "id": "2119820044486033629",
+   "url": "https://x.com/ohiain/status/2119820044486033629",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-09T15:50:57Z",
+   "created_at_ct": "2026-11-09T09:50:57-06:00",
+   "text": "@RealSimpleAriel I'm curious why $SNDK over $MU?",
+   "tickers": [
+    "MU",
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3577
+   }
+  },
+  {
+   "id": "2119818604904653297",
+   "url": "https://x.com/OptionsHawk/status/2119818604904653297",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-09T15:45:14Z",
+   "created_at_ct": "2026-11-09T09:45:14-06:00",
+   "text": "$ES_F approaching that 1-month VWAP bounce target at 7559",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6593
+   }
+  },
+  {
+   "id": "2119816318694375587",
+   "url": "https://x.com/kpak82/status/2119816318694375587",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T15:36:09Z",
+   "created_at_ct": "2026-11-09T09:36:09-06:00",
+   "text": "$AMZN failed back into 3 day range. https://t.co/l2n9KlWbX2",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "failed back into 3-day range"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6496
+   }
+  },
+  {
+   "id": "2119813811230138458",
+   "url": "https://x.com/kpak82/status/2119813811230138458",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T15:26:11Z",
+   "created_at_ct": "2026-11-09T09:26:11-06:00",
+   "text": "$META  big bounce back into 200ema https://t.co/u1v1pJzzqc https://t.co/DlE7eLaezq",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "bounce back into 200 EMA"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 25,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 8156
+   }
+  },
+  {
+   "id": "2119813197855117602",
+   "url": "https://x.com/ohiain/status/2119813197855117602",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-09T15:23:45Z",
+   "created_at_ct": "2026-11-09T09:23:45-06:00",
+   "text": "$FROG is another ex. of where my eyes are looking in this current environment...the shakeout of doom!!\n\nChart: $FROG. https://t.co/xEmduxmSeg https://t.co/G1mQKMNek1",
+   "tickers": [
+    "FROG"
+   ],
+   "themes": [],
+   "stance": {
+    "FROG": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 68,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 1,
+    "bookmarks": 15,
+    "impressions": 19883
+   }
+  },
+  {
+   "id": "2119811731530895652",
+   "url": "https://x.com/3PeaksTrading/status/2119811731530895652",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T15:17:55Z",
+   "created_at_ct": "2026-11-09T09:17:55-06:00",
+   "text": "$NVDA low held one year value area so far near 172... ugly chart but could be a key reversal forming today.. weekly candle will be telling by friday https://t.co/bqzltiryf4",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4075
+   }
+  },
+  {
+   "id": "2119809364748050861",
+   "url": "https://x.com/JMVala_Trades/status/2119809364748050861",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-09T15:08:31Z",
+   "created_at_ct": "2026-11-09T09:08:31-06:00",
+   "text": "@Evangunter Agreed. Lot of expansion on the $SPX options from Spotgamma as well. So long as 7500 sustains opens 7550. https://t.co/JNVQyuBqDS",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 66
+   }
+  },
+  {
+   "id": "2119807908120527097",
+   "url": "https://x.com/ohiain/status/2119807908120527097",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-09T15:02:44Z",
+   "created_at_ct": "2026-11-09T09:02:44-06:00",
+   "text": "$CART is showing the textbook type of RS I want on my radar right now.\n\nmulti-year base b/o, pushing ATHs while the market gets smoked, and now building a tight multi-week HTF right along its daily 9EMA.\n\nI spend more time in this current environment tracking names like $CART https://t.co/28yurkrDZf",
+   "tickers": [
+    "CART",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "CART": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "multi-year base breakout at ATHs while market weak; tight flag"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 80,
+    "reposts": 3,
+    "replies": 13,
+    "quotes": 1,
+    "bookmarks": 31,
+    "impressions": 14199
+   }
+  },
+  {
+   "id": "2119807455630614774",
+   "url": "https://x.com/kpak82/status/2119807455630614774",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T15:00:56Z",
+   "created_at_ct": "2026-11-09T09:00:56-06:00",
+   "text": "$TSLA if you did not lock in profits, the puts are now brokeback even. Gains poof https://t.co/W22eNwg43w https://t.co/IrWu810lTB",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 8247
+   }
+  }
+ ]
+}

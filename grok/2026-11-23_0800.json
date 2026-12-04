@@ -1,0 +1,2240 @@
+{
+ "scan_at_utc": "2026-11-23T14:00:00Z",
+ "scan_at_ct": "2026-11-23T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-20T21:30:00Z",
+  "until_utc": "2026-11-23T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 59,
+ "posts": [
+  {
+   "id": "2124865004772172002",
+   "url": "https://x.com/3PeaksTrading/status/2124865004772172002",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T13:57:49Z",
+   "created_at_ct": "2026-11-23T07:57:49-06:00",
+   "text": "$ES_F starting the week strong but the unstable swings should continue as long as VIX is inverted.\n\nThe move higher overnight into 7140s so far stalling just ahead of my weekly value area I use which is at 7168 but now spiking higher into value area so a regaining of value would https://t.co/ReZLEDAsGn",
+   "tickers": [
+    "F",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "VIX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1243
+   }
+  },
+  {
+   "id": "2124864735120388196",
+   "url": "https://x.com/DrewsCapital/status/2124864735120388196",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-23T13:56:45Z",
+   "created_at_ct": "2026-11-23T07:56:45-06:00",
+   "text": "$NVDA NVIDIA BOARD REINSTATES JENSEN HUANG AS PRESIDENT AND CEO",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "board reinstated Jensen Huang as CEO (reverses resignation overhang)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 2,
+    "bookmarks": 0,
+    "impressions": 596
+   }
+  },
+  {
+   "id": "2124857967375999143",
+   "url": "https://x.com/SunriseTrader/status/2124857967375999143",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-23T13:29:52Z",
+   "created_at_ct": "2026-11-23T07:29:52-06:00",
+   "text": "$ZS giving us a gift if still holding.  I will take a little off and move up my stops.",
+   "tickers": [
+    "ZS"
+   ],
+   "themes": [],
+   "stance": {
+    "ZS": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "trimming into gap up and raising stops (trade management)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1760
+   }
+  },
+  {
+   "id": "2124850464554385559",
+   "url": "https://x.com/SRxTrades/status/2124850464554385559",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-23T13:00:03Z",
+   "created_at_ct": "2026-11-23T07:00:03-06:00",
+   "text": "How I use the $VIX to decide how aggressive to be...\n\nSave this for the next selloff\n\nAbove 35\n\n-This is what I keep cash for\n-The best names in the market go on sale\n-I build my list of leaders that held up best and get ready to press\n\n25-35\n\n-Start scaling in\n-Smaller size, https://t.co/lYhAdWt3bp",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX-level playbook; VIX closed 35.89 = zone where he scales into leaders (no direct VIX call)"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 47,
+    "reposts": 11,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 60,
+    "impressions": 5920
+   }
+  },
+  {
+   "id": "2124682861391298922",
+   "url": "https://x.com/kpak82/status/2124682861391298922",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-23T01:54:03Z",
+   "created_at_ct": "2026-11-22T19:54:03-06:00",
+   "text": "$SPY $AAPL $MSFT $TSLA puts all closed on Friday.\nNow erasing most of Friday's move.\nKnowing when to get the fk out is probably the most important part of a trade because you have to maximize the potential on the trade in the beginning and not bail with profits too soon, but once https://t.co/QePRdBg86u https://t.co/fhyLXetiic",
+   "tickers": [
+    "AAPL",
+    "MSFT",
+    "SPY",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed puts Friday"
+    },
+    "AAPL": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed puts Friday"
+    },
+    "MSFT": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed puts Friday"
+    },
+    "TSLA": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed puts Friday"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 62,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 8125
+   }
+  },
+  {
+   "id": "2124682632927531191",
+   "url": "https://x.com/kpak82/status/2124682632927531191",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-23T01:53:09Z",
+   "created_at_ct": "2026-11-22T19:53:09-06:00",
+   "text": "$SPY $AAPL $MSFT $TSLA puts all closed on Friday.\nNow erasing most of Friday's move.\nKnowing when to get the fk out is probably the most important part a trade because you have to maximize the potential on the trade in the beginning and not bail with profits too soon, but once https://t.co/iQlMq08bF8 https://t.co/fhyLXetiic",
+   "tickers": [
+    "AAPL",
+    "MSFT",
+    "SPY",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed puts Friday"
+    },
+    "AAPL": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed puts Friday"
+    },
+    "MSFT": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed puts Friday"
+    },
+    "TSLA": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed puts Friday"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3466
+   }
+  },
+  {
+   "id": "2124669687040712974",
+   "url": "https://x.com/kpak82/status/2124669687040712974",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-23T01:01:42Z",
+   "created_at_ct": "2026-11-22T19:01:42-06:00",
+   "text": "I do enjoy charting $VIX :) https://t.co/nFk7DENwmy",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6916
+   }
+  },
+  {
+   "id": "2124663599515976073",
+   "url": "https://x.com/kpak82/status/2124663599515976073",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-23T00:37:31Z",
+   "created_at_ct": "2026-11-22T18:37:31-06:00",
+   "text": "$BTC now 9% higher off the 1yr channel support. https://t.co/vBxYLLf4ab",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "bounced 9% off 1-year channel support"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7172
+   }
+  },
+  {
+   "id": "2124661708895485958",
+   "url": "https://x.com/SRxTrades/status/2124661708895485958",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-23T00:30:00Z",
+   "created_at_ct": "2026-11-22T18:30:00-06:00",
+   "text": "In March semis were holding up while the rest of the market sold off...\n\n$SMH went on to rally 84% in less than 3 months\n\nThis time its cybersecurity\n\nLast week $QQQ fell 10.5%\n\n$PANW +6.5%\n$OKTA +4.7%\n$CRWD +1.2%\n\n&amp; $CRWD and $PANW are both still above their 200 SMA\n\nWith cyber https://t.co/8G1CAZJJCF",
+   "tickers": [
+    "CRWD",
+    "OKTA",
+    "PANW",
+    "QQQ",
+    "SMH",
+    "SPY"
+   ],
+   "themes": [
+    "THEME_CYBER",
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "CRWD": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "relative strength: +1.2% while QQQ fell 10.5%, still above 200 SMA; cyber as next leadership group (AI security fears)"
+    },
+    "PANW": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "relative strength: +6.5% while QQQ fell 10.5%, still above 200 SMA; cyber as next leadership group (AI security fears)"
+    },
+    "OKTA": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "low",
+     "reason": "relative strength: +4.7% in a week QQQ fell 10.5%; cyber group leadership"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "March analog (semis held up then rallied 84%)"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "fell 10.5% last week (context)"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CYBER": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 167,
+    "reposts": 11,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 79,
+    "impressions": 20879
+   }
+  },
+  {
+   "id": "2124645445263880673",
+   "url": "https://x.com/kpak82/status/2124645445263880673",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T23:25:22Z",
+   "created_at_ct": "2026-11-22T17:25:22-06:00",
+   "text": "$IYR (weekly) bearish reversal https://t.co/zkOiwAnbzJ https://t.co/VSKdCh62i6",
+   "tickers": [
+    "IYR"
+   ],
+   "themes": [],
+   "stance": {
+    "IYR": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "weekly bearish reversal after 6 straight up weeks"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5973
+   }
+  },
+  {
+   "id": "2124644806689251779",
+   "url": "https://x.com/kpak82/status/2124644806689251779",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T23:22:50Z",
+   "created_at_ct": "2026-11-22T17:22:50-06:00",
+   "text": "If youre thinking \"oh I missed the short last week on $IGV. But it looks so ugly. I bet it can go lower.\"\nNo, you missed the short. There is no short setup anymore. u need to get in before the move happens. https://t.co/no73oQfzOy",
+   "tickers": [
+    "IGV"
+   ],
+   "themes": [],
+   "stance": {
+    "IGV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "says the short already happened; no setup now"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 29,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 3918
+   }
+  },
+  {
+   "id": "2124644760954470402",
+   "url": "https://x.com/kpak82/status/2124644760954470402",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T23:22:39Z",
+   "created_at_ct": "2026-11-22T17:22:39-06:00",
+   "text": "If youre thinking \"oh I missed the short last week on $IGV. But it looks so ugly. I bet it can go lower.\"\nNo, you missed the short. There is no short setup anymore. u need to get in before the move happens. https://t.co/no73oQfzOy",
+   "tickers": [
+    "IGV"
+   ],
+   "themes": [],
+   "stance": {
+    "IGV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "says the short already happened; no setup now"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3380
+   }
+  },
+  {
+   "id": "2124641431700541589",
+   "url": "https://x.com/kpak82/status/2124641431700541589",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T23:09:25Z",
+   "created_at_ct": "2026-11-22T17:09:25-06:00",
+   "text": "$IGV https://t.co/lh9rqTOy3S https://t.co/D9fzWcGwaI",
+   "tickers": [
+    "IGV"
+   ],
+   "themes": [],
+   "stance": {
+    "IGV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap of earlier bearish call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 9326
+   }
+  },
+  {
+   "id": "2124632516284084323",
+   "url": "https://x.com/alphatrends/status/2124632516284084323",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-22T22:34:00Z",
+   "created_at_ct": "2026-11-22T16:34:00-06:00",
+   "text": "Notes for the weekend video\n\nStock Market, Crypto &amp; Gold Analysis 11/20/26\n$SPY\n$QQQQ\n$SMH\n$NVDA\n$IWM\n$XBI\n$TLT\n$GLD\n#Bitcoin #Ethereum etc https://t.co/fmmCxn373E https://t.co/1agAx9SGwv",
+   "tickers": [
+    "BTC",
+    "ETH",
+    "GLD",
+    "IWM",
+    "NVDA",
+    "QQQQ",
+    "SMH",
+    "SPY",
+    "TLT",
+    "XBI"
+   ],
+   "themes": [
+    "THEME_BIO",
+    "THEME_CRYPTO",
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weekend video notes"
+    },
+    "QQQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weekend video notes"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weekend video notes"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weekend video notes"
+    },
+    "IWM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weekend video notes"
+    },
+    "XBI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weekend video notes"
+    },
+    "TLT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weekend video notes"
+    },
+    "GLD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "weekend video notes"
+    },
+    "ETH": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "BTC": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_BIO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 79,
+    "reposts": 5,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 33,
+    "impressions": 17558
+   }
+  },
+  {
+   "id": "2124623080592986282",
+   "url": "https://x.com/kpak82/status/2124623080592986282",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T21:56:30Z",
+   "created_at_ct": "2026-11-22T15:56:30-06:00",
+   "text": "$ONDS special prize = you can double your shares at 1/2 the price. https://t.co/3qZNXjClJV https://t.co/gz1mmSnbop",
+   "tickers": [
+    "ONDS"
+   ],
+   "themes": [],
+   "stance": {
+    "ONDS": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "mocks buyers of the August breakout who ignored weekly resistance; now about half price"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7776
+   }
+  },
+  {
+   "id": "2124615763265028187",
+   "url": "https://x.com/kpak82/status/2124615763265028187",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T21:27:26Z",
+   "created_at_ct": "2026-11-22T15:27:26-06:00",
+   "text": "$META (weekly) breakdown below 4yr uptrend line.\nIf you want to see where I think the chart goes next, I go into details in the Sunday newsletter. https://t.co/zknoh3HPf7",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "weekly breakdown below 4-year uptrend line"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6506
+   }
+  },
+  {
+   "id": "2124608860862173212",
+   "url": "https://x.com/SRxTrades/status/2124608860862173212",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-22T21:00:00Z",
+   "created_at_ct": "2026-11-22T15:00:00-06:00",
+   "text": "$NVDA \n\nTesting the 200 Week SMA which has held since 2013\n\nCombine this with:\n\n-Incredibly oversold conditions (8x ATR extension from 50 SMA)\n-Capitulatory volume \n-Fear and panic at all time highs\n\nMakes for a pretty favorable bounce spot... https://t.co/s9PL5aT2Tc",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "testing 200-week SMA (held since 2013), 8x ATR below 50 SMA, capitulatory volume; favorable bounce spot"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 124,
+    "reposts": 2,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 22,
+    "impressions": 17844
+   }
+  },
+  {
+   "id": "2124604235690156220",
+   "url": "https://x.com/kpak82/status/2124604235690156220",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T20:41:37Z",
+   "created_at_ct": "2026-11-22T14:41:37-06:00",
+   "text": "$TSM -24% dump https://t.co/CIhFsb1D15 https://t.co/ychxtvLuE7",
+   "tickers": [
+    "TSM"
+   ],
+   "themes": [],
+   "stance": {
+    "TSM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap: -24% since his resistance call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6786
+   }
+  },
+  {
+   "id": "2124602007163986255",
+   "url": "https://x.com/kpak82/status/2124602007163986255",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T20:32:46Z",
+   "created_at_ct": "2026-11-22T14:32:46-06:00",
+   "text": "$SPCX (weekly) Breakdown below 3 month box. https://t.co/bYXNUYHqpV",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "weekly breakdown below 3-month box"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7547
+   }
+  },
+  {
+   "id": "2124594146912645308",
+   "url": "https://x.com/kpak82/status/2124594146912645308",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T20:01:32Z",
+   "created_at_ct": "2026-11-22T14:01:32-06:00",
+   "text": "$MSFT There was indeed clear warning signals before the dump. https://t.co/uygBIm9qjv https://t.co/t54CDzGyP5",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap of earlier weekly reversal warning"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 21,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6760
+   }
+  },
+  {
+   "id": "2124590819919462503",
+   "url": "https://x.com/3PeaksTrading/status/2124590819919462503",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-22T19:48:19Z",
+   "created_at_ct": "2026-11-22T13:48:19-06:00",
+   "text": "Historical S&amp;P 500 Panic Lows Around Monthly Options Expiration $SPY $QQQ\n\nThere is historical precedent for sharp market selloffs reaching a tradable bottom during monthly options expiration (OpEx) or within the first few sessions afterward.\n\nFriday, November 20, was monthly https://t.co/RC1UmY6103",
+   "tickers": [
+    "QQQ",
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "panic lows historically form around monthly OpEx (Nov 20) or the sessions after"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "panic lows historically form around monthly OpEx (Nov 20) or the sessions after"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 44,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 17,
+    "impressions": 6311
+   }
+  },
+  {
+   "id": "2124587513998184556",
+   "url": "https://x.com/kpak82/status/2124587513998184556",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T19:35:10Z",
+   "created_at_ct": "2026-11-22T13:35:10-06:00",
+   "text": "$NVDA \nWeekly RSI most oversold since 2002.\nDaily RSI most oversold since 2008.\nWhat does it mean?\nYou dont necessarily have to buy it, but you definitely dont want to short it.\nChances of pushing a lot lower is similar to my chances of holding hands and ice skating with Sydney",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "weekly RSI most oversold since 2002, daily since 2008; don't short it"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 116,
+    "reposts": 2,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 9765
+   }
+  },
+  {
+   "id": "2124575922103738675",
+   "url": "https://x.com/kpak82/status/2124575922103738675",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T18:49:07Z",
+   "created_at_ct": "2026-11-22T12:49:07-06:00",
+   "text": "$NVDA has now dumped -49% from ATHs\n-39% this month.\nSickening to think many people bought the top into their retirement accounts. I know close friends who dont trade that loaded the top. Nothing I can do. You cant give other people market advice.\n\nThe -39% you could have 100% https://t.co/4LDqc50AYA",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap: -49% from ATH, -39% this month"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 50,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 10050
+   }
+  },
+  {
+   "id": "2124572660394856782",
+   "url": "https://x.com/kpak82/status/2124572660394856782",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T18:36:09Z",
+   "created_at_ct": "2026-11-22T12:36:09-06:00",
+   "text": "$NVDA oh wow 😅\nI think this is one of my best random guesses ever. I didnt move that arrow.\nDrew the arrow right to 125 bottom this week. https://t.co/a3JJC0tyMC",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap of his 125 arrow"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 61,
+    "reposts": 3,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 12791
+   }
+  },
+  {
+   "id": "2124565190305788198",
+   "url": "https://x.com/kpak82/status/2124565190305788198",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T18:06:28Z",
+   "created_at_ct": "2026-11-22T12:06:28-06:00",
+   "text": "$MAGS closed right into a major demand zone created in the massive June rally.\nAs general rule, you dont want to short at a major demand zone. Unless you like to suffer and do random things.",
+   "tickers": [
+    "MAGS"
+   ],
+   "themes": [],
+   "stance": {
+    "MAGS": {
+     "stance": "bullish",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "closed into major demand zone from June rally; don't short there"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 49,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 6447
+   }
+  },
+  {
+   "id": "2124564013648429563",
+   "url": "https://x.com/kpak82/status/2124564013648429563",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T18:01:48Z",
+   "created_at_ct": "2026-11-22T12:01:48-06:00",
+   "text": "$MAGS (daily) so you went long after breakdown below major supports and wonder why it dumped on you?\n\"Mike Tyson punched me in the face and I bet on myself winning the fight. I do not understand why I got knocked out\"\nThat's the logic most people trade with. https://t.co/PPsuGgkMB5 https://t.co/fztXXhkrfN",
+   "tickers": [
+    "MAGS"
+   ],
+   "themes": [],
+   "stance": {
+    "MAGS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "mocks longs after breakdown (recap)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5769
+   }
+  },
+  {
+   "id": "2124561187111113079",
+   "url": "https://x.com/kpak82/status/2124561187111113079",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-22T17:50:34Z",
+   "created_at_ct": "2026-11-22T11:50:34-06:00",
+   "text": "$MAGS (weekly) Most of the moves in the past month have been very technical with no surprises. Not always the case. https://t.co/4YHVviewv1",
+   "tickers": [
+    "MAGS"
+   ],
+   "themes": [],
+   "stance": {
+    "MAGS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "moves have been technical"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6311
+   }
+  },
+  {
+   "id": "2124506105136996485",
+   "url": "https://x.com/JC_ParetsX/status/2124506105136996485",
+   "handle": "JC_ParetsX",
+   "name": "JC_ParetsX",
+   "created_at": "2026-11-22T14:11:41Z",
+   "created_at_ct": "2026-11-22T08:11:41-06:00",
+   "text": "How is there still no Diagnostics &amp; Research ETF? We can call it $LABS someone DM me and I'm happy to help you do it. https://t.co/vwJJAkWUtA",
+   "tickers": [
+    "LABS"
+   ],
+   "themes": [],
+   "stance": {
+    "LABS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "ETF idea, not a ticker call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 3,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 9355
+   }
+  },
+  {
+   "id": "2124302018709946863",
+   "url": "https://x.com/RandomTrade/status/2124302018709946863",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-11-22T00:40:43Z",
+   "created_at_ct": "2026-11-21T18:40:43-06:00",
+   "text": "@everydaywinner1 I don't think $NVDA will lead (great co) but semiconductor will bounce. \nIMHO it's time for new leadership. Potentially AI services if AI traction materializes. So think $ANT, $NOW etc. Value created on services can dwarf the infrastructure value creation",
+   "tickers": [
+    "ANT",
+    "NOW",
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_AI",
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "great company but doubts it leads next"
+    },
+    "ANT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "rotation toward AI services as new leadership if AI traction materializes"
+    },
+    "NOW": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "rotation toward AI services as new leadership if AI traction materializes"
+    },
+    "THEME_AI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 1379
+   }
+  },
+  {
+   "id": "2124265144821940632",
+   "url": "https://x.com/kpak82/status/2124265144821940632",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T22:14:12Z",
+   "created_at_ct": "2026-11-21T16:14:12-06:00",
+   "text": "$DXY After a gigantic boner, even trojan man will need a little break. https://t.co/LFnFSJtkz7 https://t.co/vxIMwT6DPB",
+   "tickers": [
+    "DXY"
+   ],
+   "themes": [],
+   "stance": {
+    "DXY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "expects a pause after big rally"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 46,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 8431
+   }
+  },
+  {
+   "id": "2124257194728386761",
+   "url": "https://x.com/kpak82/status/2124257194728386761",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T21:42:36Z",
+   "created_at_ct": "2026-11-21T15:42:36-06:00",
+   "text": "Pro tip: \nIf youre a newly converted bear shorting in the hole after the worst selloff of the year, do not troll bulls when $VIX RSI is the most overbought in 1 yr.",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX RSI most overbought in a year; don't press shorts"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 118,
+    "reposts": 3,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 12149
+   }
+  },
+  {
+   "id": "2124256933490176449",
+   "url": "https://x.com/kpak82/status/2124256933490176449",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T21:41:34Z",
+   "created_at_ct": "2026-11-21T15:41:34-06:00",
+   "text": "Pro tip: \nIf youre a newly converted bear shorting in the whole after the worst selloff of the year, do not troll bulls when $VIX RSI is the most overbought in 1 yr.",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX RSI most overbought in a year; don't press shorts"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3583
+   }
+  },
+  {
+   "id": "2124256566493028702",
+   "url": "https://x.com/MDTrades12/status/2124256566493028702",
+   "handle": "MDTrades12",
+   "name": "MDTrades12",
+   "created_at": "2026-11-21T21:40:06Z",
+   "created_at_ct": "2026-11-21T15:40:06-06:00",
+   "text": "@RandomTrade Market to dip buyers while $SPX remains below the 21d ema https://t.co/54n0Uc3CYr",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "ambiguous; SPX below 21-day EMA"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 729
+   }
+  },
+  {
+   "id": "2124252608881676667",
+   "url": "https://x.com/kpak82/status/2124252608881676667",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T21:24:23Z",
+   "created_at_ct": "2026-11-21T15:24:23-06:00",
+   "text": "$VIX previously warned \"bullish\" reversal at FAFO zone at the lows. https://t.co/LF8vXcSthr https://t.co/72g0JFmesr",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 67,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 10425
+   }
+  },
+  {
+   "id": "2124250980875424209",
+   "url": "https://x.com/kpak82/status/2124250980875424209",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T21:17:55Z",
+   "created_at_ct": "2026-11-21T15:17:55-06:00",
+   "text": "$VIX dont lie. Dont fk around shorting the market when shes at major resistance.\nHow do I know?\nIve fked around in the past when she was at major resistance😔 https://t.co/cFYMCxJBNP",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX at major resistance; don't short the market here"
+    },
+    "SPY": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 159,
+    "reposts": 3,
+    "replies": 9,
+    "quotes": 1,
+    "bookmarks": 16,
+    "impressions": 11220
+   }
+  },
+  {
+   "id": "2124249341691068445",
+   "url": "https://x.com/kpak82/status/2124249341691068445",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T21:11:24Z",
+   "created_at_ct": "2026-11-21T15:11:24-06:00",
+   "text": "If you shorted $IWM on Friday, you did it right at major 1 year channel and 4 month megaphone support zone.\n🫂",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "Friday low at 1-year channel and 4-month megaphone support"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 49,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7661
+   }
+  },
+  {
+   "id": "2124246365970608469",
+   "url": "https://x.com/kpak82/status/2124246365970608469",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T20:59:34Z",
+   "created_at_ct": "2026-11-21T14:59:34-06:00",
+   "text": "$BTC working on bullish false breakdown reversal with reclaim of prior range.\nBullish daily hammer.\nProbably the last thing you want to see if you shorted in the hole.",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "bullish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "bullish false breakdown reversal, reclaimed prior range, daily hammer"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 96,
+    "reposts": 4,
+    "replies": 12,
+    "quotes": 0,
+    "bookmarks": 18,
+    "impressions": 10021
+   }
+  },
+  {
+   "id": "2124230387585139094",
+   "url": "https://x.com/RandomTrade/status/2124230387585139094",
+   "handle": "RandomTrade",
+   "name": "RandomTrade",
+   "created_at": "2026-11-21T19:56:05Z",
+   "created_at_ct": "2026-11-21T13:56:05-06:00",
+   "text": "$SPX just thinking out loud \nBottom of this channel likely provide the next leg up to new ATH https://t.co/vzcy9crTXF",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "low",
+     "reason": "bottom of channel likely launches next leg up to new ATH"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 365,
+    "reposts": 24,
+    "replies": 45,
+    "quotes": 3,
+    "bookmarks": 191,
+    "impressions": 74564
+   }
+  },
+  {
+   "id": "2124197399849521373",
+   "url": "https://x.com/ohiain/status/2124197399849521373",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-21T17:45:00Z",
+   "created_at_ct": "2026-11-21T11:45:00-06:00",
+   "text": "know that a market can keep making new highs even as fewer + fewer stocks participate.\n\nthat's why I don't just study $SPY &amp; $QQQ side by side.\n\nI want to know whether the original leaders are still advancing, whether new leadership is emerging &amp; whether participation is https://t.co/PsxOYVrF6C",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "breadth commentary"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "breadth commentary"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 76,
+    "reposts": 3,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 22,
+    "impressions": 8986
+   }
+  },
+  {
+   "id": "2124196542139842561",
+   "url": "https://x.com/JMVala_Trades/status/2124196542139842561",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-21T17:41:35Z",
+   "created_at_ct": "2026-11-21T11:41:35-06:00",
+   "text": "$BtcUSD into the secondary 61.8% support at 57,800. Volume in range should offer absorption of selling pressures in the near-term. https://t.co/ir1Bwb7Kwo",
+   "tickers": [
+    "BTCUSD"
+   ],
+   "themes": [],
+   "stance": {
+    "BTCUSD": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "into secondary 61.8% support at 57,800; volume in range should absorb selling"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1027
+   }
+  },
+  {
+   "id": "2124177067130359852",
+   "url": "https://x.com/kpak82/status/2124177067130359852",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T16:24:12Z",
+   "created_at_ct": "2026-11-21T10:24:12-06:00",
+   "text": "$SPY $QQQ $IWM $DJI\nI obviously did not think the market will get to the bottom support zone like that on Friday with a massive flush so I did not have chance to review 50-60 charts. Focused on the indices for long entry.\nNow that Im halfway through my weekend update, and I can",
+   "tickers": [
+    "DJI",
+    "IWM",
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "long entries in indices at bottom support zone after Friday flush"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "long entries in indices at bottom support zone after Friday flush"
+    },
+    "IWM": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "long entries in indices at bottom support zone after Friday flush"
+    },
+    "DJI": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "long entries in indices at bottom support zone after Friday flush"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 205,
+    "reposts": 5,
+    "replies": 12,
+    "quotes": 0,
+    "bookmarks": 33,
+    "impressions": 16224
+   }
+  },
+  {
+   "id": "2124175724466798617",
+   "url": "https://x.com/kpak82/status/2124175724466798617",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T16:18:52Z",
+   "created_at_ct": "2026-11-21T10:18:52-06:00",
+   "text": "$AMZN Evening star reversal \nYeah, I know lucky guess.\nMe = content creator. \nYou = Dont hate. Enjoy content, like/comment/share for more. https://t.co/M1Bg2YE8qe https://t.co/iuT4Y0JAVB",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap of evening-star call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 41,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7525
+   }
+  },
+  {
+   "id": "2124158390633156732",
+   "url": "https://x.com/kpak82/status/2124158390633156732",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T15:09:59Z",
+   "created_at_ct": "2026-11-21T09:09:59-06:00",
+   "text": "$DJI Dow Jones (weekly) \nPro tip: when u get a big F U candle, we rarely see another one back to back. Expect to see consolidation. https://t.co/vv5Kn1eTjr",
+   "tickers": [
+    "DIA",
+    "DJI",
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "DJI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "expects consolidation after big weekly candle"
+    },
+    "DIA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6964
+   }
+  },
+  {
+   "id": "2124141531166880010",
+   "url": "https://x.com/ohiain/status/2124141531166880010",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-21T14:03:00Z",
+   "created_at_ct": "2026-11-21T08:03:00-06:00",
+   "text": "Nov. 18: $SPY closes below its 200day.\nNov. 20: down -7% in 2 days.\n\nthat was my market confirmation, and the selling was violent.\n\nwith former leaders already down 60-70%, this ain't your average distribution or market top.\n\nIMO, we're dealing with an entirely different beast.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "closed below 200-day Nov 18 then -7% in 2 days; former leaders down 60-70%, not an average top"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 102,
+    "reposts": 3,
+    "replies": 13,
+    "quotes": 1,
+    "bookmarks": 9,
+    "impressions": 11029
+   }
+  },
+  {
+   "id": "2124023918315139286",
+   "url": "https://x.com/kpak82/status/2124023918315139286",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T06:15:39Z",
+   "created_at_ct": "2026-11-21T00:15:39-06:00",
+   "text": "$BTC (daily) RSI most oversold since 2018.",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "daily RSI most oversold since 2018"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 65,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 8335
+   }
+  },
+  {
+   "id": "2124004430475321663",
+   "url": "https://x.com/kpak82/status/2124004430475321663",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T04:58:12Z",
+   "created_at_ct": "2026-11-20T22:58:12-06:00",
+   "text": "Random thought:\nThe harder $BTC falls to close the week into Sunday, the higher the chances of a overall market rally next week.",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "BTC weakness as contrarian market signal"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 149,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 11,
+    "impressions": 11620
+   }
+  },
+  {
+   "id": "2124003881256653161",
+   "url": "https://x.com/kpak82/status/2124003881256653161",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T04:56:02Z",
+   "created_at_ct": "2026-11-20T22:56:02-06:00",
+   "text": "$ES_F previous fun fact was the exact bottom in March.\nThis time wont be a major bottom but it's a bullish element so it should help the short term bottom. https://t.co/NrNZcQbTw2 https://t.co/JWIEWQ4H9T",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 55,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 18,
+    "impressions": 11788
+   }
+  },
+  {
+   "id": "2124002788619555036",
+   "url": "https://x.com/kpak82/status/2124002788619555036",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T04:51:41Z",
+   "created_at_ct": "2026-11-20T22:51:41-06:00",
+   "text": "You guys want to hear a fun fact on $SPY?\nMy previous fun facts have been money.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "teaser"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 137,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 13830
+   }
+  },
+  {
+   "id": "2124000084866072771",
+   "url": "https://x.com/kpak82/status/2124000084866072771",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T04:40:56Z",
+   "created_at_ct": "2026-11-20T22:40:56-06:00",
+   "text": "$TSLA Caught both dumps this month. Thank you Elon for the assist on this one https://t.co/774kaUjYgg https://t.co/ASmYROC99u",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "recap of dark-cloud-cover call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 7389
+   }
+  },
+  {
+   "id": "2123989370919387624",
+   "url": "https://x.com/kpak82/status/2123989370919387624",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T03:58:22Z",
+   "created_at_ct": "2026-11-20T21:58:22-06:00",
+   "text": "$BTC had a major H&amp;S breakdown but will likely rally to backtest the neckline.\nThat would be my guess.\nObviously too extended on the downside. not much juice left. No way they just it keep bleeding without reloading the bus.",
+   "tickers": [
+    "BTC",
+    "S"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "bullish",
+     "type": "breakdown",
+     "confidence": "low",
+     "reason": "oversold after H&S breakdown; likely rally to backtest neckline"
+    },
+    "S": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1898
+   }
+  },
+  {
+   "id": "2123988075554459748",
+   "url": "https://x.com/kpak82/status/2123988075554459748",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T03:53:13Z",
+   "created_at_ct": "2026-11-20T21:53:13-06:00",
+   "text": "$BTC warned everyone last year we'll be roasting bears for thanksgiving. And that was the short term bottom. https://t.co/UMI6AtrYyk https://t.co/ij0KQcEMHX",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2192
+   }
+  },
+  {
+   "id": "2123987192725078036",
+   "url": "https://x.com/kpak82/status/2123987192725078036",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T03:49:43Z",
+   "created_at_ct": "2026-11-20T21:49:43-06:00",
+   "text": "$SPY Exactly one year ago. Got out right before a major thanksgiving rally. https://t.co/SQRVNgrPA2",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2361
+   }
+  },
+  {
+   "id": "2123978186274791468",
+   "url": "https://x.com/kpak82/status/2123978186274791468",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T03:13:55Z",
+   "created_at_ct": "2026-11-20T21:13:55-06:00",
+   "text": "$SPX $SPY why did I go long today at 3:15pm after being bearish all the way down?\nThere were 5 support elements on the monthly chart alone which was my final target on the bearish setups and plan for long entry if we ever got there.\nThis timeframe alone has enough elements to",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "went long at 5 monthly support elements (bear targets hit)"
+    },
+    "SPX": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "high",
+     "reason": "went long at 5 monthly support elements"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 92,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 12,
+    "impressions": 5340
+   }
+  },
+  {
+   "id": "2123946101501768047",
+   "url": "https://x.com/kpak82/status/2123946101501768047",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T01:06:26Z",
+   "created_at_ct": "2026-11-20T19:06:26-06:00",
+   "text": "$SPY if you like reversals, that's what I specialize in.\nIf you want to learn, review all my previous posts at reversal points and find the common elements on the chart.\nIt doesnt always work but I feel it's the only way to make it in the market by going against the trend at peak https://t.co/hr4VQyZSmS https://t.co/1DEKrifve8",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 115,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 32,
+    "impressions": 11202
+   }
+  },
+  {
+   "id": "2123939676876882285",
+   "url": "https://x.com/kpak82/status/2123939676876882285",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T00:40:54Z",
+   "created_at_ct": "2026-11-20T18:40:54-06:00",
+   "text": "I was serious. I dont make \"shit\" up 😂 https://t.co/MBgU5rx5q5",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": null,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 4645
+   }
+  },
+  {
+   "id": "2123938856349393399",
+   "url": "https://x.com/kpak82/status/2123938856349393399",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-21T00:37:38Z",
+   "created_at_ct": "2026-11-20T18:37:38-06:00",
+   "text": "$SPY final snapshot of the diarrhea bomb.\nFor the record (use the search function), my diarrhea dump and \"toilet flush\" calls are 98% success rate. https://t.co/0Ib424I9Fz https://t.co/zn3Sat3OQs",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 40,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 6210
+   }
+  },
+  {
+   "id": "2123920511868850205",
+   "url": "https://x.com/traderstewie/status/2123920511868850205",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-20T23:24:45Z",
+   "created_at_ct": "2026-11-20T17:24:45-06:00",
+   "text": "Working on a new 'State of The Market' blog post which will be posted on the AOT website this weekend. \n\nI'll leave you all with these $NYMO and $NAMO charts! \n\nSpend time with your family and your loved ones. Cheers https://t.co/sN92Jes0CB",
+   "tickers": [
+    "NAMO",
+    "NYMO",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "NYMO": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "blog post note"
+    },
+    "NAMO": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "blog post note"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 132,
+    "reposts": 13,
+    "replies": 10,
+    "quotes": 0,
+    "bookmarks": 47,
+    "impressions": 26736
+   }
+  },
+  {
+   "id": "2123899228686520599",
+   "url": "https://x.com/kpak82/status/2123899228686520599",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T22:00:10Z",
+   "created_at_ct": "2026-11-20T16:00:10-06:00",
+   "text": "$SPY and $QQQ both at major support zones.\nExpecting the chickens and turkeys to bounce back thanksgiving week.",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "at major support zone; bounce expected Thanksgiving week"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "at major support zone; bounce expected Thanksgiving week"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 155,
+    "reposts": 3,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 9346
+   }
+  },
+  {
+   "id": "2123894905814782043",
+   "url": "https://x.com/alphatrends/status/2123894905814782043",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T21:43:00Z",
+   "created_at_ct": "2026-11-20T15:43:00-06:00",
+   "text": "Stock Market, Crypto &amp; Gold Analysis 11/20/26\n$SPY $QQQQ $SMH $NVDA $IWM $XBI $TLT $GLD #Bitcoin #Ethereum etc https://t.co/gTLJ4RIwJv",
+   "tickers": [
+    "BTC",
+    "ETH",
+    "GLD",
+    "IWM",
+    "NVDA",
+    "QQQQ",
+    "SMH",
+    "SPY",
+    "TLT",
+    "XBI"
+   ],
+   "themes": [
+    "THEME_BIO",
+    "THEME_CRYPTO",
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "IWM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "XBI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "TLT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "GLD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ETH": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "BTC": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_BIO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 68,
+    "reposts": 4,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 31,
+    "impressions": 14369
+   }
+  }
+ ]
+}

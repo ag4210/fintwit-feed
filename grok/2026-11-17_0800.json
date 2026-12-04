@@ -1,0 +1,492 @@
+{
+ "scan_at_utc": "2026-11-17T14:00:00Z",
+ "scan_at_ct": "2026-11-17T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-16T21:30:00Z",
+  "until_utc": "2026-11-17T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 13,
+ "posts": [
+  {
+   "id": "2122673025044640141",
+   "url": "https://x.com/pharris667/status/2122673025044640141",
+   "handle": "pharris667",
+   "name": "pharris667",
+   "created_at": "2026-11-17T12:47:41Z",
+   "created_at_ct": "2026-11-17T06:47:41-06:00",
+   "text": "Investor Days $AGL, $ANGI, $BAP, $BLDR, $DCH, $ECL, $LMND, $NKE, $SABR",
+   "tickers": [
+    "AGL",
+    "ANGI",
+    "BAP",
+    "BLDR",
+    "DCH",
+    "ECL",
+    "LMND",
+    "NKE",
+    "SABR"
+   ],
+   "themes": [],
+   "stance": {
+    "AGL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ANGI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "BAP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "BLDR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "DCH": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ECL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "LMND": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "NKE": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SABR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 784
+   }
+  },
+  {
+   "id": "2122575535003894220",
+   "url": "https://x.com/DrewsCapital/status/2122575535003894220",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-17T06:20:17Z",
+   "created_at_ct": "2026-11-17T00:20:17-06:00",
+   "text": "$DUOL smart partnership on Duolingo's part. The amount of people that still play Pokemon Go is extremely high, over 20M weekly players as of last year, and they are dedicated. To get the reward they have to do a Duolingo lesson on 7 different days. Duolingo partnered with two https://t.co/pAy1w8RZSM https://t.co/EWkbPUTuJV",
+   "tickers": [
+    "DUOL"
+   ],
+   "themes": [],
+   "stance": {
+    "DUOL": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "Pokemon Go partnership"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 948
+   }
+  },
+  {
+   "id": "2122526524385657314",
+   "url": "https://x.com/OptionsHawk/status/2122526524385657314",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-17T03:05:32Z",
+   "created_at_ct": "2026-11-16T21:05:32-06:00",
+   "text": "$MSGR\n\nNY Rangers spin says what turmoil? https://t.co/bXomgOQa1O",
+   "tickers": [
+    "MSGR"
+   ],
+   "themes": [],
+   "stance": {
+    "MSGR": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "Rangers spin"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6986
+   }
+  },
+  {
+   "id": "2122509633181057477",
+   "url": "https://x.com/DrewsCapital/status/2122509633181057477",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-17T01:58:25Z",
+   "created_at_ct": "2026-11-16T19:58:25-06:00",
+   "text": "@chartsfocusone If the funding gets approved, $T $VZ and $LUMN are the ones to be long https://t.co/RFZOvcuqJh",
+   "tickers": [
+    "LUMN",
+    "T",
+    "VZ"
+   ],
+   "themes": [],
+   "stance": {
+    "T": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "long if funding approved"
+    },
+    "VZ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "long if funding approved"
+    },
+    "LUMN": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "long if funding approved"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 117
+   }
+  },
+  {
+   "id": "2122470112716615715",
+   "url": "https://x.com/kpak82/status/2122470112716615715",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T23:21:23Z",
+   "created_at_ct": "2026-11-16T17:21:23-06:00",
+   "text": "$NVDA This is why I stopped daytrading. All the weak setups look the same and they happen too frequently.\nWhen they work, cool.\nWhen they dont, you get wrecked 2-3 times a day. https://t.co/rCjtWtKTrW https://t.co/0EJmylkImN",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 47,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 10836
+   }
+  },
+  {
+   "id": "2122466581230072007",
+   "url": "https://x.com/kpak82/status/2122466581230072007",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T23:07:21Z",
+   "created_at_ct": "2026-11-16T17:07:21-06:00",
+   "text": "$AVGO and that was the final stop. https://t.co/xunPBmjZu1 https://t.co/cWVnccssqS",
+   "tickers": [
+    "AVGO"
+   ],
+   "themes": [],
+   "stance": {
+    "AVGO": {
+     "stance": "neutral",
+     "type": "stop",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 36,
+    "reposts": 2,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 11153
+   }
+  },
+  {
+   "id": "2122465006306439221",
+   "url": "https://x.com/kpak82/status/2122465006306439221",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T23:01:05Z",
+   "created_at_ct": "2026-11-16T17:01:05-06:00",
+   "text": "$HOOD \"it down so much. I might as well hold and sell on the next big bounce\"\nWhen the big bounce never comes: https://t.co/fxafWhoHht https://t.co/sh1QM8hbP4",
+   "tickers": [
+    "HOOD"
+   ],
+   "themes": [],
+   "stance": {
+    "HOOD": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "holders waiting for a bounce that never comes (no level given)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 10456
+   }
+  },
+  {
+   "id": "2122460823675084998",
+   "url": "https://x.com/kpak82/status/2122460823675084998",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T22:44:28Z",
+   "created_at_ct": "2026-11-16T16:44:28-06:00",
+   "text": "$DXY \"Dad, what's a boner?\"\nBoner: https://t.co/MGRZ3Uhh1u https://t.co/vxIMwT6603",
+   "tickers": [
+    "DXY"
+   ],
+   "themes": [],
+   "stance": {
+    "DXY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 33,
+    "reposts": 1,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 12224
+   }
+  },
+  {
+   "id": "2122459127238582548",
+   "url": "https://x.com/kpak82/status/2122459127238582548",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T22:37:43Z",
+   "created_at_ct": "2026-11-16T16:37:43-06:00",
+   "text": "$TSLA Bearish confirmation https://t.co/RDUladimzh https://t.co/ASmYROC99u",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bearish",
+     "type": "pattern",
+     "confidence": "medium",
+     "reason": "daily bearish confirmation candle"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 27,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 8123
+   }
+  },
+  {
+   "id": "2122457722880983223",
+   "url": "https://x.com/kpak82/status/2122457722880983223",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T22:32:09Z",
+   "created_at_ct": "2026-11-16T16:32:09-06:00",
+   "text": "$SPCX  so tight. Either going to go rocket ship (low probability) or diarrhea dump if Gandalf wins.",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "very tight; resistance (\"Gandalf\") likely wins and it dumps"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 36,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 9615
+   }
+  },
+  {
+   "id": "2122454500430516556",
+   "url": "https://x.com/kpak82/status/2122454500430516556",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T22:19:20Z",
+   "created_at_ct": "2026-11-16T16:19:20-06:00",
+   "text": "$V closed green today but in the ugliest way possible. Likely see much lower by the end of the week.",
+   "tickers": [
+    "V"
+   ],
+   "themes": [],
+   "stance": {
+    "V": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 6925
+   }
+  },
+  {
+   "id": "2122446366005760321",
+   "url": "https://x.com/ohiain/status/2122446366005760321",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-16T21:47:01Z",
+   "created_at_ct": "2026-11-16T15:47:01-06:00",
+   "text": "$MSTR is one ugly chart... I wouldn't even consider touching it unless we see another -20% flush into the 80s, and even then, I'd need more evidence.\n\nNot a name I wanna own here. Could be a few more painful months ahead for Saylor + those still defending this piece of cr*p! https://t.co/hnGdoMFbgm https://t.co/XvGq06irtE",
+   "tickers": [
+    "MSTR"
+   ],
+   "themes": [],
+   "stance": {
+    "MSTR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 38,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 11,
+    "impressions": 10169
+   }
+  },
+  {
+   "id": "2122446212942987519",
+   "url": "https://x.com/kpak82/status/2122446212942987519",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-16T21:46:24Z",
+   "created_at_ct": "2026-11-16T15:46:24-06:00",
+   "text": "$AMD fked https://t.co/aVB9J69Yah https://t.co/DkSGg9iVc7",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 33,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 9314
+   }
+  }
+ ]
+}

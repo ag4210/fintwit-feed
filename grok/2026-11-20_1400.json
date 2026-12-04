@@ -1,0 +1,125 @@
+{
+ "scan_at_utc": "2026-11-20T20:00:00Z",
+ "scan_at_ct": "2026-11-20T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-20T19:00:00Z",
+  "until_utc": "2026-11-20T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2123863192476729481",
+   "url": "https://x.com/ohiain/status/2123863192476729481",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-20T19:36:59Z",
+   "created_at_ct": "2026-11-20T13:36:59-06:00",
+   "text": "4 days ago, I warned what could happen if $SPY lost its 200day.\n\nNow we're down -6% in 2 days... this is not normal.\n\nThis is why I study market history &amp; it's not to predict every move, but to recognize these environments when they return.\n\nStudy this tape, you'll see it again. https://t.co/u4SDCVdqBD https://t.co/DtY0GwoxPg",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 55,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 7209
+   }
+  },
+  {
+   "id": "2123858487377527219",
+   "url": "https://x.com/ohiain/status/2123858487377527219",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-20T19:18:17Z",
+   "created_at_ct": "2026-11-20T13:18:17-06:00",
+   "text": "This market is making an absolute fool out of bottom pickers.\n\nI don't think we capitulate until the last of them throw in the towel. I can see the sentiment shifting.\n\nThere's a time to be fearful &amp; a time to get greedy. My gut says we're close to an interim low.\n\nChart: $QQQ. https://t.co/7IB6yHlpoL",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 156,
+    "reposts": 6,
+    "replies": 24,
+    "quotes": 1,
+    "bookmarks": 17,
+    "impressions": 18946
+   }
+  },
+  {
+   "id": "2123858453341127008",
+   "url": "https://x.com/kpak82/status/2123858453341127008",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T19:18:09Z",
+   "created_at_ct": "2026-11-20T13:18:09-06:00",
+   "text": "$SPY you dont have to be fast or exact. You cant beat the machines in those areas.\nJust need to be patient/disciplined for the right setup and give the trade plenty of time for the reversal zone to work.\nAnd you have to know when to get out before market takes away your profits. https://t.co/Xfa7uJTDsl https://t.co/H5HOQzticD",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "patience lesson"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 37,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7478
+   }
+  }
+ ]
+}

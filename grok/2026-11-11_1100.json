@@ -1,0 +1,409 @@
+{
+ "scan_at_utc": "2026-11-11T17:00:00Z",
+ "scan_at_ct": "2026-11-11T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-11T16:00:00Z",
+  "until_utc": "2026-11-11T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 11,
+ "posts": [
+  {
+   "id": "2120553061961916448",
+   "url": "https://x.com/kpak82/status/2120553061961916448",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T16:23:42Z",
+   "created_at_ct": "2026-11-11T10:23:42-06:00",
+   "text": "$AMZN total fkery.\nGap up above 3 day highs. Everyone gets excited.\nDump it back down again.\nBearish engulfing reversal atm. https://t.co/oG7dFAVKej https://t.co/DouJvTmUP2",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "gap above 3-day highs dumped; bearish engulfing"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 36,
+    "reposts": 1,
+    "replies": 12,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 9240
+   }
+  },
+  {
+   "id": "2120553016390828524",
+   "url": "https://x.com/3PeaksTrading/status/2120553016390828524",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T16:23:31Z",
+   "created_at_ct": "2026-11-11T10:23:31-06:00",
+   "text": "Those $SKHY calls for $24M off to a good start.. they bought the blood last week https://t.co/Kht79MlTS9",
+   "tickers": [
+    "SKHY"
+   ],
+   "themes": [],
+   "stance": {
+    "SKHY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "$24M calls bought the blood, working"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3698
+   }
+  },
+  {
+   "id": "2120552737612141048",
+   "url": "https://x.com/3PeaksTrading/status/2120552737612141048",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T16:22:25Z",
+   "created_at_ct": "2026-11-11T10:22:25-06:00",
+   "text": "$IBIT Bitcoin at a interesting spot here as it tested 50% retracement from summer lows and holding so far at the AVWAP from that low also. \n\nBig 2027 bull option trade seeing upside so its a nice setup to track from here.. no reason why BTC cant get back to 100K next year. That https://t.co/Tz0XH3RLGx",
+   "tickers": [
+    "BTC",
+    "IBIT"
+   ],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "IBIT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "holding 50% retracement and AVWAP from summer lows; big 2027 bull options"
+    },
+    "BTC": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_CRYPTO": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 4,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4019
+   }
+  },
+  {
+   "id": "2120551863624126641",
+   "url": "https://x.com/OptionsHawk/status/2120551863624126641",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T16:18:56Z",
+   "created_at_ct": "2026-11-11T10:18:56-06:00",
+   "text": "$QQQ up 7% in 4 days lol https://t.co/LTfPTvUgkD",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "up 7% in 4 days"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 44,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 10338
+   }
+  },
+  {
+   "id": "2120551480017272833",
+   "url": "https://x.com/OptionsHawk/status/2120551480017272833",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T16:17:25Z",
+   "created_at_ct": "2026-11-11T10:17:25-06:00",
+   "text": "Took $SONO gains, name got too cheap this Summer, but OI no longer there to support it, so feels good here",
+   "tickers": [
+    "SONO"
+   ],
+   "themes": [],
+   "stance": {
+    "SONO": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "took gains; OI support gone"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5731
+   }
+  },
+  {
+   "id": "2120551327550067043",
+   "url": "https://x.com/3PeaksTrading/status/2120551327550067043",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-11T16:16:49Z",
+   "created_at_ct": "2026-11-11T10:16:49-06:00",
+   "text": "$VIX futures curve firmly back to normal status now today with the front month getting crushed!\n\nContango is back for now which is good for bulls beyond just a day https://t.co/YvnsOYKCRJ",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3422
+   }
+  },
+  {
+   "id": "2120551034380562457",
+   "url": "https://x.com/kpak82/status/2120551034380562457",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T16:15:39Z",
+   "created_at_ct": "2026-11-11T10:15:39-06:00",
+   "text": "Death, taxes, and $AAPL closing at new ATHs.",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 50,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 17143
+   }
+  },
+  {
+   "id": "2120548319424618504",
+   "url": "https://x.com/alphatrends/status/2120548319424618504",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-11T16:04:51Z",
+   "created_at_ct": "2026-11-11T10:04:51-06:00",
+   "text": "Bread and butter entry technique for 2 decades\n\n$SPY $QQQ $SMH $SNDK \n\nChase the gap or wait for VWAP https://t.co/5XUMKVDWCc https://t.co/TmQIS5ORln",
+   "tickers": [
+    "QQQ",
+    "SMH",
+    "SNDK",
+    "SPY"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "SNDK": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 319,
+    "reposts": 15,
+    "replies": 18,
+    "quotes": 2,
+    "bookmarks": 244,
+    "impressions": 39185
+   }
+  },
+  {
+   "id": "2120548160196276716",
+   "url": "https://x.com/kpak82/status/2120548160196276716",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-11T16:04:13Z",
+   "created_at_ct": "2026-11-11T10:04:13-06:00",
+   "text": "$HGX working on weekly bearish engulfing reversal. https://t.co/5NyzMUuWZB",
+   "tickers": [
+    "HGX"
+   ],
+   "themes": [],
+   "stance": {
+    "HGX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "weekly bearish engulfing reversal forming"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6082
+   }
+  },
+  {
+   "id": "2120547612118159611",
+   "url": "https://x.com/SunriseTrader/status/2120547612118159611",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-11T16:02:03Z",
+   "created_at_ct": "2026-11-11T10:02:03-06:00",
+   "text": "$MU putting 60% of the holding into let it rides.  The other 40% needs more cushion",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4774
+   }
+  },
+  {
+   "id": "2120547413173912001",
+   "url": "https://x.com/OptionsHawk/status/2120547413173912001",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-11T16:01:15Z",
+   "created_at_ct": "2026-11-11T10:01:15-06:00",
+   "text": "$CRWV IV30 down 34%",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5504
+   }
+  }
+ ]
+}

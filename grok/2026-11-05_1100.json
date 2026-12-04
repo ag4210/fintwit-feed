@@ -1,0 +1,315 @@
+{
+ "scan_at_utc": "2026-11-05T17:00:00Z",
+ "scan_at_ct": "2026-11-05T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-05T16:00:00Z",
+  "until_utc": "2026-11-05T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2118386984209236231",
+   "url": "https://x.com/DrewsCapital/status/2118386984209236231",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-05T16:56:29Z",
+   "created_at_ct": "2026-11-05T10:56:29-06:00",
+   "text": "Palantir $PLTR bouncing off the 200MA sees 3800 February 2027 $150 calls bought $23.70, $9M",
+   "tickers": [
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "PLTR": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "high",
+     "reason": "bouncing off the 200-day MA with 3,800 Feb-2027 $150 calls bought, $9M"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 821
+   }
+  },
+  {
+   "id": "2118386452727996641",
+   "url": "https://x.com/3PeaksTrading/status/2118386452727996641",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T16:54:22Z",
+   "created_at_ct": "2026-11-05T10:54:22-06:00",
+   "text": "$GLD $SLV metals ripping back to highs now.. so under owned similar to bonds",
+   "tickers": [
+    "GLD",
+    "SLV"
+   ],
+   "themes": [],
+   "stance": {
+    "GLD": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "metals under-owned; back to highs"
+    },
+    "SLV": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "metals under-owned; back to highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4323
+   }
+  },
+  {
+   "id": "2118380375852634380",
+   "url": "https://x.com/3PeaksTrading/status/2118380375852634380",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T16:30:13Z",
+   "created_at_ct": "2026-11-05T10:30:13-06:00",
+   "text": "Watching $ORCL $MU $CRWV for  wash out recovery snapbacks.. already reversing hard with $QQQ back over VWAP here \n\nif those dogs lead the move could be the low",
+   "tickers": [
+    "CRWV",
+    "MU",
+    "ORCL",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "ORCL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "MU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "CRWV": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 40,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5226
+   }
+  },
+  {
+   "id": "2118378467654058189",
+   "url": "https://x.com/3PeaksTrading/status/2118378467654058189",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T16:22:38Z",
+   "created_at_ct": "2026-11-05T10:22:38-06:00",
+   "text": "Should have just went all in $TLT when they said bonds were not investable anymore.. feels like similar vibes in $QQQ now. We shall see",
+   "tickers": [
+    "QQQ",
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4354
+   }
+  },
+  {
+   "id": "2118377557720711546",
+   "url": "https://x.com/3PeaksTrading/status/2118377557720711546",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T16:19:01Z",
+   "created_at_ct": "2026-11-05T10:19:01-06:00",
+   "text": "$VIX just dropped 3 points in a blink",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3804
+   }
+  },
+  {
+   "id": "2118377268460605490",
+   "url": "https://x.com/3PeaksTrading/status/2118377268460605490",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T16:17:53Z",
+   "created_at_ct": "2026-11-05T10:17:53-06:00",
+   "text": "$SPY 3000 December $712 short puts sold for $3.4M and the $708 puts sold to open 2000x at $10.34 into that low",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "3,000 Dec 712 and 2,000 Dec 708 puts sold into low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3814
+   }
+  },
+  {
+   "id": "2118373657622057177",
+   "url": "https://x.com/3PeaksTrading/status/2118373657622057177",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-05T16:03:32Z",
+   "created_at_ct": "2026-11-05T10:03:32-06:00",
+   "text": "$SPY 745 calls at $2.50 here not a bad lotto play if think we bounce hard after London close... \n\nExpected move rest of today is +/- 9 points or 90 on SPX",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "745 calls as lotto for hard bounce"
+    },
+    "SPX": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5318
+   }
+  },
+  {
+   "id": "2118373244130451823",
+   "url": "https://x.com/ohiain/status/2118373244130451823",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-05T16:01:53Z",
+   "created_at_ct": "2026-11-05T10:01:53-06:00",
+   "text": "The five most recent single day closes for $QQQ down −6% or more:\n\n- April 4, 2025: −6.21% (tariffs)\n- March 20, 2020: −6.07% (COVID-19)\n\nGlobal Financial Crisis:\n\n- October 15, 2008: −7.91%\n- October 14, 2008: −7.03%\n- October 7, 2008: −7.09%\n\nThere will be great buying https://t.co/eyQKt9pjqa",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 180,
+    "reposts": 14,
+    "replies": 17,
+    "quotes": 1,
+    "bookmarks": 28,
+    "impressions": 21922
+   }
+  }
+ ]
+}

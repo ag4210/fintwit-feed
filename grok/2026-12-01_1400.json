@@ -1,0 +1,578 @@
+{
+ "scan_at_utc": "2026-12-01T20:00:00Z",
+ "scan_at_ct": "2026-12-01T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-01T19:00:00Z",
+  "until_utc": "2026-12-01T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 17,
+ "posts": [
+  {
+   "id": "2127855164103213180",
+   "url": "https://x.com/kpak82/status/2127855164103213180",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T19:59:39Z",
+   "created_at_ct": "2026-12-01T13:59:39-06:00",
+   "text": "$TSLA closed at new 5 month highs yesterday and little further up today.\nOne thing to note: negative RSI divergence.",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "negative RSI divergence at new 5-month highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 4254
+   }
+  },
+  {
+   "id": "2127853744222277991",
+   "url": "https://x.com/3PeaksTrading/status/2127853744222277991",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T19:54:00Z",
+   "created_at_ct": "2026-12-01T13:54:00-06:00",
+   "text": "Great chart here showing the volume profile of $MU on Trendspider with that volume pocket above.. \n\nUse my discount code to get signed up.. https://t.co/uAuSbzWvxv https://t.co/MB52GF9SKe",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "volume pocket above on the volume profile"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2711
+   }
+  },
+  {
+   "id": "2127853153756557443",
+   "url": "https://x.com/SunriseTrader/status/2127853153756557443",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T19:51:40Z",
+   "created_at_ct": "2026-12-01T13:51:40-06:00",
+   "text": "Cc: @Couzin_Vinny https://t.co/exoCAk447G",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4326
+   }
+  },
+  {
+   "id": "2127852710187974858",
+   "url": "https://x.com/kpak82/status/2127852710187974858",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T19:49:54Z",
+   "created_at_ct": "2026-12-01T13:49:54-06:00",
+   "text": "$SPCX  Gandalf is back. Dont fk around. https://t.co/iqohlVvbmV",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "rejected again at overhead resistance (\"Gandalf is back\")"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3976
+   }
+  },
+  {
+   "id": "2127850851158884492",
+   "url": "https://x.com/DefenseTrades/status/2127850851158884492",
+   "handle": "DefenseTrades",
+   "name": "Ice Cream Capital",
+   "created_at": "2026-12-01T19:42:31Z",
+   "created_at_ct": "2026-12-01T13:42:31-06:00",
+   "text": "@bobx2034 \"and boy are they stupid\" https://t.co/aIk6Ezlt1W",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 24
+   }
+  },
+  {
+   "id": "2127849322163425732",
+   "url": "https://x.com/traderstewie/status/2127849322163425732",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-01T19:36:26Z",
+   "created_at_ct": "2026-12-01T13:36:26-06:00",
+   "text": "@ZephyrBoy_ 😆 🤣 yep!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 642
+   }
+  },
+  {
+   "id": "2127849190772593108",
+   "url": "https://x.com/SunriseTrader/status/2127849190772593108",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T19:35:55Z",
+   "created_at_ct": "2026-12-01T13:35:55-06:00",
+   "text": "$MU has ER this month",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2345
+   }
+  },
+  {
+   "id": "2127848983666315294",
+   "url": "https://x.com/3PeaksTrading/status/2127848983666315294",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T19:35:05Z",
+   "created_at_ct": "2026-12-01T13:35:05-06:00",
+   "text": "$QQQ nearly to 670 now and leading markets today.. SPX being pinned closer to 7400 for now but Tech stocks staying strong is a good sign",
+   "tickers": [
+    "QQQ",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "market",
+     "confidence": "medium",
+     "reason": "leading the market near 670 on tech strength while SPX is pinned near 7400"
+    },
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2879
+   }
+  },
+  {
+   "id": "2127848877579813355",
+   "url": "https://x.com/SunriseTrader/status/2127848877579813355",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T19:34:40Z",
+   "created_at_ct": "2026-12-01T13:34:40-06:00",
+   "text": "Putting just about all of the original $MU trade shares into let it ride.",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "position",
+     "confidence": "high",
+     "reason": "letting nearly all of the original trade shares ride"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2205
+   }
+  },
+  {
+   "id": "2127848574658760771",
+   "url": "https://x.com/traderstewie/status/2127848574658760771",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-01T19:33:28Z",
+   "created_at_ct": "2026-12-01T13:33:28-06:00",
+   "text": "@CalmlyTrading My pleasure. Thank you",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 940
+   }
+  },
+  {
+   "id": "2127848205887111588",
+   "url": "https://x.com/kpak82/status/2127848205887111588",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T19:32:00Z",
+   "created_at_ct": "2026-12-01T13:32:00-06:00",
+   "text": "$AMZN is gonna toilet flush if it loses current support level in the next few days.\nBulls better pray it holds🫂",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "warns of a flush if it loses the current support level in the next few days"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 37,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5042
+   }
+  },
+  {
+   "id": "2127847754907181272",
+   "url": "https://x.com/SunriseTrader/status/2127847754907181272",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T19:30:12Z",
+   "created_at_ct": "2026-12-01T13:30:12-06:00",
+   "text": "What I found on charting and 23/5 trading coming Dec 6.  Nearly all charting tools/platforms are handling the December 6, 2026 start of 23/5 trading the same way as StockCharts. Described: regular-session charts stay the foundation, and overnight becomes additional optional data",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 6605
+   }
+  },
+  {
+   "id": "2127845386392052088",
+   "url": "https://x.com/SunriseTrader/status/2127845386392052088",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-01T19:20:48Z",
+   "created_at_ct": "2026-12-01T13:20:48-06:00",
+   "text": "@Couzin_Vinny @StockCharts They will stay the same for market hour charts.  overnight activity will become available as optional extended hours data on intraday time frames.  Traditional framework will remain the most relevant for most.",
+   "tickers": [
+    "SPX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 442
+   }
+  },
+  {
+   "id": "2127845129948102731",
+   "url": "https://x.com/3PeaksTrading/status/2127845129948102731",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T19:19:47Z",
+   "created_at_ct": "2026-12-01T13:19:47-06:00",
+   "text": "This 7400-7420 zone working very well as a pinning area today with all this built up positive gamma in 0DTE today.. but charm flows now pushing higher here SPX",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4120
+   }
+  },
+  {
+   "id": "2127842683804913928",
+   "url": "https://x.com/3PeaksTrading/status/2127842683804913928",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T19:10:03Z",
+   "created_at_ct": "2026-12-01T13:10:03-06:00",
+   "text": "$MU strong to highs over 725 now and reporting in two weeks. \n\n$SNDK also a nice red to green reversal up candle\n\nMemory group looking like bottom is in similar to South Korea",
+   "tickers": [
+    "MU",
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "strong to highs over 725, memory group bottoming, earnings in two weeks"
+    },
+    "SNDK": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "red-to-green reversal candle"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3117
+   }
+  },
+  {
+   "id": "2127842098460467374",
+   "url": "https://x.com/3PeaksTrading/status/2127842098460467374",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T19:07:44Z",
+   "created_at_ct": "2026-12-01T13:07:44-06:00",
+   "text": "@Joshvjwf the ones that make the most revenue lol but honestly no one knows, will have to wait and see price action and earnings.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 308
+   }
+  },
+  {
+   "id": "2127841637137260679",
+   "url": "https://x.com/traderstewie/status/2127841637137260679",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-01T19:05:54Z",
+   "created_at_ct": "2026-12-01T13:05:54-06:00",
+   "text": "$GOOGL from the weekend's Charts Requests \n\nThe stock is already up almost +10% since start of the week. \n\nA text book 2B Reversal playing out as we speak in this mega cap stock! https://t.co/2dcsdUYNXM https://t.co/GJSkB9kkUH",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "textbook 2B reversal playing out, up ~10% this week"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 94,
+    "reposts": 5,
+    "replies": 12,
+    "quotes": 0,
+    "bookmarks": 12,
+    "impressions": 18057
+   }
+  }
+ ]
+}

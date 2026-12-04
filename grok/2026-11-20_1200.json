@@ -1,0 +1,251 @@
+{
+ "scan_at_utc": "2026-11-20T18:00:00Z",
+ "scan_at_ct": "2026-11-20T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-20T17:00:00Z",
+  "until_utc": "2026-11-20T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 6,
+ "posts": [
+  {
+   "id": "2123834817234211166",
+   "url": "https://x.com/3PeaksTrading/status/2123834817234211166",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T17:44:14Z",
+   "created_at_ct": "2026-11-20T11:44:14-06:00",
+   "text": "$QQQ pure liquidation but now close to the AVWAP from April 2025 lows.. and testing that big volume shelf 620 https://t.co/1PfIhnptIV",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4916
+   }
+  },
+  {
+   "id": "2123834358930809099",
+   "url": "https://x.com/kpak82/status/2123834358930809099",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T17:42:24Z",
+   "created_at_ct": "2026-11-20T11:42:24-06:00",
+   "text": "$TSLA 🤝 https://t.co/qaXJnlI9Og https://t.co/J46E86FD60",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5250
+   }
+  },
+  {
+   "id": "2123830137703760331",
+   "url": "https://x.com/3PeaksTrading/status/2123830137703760331",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-20T17:25:38Z",
+   "created_at_ct": "2026-11-20T11:25:38-06:00",
+   "text": "Never good to see an orderly selloff like this into the weekend but $SPY now hitting that big 700 put wall level \n\nCharts dont matter when VIX futures curve is this deeply inverted so as been saying just need to watch VIX futures while focusing on preserving mental capital",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 3,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 6011
+   }
+  },
+  {
+   "id": "2123829654897475926",
+   "url": "https://x.com/alphatrends/status/2123829654897475926",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-20T17:23:43Z",
+   "created_at_ct": "2026-11-20T11:23:43-06:00",
+   "text": "Weather, the stock market and where to plan your ski trip this winter!   \n\n $SPY $QQQ $SMH $IWM etc  charts referenced    comment, share, like  and RT (I feel dirty for asking but X interaction seems so low lately, everyone ok?)\n\nvideo https://t.co/iSK4PH6C15",
+   "tickers": [
+    "IWM",
+    "QQQ",
+    "SMH",
+    "SPY",
+    "X"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "SMH": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "IWM": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 51,
+    "reposts": 1,
+    "replies": 11,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 14557
+   }
+  },
+  {
+   "id": "2123827475771699617",
+   "url": "https://x.com/kpak82/status/2123827475771699617",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T17:15:03Z",
+   "created_at_ct": "2026-11-20T11:15:03-06:00",
+   "text": "$TSLA not quite a double but good enough.\nClosed 1/2 to take most of the cost off.\nFree ride with 2 months until expiration. https://t.co/gWCYY7t4NO",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 7833
+   }
+  },
+  {
+   "id": "2123825257698185385",
+   "url": "https://x.com/kpak82/status/2123825257698185385",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-20T17:06:14Z",
+   "created_at_ct": "2026-11-20T11:06:14-06:00",
+   "text": "$QQQ now we have some pain -3.9% https://t.co/CCUja8C6LQ",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6044
+   }
+  }
+ ]
+}

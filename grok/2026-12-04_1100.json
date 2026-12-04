@@ -1,0 +1,616 @@
+{
+ "scan_at_utc": "2026-12-04T17:00:00Z",
+ "scan_at_ct": "2026-12-04T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-04T16:00:00Z",
+  "until_utc": "2026-12-04T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 18,
+ "posts": [
+  {
+   "id": "2128896327090417915",
+   "url": "https://x.com/3PeaksTrading/status/2128896327090417915",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T16:56:52Z",
+   "created_at_ct": "2026-12-04T10:56:52-06:00",
+   "text": "SPY now clearing above VWAP intraday after QQQ already did and quickly up 5 pts off that low for Nazzy.. sometimes that London market close works like a charm!",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 702
+   }
+  },
+  {
+   "id": "2128896319590945159",
+   "url": "https://x.com/SunriseTrader/status/2128896319590945159",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T16:56:50Z",
+   "created_at_ct": "2026-12-04T10:56:50-06:00",
+   "text": "@rageside24 zero pressure post if/when you want.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 18
+   }
+  },
+  {
+   "id": "2128895882578018514",
+   "url": "https://x.com/SunriseTrader/status/2128895882578018514",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T16:55:06Z",
+   "created_at_ct": "2026-12-04T10:55:06-06:00",
+   "text": "@Couzin_Vinny None in trade account or let it ride",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 59
+   }
+  },
+  {
+   "id": "2128895820833734794",
+   "url": "https://x.com/SunriseTrader/status/2128895820833734794",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T16:54:51Z",
+   "created_at_ct": "2026-12-04T10:54:51-06:00",
+   "text": "@Couzin_Vinny I have in my investment/spec/gamble account.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 42
+   }
+  },
+  {
+   "id": "2128895526544277547",
+   "url": "https://x.com/kpak82/status/2128895526544277547",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T16:53:41Z",
+   "created_at_ct": "2026-12-04T10:53:41-06:00",
+   "text": "@globalmacrofuck no",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 65
+   }
+  },
+  {
+   "id": "2128895427676430673",
+   "url": "https://x.com/3PeaksTrading/status/2128895427676430673",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T16:53:17Z",
+   "created_at_ct": "2026-12-04T10:53:17-06:00",
+   "text": "Watching VIX9D vs VIX ratio\n\nStaying under 1.0 is more stabilizing for the market.. and contango still holding in the VIX term structure so this is different kind of selloff vs two weeks prior. https://t.co/nL6KVLmnkS",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 1127
+   }
+  },
+  {
+   "id": "2128894586215174615",
+   "url": "https://x.com/3PeaksTrading/status/2128894586215174615",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T16:49:56Z",
+   "created_at_ct": "2026-12-04T10:49:56-06:00",
+   "text": "VIX futures about 75 cents off that high now.. a small bump higher today (blue line) on the curve for each month but still in contango with Dec below Jan which is key https://t.co/1eikPWK3DO",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1364
+   }
+  },
+  {
+   "id": "2128894028506931245",
+   "url": "https://x.com/3PeaksTrading/status/2128894028506931245",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T16:47:43Z",
+   "created_at_ct": "2026-12-04T10:47:43-06:00",
+   "text": "$MSTR at 66 and struggling.. Saylor sweating.\n\nRemains the big drag for Bitcoin is this crazy company called MSTR",
+   "tickers": [
+    "BTC",
+    "MSTR"
+   ],
+   "themes": [
+    "THEME_CRYPTO"
+   ],
+   "stance": {
+    "MSTR": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "BTC": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_CRYPTO": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1509
+   }
+  },
+  {
+   "id": "2128892970493763621",
+   "url": "https://x.com/SunriseTrader/status/2128892970493763621",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T16:43:31Z",
+   "created_at_ct": "2026-12-04T10:43:31-06:00",
+   "text": "@Couzin_Vinny WTG nice work by you",
+   "tickers": [
+    "IBM"
+   ],
+   "themes": [],
+   "stance": {
+    "IBM": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 135
+   }
+  },
+  {
+   "id": "2128891473005617384",
+   "url": "https://x.com/3PeaksTrading/status/2128891473005617384",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T16:37:34Z",
+   "created_at_ct": "2026-12-04T10:37:34-06:00",
+   "text": "Looking at @Spotgamma HIRO dealer hedging flows keep rising to highs off that low is interesting...\n\nMay start to see dealer charm buying as options decay into weekend if VIX cant hold higher https://t.co/gFukPSbC2C",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2276
+   }
+  },
+  {
+   "id": "2128889998653194295",
+   "url": "https://x.com/OptionsHawk/status/2128889998653194295",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-04T16:31:43Z",
+   "created_at_ct": "2026-12-04T10:31:43-06:00",
+   "text": "$ULTA beauty\n\n(PUN INTENDED) https://t.co/if067RRZla",
+   "tickers": [
+    "ULTA"
+   ],
+   "themes": [],
+   "stance": {
+    "ULTA": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "breakout chart"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1951
+   }
+  },
+  {
+   "id": "2128889744721641811",
+   "url": "https://x.com/3PeaksTrading/status/2128889744721641811",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T16:30:42Z",
+   "created_at_ct": "2026-12-04T10:30:42-06:00",
+   "text": "$MSFT down on OpenAI news but big adjustment buys 22,800 Feb $490/590 call spreads, rolling down strikes but staying in Feb",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "MSFT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "22,800 Feb 490/590 call spreads bought in adjustment"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1524
+   }
+  },
+  {
+   "id": "2128889152267854067",
+   "url": "https://x.com/SunriseTrader/status/2128889152267854067",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T16:28:21Z",
+   "created_at_ct": "2026-12-04T10:28:21-06:00",
+   "text": "@rageside24 Honored and that is great.  Thank you for sharing.  Post your ideas anytime.  I am all eyes for ideas.",
+   "tickers": [
+    "ADBE",
+    "INTU"
+   ],
+   "themes": [],
+   "stance": {
+    "INTU": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ADBE": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 46
+   }
+  },
+  {
+   "id": "2128889107380400310",
+   "url": "https://x.com/JasonP138/status/2128889107380400310",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-04T16:28:10Z",
+   "created_at_ct": "2026-12-04T10:28:10-06:00",
+   "text": "@be_rosebee Dude come on and we will dig in to that rabbit hole!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 50
+   }
+  },
+  {
+   "id": "2128888847391990229",
+   "url": "https://x.com/kpak82/status/2128888847391990229",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-04T16:27:08Z",
+   "created_at_ct": "2026-12-04T10:27:08-06:00",
+   "text": "$MAGS weekly chart is just a paper cut but has potential to get really ugly.",
+   "tickers": [
+    "MAGS"
+   ],
+   "themes": [],
+   "stance": {
+    "MAGS": {
+     "stance": "bearish",
+     "type": "weekly",
+     "confidence": "low",
+     "reason": "weekly chart could get ugly"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2278
+   }
+  },
+  {
+   "id": "2128888643930751015",
+   "url": "https://x.com/3PeaksTrading/status/2128888643930751015",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T16:26:20Z",
+   "created_at_ct": "2026-12-04T10:26:20-06:00",
+   "text": "Getting some of that supportive gamma/charm action from 0DTE off the 7300 level.. and more key is $QQQ 655 level which is the gamma vol trigger and held as support thus far.\n\nEurope markets closing maybe a turning point but need breadth to sustain",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "levels",
+     "confidence": "low",
+     "reason": "655 gamma vol trigger holding as support"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1732
+   }
+  },
+  {
+   "id": "2128888015984710038",
+   "url": "https://x.com/OptionsHawk/status/2128888015984710038",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-04T16:23:50Z",
+   "created_at_ct": "2026-12-04T10:23:50-06:00",
+   "text": "By the way, insanely yummy, best part of the fish",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1283
+   }
+  },
+  {
+   "id": "2128885902529470750",
+   "url": "https://x.com/OptionsHawk/status/2128885902529470750",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-04T16:15:26Z",
+   "created_at_ct": "2026-12-04T10:15:26-06:00",
+   "text": "Last time was the 1st time making Halibut Cheeks, and I told the kids what we were eating and w/ the words running together they responded \"ButtCheeks\"?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3625
+   }
+  }
+ ]
+}

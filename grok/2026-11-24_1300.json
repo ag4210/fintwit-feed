@@ -1,0 +1,185 @@
+{
+ "scan_at_utc": "2026-11-24T19:00:00Z",
+ "scan_at_ct": "2026-11-24T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-24T18:00:00Z",
+  "until_utc": "2026-11-24T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2125298683923382359",
+   "url": "https://x.com/SunriseTrader/status/2125298683923382359",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-24T18:41:07Z",
+   "created_at_ct": "2026-11-24T12:41:07-06:00",
+   "text": "$AEO on breakout ER soon.  None here observation as I scrolled charts.",
+   "tickers": [
+    "AEO"
+   ],
+   "themes": [],
+   "stance": {
+    "AEO": {
+     "stance": "bullish",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "on a breakout with earnings soon, observation only"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1036
+   }
+  },
+  {
+   "id": "2125297704993763533",
+   "url": "https://x.com/traderstewie/status/2125297704993763533",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-24T18:37:13Z",
+   "created_at_ct": "2026-11-24T12:37:13-06:00",
+   "text": "This $GDYN which is now bumped up to #10 on the @IBDinvestors IBD Top 50 list is still showing a stubborn resilience in this market! This is what leading stocks do best. \n\nhttps://t.co/LR6NDu1r39\n\nContinues to steadily firm up following the recent PEG \n\n#IBDpartner https://t.co/33b8Tyh913 https://t.co/563y5c2y03",
+   "tickers": [
+    "GDYN"
+   ],
+   "themes": [],
+   "stance": {
+    "GDYN": {
+     "stance": "bullish",
+     "type": "pattern",
+     "confidence": "high",
+     "reason": "post-earnings-gap bull flag firming 12.46-14.14, #10 on IBD 50, relative strength in weak market"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 6752
+   }
+  },
+  {
+   "id": "2125295697511805165",
+   "url": "https://x.com/traderstewie/status/2125295697511805165",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-24T18:29:15Z",
+   "created_at_ct": "2026-11-24T12:29:15-06:00",
+   "text": "Notice how many discount stores are printing NEW 52 WEEK HIGHS today \n\n$TGT\n$COST\n$DLTR\n$KSS https://t.co/mSyMcuXxSE",
+   "tickers": [
+    "COST",
+    "DLTR",
+    "KSS",
+    "TGT"
+   ],
+   "themes": [],
+   "stance": {
+    "TGT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "new 52-week high today, discount stores leading"
+    },
+    "COST": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "new 52-week high today, discount stores leading"
+    },
+    "DLTR": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "new 52-week high today, discount stores leading"
+    },
+    "KSS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "new 52-week high today, discount stores leading"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 1,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 9495
+   }
+  },
+  {
+   "id": "2125291354641338501",
+   "url": "https://x.com/ohiain/status/2125291354641338501",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-24T18:11:59Z",
+   "created_at_ct": "2026-11-24T12:11:59-06:00",
+   "text": "Using $MCD as an example of how I find tight entries in liquid RS leaders.\n\nA constructive PB into a pivot I can risk against + improving PA.\n\nIn this case, an intraday 9EMA reclaim off my 65min launchpad setup.\n\nstrength 1st, tightness 2nd, then trade the right side of the V. https://t.co/WvOSI69aUY",
+   "tickers": [
+    "MCD",
+    "V"
+   ],
+   "themes": [],
+   "stance": {
+    "MCD": {
+     "stance": "bullish",
+     "type": "setup",
+     "confidence": "medium",
+     "reason": "constructive pullback into pivot, intraday 9EMA reclaim off 65-min launchpad, RS leader"
+    },
+    "V": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 15,
+    "impressions": 3080
+   }
+  }
+ ]
+}

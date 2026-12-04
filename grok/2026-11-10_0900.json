@@ -1,0 +1,261 @@
+{
+ "scan_at_utc": "2026-11-10T15:00:00Z",
+ "scan_at_ct": "2026-11-10T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-10T14:00:00Z",
+  "until_utc": "2026-11-10T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2120168684320919971",
+   "url": "https://x.com/3PeaksTrading/status/2120168684320919971",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T14:56:19Z",
+   "created_at_ct": "2026-11-10T08:56:19-06:00",
+   "text": "$SPCX above Mondays highs.. buyers came in quickly folks.. Nazzy gonna lead higher with $QQQ now 7 pts off lows",
+   "tickers": [
+    "QQQ",
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "above Monday highs"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "7 pts off lows, Nasdaq leading"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3684
+   }
+  },
+  {
+   "id": "2120166549659209741",
+   "url": "https://x.com/3PeaksTrading/status/2120166549659209741",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T14:47:50Z",
+   "created_at_ct": "2026-11-10T08:47:50-06:00",
+   "text": "$AMD highs back at 520 is quite telling for Semi's..",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4010
+   }
+  },
+  {
+   "id": "2120166288471253035",
+   "url": "https://x.com/kpak82/status/2120166288471253035",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T14:46:48Z",
+   "created_at_ct": "2026-11-10T08:46:48-06:00",
+   "text": "$NVDA -4%\nThis is why you follow rules and not try to catch knives.\nDo go long after major support is breached\nDo not go long until supports are reclaimed.\nDo not go long or enter a trade unless there is a strong setup.\nWhy? because when you break rules, it could get painful.\nWe https://t.co/R0bF9a1k9v https://t.co/rFOEX8hOms",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "major support breached; don't go long until reclaimed"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 67,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 11689
+   }
+  },
+  {
+   "id": "2120165774602178656",
+   "url": "https://x.com/DrewsCapital/status/2120165774602178656",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-10T14:44:46Z",
+   "created_at_ct": "2026-11-10T08:44:46-06:00",
+   "text": "$SKM working higher with Anthropic setting its IPO range",
+   "tickers": [
+    "SKM"
+   ],
+   "themes": [],
+   "stance": {
+    "SKM": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "Anthropic setting IPO range (stake owner)"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 716
+   }
+  },
+  {
+   "id": "2120163832194814286",
+   "url": "https://x.com/SunriseTrader/status/2120163832194814286",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-10T14:37:02Z",
+   "created_at_ct": "2026-11-10T08:37:02-06:00",
+   "text": "$AMD pull back in premarket and now green. (new position)",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3856
+   }
+  },
+  {
+   "id": "2120163072526762134",
+   "url": "https://x.com/3PeaksTrading/status/2120163072526762134",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T14:34:01Z",
+   "created_at_ct": "2026-11-10T08:34:01-06:00",
+   "text": "$AMZN turns green quickly, showing rel strength again",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 19,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3841
+   }
+  },
+  {
+   "id": "2120158234375843913",
+   "url": "https://x.com/kpak82/status/2120158234375843913",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-10T14:14:48Z",
+   "created_at_ct": "2026-11-10T08:14:48-06:00",
+   "text": "$DXY continues to charge up for a potential big boner soon.",
+   "tickers": [
+    "DXY"
+   ],
+   "themes": [],
+   "stance": {
+    "DXY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 22184
+   }
+  }
+ ]
+}

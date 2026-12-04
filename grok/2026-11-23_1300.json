@@ -1,0 +1,133 @@
+{
+ "scan_at_utc": "2026-11-23T19:00:00Z",
+ "scan_at_ct": "2026-11-23T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-23T18:00:00Z",
+  "until_utc": "2026-11-23T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2124937613098557764",
+   "url": "https://x.com/3PeaksTrading/status/2124937613098557764",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T18:46:21Z",
+   "created_at_ct": "2026-11-23T12:46:21-06:00",
+   "text": "$NVDA anchored VWAP from the highs comes in at 178.30 currently. Would likely be the target on this move up if can sustain. \n\nAlso lines up with on eyear point of control on the volume profile.\n\nhttps://t.co/WfSwKtjaqF",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "target",
+     "confidence": "low",
+     "reason": "anchored VWAP from highs at $178.30 as upside target if move holds, lines up with 1-year volume point of control"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3258
+   }
+  },
+  {
+   "id": "2124927975170945380",
+   "url": "https://x.com/3PeaksTrading/status/2124927975170945380",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T18:08:03Z",
+   "created_at_ct": "2026-11-23T12:08:03-06:00",
+   "text": "$ANT buyers also for 1300 July $115 calls at $11.99 today for $1.56M.. \n\nIn addition to opening sellers of Jan $90 short puts earlier as a bull signal near 85 lows I shared with X subs.",
+   "tickers": [
+    "ANT",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "1,300 July $115 calls bought ($1.56M) plus opening Jan $90 put sales near $85 lows"
+    },
+    "X": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 2114
+   }
+  },
+  {
+   "id": "2124926975131443674",
+   "url": "https://x.com/3PeaksTrading/status/2124926975131443674",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-23T18:04:04Z",
+   "created_at_ct": "2026-11-23T12:04:04-06:00",
+   "text": "Noted this huge long term bullish signal when $VIX hit 2nd standard deviation at 35 last Friday. \n\nJust crazy how many people were puking up stock into options expiration Friday. https://t.co/zEqVT5mUzi",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "VIX hit 2nd std dev at 35 Friday, read as long-term bullish signal for stocks"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2411
+   }
+  }
+ ]
+}

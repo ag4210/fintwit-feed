@@ -1,0 +1,268 @@
+{
+ "scan_at_utc": "2026-11-09T18:00:00Z",
+ "scan_at_ct": "2026-11-09T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-09T17:00:00Z",
+  "until_utc": "2026-11-09T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2119852520071987710",
+   "url": "https://x.com/SRxTrades/status/2119852520071987710",
+   "handle": "SRxTrades",
+   "name": "SRxTrades",
+   "created_at": "2026-11-09T18:00:00Z",
+   "created_at_ct": "2026-11-09T12:00:00-06:00",
+   "text": "It was very clear the market was, specifically some individual stocks were getting overextended to the downside...\n\nInstead of trying to catch the exact bottom \n\nI like to sell puts:\n\n-Premium is elevated with higher $VIX\n-Time decay is on your side\n\nWhen the market bounces and https://t.co/cJOs4WOaBV",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "sells puts when VIX elevated"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 143,
+    "reposts": 5,
+    "replies": 14,
+    "quotes": 2,
+    "bookmarks": 32,
+    "impressions": 26964
+   }
+  },
+  {
+   "id": "2119850773807026667",
+   "url": "https://x.com/SunriseTrader/status/2119850773807026667",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-09T17:53:04Z",
+   "created_at_ct": "2026-11-09T11:53:04-06:00",
+   "text": "$QQQ watching 680 and 683 top side. 675-676  then 662 bottom side of the tight range",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4914
+   }
+  },
+  {
+   "id": "2119850548950155438",
+   "url": "https://x.com/kpak82/status/2119850548950155438",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-09T17:52:10Z",
+   "created_at_ct": "2026-11-09T11:52:10-06:00",
+   "text": "$SPCX has now bounced +19% from the lows 2 days ago.\nSo you technically 19% late if you are entering long right now into resistance.",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "bounced 19% into resistance; late to chase"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 38,
+    "reposts": 3,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 10101
+   }
+  },
+  {
+   "id": "2119846953936879644",
+   "url": "https://x.com/3PeaksTrading/status/2119846953936879644",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T17:37:53Z",
+   "created_at_ct": "2026-11-09T11:37:53-06:00",
+   "text": "$SPX hitting that big 7550 gamma bar now.. what a ripper. Would expect to stall here now into rest of day to consolidate",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 4472
+   }
+  },
+  {
+   "id": "2119845655271317984",
+   "url": "https://x.com/3PeaksTrading/status/2119845655271317984",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T17:32:43Z",
+   "created_at_ct": "2026-11-09T11:32:43-06:00",
+   "text": "$SOXX semiconductor-sector standout with put sellers today.. \n\nApproximately $5.4M in put premium appeared across two expirations. \n\nThe March $130 puts alone attracted $4.76M with 100% bid-side execution, while the December $140 puts provide more immediate directional exposure.",
+   "tickers": [
+    "SOXX"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "SOXX": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "~$5.4M put premium sold incl. March 130 puts"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5053
+   }
+  },
+  {
+   "id": "2119842549255098597",
+   "url": "https://x.com/OptionsHawk/status/2119842549255098597",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-09T17:20:23Z",
+   "created_at_ct": "2026-11-09T11:20:23-06:00",
+   "text": "Communications $XLC buyer 4500 January 110/120/130 call fly",
+   "tickers": [
+    "XLC"
+   ],
+   "themes": [],
+   "stance": {
+    "XLC": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "4,500 Jan 110/120/130 call fly"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 7018
+   }
+  },
+  {
+   "id": "2119841457133760546",
+   "url": "https://x.com/3PeaksTrading/status/2119841457133760546",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-09T17:16:02Z",
+   "created_at_ct": "2026-11-09T11:16:02-06:00",
+   "text": "Amazing they pushed $SPCX down to 120 for a hour last Thursday.. now quickly back over 140.. might be last time its under that IPO price if markets have bottomed out",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "reclaimed 140 after flush to 120; may be last time under IPO price"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 4718
+   }
+  }
+ ]
+}

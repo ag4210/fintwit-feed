@@ -1,0 +1,165 @@
+{
+ "scan_at_utc": "2026-11-24T21:30:00Z",
+ "scan_at_ct": "2026-11-24T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-24T21:00:00Z",
+  "until_utc": "2026-11-24T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2125339619931955690",
+   "url": "https://x.com/kpak82/status/2125339619931955690",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T21:23:46Z",
+   "created_at_ct": "2026-11-24T15:23:46-06:00",
+   "text": "$VIX was up +22% at the highs today so pretty big turnaround. https://t.co/iG7ijcYwkL",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX reversed from +22% intraday, observation only"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 59,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 9728
+   }
+  },
+  {
+   "id": "2125339277299212394",
+   "url": "https://x.com/kpak82/status/2125339277299212394",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T21:22:25Z",
+   "created_at_ct": "2026-11-24T15:22:25-06:00",
+   "text": "Interesting. $VIX closed red. Held green all day until 15 minutes before market close.",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "VIX closed red late in the day, observation only"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 135,
+    "reposts": 0,
+    "replies": 10,
+    "quotes": 3,
+    "bookmarks": 6,
+    "impressions": 27648
+   }
+  },
+  {
+   "id": "2125337159301505099",
+   "url": "https://x.com/3PeaksTrading/status/2125337159301505099",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-24T21:14:00Z",
+   "created_at_ct": "2026-11-24T15:14:00-06:00",
+   "text": "$DELL earnings strong but stock pop to 310 rejected so far. These AI names continue to get sold.\n\nDell beats by $2.83, beats on revs; guides Q4 EPS above consensus, revs above consensus\n\nBoard approved repurchase of an additional $25.0 bln of shares",
+   "tickers": [
+    "DELL"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "DELL": {
+     "stance": "bearish",
+     "type": "earnings",
+     "confidence": "low",
+     "reason": "beat and raised plus $25B buyback but pop to $310 rejected; AI names keep getting sold"
+    },
+    "THEME_AI": {
+     "stance": "bullish",
+     "type": "earnings",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5864
+   }
+  },
+  {
+   "id": "2125335652866908179",
+   "url": "https://x.com/kpak82/status/2125335652866908179",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-24T21:08:01Z",
+   "created_at_ct": "2026-11-24T15:08:01-06:00",
+   "text": "$AAPL highest daily close all time 😂\nChopping sideways in box range for 1 month https://t.co/u25SfR4KnL",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "record daily close but chopping sideways in a 1-month box, no directional call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 54,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 8834
+   }
+  }
+ ]
+}

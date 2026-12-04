@@ -1,0 +1,783 @@
+{
+ "scan_at_utc": "2026-12-04T18:00:00Z",
+ "scan_at_ct": "2026-12-04T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-04T17:00:00Z",
+  "until_utc": "2026-12-04T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 23,
+ "posts": [
+  {
+   "id": "2128912169152684265",
+   "url": "https://x.com/3PeaksTrading/status/2128912169152684265",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T17:59:49Z",
+   "created_at_ct": "2026-12-04T11:59:49-06:00",
+   "text": "Under 7300 gets slippery if get that down move into close today as not much gamma support til 7250..",
+   "tickers": [
+    "SPX"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "under 7300 gets slippery; little gamma support until 7250"
+    },
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1469
+   }
+  },
+  {
+   "id": "2128911828134879250",
+   "url": "https://x.com/3PeaksTrading/status/2128911828134879250",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T17:58:27Z",
+   "created_at_ct": "2026-12-04T11:58:27-06:00",
+   "text": "@KhalidHeba1 you must not have a margin account with your broker then",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 128
+   }
+  },
+  {
+   "id": "2128911551449161785",
+   "url": "https://x.com/3PeaksTrading/status/2128911551449161785",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T17:57:21Z",
+   "created_at_ct": "2026-12-04T11:57:21-06:00",
+   "text": "@traderloco123 because they own alot clearly",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 129
+   }
+  },
+  {
+   "id": "2128911497330040861",
+   "url": "https://x.com/3PeaksTrading/status/2128911497330040861",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T17:57:08Z",
+   "created_at_ct": "2026-12-04T11:57:08-06:00",
+   "text": "The comical thing about todays market is the equal weight RSP is green still along with IWM small caps. \n\nAnd its really just the first down day for SPY in past week and unchanged for the weekly candle printing a doji. Healthy digestion week perhaps while sentiment stays",
+   "tickers": [
+    "IWM",
+    "RSP",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "breadth",
+     "confidence": "medium",
+     "reason": "first down day in a week, weekly doji; equal-weight RSP and IWM still green = healthy digestion"
+    },
+    "RSP": {
+     "stance": "bullish",
+     "type": "breadth",
+     "confidence": "low",
+     "reason": "equal weight still green on an SPX down day"
+    },
+    "IWM": {
+     "stance": "bullish",
+     "type": "breadth",
+     "confidence": "low",
+     "reason": "small caps still green on an SPX down day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 2697
+   }
+  },
+  {
+   "id": "2128911413750145382",
+   "url": "https://x.com/SunriseTrader/status/2128911413750145382",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T17:56:48Z",
+   "created_at_ct": "2026-12-04T11:56:48-06:00",
+   "text": "$ADBE all out no green to red stop hit.  Made 19c a share.  I won't risk an ER hold.",
+   "tickers": [
+    "ADBE"
+   ],
+   "themes": [],
+   "stance": {
+    "ADBE": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "all out, stop hit, won't hold through earnings"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 1909
+   }
+  },
+  {
+   "id": "2128909696828641775",
+   "url": "https://x.com/ChartsJavi/status/2128909696828641775",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-12-04T17:49:59Z",
+   "created_at_ct": "2026-12-04T11:49:59-06:00",
+   "text": "$FLYW https://t.co/U5SoIJhYrD https://t.co/ZE0VMgXXUu",
+   "tickers": [
+    "FLYW"
+   ],
+   "themes": [],
+   "stance": {
+    "FLYW": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "pushing to new highs above the late-Nov flag, riding the 9/21 EMAs (chart update)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2452
+   }
+  },
+  {
+   "id": "2128909597318459660",
+   "url": "https://x.com/ChartsJavi/status/2128909597318459660",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-12-04T17:49:35Z",
+   "created_at_ct": "2026-12-04T11:49:35-06:00",
+   "text": "$ETON https://t.co/Ff8zojfrmr https://t.co/KB5Z4Gm2sE",
+   "tickers": [
+    "ETON"
+   ],
+   "themes": [],
+   "stance": {
+    "ETON": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "breaking out over the 68-69 resistance zone to new highs (chart update)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 12,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2373
+   }
+  },
+  {
+   "id": "2128909413595619776",
+   "url": "https://x.com/ChartsJavi/status/2128909413595619776",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-12-04T17:48:52Z",
+   "created_at_ct": "2026-12-04T11:48:52-06:00",
+   "text": "$S https://t.co/m65np5PgaV https://t.co/tpM49RjU3q",
+   "tickers": [
+    "S"
+   ],
+   "themes": [],
+   "stance": {
+    "S": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "earnings gap +16.5% to ~31 clears the downtrend line from the Oct highs on volume (chart update)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2302
+   }
+  },
+  {
+   "id": "2128909330527232292",
+   "url": "https://x.com/ChartsJavi/status/2128909330527232292",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-12-04T17:48:32Z",
+   "created_at_ct": "2026-12-04T11:48:32-06:00",
+   "text": "$DOCU https://t.co/d1FPFhbvep https://t.co/a5mBuHO0fq",
+   "tickers": [
+    "DOCU"
+   ],
+   "themes": [],
+   "stance": {
+    "DOCU": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "earnings gap +16% above the Oct-Nov descending trendline on volume (chart update)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 8,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2304
+   }
+  },
+  {
+   "id": "2128908844117946536",
+   "url": "https://x.com/kpak82/status/2128908844117946536",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T17:46:36Z",
+   "created_at_ct": "2026-12-04T11:46:36-06:00",
+   "text": "You can troll or think that Im being arrogant when I have conviction and post my thoughts before the moves happen,\nOr you can decide I might offer something that you can learn and improve on for yourselves.\n\nEverything I post isn't just fart out of my ass. It's based off elements",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3954
+   }
+  },
+  {
+   "id": "2128907493338464694",
+   "url": "https://x.com/traderstewie/status/2128907493338464694",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-12-04T17:41:14Z",
+   "created_at_ct": "2026-12-04T11:41:14-06:00",
+   "text": "@Thrackx Awesome brother. Thanks for taking the time to upload this info!",
+   "tickers": [
+    "MSTR"
+   ],
+   "themes": [],
+   "stance": {
+    "MSTR": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 492
+   }
+  },
+  {
+   "id": "2128906694994379062",
+   "url": "https://x.com/kpak82/status/2128906694994379062",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T17:38:03Z",
+   "created_at_ct": "2026-12-04T11:38:03-06:00",
+   "text": "$ANT rallied 10% from the lows today. \nSo who does this suck for. Who does it hurt?\nBoth bulls and bears.\nBulls if you are holding into next week. (Dont know why? you'll find out)\nBears if you shorted the lows (already fked for the day).",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "rallied 10% off the lows; warns holders into next week without saying why"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4555
+   }
+  },
+  {
+   "id": "2128906247244259832",
+   "url": "https://x.com/3PeaksTrading/status/2128906247244259832",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T17:36:17Z",
+   "created_at_ct": "2026-12-04T11:36:17-06:00",
+   "text": "Not the most ideal fade off that bounce to 733 SPY there and VIX climbing back up.. points to that churn potential into close but breadth weakening would be the risk under 730",
+   "tickers": [
+    "SPY",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "faded off the 733 bounce with VIX rising; churn into close, breadth risk under 730"
+    },
+    "VIX": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3033
+   }
+  },
+  {
+   "id": "2128905724377849990",
+   "url": "https://x.com/kpak82/status/2128905724377849990",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T17:34:12Z",
+   "created_at_ct": "2026-12-04T11:34:12-06:00",
+   "text": "It's not how much you win but how much you lose (and how frequent) that will determine your chances of surviving in the market.\n\nThe less you trade, the lower your chances of fking up.\nGoal is to fk up less.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 48,
+    "reposts": 3,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 4805
+   }
+  },
+  {
+   "id": "2128904888335606109",
+   "url": "https://x.com/kpak82/status/2128904888335606109",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T17:30:53Z",
+   "created_at_ct": "2026-12-04T11:30:53-06:00",
+   "text": "$AMZN https://t.co/82NYGOJFhy https://t.co/QiaJ1nAMTx",
+   "tickers": [
+    "AMZN"
+   ],
+   "themes": [],
+   "stance": {
+    "AMZN": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "failed new-high breakout, back at key support (\"sitting duck\", quoted)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3951
+   }
+  },
+  {
+   "id": "2128904600090489027",
+   "url": "https://x.com/kpak82/status/2128904600090489027",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T17:29:44Z",
+   "created_at_ct": "2026-12-04T11:29:44-06:00",
+   "text": "$MSFT (daily) bleeding down since major breakdown on Tuesday. https://t.co/MZWOtukAuG https://t.co/xPgcFvUlrv",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "bleeding lower since Tuesday's major daily breakdown"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3982
+   }
+  },
+  {
+   "id": "2128903263898767404",
+   "url": "https://x.com/SunriseTrader/status/2128903263898767404",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T17:24:25Z",
+   "created_at_ct": "2026-12-04T11:24:25-06:00",
+   "text": "$MDT back test to 100ma daily. It put in a potential reversal  with a gap up today.  First on my radar is a hold over 93.68 then 94.56 hold.  50ma and 10ema daily.  HT @rageside24  for the putting the name on my radar.  #teamwork https://t.co/3UTtu7gRnJ",
+   "tickers": [
+    "MDT"
+   ],
+   "themes": [],
+   "stance": {
+    "MDT": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "back-test of the daily 100MA with a gap-up reversal; watching holds over 93.68 then 94.56"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2324
+   }
+  },
+  {
+   "id": "2128903263424532562",
+   "url": "https://x.com/kpak82/status/2128903263424532562",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T17:24:25Z",
+   "created_at_ct": "2026-12-04T11:24:25-06:00",
+   "text": "$SPCX fk around with Gandalf. You find out 🧙‍♂️ https://t.co/q9YgvKKmRu https://t.co/NUUaHko7v5",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "rejected again at his \"Gandalf\" resistance level"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3930
+   }
+  },
+  {
+   "id": "2128902642424287530",
+   "url": "https://x.com/kpak82/status/2128902642424287530",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T17:21:57Z",
+   "created_at_ct": "2026-12-04T11:21:57-06:00",
+   "text": "$SPCX To my new followers not familiar with Gandalf. Use the search function for the previous times I mentioned his presence. https://t.co/dSeoV4QiL2",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "points new followers to the \"Gandalf\" resistance level"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3673
+   }
+  },
+  {
+   "id": "2128900936819233204",
+   "url": "https://x.com/3PeaksTrading/status/2128900936819233204",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T17:15:11Z",
+   "created_at_ct": "2026-12-04T11:15:11-06:00",
+   "text": "@KhalidHeba1 Ties up very little BP actually but can also fly it off with a cheap wing",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 294
+   }
+  },
+  {
+   "id": "2128900889188687877",
+   "url": "https://x.com/kpak82/status/2128900889188687877",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T17:14:59Z",
+   "created_at_ct": "2026-12-04T11:14:59-06:00",
+   "text": "$META massive push higher today but lost most of the gains.\nRejected at major resistance zone at the highs where we rejected on Wednesday.",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "big push higher rejected at the same resistance zone at the highs as Wednesday; gave back most gains"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4099
+   }
+  },
+  {
+   "id": "2128899347790360976",
+   "url": "https://x.com/3PeaksTrading/status/2128899347790360976",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T17:08:52Z",
+   "created_at_ct": "2026-12-04T11:08:52-06:00",
+   "text": "That decent gamma node at SPX 7350 going to be hard to just get above today so maybe looking like more of a churn rest of day now that back in opening range",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "7350 gamma node hard to clear; expects churn in the opening range"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "7350 gamma node hard to clear; expects churn in the opening range"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3320
+   }
+  },
+  {
+   "id": "2128897569845858408",
+   "url": "https://x.com/SunriseTrader/status/2128897569845858408",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T17:01:48Z",
+   "created_at_ct": "2026-12-04T11:01:48-06:00",
+   "text": "@MadisonAlworth  Congrats on your announcement.  Keep up the great reporting.  Traders like the info you provide on Varney and Co.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2388
+   }
+  }
+ ]
+}

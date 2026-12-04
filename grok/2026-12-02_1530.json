@@ -1,0 +1,427 @@
+{
+ "scan_at_utc": "2026-12-02T21:30:00Z",
+ "scan_at_ct": "2026-12-02T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-12-02T21:00:00Z",
+  "until_utc": "2026-12-02T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 13,
+ "posts": [
+  {
+   "id": "2128239763316736299",
+   "url": "https://x.com/kpak82/status/2128239763316736299",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-02T21:27:55Z",
+   "created_at_ct": "2026-12-02T15:27:55-06:00",
+   "text": "😂he definitely pumped up backstage.\nI'll trust a fit CEO over a fat one any day of the week. https://t.co/OCAB2OQ1od",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6653
+   }
+  },
+  {
+   "id": "2128239591744589850",
+   "url": "https://x.com/kpak82/status/2128239591744589850",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-02T21:27:14Z",
+   "created_at_ct": "2026-12-02T15:27:14-06:00",
+   "text": "😂he definitely pumped up backstage.\nI'll trust a fit CEO over a fat on any day of the week. https://t.co/OCAB2OQ1od",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3595
+   }
+  },
+  {
+   "id": "2128238582850847114",
+   "url": "https://x.com/SunriseTrader/status/2128238582850847114",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-02T21:23:13Z",
+   "created_at_ct": "2026-12-02T15:23:13-06:00",
+   "text": "Leave with this --&gt; You are where you need to be. Breathe in the moment and keep believing.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5283
+   }
+  },
+  {
+   "id": "2128238115563454764",
+   "url": "https://x.com/SunriseTrader/status/2128238115563454764",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-02T21:21:22Z",
+   "created_at_ct": "2026-12-02T15:21:22-06:00",
+   "text": "Exercise time cya tomorrow.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5319
+   }
+  },
+  {
+   "id": "2128236173223247885",
+   "url": "https://x.com/3PeaksTrading/status/2128236173223247885",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T21:13:39Z",
+   "created_at_ct": "2026-12-02T15:13:39-06:00",
+   "text": "100% https://t.co/yJohr48PLx",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 21,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 5241
+   }
+  },
+  {
+   "id": "2128235472573128792",
+   "url": "https://x.com/OptionsHawk/status/2128235472573128792",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T21:10:52Z",
+   "created_at_ct": "2026-12-02T15:10:52-06:00",
+   "text": "$NTSK wildly strong trend, beats again https://t.co/GZHuLzb3FZ",
+   "tickers": [
+    "NTSK"
+   ],
+   "themes": [],
+   "stance": {
+    "NTSK": {
+     "stance": "bullish",
+     "type": "fundamental",
+     "confidence": "medium",
+     "reason": "wildly strong trend and beat again"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5929
+   }
+  },
+  {
+   "id": "2128235475198730470",
+   "url": "https://x.com/alphatrends/status/2128235475198730470",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-02T21:10:52Z",
+   "created_at_ct": "2026-12-02T15:10:52-06:00",
+   "text": "@MalibuInvest I don't do requests :)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 484
+   }
+  },
+  {
+   "id": "2128234927544234005",
+   "url": "https://x.com/3PeaksTrading/status/2128234927544234005",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-02T21:08:42Z",
+   "created_at_ct": "2026-12-02T15:08:42-06:00",
+   "text": "$SNOW large beat on revenues ..stock into 325 level and fade so far at that VPOC \n\nRevenue: $1.74 bln vs. $1.65 bln consensus",
+   "tickers": [
+    "SNOW"
+   ],
+   "themes": [],
+   "stance": {
+    "SNOW": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "medium",
+     "reason": "big revenue beat but faded at the 325 VPOC"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3908
+   }
+  },
+  {
+   "id": "2128234653051949517",
+   "url": "https://x.com/ohiain/status/2128234653051949517",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T21:07:36Z",
+   "created_at_ct": "2026-12-02T15:07:36-06:00",
+   "text": "Patience has paid off tremendously these last 6 weeks, but watching cyber names rip while being weeks early to the rotation… eh, whateva!\n\nsuch is the life of a trader. Just know when they get tight again, I’ll be swimming in dough to deploy.\n\nI’ve grown so much these last 3",
+   "tickers": [],
+   "themes": [
+    "THEME_CYBER"
+   ],
+   "stance": {
+    "THEME_CYBER": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 117,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 11473
+   }
+  },
+  {
+   "id": "2128233412104528191",
+   "url": "https://x.com/3PeaksTrading/status/2128233412104528191",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-02T21:02:40Z",
+   "created_at_ct": "2026-12-02T15:02:40-06:00",
+   "text": "$CRM strong quarter but weakkkk guidance.. stock whacked so far but already bouncing off that 165 low",
+   "tickers": [
+    "CRM"
+   ],
+   "themes": [],
+   "stance": {
+    "CRM": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "medium",
+     "reason": "strong quarter but weak guidance; bouncing off the 165 low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4127
+   }
+  },
+  {
+   "id": "2128233242465820703",
+   "url": "https://x.com/alphatrends/status/2128233242465820703",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-02T21:02:00Z",
+   "created_at_ct": "2026-12-02T15:02:00-06:00",
+   "text": "Full moon https://t.co/ZAy5MGJXUD",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 146,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 16319
+   }
+  },
+  {
+   "id": "2128233042418573687",
+   "url": "https://x.com/3PeaksTrading/status/2128233042418573687",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T21:01:12Z",
+   "created_at_ct": "2026-12-02T15:01:12-06:00",
+   "text": "Great work! That 7400-05 zone felt like was going to be hard to unpin today https://t.co/kxkGqjz9aE",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 9,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3962
+   }
+  },
+  {
+   "id": "2128232900290134317",
+   "url": "https://x.com/kpak82/status/2128232900290134317",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-02T21:00:38Z",
+   "created_at_ct": "2026-12-02T15:00:38-06:00",
+   "text": "2 new positions atm. I feel very confident that both will be in profit in 5-7 days.\nWont trade scared just b/c Im on a 2 month win streak.\nI came into December with goal of entering 2 strong setups.\nIf both trades fail, I will make sure to wait patiently for the 3rd one.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 104,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 14941
+   }
+  }
+ ]
+}

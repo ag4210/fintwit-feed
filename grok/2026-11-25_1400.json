@@ -1,0 +1,739 @@
+{
+ "scan_at_utc": "2026-11-25T20:00:00Z",
+ "scan_at_ct": "2026-11-25T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-25T19:00:00Z",
+  "until_utc": "2026-11-25T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 23,
+ "posts": [
+  {
+   "id": "2125680470059037063",
+   "url": "https://x.com/3PeaksTrading/status/2125680470059037063",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-25T19:58:11Z",
+   "created_at_ct": "2026-11-25T13:58:11-06:00",
+   "text": "$XLK Tech sector buyer of 5000 Dec 2027 $200 calls at $7 for over $3.6M\n\nHeld 150 support twice now https://t.co/IGO6KOwYkq",
+   "tickers": [
+    "XLK"
+   ],
+   "themes": [],
+   "stance": {
+    "XLK": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "5,000 Dec-2027 $200 calls bought at $7 for $3.6M; held ~150 support twice"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2723
+   }
+  },
+  {
+   "id": "2125679434326036855",
+   "url": "https://x.com/traderstewie/status/2125679434326036855",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-25T19:54:05Z",
+   "created_at_ct": "2026-11-25T13:54:05-06:00",
+   "text": "'How To Scan For New Setups'\n\nI get this question probably more than any other. \n\nHere's an AoT educational post which includes an instructional video i made several years ago explaining how I scan for new leading stocks!\n\nhttps://t.co/VUcH772iYX",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 214,
+    "reposts": 30,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 361,
+    "impressions": 40383
+   }
+  },
+  {
+   "id": "2125679352302194940",
+   "url": "https://x.com/3PeaksTrading/status/2125679352302194940",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T19:53:45Z",
+   "created_at_ct": "2026-11-25T13:53:45-06:00",
+   "text": "7200 SPX short calls starting to close out so could just blow through this into the close lol https://t.co/MEjroPEIEx",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 39,
+    "reposts": 3,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 5964
+   }
+  },
+  {
+   "id": "2125677565159579650",
+   "url": "https://x.com/3PeaksTrading/status/2125677565159579650",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T19:46:39Z",
+   "created_at_ct": "2026-11-25T13:46:39-06:00",
+   "text": "@philsy13 hmm I think you mean just lowering the far OTM wing strike? so its converted to broken wing fly?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 239
+   }
+  },
+  {
+   "id": "2125674919229067361",
+   "url": "https://x.com/3PeaksTrading/status/2125674919229067361",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T19:36:08Z",
+   "created_at_ct": "2026-11-25T13:36:08-06:00",
+   "text": "SPX 7200 gamma target marking the high so far at 7199.. what a ripper https://t.co/A1p0ofnB2T",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 22,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 4722
+   }
+  },
+  {
+   "id": "2125674825830277264",
+   "url": "https://x.com/kpak82/status/2125674825830277264",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-25T19:35:46Z",
+   "created_at_ct": "2026-11-25T13:35:46-06:00",
+   "text": "This comment got the most likes this morning. \nI was focused on updating members so I didnt post about the significance of this,\nBut I always notice that the trolls come out when market is emotionally charged at extremes.\nExtreme fear (bottoms) and extreme greed (top) reversal points.\nThe easiest path is to just give up and go in the direction the market is moving.\nJust clowning around and say the world is over is easier than figuring out a way to live.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 54,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 9757
+   }
+  },
+  {
+   "id": "2125673977125429499",
+   "url": "https://x.com/traderstewie/status/2125673977125429499",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-25T19:32:23Z",
+   "created_at_ct": "2026-11-25T13:32:23-06:00",
+   "text": "@AugustinoRadi Not a good leading name",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 837
+   }
+  },
+  {
+   "id": "2125673084216635753",
+   "url": "https://x.com/kpak82/status/2125673084216635753",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-25T19:28:51Z",
+   "created_at_ct": "2026-11-25T13:28:51-06:00",
+   "text": "🙏 https://t.co/Hev8KaEzPZ",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 7224
+   }
+  },
+  {
+   "id": "2125672791420874816",
+   "url": "https://x.com/kpak82/status/2125672791420874816",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-25T19:27:41Z",
+   "created_at_ct": "2026-11-25T13:27:41-06:00",
+   "text": "👨‍🌾Ok everyone, I caught bottom long last Friday after riding puts all the way down. (yes, I was very loud about the bottom).\nAnd caught the next dip today.\nIf you are new, I specialize in reversal trading. Thank you. https://t.co/LQZrvSReBF",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 149,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 10220
+   }
+  },
+  {
+   "id": "2125671918854455502",
+   "url": "https://x.com/ohiain/status/2125671918854455502",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T19:24:13Z",
+   "created_at_ct": "2026-11-25T13:24:13-06:00",
+   "text": "It's been quiet for a reason... the patience is about to pay off.\n\nthe hunter is getting restless. slowly, then all at once!\n\nHappy Thanksgiving, friends &amp; family. https://t.co/X9QPeckkKw",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 100,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 11329
+   }
+  },
+  {
+   "id": "2125671448660660572",
+   "url": "https://x.com/3PeaksTrading/status/2125671448660660572",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T19:22:21Z",
+   "created_at_ct": "2026-11-25T13:22:21-06:00",
+   "text": "We might get a green Thanksgiving Eve after all lol..\n\nAmazing.. seasonality for the win",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 42,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4733
+   }
+  },
+  {
+   "id": "2125670195888881696",
+   "url": "https://x.com/OptionsHawk/status/2125670195888881696",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-11-25T19:17:22Z",
+   "created_at_ct": "2026-11-25T13:17:22-06:00",
+   "text": "Bowled my best game and barely beat my 8 year old 😂 https://t.co/rhg3GvaEx6",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 7546
+   }
+  },
+  {
+   "id": "2125669826672640028",
+   "url": "https://x.com/ohiain/status/2125669826672640028",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-25T19:15:54Z",
+   "created_at_ct": "2026-11-25T13:15:54-06:00",
+   "text": "@OhMyOhMar I'm a huge fan of $NTSK.",
+   "tickers": [
+    "NTSK"
+   ],
+   "themes": [],
+   "stance": {
+    "NTSK": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "\"huge fan\", no reason given"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 714
+   }
+  },
+  {
+   "id": "2125669359876260043",
+   "url": "https://x.com/ohiain/status/2125669359876260043",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-25T19:14:03Z",
+   "created_at_ct": "2026-11-25T13:14:03-06:00",
+   "text": "@Remzztrades Every time we agree on an idea, it goes much higher...\n\nI'm a big fan of $NTSK! goodluck, my friend.\n\nhttps://t.co/wMEykxwX1r",
+   "tickers": [
+    "NTSK"
+   ],
+   "themes": [],
+   "stance": {
+    "NTSK": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "\"big fan\", no levels or reason"
+    }
+   },
+   "is_reply": true,
+   "is_quote": true,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 643
+   }
+  },
+  {
+   "id": "2125669005667045608",
+   "url": "https://x.com/ChartsJavi/status/2125669005667045608",
+   "handle": "ChartsJavi",
+   "name": "JaviCharts 🤘",
+   "created_at": "2026-11-25T19:12:38Z",
+   "created_at_ct": "2026-11-25T13:12:38-06:00",
+   "text": "@CrankyRicky Best wishes on your health Rick",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 373
+   }
+  },
+  {
+   "id": "2125668731670208724",
+   "url": "https://x.com/3PeaksTrading/status/2125668731670208724",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-25T19:11:33Z",
+   "created_at_ct": "2026-11-25T13:11:33-06:00",
+   "text": "so true, most people have no clue how powerful AI tools are, since they are just using AI as a fancier search engine. https://t.co/eOgl0uGvZW",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 30,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 15,
+    "impressions": 6746
+   }
+  },
+  {
+   "id": "2125668394523578515",
+   "url": "https://x.com/ohiain/status/2125668394523578515",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T19:10:12Z",
+   "created_at_ct": "2026-11-25T13:10:12-06:00",
+   "text": "@GAndersonTrades u 2, my friend! Enjoy the food &amp; fellowship:)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 333
+   }
+  },
+  {
+   "id": "2125667846378107353",
+   "url": "https://x.com/ohiain/status/2125667846378107353",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T19:08:02Z",
+   "created_at_ct": "2026-11-25T13:08:02-06:00",
+   "text": "@jjez417 absorption into thanksgiving.",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1072
+   }
+  },
+  {
+   "id": "2125667769954021734",
+   "url": "https://x.com/ohiain/status/2125667769954021734",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T19:07:44Z",
+   "created_at_ct": "2026-11-25T13:07:44-06:00",
+   "text": "@aciertrempe ... a breadth of fresh air, if you will.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1023
+   }
+  },
+  {
+   "id": "2125667675884196032",
+   "url": "https://x.com/ohiain/status/2125667675884196032",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T19:07:21Z",
+   "created_at_ct": "2026-11-25T13:07:21-06:00",
+   "text": "@Arne19288930 &amp; the day's not over!!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 838
+   }
+  },
+  {
+   "id": "2125667382572339335",
+   "url": "https://x.com/ohiain/status/2125667382572339335",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-25T19:06:11Z",
+   "created_at_ct": "2026-11-25T13:06:11-06:00",
+   "text": "@GAndersonTrades breadth of fresh air!! instead of opening into strength &amp; getting sold throughout the session, we opened into weakness, swept below the ~698 pivot + buyers have steadily absorbed the supply throughout the day.\n\n;) positive reaction from today's sessions!\n\nkeep killin' it, Gabe.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 975
+   }
+  },
+  {
+   "id": "2125666978677588326",
+   "url": "https://x.com/traderstewie/status/2125666978677588326",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-25T19:04:35Z",
+   "created_at_ct": "2026-11-25T13:04:35-06:00",
+   "text": "@Mtownsniper Recovering off deep oversold . Plenty of upside left imo",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 828
+   }
+  },
+  {
+   "id": "2125666659033550865",
+   "url": "https://x.com/kpak82/status/2125666659033550865",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-25T19:03:19Z",
+   "created_at_ct": "2026-11-25T13:03:19-06:00",
+   "text": "https://t.co/pUZ0vcM2xL https://t.co/HHozkIhAfH",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 6833
+   }
+  }
+ ]
+}

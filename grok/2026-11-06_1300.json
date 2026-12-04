@@ -1,0 +1,165 @@
+{
+ "scan_at_utc": "2026-11-06T19:00:00Z",
+ "scan_at_ct": "2026-11-06T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-06T18:00:00Z",
+  "until_utc": "2026-11-06T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2118778870962835669",
+   "url": "https://x.com/kpak82/status/2118778870962835669",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-06T18:53:42Z",
+   "created_at_ct": "2026-11-06T12:53:42-06:00",
+   "text": "$SPCX (daily) from the Sunday newsletter update. \nWanted to point out that the falling wedge breakout was likely going to happen but with a high chance of failure with continuation lower. https://t.co/jL1qkeHQKX",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "falling wedge breakout likely to fail with continuation lower"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 6,
+    "replies": 16,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 9418
+   }
+  },
+  {
+   "id": "2118778063626608747",
+   "url": "https://x.com/3PeaksTrading/status/2118778063626608747",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T18:50:30Z",
+   "created_at_ct": "2026-11-06T12:50:30-06:00",
+   "text": "$TSLA staying green and also sees call buyers active in Dec 11th $360 and Nov 27th $380 mostly offer side buys",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "call buyers Dec 11 360 and Nov 27 380 on offer"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 4,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 7413
+   }
+  },
+  {
+   "id": "2118777404504289785",
+   "url": "https://x.com/3PeaksTrading/status/2118777404504289785",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T18:47:52Z",
+   "created_at_ct": "2026-11-06T12:47:52-06:00",
+   "text": "$SPCX holding strong today.. and if that happens in one year sheesh, 130 gonna seem like a fire sale https://t.co/rJspUu6xke",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "130 will look like a fire sale in a year"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 39,
+    "reposts": 2,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 5946
+   }
+  },
+  {
+   "id": "2118777124765196401",
+   "url": "https://x.com/3PeaksTrading/status/2118777124765196401",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T18:46:46Z",
+   "created_at_ct": "2026-11-06T12:46:46-06:00",
+   "text": "$SKHY buyer of 11,000 February $130 calls today for $24M is standing out..\n\nAlso $TSM 3200 Feb 2027 $370 puts sold to open for $9.3M",
+   "tickers": [
+    "SKHY",
+    "TSM"
+   ],
+   "themes": [],
+   "stance": {
+    "SKHY": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "11,000 Feb 130 calls bought ($24M)"
+    },
+    "TSM": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "3,200 Feb-2027 370 puts sold to open ($9.3M)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 23,
+    "reposts": 3,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 6,
+    "impressions": 6576
+   }
+  }
+ ]
+}

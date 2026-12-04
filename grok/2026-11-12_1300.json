@@ -1,0 +1,305 @@
+{
+ "scan_at_utc": "2026-11-12T19:00:00Z",
+ "scan_at_ct": "2026-11-12T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-12T18:00:00Z",
+  "until_utc": "2026-11-12T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2120949622629916943",
+   "url": "https://x.com/OptionsHawk/status/2120949622629916943",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-12T18:39:30Z",
+   "created_at_ct": "2026-11-12T12:39:30-06:00",
+   "text": "I hate to be the bearer of bad news, but S&amp;P Equal Weight is less than 1% from a record closing high\n\n$RSP $QQQ $SPY\n\nQuad 1 https://t.co/8RG3JcX42v",
+   "tickers": [
+    "QQQ",
+    "RSP",
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "RSP": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "equal weight near record high"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "no directional call"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 0,
+    "replies": 8,
+    "quotes": 2,
+    "bookmarks": 0,
+    "impressions": 8419
+   }
+  },
+  {
+   "id": "2120948628760215681",
+   "url": "https://x.com/kpak82/status/2120948628760215681",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T18:35:33Z",
+   "created_at_ct": "2026-11-12T12:35:33-06:00",
+   "text": "$SPCX Gandalf the gatekeeper. https://t.co/KDDmoEMIbT https://t.co/M0KZQGxxdx",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "resistance (Gandalf)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 16218
+   }
+  },
+  {
+   "id": "2120945680579764637",
+   "url": "https://x.com/3PeaksTrading/status/2120945680579764637",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T18:23:50Z",
+   "created_at_ct": "2026-11-12T12:23:50-06:00",
+   "text": "$NVDA hardly a dip midday even holding well above VWAP so far. Just what you wanna see after a bull candle formed but lets see how the week closes.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4016
+   }
+  },
+  {
+   "id": "2120943409972367672",
+   "url": "https://x.com/ohiain/status/2120943409972367672",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-12T18:14:48Z",
+   "created_at_ct": "2026-11-12T12:14:48-06:00",
+   "text": "Is today's action on $QQQ telling us something different from the dead-cat bounces we've been watching over the last few weeks? (spoiler alert, idk) however...\n\n$QQQ interim bottom is still guilty until proven innocent, but man... a good friend pointed out how eerily similar this https://t.co/9XInFIwG0v",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 152,
+    "reposts": 5,
+    "replies": 34,
+    "quotes": 3,
+    "bookmarks": 44,
+    "impressions": 31481
+   }
+  },
+  {
+   "id": "2120943236374225146",
+   "url": "https://x.com/kpak82/status/2120943236374225146",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-12T18:14:07Z",
+   "created_at_ct": "2026-11-12T12:14:07-06:00",
+   "text": "$SPY $QQQ If you didnt try to go long today, you saved yourself from:\n1) going long at the top of extensive short term rally (greed/fomo)\n2) going long at major resistances (not smart).\n3) losing money on a weak/nonsetup that could be spent on a strong hand.\n4) most importantly,",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "top of extensive short-term rally into major resistance"
+    },
+    "QQQ": {
+     "stance": "bearish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "top of extensive short-term rally into major resistance"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 109,
+    "reposts": 3,
+    "replies": 12,
+    "quotes": 1,
+    "bookmarks": 9,
+    "impressions": 13156
+   }
+  },
+  {
+   "id": "2120941697337381200",
+   "url": "https://x.com/DrewsCapital/status/2120941697337381200",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-12T18:08:00Z",
+   "created_at_ct": "2026-11-12T12:08:00-06:00",
+   "text": "$GOOGL Google launches Gemini 4 Hydrogen, calling it its biggest model upgrade to Search yet",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "launched Gemini 4 Hydrogen, biggest Search model upgrade yet"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 441
+   }
+  },
+  {
+   "id": "2120941344256585802",
+   "url": "https://x.com/3PeaksTrading/status/2120941344256585802",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-12T18:06:36Z",
+   "created_at_ct": "2026-11-12T12:06:36-06:00",
+   "text": "$GOOGL on fire today and big boy buyer of 60,000 January $325 calls for $30M",
+   "tickers": [
+    "GOOGL"
+   ],
+   "themes": [],
+   "stance": {
+    "GOOGL": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 35,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 6239
+   }
+  },
+  {
+   "id": "2120941014471045322",
+   "url": "https://x.com/SunriseTrader/status/2120941014471045322",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-12T18:05:17Z",
+   "created_at_ct": "2026-11-12T12:05:17-06:00",
+   "text": "$DOW updated chart. Price with  another follow thru day and over all major ma's.  Boring can pay. https://t.co/dRwViriTHm",
+   "tickers": [
+    "DOW"
+   ],
+   "themes": [],
+   "stance": {
+    "DOW": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 3,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4817
+   }
+  }
+ ]
+}

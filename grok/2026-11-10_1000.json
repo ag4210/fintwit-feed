@@ -1,0 +1,312 @@
+{
+ "scan_at_utc": "2026-11-10T16:00:00Z",
+ "scan_at_ct": "2026-11-10T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-10T15:00:00Z",
+  "until_utc": "2026-11-10T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 9,
+ "posts": [
+  {
+   "id": "2120181833837293863",
+   "url": "https://x.com/3PeaksTrading/status/2120181833837293863",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T15:48:34Z",
+   "created_at_ct": "2026-11-10T09:48:34-06:00",
+   "text": "$NVDA sub 170 dragging Nasdaq back down.. the risk after first hour was def if Tech names roll back down. So far the case",
+   "tickers": [
+    "NVDA",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5130
+   }
+  },
+  {
+   "id": "2120181020796522505",
+   "url": "https://x.com/JMVala_Trades/status/2120181020796522505",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-11-10T15:45:21Z",
+   "created_at_ct": "2026-11-10T09:45:21-06:00",
+   "text": "$NDX resistance test and lower. Would expect short-term structure below price to correct and test the gap open near 27150/27200 https://t.co/e74TDcWfWF",
+   "tickers": [
+    "NDX"
+   ],
+   "themes": [],
+   "stance": {
+    "NDX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 861
+   }
+  },
+  {
+   "id": "2120179463552131564",
+   "url": "https://x.com/SunriseTrader/status/2120179463552131564",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-10T15:39:09Z",
+   "created_at_ct": "2026-11-10T09:39:09-06:00",
+   "text": "$ZS confirmation lost so far today.  See how it looks closer to close",
+   "tickers": [
+    "ZS"
+   ],
+   "themes": [],
+   "stance": {
+    "ZS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4161
+   }
+  },
+  {
+   "id": "2120179010185703623",
+   "url": "https://x.com/SunriseTrader/status/2120179010185703623",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-10T15:37:21Z",
+   "created_at_ct": "2026-11-10T09:37:21-06:00",
+   "text": "Not sure if anyone is trading breakouts of bases or over 200ma daily but check out $TTWO  I do own this one already",
+   "tickers": [
+    "TTWO"
+   ],
+   "themes": [],
+   "stance": {
+    "TTWO": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4321
+   }
+  },
+  {
+   "id": "2120173193797521734",
+   "url": "https://x.com/3PeaksTrading/status/2120173193797521734",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T15:14:14Z",
+   "created_at_ct": "2026-11-10T09:14:14-06:00",
+   "text": "$AMD crazy strong now over 535 and saw those Feb $580/700 call spreads hold in open interest after the Thursday dip..",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "Feb 580/700 call spreads held in OI; over 535"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 2,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4529
+   }
+  },
+  {
+   "id": "2120172952951943606",
+   "url": "https://x.com/JasonP138/status/2120172952951943606",
+   "handle": "JasonP138",
+   "name": "JasonP138",
+   "created_at": "2026-11-10T15:13:17Z",
+   "created_at_ct": "2026-11-10T09:13:17-06:00",
+   "text": "Switzerland $EWL making new highs! https://t.co/3EwAzDZZw8",
+   "tickers": [
+    "EWL"
+   ],
+   "themes": [],
+   "stance": {
+    "EWL": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "new highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 3,
+    "replies": 1,
+    "quotes": 2,
+    "bookmarks": 1,
+    "impressions": 1757
+   }
+  },
+  {
+   "id": "2120170755371712528",
+   "url": "https://x.com/3PeaksTrading/status/2120170755371712528",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-10T15:04:33Z",
+   "created_at_ct": "2026-11-10T09:04:33-06:00",
+   "text": "$QQQ green before I even finish my coffee lol https://t.co/GD0RsYV05W",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 14,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3645
+   }
+  },
+  {
+   "id": "2120170687658889231",
+   "url": "https://x.com/SunriseTrader/status/2120170687658889231",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-10T15:04:17Z",
+   "created_at_ct": "2026-11-10T09:04:17-06:00",
+   "text": "$AMD took my paydays shares of for over $31 a share profit",
+   "tickers": [
+    "AMD"
+   ],
+   "themes": [],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4703
+   }
+  },
+  {
+   "id": "2120170216814739855",
+   "url": "https://x.com/SunriseTrader/status/2120170216814739855",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-10T15:02:25Z",
+   "created_at_ct": "2026-11-10T09:02:25-06:00",
+   "text": "$ZS reversal confirmed so far off 200ema (new)",
+   "tickers": [
+    "ZS"
+   ],
+   "themes": [],
+   "stance": {
+    "ZS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3892
+   }
+  }
+ ]
+}

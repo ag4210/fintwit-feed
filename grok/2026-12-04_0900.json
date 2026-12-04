@@ -1,0 +1,1285 @@
+{
+ "scan_at_utc": "2026-12-04T15:00:00Z",
+ "scan_at_ct": "2026-12-04T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-04T14:00:00Z",
+  "until_utc": "2026-12-04T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 36,
+ "posts": [
+  {
+   "id": "2128866756689383649",
+   "url": "https://x.com/3PeaksTrading/status/2128866756689383649",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T14:59:21Z",
+   "created_at_ct": "2026-12-04T08:59:21-06:00",
+   "text": "Michigan Consumer Sentiment in a minute as the last econ data of the week.. \n\nSPY all over the place so far but breadth holding green is wild",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3199
+   }
+  },
+  {
+   "id": "2128866656193785867",
+   "url": "https://x.com/SunriseTrader/status/2128866656193785867",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-04T14:58:57Z",
+   "created_at_ct": "2026-12-04T08:58:57-06:00",
+   "text": "$ADBE  a bounce underway.  Earnings SOON.  First level on my radar is the 10ema then the small gap at 226.35.  I will be quick to place my stop at no green to red with ER coming up.  I don't hold trades into earnings reports https://t.co/fbcVOUAJwm",
+   "tickers": [
+    "ADBE"
+   ],
+   "themes": [],
+   "stance": {
+    "ADBE": {
+     "stance": "bullish",
+     "type": "bounce",
+     "confidence": "low",
+     "reason": "bounce toward 10 EMA then gap at 226.35; earnings soon"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2393
+   }
+  },
+  {
+   "id": "2128866029149516082",
+   "url": "https://x.com/3PeaksTrading/status/2128866029149516082",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T14:56:28Z",
+   "created_at_ct": "2026-12-04T08:56:28-06:00",
+   "text": "$SNDK green.. would prob be 110 after the Goldman note if not for OpenAi news",
+   "tickers": [
+    "GS",
+    "MSFT",
+    "SNDK"
+   ],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "SNDK": {
+     "stance": "bullish",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "Goldman note would have it near 110 absent OpenAI news"
+    },
+    "GS": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "MSFT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3636
+   }
+  },
+  {
+   "id": "2128865944093262106",
+   "url": "https://x.com/3PeaksTrading/status/2128865944093262106",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T14:56:08Z",
+   "created_at_ct": "2026-12-04T08:56:08-06:00",
+   "text": "$ANT fading off highs.. likely needs a nice breather now after the Nasdaq 100 inclusion news so a bull flag setup into next week would be ideal.\n\nI know I want to get back in based on alot of those Feb and April 2027 flows seeing multi month move",
+   "tickers": [
+    "ANT",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "Feb/Apr 2027 call flows; wants a bull flag after Nasdaq-100 inclusion news"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 2928
+   }
+  },
+  {
+   "id": "2128865783363309659",
+   "url": "https://x.com/OptionsHawk/status/2128865783363309659",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-04T14:55:29Z",
+   "created_at_ct": "2026-12-04T08:55:29-06:00",
+   "text": "Feb. continues to be the Tech $QQQ $XLK eventual recovery target for size bullish open interest\n\nITM size this morning $LRCX $AVGO $TSM https://t.co/VMznucNcSE",
+   "tickers": [
+    "AVGO",
+    "LRCX",
+    "QQQ",
+    "TSM",
+    "XLK"
+   ],
+   "themes": [],
+   "stance": {
+    "AVGO": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "ITM size bullish call open interest this morning"
+    },
+    "LRCX": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "ITM size bullish call open interest this morning"
+    },
+    "TSM": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "ITM size bullish call open interest this morning"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "Feb bullish open interest targets tech recovery"
+    },
+    "XLK": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "Feb bullish open interest targets tech recovery"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 7,
+    "impressions": 6777
+   }
+  },
+  {
+   "id": "2128865541431701657",
+   "url": "https://x.com/3PeaksTrading/status/2128865541431701657",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T14:54:32Z",
+   "created_at_ct": "2026-12-04T08:54:32-06:00",
+   "text": "@BuckeyeeeB yea tends to be how it goes when most see something",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 167
+   }
+  },
+  {
+   "id": "2128865424104444242",
+   "url": "https://x.com/3PeaksTrading/status/2128865424104444242",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T14:54:04Z",
+   "created_at_ct": "2026-12-04T08:54:04-06:00",
+   "text": "Market may have needed to test that SPX 7325 during regular trading hours instead of overnight.. and it just did touch and bounce 20 pts already from that. \n\nShould be a fluid day of negative gamma price action today but very interesting that breadth is still green.. feels like a",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 25,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 4205
+   }
+  },
+  {
+   "id": "2128865045488468431",
+   "url": "https://x.com/kpak82/status/2128865045488468431",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T14:52:33Z",
+   "created_at_ct": "2026-12-04T08:52:33-06:00",
+   "text": "Bump.\nIf you want to learn for free, just scroll down the past 3 months and review all my posts. I've shared for free at every major reversal points top(bearish) and bottom (bullish).\nAnd now bearish this week. https://t.co/cCxVKH547W",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 46,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 5631
+   }
+  },
+  {
+   "id": "2128864779708276903",
+   "url": "https://x.com/traderstewie/status/2128864779708276903",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-04T14:51:30Z",
+   "created_at_ct": "2026-12-04T08:51:30-06:00",
+   "text": "Added $S to the PEG watchlist https://t.co/xX48dA4XLf",
+   "tickers": [
+    "S"
+   ],
+   "themes": [],
+   "stance": {
+    "S": {
+     "stance": "bullish",
+     "type": "watchlist",
+     "confidence": "medium",
+     "reason": "added to power-earnings-gap watchlist"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 40,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 15566
+   }
+  },
+  {
+   "id": "2128864529367085447",
+   "url": "https://x.com/3PeaksTrading/status/2128864529367085447",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T14:50:30Z",
+   "created_at_ct": "2026-12-04T08:50:30-06:00",
+   "text": "7325 gamma level getting hit now quickly on SPX.. and SPY nearing 730 put wall https://t.co/BFm197u8Fd",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3047
+   }
+  },
+  {
+   "id": "2128863932173750525",
+   "url": "https://x.com/3PeaksTrading/status/2128863932173750525",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T14:48:08Z",
+   "created_at_ct": "2026-12-04T08:48:08-06:00",
+   "text": "Crazy sector rotation day with $RSP strong and green while SPY/QQQ heavy with Mag7 group ugly but very odd how more sectors are green then red today",
+   "tickers": [
+    "QQQ",
+    "RSP",
+    "SPY"
+   ],
+   "themes": [
+    "THEME_MAG7"
+   ],
+   "stance": {
+    "RSP": {
+     "stance": "bullish",
+     "type": "rotation",
+     "confidence": "low",
+     "reason": "equal-weight strong while megacaps lag"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_MAG7": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3004
+   }
+  },
+  {
+   "id": "2128863739780763857",
+   "url": "https://x.com/kpak82/status/2128863739780763857",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-04T14:47:22Z",
+   "created_at_ct": "2026-12-04T08:47:22-06:00",
+   "text": "$SPCX https://t.co/OxcTyQDCb7 https://t.co/uy8MGZBUKp",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "chart only"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5026
+   }
+  },
+  {
+   "id": "2128863629252714684",
+   "url": "https://x.com/OptionsHawk/status/2128863629252714684",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-04T14:46:56Z",
+   "created_at_ct": "2026-12-04T08:46:56-06:00",
+   "text": "Never had a portfolio up so much with Nasdaq down 2% lol, the quality set-ups and rel. strength plays continue to work and numerous spots",
+   "tickers": [
+    "QQQ",
+    "UPS"
+   ],
+   "themes": [],
+   "stance": {
+    "UPS": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "QQQ": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4748
+   }
+  },
+  {
+   "id": "2128863264373154244",
+   "url": "https://x.com/JC_ParetsX/status/2128863264373154244",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-12-04T14:45:29Z",
+   "created_at_ct": "2026-12-04T08:45:29-06:00",
+   "text": "@updowninwaves Doesn't matter. They've managed to lose real money, despite your thoughts on how they were able to accomplish it.",
+   "tickers": [
+    "BTC"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 202
+   }
+  },
+  {
+   "id": "2128863084903338363",
+   "url": "https://x.com/SunriseTrader/status/2128863084903338363",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-04T14:44:46Z",
+   "created_at_ct": "2026-12-04T08:44:46-06:00",
+   "text": "$MNST sold the paydays shares for good $.  I now settle into the full swing with cushion.  Same system repeated over and over again.",
+   "tickers": [
+    "MNST"
+   ],
+   "themes": [],
+   "stance": {
+    "MNST": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "trimmed paydays shares, still holds swing core"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2315
+   }
+  },
+  {
+   "id": "2128862733701443782",
+   "url": "https://x.com/kpak82/status/2128862733701443782",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-04T14:43:22Z",
+   "created_at_ct": "2026-12-04T08:43:22-06:00",
+   "text": "$NVDA if you've been following me for the past 3 months. You are likely not losing money. https://t.co/WvkbNw02Nd https://t.co/WdnIOpPTyq",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "promo",
+     "confidence": "low",
+     "reason": "promo of past calls"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 58,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 7453
+   }
+  },
+  {
+   "id": "2128862590818484283",
+   "url": "https://x.com/3PeaksTrading/status/2128862590818484283",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T14:42:48Z",
+   "created_at_ct": "2026-12-04T08:42:48-06:00",
+   "text": "SPY rejected near daily value resistnace so far at 736.50 so first out chop looking more likely with this Nasdaq weaker\n\nIt is interesting the whole week has has ES_F hold above weekly value area and just consolidate (although volatile) 7325-7425 in this narrow range... normal https://t.co/gOuC7yqwIY",
+   "tickers": [
+    "ES",
+    "F",
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "ES": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3248
+   }
+  },
+  {
+   "id": "2128861499380883645",
+   "url": "https://x.com/OptionsHawk/status/2128861499380883645",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-04T14:38:28Z",
+   "created_at_ct": "2026-12-04T08:38:28-06:00",
+   "text": "$TYL https://t.co/aThyP4nQpT",
+   "tickers": [
+    "TYL"
+   ],
+   "themes": [],
+   "stance": {
+    "TYL": {
+     "stance": "neutral",
+     "type": "chart",
+     "confidence": "low",
+     "reason": "chart only"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3862
+   }
+  },
+  {
+   "id": "2128861206958297334",
+   "url": "https://x.com/OptionsHawk/status/2128861206958297334",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-04T14:37:18Z",
+   "created_at_ct": "2026-12-04T08:37:18-06:00",
+   "text": "$ULTA highs breaking out",
+   "tickers": [
+    "ULTA"
+   ],
+   "themes": [],
+   "stance": {
+    "ULTA": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "breaking out to highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4117
+   }
+  },
+  {
+   "id": "2128860670808805870",
+   "url": "https://x.com/DrewsCapital/status/2128860670808805870",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-04T14:35:10Z",
+   "created_at_ct": "2026-12-04T08:35:10-06:00",
+   "text": "$FTNT strength continues, filled earnings gap which mentioned earlier in the week",
+   "tickers": [
+    "FTNT"
+   ],
+   "themes": [],
+   "stance": {
+    "FTNT": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "strength continues after filling the earnings gap"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 232
+   }
+  },
+  {
+   "id": "2128860177831276557",
+   "url": "https://x.com/3PeaksTrading/status/2128860177831276557",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T14:33:13Z",
+   "created_at_ct": "2026-12-04T08:33:13-06:00",
+   "text": "Market breadth opening higher also is interesting. NYSE and Nasdaq both positive breadth here so could get some reversal action confirming if VIX goes south",
+   "tickers": [
+    "QQQ",
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3131
+   }
+  },
+  {
+   "id": "2128859911513854337",
+   "url": "https://x.com/3PeaksTrading/status/2128859911513854337",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T14:32:09Z",
+   "created_at_ct": "2026-12-04T08:32:09-06:00",
+   "text": "$IWM small caps actually up and seeing that rotation out of Tech today so far.. lets see if it lasts btu $QQQ 660 a key short term level its holding now",
+   "tickers": [
+    "IWM",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "bullish",
+     "type": "rotation",
+     "confidence": "low",
+     "reason": "small caps up on rotation out of tech"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "levels",
+     "confidence": "low",
+     "reason": "660 key short-term level holding"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2993
+   }
+  },
+  {
+   "id": "2128859683457008077",
+   "url": "https://x.com/3PeaksTrading/status/2128859683457008077",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T14:31:15Z",
+   "created_at_ct": "2026-12-04T08:31:15-06:00",
+   "text": "$TSLA barely down and dip into 420 getting bought quickly.. continues to see that theme ahead of this merger",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "dip into 420 bought quickly ahead of merger"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2857
+   }
+  },
+  {
+   "id": "2128859593631842483",
+   "url": "https://x.com/OptionsHawk/status/2128859593631842483",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-04T14:30:54Z",
+   "created_at_ct": "2026-12-04T08:30:54-06:00",
+   "text": "Bunch of bull triggers early seeing that rotation from AI to other groups",
+   "tickers": [],
+   "themes": [
+    "MKT",
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "MKT": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4546
+   }
+  },
+  {
+   "id": "2128859101509669073",
+   "url": "https://x.com/kpak82/status/2128859101509669073",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-04T14:28:56Z",
+   "created_at_ct": "2026-12-04T08:28:56-06:00",
+   "text": "When overnight futures moves dont change your big picture analysis, you sleep a lot better.\nThe more control you seek, the more mental drain you’ll endure.\nIt’s like worrying about what other people are saying about you when you’re not around. That is something you can’t control,",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 51,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 10,
+    "impressions": 5926
+   }
+  },
+  {
+   "id": "2128858718586692000",
+   "url": "https://x.com/JMVala_Trades/status/2128858718586692000",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-12-04T14:27:25Z",
+   "created_at_ct": "2026-12-04T08:27:25-06:00",
+   "text": "$NVDA back into a must hold posture from 135 to 140. https://t.co/HSeEfojGPk",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "levels",
+     "confidence": "medium",
+     "reason": "must-hold support zone 135-140"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 712
+   }
+  },
+  {
+   "id": "2128858682704457952",
+   "url": "https://x.com/JasonP138/status/2128858682704457952",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-12-04T14:27:16Z",
+   "created_at_ct": "2026-12-04T08:27:16-06:00",
+   "text": "Rising bond yields, shifting market leadership, and the potential for another rotation.\n\nJoin @kashyap286 and me LIVE at 10am NYC on the Holy Macro Show as we break it all down.\n\nhttps://t.co/8dDVx16rNt",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 1993
+   }
+  },
+  {
+   "id": "2128858041059594744",
+   "url": "https://x.com/JMVala_Trades/status/2128858041059594744",
+   "handle": "JMVala_Trades",
+   "name": "JMVala_Trades",
+   "created_at": "2026-12-04T14:24:43Z",
+   "created_at_ct": "2026-12-04T08:24:43-06:00",
+   "text": "All time frames remain short $ES_F which is creating supply on each bounce. Will likely need news flow to allow price back above the node.  Another issue is the yield is back above 5% and pressing, which will add a headwind to the market. https://t.co/PZpuSJ71il",
+   "tickers": [
+    "F",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 633
+   }
+  },
+  {
+   "id": "2128856564622877099",
+   "url": "https://x.com/JC_ParetsX/status/2128856564622877099",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-12-04T14:18:51Z",
+   "created_at_ct": "2026-12-04T08:18:51-06:00",
+   "text": "@DividendsB Their job isn't to make money. Their only job is to increase shareholder value. And they did. The treasury companies couldn't do either lol",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 199
+   }
+  },
+  {
+   "id": "2128854022677479860",
+   "url": "https://x.com/JC_ParetsX/status/2128854022677479860",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-12-04T14:08:45Z",
+   "created_at_ct": "2026-12-04T08:08:45-06:00",
+   "text": "@DividendsB I'm talking about companies. Not the stock. These treasury companies have lost more money faster than almost any other company in history. Nvidia doesn't lose money.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 312
+   }
+  },
+  {
+   "id": "2128854002779750442",
+   "url": "https://x.com/traderstewie/status/2128854002779750442",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-12-04T14:08:41Z",
+   "created_at_ct": "2026-12-04T08:08:41-06:00",
+   "text": "@SimonJosephVa @Jaycub85 I'd like to see how $NVDA trades into the close today. Early morning looks very volatile",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "wants to see how it trades into the close"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 580
+   }
+  },
+  {
+   "id": "2128853916414824770",
+   "url": "https://x.com/3PeaksTrading/status/2128853916414824770",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T14:08:20Z",
+   "created_at_ct": "2026-12-04T08:08:20-06:00",
+   "text": "Gold futures about 100 pts off the low overnight.. $GLD if Fed pivots to more dovish lean next week now after this jobs report its gonna get interesting for metals and stocks",
+   "tickers": [
+    "GLD"
+   ],
+   "themes": [],
+   "stance": {
+    "GLD": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "possible dovish Fed lean after jobs report could lift metals"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3623
+   }
+  },
+  {
+   "id": "2128853456094199927",
+   "url": "https://x.com/3PeaksTrading/status/2128853456094199927",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T14:06:30Z",
+   "created_at_ct": "2026-12-04T08:06:30-06:00",
+   "text": "Think $NVDA stock already somewhat priced in that delay news the past several days as it faded back down so would think this news now out clears the uncertainty and stock can bounce",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "10-Q delay news mostly priced in after the fade; clearing uncertainty lets it bounce"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 764
+   }
+  },
+  {
+   "id": "2128852996490694974",
+   "url": "https://x.com/3PeaksTrading/status/2128852996490694974",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T14:04:41Z",
+   "created_at_ct": "2026-12-04T08:04:41-06:00",
+   "text": "@burhanysr One weaker jobs report doesnt equal recession. Earnings are still great too",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 173
+   }
+  },
+  {
+   "id": "2128852625240342616",
+   "url": "https://x.com/3PeaksTrading/status/2128852625240342616",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T14:03:12Z",
+   "created_at_ct": "2026-12-04T08:03:12-06:00",
+   "text": "Too bad for this OpenAi news and now NVDA because jobs report did exactly what market wanted as a soft weak report which would be above 7450 probably now if not for the Semi's weak",
+   "tickers": [
+    "MSFT",
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_AI",
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "MSFT": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "NVDA": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_AI": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_SEMI": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4066
+   }
+  },
+  {
+   "id": "2128852145172861427",
+   "url": "https://x.com/3PeaksTrading/status/2128852145172861427",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-04T14:01:18Z",
+   "created_at_ct": "2026-12-04T08:01:18-06:00",
+   "text": "Futures slipping now from that 7395 high with\n$NVDA 10-Q filing delayed.. https://t.co/PHcccZIoNe",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "news",
+     "confidence": "low",
+     "reason": "futures slip on NVDA 10-Q filing delay"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1603
+   }
+  }
+ ]
+}

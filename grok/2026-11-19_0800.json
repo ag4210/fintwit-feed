@@ -1,0 +1,325 @@
+{
+ "scan_at_utc": "2026-11-19T14:00:00Z",
+ "scan_at_ct": "2026-11-19T08:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-18T21:30:00Z",
+  "until_utc": "2026-11-19T14:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 8,
+ "posts": [
+  {
+   "id": "2123279526407115026",
+   "url": "https://x.com/3PeaksTrading/status/2123279526407115026",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T04:57:42Z",
+   "created_at_ct": "2026-11-18T22:57:42-06:00",
+   "text": "$ANT feeling like it’s going to hit $100 easily tomorrow into the offering.. prediction markets already point that way. \n\nAt $110 share price it’s about $2T market cap. This could really pump the Nasdaq more than traders are expecting..",
+   "tickers": [
+    "ANT",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 82,
+    "reposts": 0,
+    "replies": 10,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 10452
+   }
+  },
+  {
+   "id": "2123279004979360177",
+   "url": "https://x.com/ChartsJavi/status/2123279004979360177",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-19T04:55:38Z",
+   "created_at_ct": "2026-11-18T22:55:38-06:00",
+   "text": "@MrJavierJose $S looks almost identical! https://t.co/iRUm0Gaig2",
+   "tickers": [
+    "S"
+   ],
+   "themes": [],
+   "stance": {
+    "S": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 298
+   }
+  },
+  {
+   "id": "2123273116679868529",
+   "url": "https://x.com/ChartsJavi/status/2123273116679868529",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-19T04:32:14Z",
+   "created_at_ct": "2026-11-18T22:32:14-06:00",
+   "text": "$CRWD https://t.co/ckiCp1quCT",
+   "tickers": [
+    "CRWD"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 45,
+    "reposts": 8,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 6620
+   }
+  },
+  {
+   "id": "2123266696186130457",
+   "url": "https://x.com/ChartsJavi/status/2123266696186130457",
+   "handle": "ChartsJavi",
+   "name": "ChartsJavi",
+   "created_at": "2026-11-19T04:06:43Z",
+   "created_at_ct": "2026-11-18T22:06:43-06:00",
+   "text": "$XYZ https://t.co/jhgX3dAMnB",
+   "tickers": [
+    "XYZ"
+   ],
+   "themes": [],
+   "stance": {
+    "XYZ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 37,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 6104
+   }
+  },
+  {
+   "id": "2123262193802322285",
+   "url": "https://x.com/traderstewie/status/2123262193802322285",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-19T03:48:49Z",
+   "created_at_ct": "2026-11-18T21:48:49-06:00",
+   "text": "Notice how $NVDA gapped up above yesterday's highs and attempted multiple times intra-day to break below yesterday's lows but failed to do so and actually CLOSED ABOVE yesterday's lows! I'm seeing this as a bullish development in this week's bottoming formation. \nMy 2 cents is, https://t.co/LGwSp71yfS https://t.co/90hA0tNPhM",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "gap up held above prior-day lows all day: bullish bottoming formation"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 649,
+    "reposts": 36,
+    "replies": 56,
+    "quotes": 3,
+    "bookmarks": 108,
+    "impressions": 90310
+   }
+  },
+  {
+   "id": "2123200832598691919",
+   "url": "https://x.com/ohiain/status/2123200832598691919",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-18T23:45:00Z",
+   "created_at_ct": "2026-11-18T17:45:00-06:00",
+   "text": "I prefer not to short current leaders near 52week highs... I short former leaders showing distribution + broken weekly structure.\n\nThink $MRVL, $ARM, $INTC. wait for bounces into declining 9/21EMAs &amp; short against resistance w/ tight risk.\n\nI'm curious to hear others' opinions. https://t.co/SFvwyimlhF",
+   "tickers": [
+    "ARM",
+    "INTC",
+    "MRVL"
+   ],
+   "themes": [],
+   "stance": {
+    "MRVL": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ARM": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "INTC": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 73,
+    "reposts": 1,
+    "replies": 8,
+    "quotes": 0,
+    "bookmarks": 29,
+    "impressions": 9617
+   }
+  },
+  {
+   "id": "2123196497609269433",
+   "url": "https://x.com/3PeaksTrading/status/2123196497609269433",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T23:27:46Z",
+   "created_at_ct": "2026-11-18T17:27:46-06:00",
+   "text": "$AMD closed strong at highs and over 534 now a/h.. continues to see relative strength as a Semi helped by NVDA drama https://t.co/wFUw6FAW4n",
+   "tickers": [
+    "AMD",
+    "NVDA"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "AMD": {
+     "stance": "bullish",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "relative strength as semis money rotates from NVDA drama; closed at highs over 534"
+    },
+    "NVDA": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 3,
+    "impressions": 4613
+   }
+  },
+  {
+   "id": "2123195072057577641",
+   "url": "https://x.com/3PeaksTrading/status/2123195072057577641",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T23:22:06Z",
+   "created_at_ct": "2026-11-18T17:22:06-06:00",
+   "text": "SPX gamma for 0DTE today kept it under 7340 which made for some good credit spread sales but now after hours higher with $QQQ also running up ahead of $ANT pricing higher than expected range\n\nAnthropic prices IPO at $83/share, above expected $70-78 range, according to CNBC",
+   "tickers": [
+    "ANT",
+    "QQQ",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "ANT": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 4700
+   }
+  }
+ ]
+}

@@ -1,0 +1,256 @@
+{
+ "scan_at_utc": "2026-11-13T17:00:00Z",
+ "scan_at_ct": "2026-11-13T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-13T16:00:00Z",
+  "until_utc": "2026-11-13T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2121281098143375487",
+   "url": "https://x.com/kpak82/status/2121281098143375487",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T16:36:39Z",
+   "created_at_ct": "2026-11-13T10:36:39-06:00",
+   "text": "$AAOI imagine you have a choice to marry the hottest man/woman in the world but you choose to stick around with one that's cheating on you over and over while draining your bank account.\nMost people dont like to admit theyre wrong and move on to a better situation/trade. https://t.co/O8YSeL7b1W https://t.co/EjtCZKS4bD",
+   "tickers": [
+    "AAOI"
+   ],
+   "themes": [
+    "THEME_BANKS"
+   ],
+   "stance": {
+    "AAOI": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_BANKS": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6809
+   }
+  },
+  {
+   "id": "2121278226547048885",
+   "url": "https://x.com/3PeaksTrading/status/2121278226547048885",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T16:25:15Z",
+   "created_at_ct": "2026-11-13T10:25:15-06:00",
+   "text": "$NVDA buyer here for 3450 Dec 4th $175 calls at $4.60 for $1.6M playing for a bounce back",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "3,450 Dec 4 175 calls bought ($1.6M) for bounce"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4330
+   }
+  },
+  {
+   "id": "2121277469932355614",
+   "url": "https://x.com/kpak82/status/2121277469932355614",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T16:22:14Z",
+   "created_at_ct": "2026-11-13T10:22:14-06:00",
+   "text": "$DXY (weekly) my Sunday newsletter updates comes with random candle predictions. \nYes, it gives me joy when I get the exact candle. https://t.co/CygDzyVqIK",
+   "tickers": [
+    "DXY"
+   ],
+   "themes": [],
+   "stance": {
+    "DXY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6060
+   }
+  },
+  {
+   "id": "2121277358842020226",
+   "url": "https://x.com/DrewsCapital/status/2121277358842020226",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-13T16:21:48Z",
+   "created_at_ct": "2026-11-13T10:21:48-06:00",
+   "text": "MP Materials $MP 13800 December $40/$45 call spreads bought $1.47, recent insider buys",
+   "tickers": [
+    "MP"
+   ],
+   "themes": [],
+   "stance": {
+    "MP": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "13,800 Dec $40/$45 call spreads bought, plus recent insider buys"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 1231
+   }
+  },
+  {
+   "id": "2121276000138932726",
+   "url": "https://x.com/kpak82/status/2121276000138932726",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-13T16:16:24Z",
+   "created_at_ct": "2026-11-13T10:16:24-06:00",
+   "text": "$PLTR head and shoulders rinse to bear flag breakdown. https://t.co/R6NxRKVhak https://t.co/wDc34tDsAj",
+   "tickers": [
+    "PLTR"
+   ],
+   "themes": [],
+   "stance": {
+    "PLTR": {
+     "stance": "bearish",
+     "type": "breakdown",
+     "confidence": "medium",
+     "reason": "head and shoulders to bear flag breakdown"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 19,
+    "reposts": 1,
+    "replies": 8,
+    "quotes": 1,
+    "bookmarks": 4,
+    "impressions": 10938
+   }
+  },
+  {
+   "id": "2121274137863966757",
+   "url": "https://x.com/alphatrends/status/2121274137863966757",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-13T16:09:00Z",
+   "created_at_ct": "2026-11-13T10:09:00-06:00",
+   "text": "Only a fool would allow $CHA CHA CHA to turn to a loser if you purchased it from this -🟢arrow -tweet $1 lower yesterday\n\n🔵arrow is a higher low\n\n@marketsurge https://t.co/4ln9jJVki6 https://t.co/JKxpAD7Wo7",
+   "tickers": [
+    "CHA"
+   ],
+   "themes": [],
+   "stance": {
+    "CHA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "higher low after entry"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 58,
+    "reposts": 3,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 13,
+    "impressions": 19900
+   }
+  },
+  {
+   "id": "2121274011330232511",
+   "url": "https://x.com/3PeaksTrading/status/2121274011330232511",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-13T16:08:30Z",
+   "created_at_ct": "2026-11-13T10:08:30-06:00",
+   "text": "$MU big $6M Feb $1000 call buyer here into dipper... hopefully not Leo",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "$6M Feb 1000 call buyer into dip"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 32,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 7840
+   }
+  }
+ ]
+}

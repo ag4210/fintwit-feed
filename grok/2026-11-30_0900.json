@@ -1,0 +1,907 @@
+{
+ "scan_at_utc": "2026-11-30T15:00:00Z",
+ "scan_at_ct": "2026-11-30T09:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-30T14:00:00Z",
+  "until_utc": "2026-11-30T15:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 25,
+ "posts": [
+  {
+   "id": "2127417028424200556",
+   "url": "https://x.com/kpak82/status/2127417028424200556",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-30T14:58:39Z",
+   "created_at_ct": "2026-11-30T08:58:39-06:00",
+   "text": "$TSLA \nI used to chase moves at market open and get extremely anxious. I was a degenerate my first few years in the market.\nNowadays, my heart rate never goes above 80bpm during market hours. I never get too high or low. \nI enjoy watching charts that I used to get fked on and all the potential traps the market sets at reversal points.",
+   "tickers": [
+    "SPY",
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "trading-psychology post, no call"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 50,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 7,
+    "impressions": 6180
+   }
+  },
+  {
+   "id": "2127416830012850540",
+   "url": "https://x.com/SunriseTrader/status/2127416830012850540",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T14:57:52Z",
+   "created_at_ct": "2026-11-30T08:57:52-06:00",
+   "text": "I have on plenty of longs had many on watch but the gap ups so far have kept my hands at my side.",
+   "tickers": [
+    "UPS"
+   ],
+   "themes": [],
+   "stance": {
+    "UPS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4864
+   }
+  },
+  {
+   "id": "2127416604145442982",
+   "url": "https://x.com/SunriseTrader/status/2127416604145442982",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-30T14:56:58Z",
+   "created_at_ct": "2026-11-30T08:56:58-06:00",
+   "text": "Been sitting in $WDC underwater and just today I get to take my paydays off for good payday %.",
+   "tickers": [
+    "WDC"
+   ],
+   "themes": [],
+   "stance": {
+    "WDC": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "took profits (paydays) after sitting underwater"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2495
+   }
+  },
+  {
+   "id": "2127415817642168547",
+   "url": "https://x.com/traderstewie/status/2127415817642168547",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-30T14:53:51Z",
+   "created_at_ct": "2026-11-30T08:53:51-06:00",
+   "text": "Hope you folks enjoyed this weekend's Charts Requests! \n\nWe'll do some more again soon. \n\nHappy trading https://t.co/cyy4oBFs4E",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 132,
+    "reposts": 2,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 25883
+   }
+  },
+  {
+   "id": "2127414764011692084",
+   "url": "https://x.com/JC_ParetsX/status/2127414764011692084",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-30T14:49:39Z",
+   "created_at_ct": "2026-11-30T08:49:39-06:00",
+   "text": "@TradeTherapyllc agreed. do you hear anyone asking that question?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 34,
+    "reposts": 0,
+    "replies": 9,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2989
+   }
+  },
+  {
+   "id": "2127414463058092282",
+   "url": "https://x.com/3PeaksTrading/status/2127414463058092282",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T14:48:28Z",
+   "created_at_ct": "2026-11-30T08:48:28-06:00",
+   "text": "$VIX futures new lows of week now -3.7%",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "VIX futures new weekly lows, -3.7%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3109
+   }
+  },
+  {
+   "id": "2127414380019204318",
+   "url": "https://x.com/3PeaksTrading/status/2127414380019204318",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T14:48:08Z",
+   "created_at_ct": "2026-11-30T08:48:08-06:00",
+   "text": "No one believes the market can rally into year end. Heck it just bounced 400 SPX points in a blink last two days.. precisely bottoming on November OPEX Friday and that trap set last week on the retest.\n\nA few days of follow thru to start December again could get wild as a chase for upside returns ahead of FOMC meeting next week perhaps.\n\nHeard alot of replies bearish as hell the past two weeks but it all comes down to timeframe. Seems most on here have to be bearish when its a red day and vice versa. You have to be contrarian to win this long term game often.",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "SPY": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 93,
+    "reposts": 5,
+    "replies": 12,
+    "quotes": 4,
+    "bookmarks": 13,
+    "impressions": 15405
+   }
+  },
+  {
+   "id": "2127414112040964589",
+   "url": "https://x.com/JC_ParetsX/status/2127414112040964589",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-30T14:47:04Z",
+   "created_at_ct": "2026-11-30T08:47:04-06:00",
+   "text": "My ai found me this one on ebay. just came in the mail. i didn't even have to do anything. it's been on my wishlist for years! https://t.co/MdhRD16sM7",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 101,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 11406
+   }
+  },
+  {
+   "id": "2127413403803439176",
+   "url": "https://x.com/3PeaksTrading/status/2127413403803439176",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T14:44:15Z",
+   "created_at_ct": "2026-11-30T08:44:15-06:00",
+   "text": "$CRWV up 8% quickly.. and up near 30% since lows is good for the neoclouds",
+   "tickers": [
+    "CRWV"
+   ],
+   "themes": [],
+   "stance": {
+    "CRWV": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "up 8% quickly, near +30% off the lows; good for neoclouds"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 2932
+   }
+  },
+  {
+   "id": "2127412368640770519",
+   "url": "https://x.com/3PeaksTrading/status/2127412368640770519",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T14:40:08Z",
+   "created_at_ct": "2026-11-30T08:40:08-06:00",
+   "text": "Month end today so would expect some midday dips back to SPX 7300 perhaps but then supportive flows possible into the close again if that holds",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 6117
+   }
+  },
+  {
+   "id": "2127412075240833250",
+   "url": "https://x.com/JasonP138/status/2127412075240833250",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-30T14:38:58Z",
+   "created_at_ct": "2026-11-30T08:38:58-06:00",
+   "text": "@charts_dj 🙌🏽",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 38
+   }
+  },
+  {
+   "id": "2127411987932221904",
+   "url": "https://x.com/ohiain/status/2127411987932221904",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-30T14:38:37Z",
+   "created_at_ct": "2026-11-30T08:38:37-06:00",
+   "text": "@aditya_nawalkha I use my eyes and scan for momentum/tightness.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 712
+   }
+  },
+  {
+   "id": "2127411595953520820",
+   "url": "https://x.com/3PeaksTrading/status/2127411595953520820",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T14:37:04Z",
+   "created_at_ct": "2026-11-30T08:37:04-06:00",
+   "text": "$ANT huge rip back up to 100 now.. 30% rally in a few days after those call buys",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "rip back to 100, +30% in days after the call buys"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3016
+   }
+  },
+  {
+   "id": "2127411504983253299",
+   "url": "https://x.com/3PeaksTrading/status/2127411504983253299",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T14:36:42Z",
+   "created_at_ct": "2026-11-30T08:36:42-06:00",
+   "text": "$MAGS Mag7 group hot early with strength in $TSLA helping but also $GOOGL",
+   "tickers": [
+    "GOOGL",
+    "MAGS",
+    "TSLA"
+   ],
+   "themes": [
+    "THEME_MAG7"
+   ],
+   "stance": {
+    "MAGS": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "Mag7 group hot early"
+    },
+    "TSLA": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "strength helping Mag7 early"
+    },
+    "GOOGL": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "strength helping Mag7 early"
+    },
+    "THEME_MAG7": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2738
+   }
+  },
+  {
+   "id": "2127411307448262933",
+   "url": "https://x.com/3PeaksTrading/status/2127411307448262933",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-30T14:35:55Z",
+   "created_at_ct": "2026-11-30T08:35:55-06:00",
+   "text": "SPX 7350 high of morning there.. sweet move for our Nov 30th call flys that went from $1.30 to over $4 so far that I shared with subs last week https://t.co/otVbknfsA4",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3715
+   }
+  },
+  {
+   "id": "2127410656756240449",
+   "url": "https://x.com/JC_ParetsX/status/2127410656756240449",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-30T14:33:20Z",
+   "created_at_ct": "2026-11-30T08:33:20-06:00",
+   "text": "I'm being told that Consumer Staples being driven by these two stocks hitting new all-time highs is somehow a bad thing for investors. https://t.co/KEOlpH2m6R",
+   "tickers": [],
+   "themes": [
+    "THEME_STAPLES"
+   ],
+   "stance": {
+    "THEME_STAPLES": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 45,
+    "reposts": 2,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 8984
+   }
+  },
+  {
+   "id": "2127410039996490068",
+   "url": "https://x.com/JasonP138/status/2127410039996490068",
+   "handle": "JasonP138",
+   "name": "Jason Perz",
+   "created_at": "2026-11-30T14:30:53Z",
+   "created_at_ct": "2026-11-30T08:30:53-06:00",
+   "text": "Sometimes you have to fall just to remind yourself that you’re not made of glass.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 29,
+    "reposts": 2,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2214
+   }
+  },
+  {
+   "id": "2127408027733266651",
+   "url": "https://x.com/JC_ParetsX/status/2127408027733266651",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-30T14:22:53Z",
+   "created_at_ct": "2026-11-30T08:22:53-06:00",
+   "text": "What do you think the chances are that we're about to see one of the greatest stock market rallies in American history?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 544,
+    "reposts": 12,
+    "replies": 112,
+    "quotes": 3,
+    "bookmarks": 22,
+    "impressions": 45814
+   }
+  },
+  {
+   "id": "2127408021655761340",
+   "url": "https://x.com/SunriseTrader/status/2127408021655761340",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-11-30T14:22:52Z",
+   "created_at_ct": "2026-11-30T08:22:52-06:00",
+   "text": "Hello stock fans back to a full week of trading.  Lots on the economic calendar and the earnings calendar.  Gap up this morning offers a chance to move up stops and/or take some profits out of the market.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "earnings",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4296
+   }
+  },
+  {
+   "id": "2127407930597376170",
+   "url": "https://x.com/alphatrends/status/2127407930597376170",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-11-30T14:22:30Z",
+   "created_at_ct": "2026-11-30T08:22:30-06:00",
+   "text": "@tradeyourplan 5!!",
+   "tickers": [
+    "ANDD",
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANDD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 628
+   }
+  },
+  {
+   "id": "2127407011411493354",
+   "url": "https://x.com/ohiain/status/2127407011411493354",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-30T14:18:51Z",
+   "created_at_ct": "2026-11-30T08:18:51-06:00",
+   "text": "I want to see RS, contraction in price + volume, and a tight pivot I can define my risk against.\n\nThis is how I train my eyes to recognize compression before expansion.\n\nChart: $MRNA, $PANW, $AZTA, $REGN. https://t.co/CEoCVhstKo",
+   "tickers": [
+    "AZTA",
+    "MRNA",
+    "PANW",
+    "REGN"
+   ],
+   "themes": [],
+   "stance": {
+    "MRNA": {
+     "stance": "neutral",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "example chart of RS and contraction"
+    },
+    "PANW": {
+     "stance": "neutral",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "example chart of RS and contraction"
+    },
+    "AZTA": {
+     "stance": "neutral",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "example chart of RS and contraction"
+    },
+    "REGN": {
+     "stance": "neutral",
+     "type": "watchlist",
+     "confidence": "low",
+     "reason": "example chart of RS and contraction"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 71,
+    "reposts": 1,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 36,
+    "impressions": 8127
+   }
+  },
+  {
+   "id": "2127406158323523625",
+   "url": "https://x.com/alphatrends/status/2127406158323523625",
+   "handle": "alphatrends",
+   "name": "alphatrends",
+   "created_at": "2026-11-30T14:15:28Z",
+   "created_at_ct": "2026-11-30T08:15:28-06:00",
+   "text": "it seems quite reasonable that we need 4 different 2x short $ANT  ETFs\n$ANS \n$ANTD \n$ANTQ \n$ANTZ",
+   "tickers": [
+    "ANS",
+    "ANT",
+    "ANTD",
+    "ANTQ",
+    "ANTZ"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "joke about four 2x short ANT ETFs"
+    },
+    "ANS": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "joke ticker list"
+    },
+    "ANTD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "joke ticker list"
+    },
+    "ANTQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "joke ticker list"
+    },
+    "ANTZ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "joke ticker list"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 53,
+    "reposts": 1,
+    "replies": 12,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 11902
+   }
+  },
+  {
+   "id": "2127404250116551082",
+   "url": "https://x.com/3PeaksTrading/status/2127404250116551082",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T14:07:53Z",
+   "created_at_ct": "2026-11-30T08:07:53-06:00",
+   "text": "$VIX at 23.50 this morning and even the VX futures 22.5 with that term structure only inverted by 10 cents now. \n\nA big key this week will be if VIX futures go back to contango normal curve",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "VIX 23.50, VX futures 22.5, term structure only 10c inverted; watching for return to contango"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 30,
+    "reposts": 2,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4060
+   }
+  },
+  {
+   "id": "2127403530000744870",
+   "url": "https://x.com/3PeaksTrading/status/2127403530000744870",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T14:05:01Z",
+   "created_at_ct": "2026-11-30T08:05:01-06:00",
+   "text": "ES_F staying green all night but off the highs near 7375. Which is also zero gamma line to be aware of. A move above that would target 7410 while under 7300 risks a move back to 7250.\n\n$QQQ about 50 points off last weeks low just like that is impressive and does not seem like a bear market rally there",
+   "tickers": [
+    "ES",
+    "F",
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "strength",
+     "confidence": "medium",
+     "reason": "50 points off last week's low quickly, does not look like a bear-market rally"
+    },
+    "ES": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "F": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 634
+   }
+  },
+  {
+   "id": "2127402858849169752",
+   "url": "https://x.com/3PeaksTrading/status/2127402858849169752",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-30T14:02:21Z",
+   "created_at_ct": "2026-11-30T08:02:21-06:00",
+   "text": "$TSLA up another +3% above 410 following reports of potential merger talks.\n\nPlenty of positive gamma above 400 which is stabilizing and a move towards 440 would not be surprising into mid Dec OPEX",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "gamma",
+     "confidence": "medium",
+     "reason": "up 3% over 410 on merger-talk reports; positive gamma above 400 stabilizes, 440 possible into mid-Dec OPEX"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 940
+   }
+  }
+ ]
+}

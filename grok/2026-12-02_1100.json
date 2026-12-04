@@ -1,0 +1,498 @@
+{
+ "scan_at_utc": "2026-12-02T17:00:00Z",
+ "scan_at_ct": "2026-12-02T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-02T16:00:00Z",
+  "until_utc": "2026-12-02T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 14,
+ "posts": [
+  {
+   "id": "2128171559294742701",
+   "url": "https://x.com/ohiain/status/2128171559294742701",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T16:56:53Z",
+   "created_at_ct": "2026-12-02T10:56:53-06:00",
+   "text": "seein' lots of beach balls ripping off the lows, but after a 4day rally in the indices, most are stupidly extended IMO.\n\nam I the only one struggling to find tight setups?\n\n...maybe I'm blind.\n\ngenuinely curious if you are seeing any liquid names with constructive tightness?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 152,
+    "reposts": 1,
+    "replies": 47,
+    "quotes": 1,
+    "bookmarks": 9,
+    "impressions": 21872
+   }
+  },
+  {
+   "id": "2128171354767728719",
+   "url": "https://x.com/ohiain/status/2128171354767728719",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T16:56:05Z",
+   "created_at_ct": "2026-12-02T10:56:05-06:00",
+   "text": "@mmonis I'm a huge fan of Monis. thankful for you brotha! I've learned a lot from you also;)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 588
+   }
+  },
+  {
+   "id": "2128166624096289269",
+   "url": "https://x.com/OptionsHawk/status/2128166624096289269",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-02T16:37:17Z",
+   "created_at_ct": "2026-12-02T10:37:17-06:00",
+   "text": "$SG nearing a triple since August... https://t.co/32DTnZuDHR",
+   "tickers": [
+    "SG"
+   ],
+   "themes": [],
+   "stance": {
+    "SG": {
+     "stance": "bullish",
+     "type": "breakout",
+     "confidence": "medium",
+     "reason": "nearing a triple since August, at new highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1822
+   }
+  },
+  {
+   "id": "2128165786749444099",
+   "url": "https://x.com/kpak82/status/2128165786749444099",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-02T16:33:57Z",
+   "created_at_ct": "2026-12-02T10:33:57-06:00",
+   "text": "Daytrading = lots of ego, hubris.\nWhy?\nBecause you believe you can succeed in an arena where most people fail despite years of experience. You believe you can beat the odds against machines/algos at their own game - speed and unpredictability.\n\nI emphasize time factor a lot bc you can instantly separate yourself from half the failing traders by allowing more time in your trades.\nUse time to your advantage \nMake it your edge.\nI used to trade 0DTE and weekly options, knowing I was often correct about the eventual move but ran out of time.\nLike an addict, I remained stubborn for years until one day, I made the decision to stop fking around and to remove this shackle from my feet if I were to have a chance to survive and continue my path in the market long term.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "breakout",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 94,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 23,
+    "impressions": 10353
+   }
+  },
+  {
+   "id": "2128164181576704030",
+   "url": "https://x.com/kpak82/status/2128164181576704030",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-02T16:27:34Z",
+   "created_at_ct": "2026-12-02T10:27:34-06:00",
+   "text": "Daytrading = lots of ego, hubris.\nWhy?\nBecause you believe you can success in an arena where most people fail despite years of experience. You believe you can beat the odds against machines/algos at their own game - speed and unpredictability.\n\nI emphasize time factor a lot bc you can instantly separate yourself from half the failing traders by allowing more time in your trades.\nUse time to your advantage \nMake it your edge.\nI used to trade 0DTE and weekly options, knowing I was often correct about the eventual move but ran out of time.\nLike an addict, I remained stubborn for years until one day I made the decision to stop fking around and to remove this shackle from my feet if I were to have a chance to survive and walk in the market long term.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4455
+   }
+  },
+  {
+   "id": "2128162664354660469",
+   "url": "https://x.com/alphatrends/status/2128162664354660469",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-02T16:21:33Z",
+   "created_at_ct": "2026-12-02T10:21:33-06:00",
+   "text": "@the_trade_ship @marketsurge \"make the trade your own\"\n👊",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 511
+   }
+  },
+  {
+   "id": "2128160399317168492",
+   "url": "https://x.com/3PeaksTrading/status/2128160399317168492",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T16:12:33Z",
+   "created_at_ct": "2026-12-02T10:12:33-06:00",
+   "text": "VIX futures new lows for this move.. so amazing to see this vol crush play out.\n\nReally should have doubled down on VIX puts past week lol but still profitable if any X subs still holding the puts, not a bad time to cash out.",
+   "tickers": [
+    "VIX",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "X": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 31,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4942
+   }
+  },
+  {
+   "id": "2128160322540204352",
+   "url": "https://x.com/kpak82/status/2128160322540204352",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-12-02T16:12:14Z",
+   "created_at_ct": "2026-12-02T10:12:14-06:00",
+   "text": "Once you identify a strong setup and enter, the more uncertainty the market creates before the eventual move, the better.\nEveryone can see the same support and resistance levels, but it still takes patience and discipline to capitalize on them - two traits that even the brightest minds struggle with.",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 55,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 7401
+   }
+  },
+  {
+   "id": "2128160060220276939",
+   "url": "https://x.com/3PeaksTrading/status/2128160060220276939",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T16:11:12Z",
+   "created_at_ct": "2026-12-02T10:11:12-06:00",
+   "text": "@stevenplace seems safe to buy now!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 815
+   }
+  },
+  {
+   "id": "2128160017153208704",
+   "url": "https://x.com/3PeaksTrading/status/2128160017153208704",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T16:11:02Z",
+   "created_at_ct": "2026-12-02T10:11:02-06:00",
+   "text": "Riley getting another tooth this week so sleep has been rough.. lol would not mind a quiet sideways to up day in markets as may need 3-4 coffees today",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4431
+   }
+  },
+  {
+   "id": "2128158200897921475",
+   "url": "https://x.com/3PeaksTrading/status/2128158200897921475",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-02T16:03:49Z",
+   "created_at_ct": "2026-12-02T10:03:49-06:00",
+   "text": "$SPY held zero gamma (ZG) level at 737 precisely on that dip.. and now back over Vol Trigger (VT) is a positive.\n\nOverall chop day but breadth staying positive here overall.. and $RSP green all day https://t.co/wgB6NmOSWO",
+   "tickers": [
+    "RSP",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "levels",
+     "confidence": "low",
+     "reason": "held zero-gamma level 737 on the dip and back over the vol trigger"
+    },
+    "RSP": {
+     "stance": "bullish",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "breadth positive, RSP green all day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2252
+   }
+  },
+  {
+   "id": "2128157961243807811",
+   "url": "https://x.com/3PeaksTrading/status/2128157961243807811",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T16:02:51Z",
+   "created_at_ct": "2026-12-02T10:02:51-06:00",
+   "text": "@alihobbalah thanks for the feedback! Appreciate it",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 194
+   }
+  },
+  {
+   "id": "2128157875570934162",
+   "url": "https://x.com/3PeaksTrading/status/2128157875570934162",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-02T16:02:31Z",
+   "created_at_ct": "2026-12-02T10:02:31-06:00",
+   "text": "Health care stocks benefitting from rotational trading activity, as the tech sector runs into some profit-taking pressure.\n\n$AMGN $MRK $NVS $LLY $AZN all strong 2-3% rallies today",
+   "tickers": [
+    "AMGN",
+    "AZN",
+    "LLY",
+    "MRK",
+    "NVS"
+   ],
+   "themes": [],
+   "stance": {
+    "AMGN": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "medium",
+     "reason": "health care rotation as tech takes profits, strong 2-3% rally"
+    },
+    "MRK": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "health care rotation as tech takes profits, strong 2-3% rally"
+    },
+    "NVS": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "health care rotation as tech takes profits, strong 2-3% rally"
+    },
+    "LLY": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "health care rotation as tech takes profits, strong 2-3% rally"
+    },
+    "AZN": {
+     "stance": "bullish",
+     "type": "news",
+     "confidence": "low",
+     "reason": "health care rotation as tech takes profits, strong 2-3% rally"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1898
+   }
+  },
+  {
+   "id": "2128157517389955264",
+   "url": "https://x.com/OptionsHawk/status/2128157517389955264",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-02T16:01:06Z",
+   "created_at_ct": "2026-12-02T10:01:06-06:00",
+   "text": "NBIX TGTX - lot of strong biotech action again",
+   "tickers": [],
+   "themes": [
+    "THEME_BIO"
+   ],
+   "stance": {
+    "THEME_BIO": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5619
+   }
+  }
+ ]
+}

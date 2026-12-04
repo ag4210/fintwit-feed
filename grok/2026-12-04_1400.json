@@ -1,0 +1,584 @@
+{
+ "scan_at_utc": "2026-12-04T20:00:00Z",
+ "scan_at_ct": "2026-12-04T14:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-04T19:00:00Z",
+  "until_utc": "2026-12-04T20:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 17,
+ "posts": [
+  {
+   "id": "2128942193910137328",
+   "url": "https://x.com/SunriseTrader/status/2128942193910137328",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T19:59:07Z",
+   "created_at_ct": "2026-12-04T13:59:07-06:00",
+   "text": "My stop hit on $WDC today I am all out made good coin and kept the green.",
+   "tickers": [
+    "WDC"
+   ],
+   "themes": [],
+   "stance": {
+    "WDC": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "low",
+     "reason": "stop hit, all out with profit"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1837
+   }
+  },
+  {
+   "id": "2128941143434141959",
+   "url": "https://x.com/3PeaksTrading/status/2128941143434141959",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T19:54:57Z",
+   "created_at_ct": "2026-12-04T13:54:57-06:00",
+   "text": "Also notable $IWM Russell small caps the best index in 2026 right now still up +11% YTD. That despite rising rates https://t.co/x7vnLrEuTc",
+   "tickers": [
+    "IWM"
+   ],
+   "themes": [],
+   "stance": {
+    "IWM": {
+     "stance": "bullish",
+     "type": "breadth",
+     "confidence": "medium",
+     "reason": "Russell small caps the best index in 2026, +11% YTD despite rising rates"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2611
+   }
+  },
+  {
+   "id": "2128940299502465400",
+   "url": "https://x.com/TraderMentality/status/2128940299502465400",
+   "handle": "TraderMentality",
+   "name": "TM",
+   "created_at": "2026-12-04T19:51:35Z",
+   "created_at_ct": "2026-12-04T13:51:35-06:00",
+   "text": "$DBX giant monthly ascending triangle 👀\n\nI like it to 46 if it can hold the breakout 📈 https://t.co/0yGBsfXW6L",
+   "tickers": [
+    "DBX"
+   ],
+   "themes": [],
+   "stance": {
+    "DBX": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "giant monthly ascending triangle breakout, target 46 if it holds"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 487
+   }
+  },
+  {
+   "id": "2128939569680879996",
+   "url": "https://x.com/3PeaksTrading/status/2128939569680879996",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T19:48:41Z",
+   "created_at_ct": "2026-12-04T13:48:41-06:00",
+   "text": "@NagariansBarber they are sold but also long term expirations, put sales are very different from call buying. Also remember put sellers can be short sellers willing to cover at that price",
+   "tickers": [
+    "COIN"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "COIN": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "put sales are long-dated and differ from call buying; sellers may be shorts covering"
+    },
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 157
+   }
+  },
+  {
+   "id": "2128939204813988110",
+   "url": "https://x.com/TraderMentality/status/2128939204813988110",
+   "handle": "TraderMentality",
+   "name": "TM",
+   "created_at": "2026-12-04T19:47:14Z",
+   "created_at_ct": "2026-12-04T13:47:14-06:00",
+   "text": "$TOST Daily\n\nCup and handle look. If it continues to hold, see ya at 43 https://t.co/KGhPqPfj2M",
+   "tickers": [
+    "TOST"
+   ],
+   "themes": [],
+   "stance": {
+    "TOST": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "daily cup and handle, target 43 if it holds"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 797
+   }
+  },
+  {
+   "id": "2128937717614690525",
+   "url": "https://x.com/SunriseTrader/status/2128937717614690525",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T19:41:20Z",
+   "created_at_ct": "2026-12-04T13:41:20-06:00",
+   "text": "$MU note the 10/21ma bull cross. No change to my trade today. https://t.co/5pyRFHIU4R",
+   "tickers": [
+    "MU"
+   ],
+   "themes": [],
+   "stance": {
+    "MU": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "10/21MA bull cross, holding his trade"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 13,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 2674
+   }
+  },
+  {
+   "id": "2128936011992609029",
+   "url": "https://x.com/3PeaksTrading/status/2128936011992609029",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T19:34:33Z",
+   "created_at_ct": "2026-12-04T13:34:33-06:00",
+   "text": "After the big $MSFT Feb call spreads rolling down today but staying in Feb https://t.co/PILUTmMVz0",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "large Feb call spreads rolled down but kept in Feb (bulls staying in)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3022
+   }
+  },
+  {
+   "id": "2128935592427942290",
+   "url": "https://x.com/DrewsCapital/status/2128935592427942290",
+   "handle": "DrewsCapital",
+   "name": "Drews Capital",
+   "created_at": "2026-12-04T19:32:53Z",
+   "created_at_ct": "2026-12-04T13:32:53-06:00",
+   "text": "$SNDK showing relative strength vs. memory peers all day, now moving over the 21 day https://t.co/9zNVFY4ghd",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "relative strength vs memory peers all day, moving over the 21-day; follows Thursday's call buying"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 471
+   }
+  },
+  {
+   "id": "2128935014469697924",
+   "url": "https://x.com/SunriseTrader/status/2128935014469697924",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-04T19:30:35Z",
+   "created_at_ct": "2026-12-04T13:30:35-06:00",
+   "text": "No one knows what is next for the stock market or our individual trades.  When risk is on the line we follow our plan and quiet the noise. What will be, will be.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2336
+   }
+  },
+  {
+   "id": "2128933477634716060",
+   "url": "https://x.com/alphatrends/status/2128933477634716060",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T19:24:29Z",
+   "created_at_ct": "2026-12-04T13:24:29-06:00",
+   "text": "@NickSchmidt @RealSimpleAriel sure, thats it!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 448
+   }
+  },
+  {
+   "id": "2128933292510687353",
+   "url": "https://x.com/3PeaksTrading/status/2128933292510687353",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T19:23:45Z",
+   "created_at_ct": "2026-12-04T13:23:45-06:00",
+   "text": "@Speedster070707 all good, yes selling puts equals bullish overall but also an IV component to that",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 149
+   }
+  },
+  {
+   "id": "2128933276274569726",
+   "url": "https://x.com/alphatrends/status/2128933276274569726",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T19:23:41Z",
+   "created_at_ct": "2026-12-04T13:23:41-06:00",
+   "text": "@Frank_Zaatar_ 🙄",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 235
+   }
+  },
+  {
+   "id": "2128931999041929324",
+   "url": "https://x.com/3PeaksTrading/status/2128931999041929324",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T19:18:36Z",
+   "created_at_ct": "2026-12-04T13:18:36-06:00",
+   "text": "@DiekstraCapital yes todays prices have changed LOL my post was yesterday fyi",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 304
+   }
+  },
+  {
+   "id": "2128930132379435486",
+   "url": "https://x.com/3PeaksTrading/status/2128930132379435486",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T19:11:11Z",
+   "created_at_ct": "2026-12-04T13:11:11-06:00",
+   "text": "Gold futures closing at highs here and over 3800.. wild reversal candle today in metals overall. \n\nMore than 150 pts off that low for GC futures",
+   "tickers": [
+    "GC"
+   ],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "GC": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "gold futures closing at highs over 3800 after a 150-point reversal off the low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3042
+   }
+  },
+  {
+   "id": "2128929483361321170",
+   "url": "https://x.com/3PeaksTrading/status/2128929483361321170",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-04T19:08:37Z",
+   "created_at_ct": "2026-12-04T13:08:37-06:00",
+   "text": "$SNDK highs of day as a strong outlier today +3.5% now.. my main Tech play this week and holding up amazing in this mess today",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "strong outlier at highs of day +3.5% in a weak tape; his main tech play this week"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2959
+   }
+  },
+  {
+   "id": "2128928902731174231",
+   "url": "https://x.com/alphatrends/status/2128928902731174231",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T19:06:18Z",
+   "created_at_ct": "2026-12-04T13:06:18-06:00",
+   "text": "@RealSimpleAriel I havent had the channel on in years but I see the clips that get circulated, it is infuriating.  Some people need to lose their jobs over there they are leading the sheep to the slaughter",
+   "tickers": [
+    "BTC",
+    "ETH"
+   ],
+   "themes": [],
+   "stance": {
+    "BTC": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    },
+    "ETH": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 733
+   }
+  },
+  {
+   "id": "2128927665843470345",
+   "url": "https://x.com/alphatrends/status/2128927665843470345",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-04T19:01:23Z",
+   "created_at_ct": "2026-12-04T13:01:23-06:00",
+   "text": "@RealSimpleAriel Tom is worse he started his shit show near the top",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "comment",
+     "confidence": "low",
+     "reason": "no reason stated"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 595
+   }
+  }
+ ]
+}

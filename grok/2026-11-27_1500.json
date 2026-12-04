@@ -1,0 +1,415 @@
+{
+ "scan_at_utc": "2026-11-27T21:00:00Z",
+ "scan_at_ct": "2026-11-27T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-27T20:00:00Z",
+  "until_utc": "2026-11-27T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 12,
+ "posts": [
+  {
+   "id": "2126420431494320353",
+   "url": "https://x.com/traderstewie/status/2126420431494320353",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-27T20:58:32Z",
+   "created_at_ct": "2026-11-27T14:58:32-06:00",
+   "text": "Let's do some Chart Requests! \n\nBeen a lil while we haven't done a Chart Requests session. \n\nGive me 1 or 2 stock symbols and I'll analyze/chart it for you! \n\nWill tweet them out on Sunday evening",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 119,
+    "reposts": 0,
+    "replies": 143,
+    "quotes": 1,
+    "bookmarks": 12,
+    "impressions": 52571
+   }
+  },
+  {
+   "id": "2126418011859104135",
+   "url": "https://x.com/traderstewie/status/2126418011859104135",
+   "handle": "traderstewie",
+   "name": "Traderstewie",
+   "created_at": "2026-11-27T20:48:55Z",
+   "created_at_ct": "2026-11-27T14:48:55-06:00",
+   "text": "@OMillionaires @GreekTrader777 @Pharmdca @SJosephBurns @UPBOptionMil @ripster47 @RyanDetrick @johnscharts @SunriseTrader @PharmDabbler @Mr_Derivatives @canuck2usa @ISABELNET_SA @Maximus_Holla @jeremylongshore @TheTranscript_ @CHItrader @eWhispers @jfahmy Much appreciated O.M. !",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1737
+   }
+  },
+  {
+   "id": "2126417473952154003",
+   "url": "https://x.com/JC_ParetsX/status/2126417473952154003",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T20:46:47Z",
+   "created_at_ct": "2026-11-27T14:46:47-06:00",
+   "text": "What a time to be alive. I hope you guys are enjoying it. Cheers!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 110,
+    "reposts": 5,
+    "replies": 2,
+    "quotes": 1,
+    "bookmarks": 0,
+    "impressions": 20228
+   }
+  },
+  {
+   "id": "2126417395464225247",
+   "url": "https://x.com/JC_ParetsX/status/2126417395464225247",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T20:46:28Z",
+   "created_at_ct": "2026-11-27T14:46:28-06:00",
+   "text": "What a time to be a live. I hope you guys are enjoying it. Cheers!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3797
+   }
+  },
+  {
+   "id": "2126415553128743287",
+   "url": "https://x.com/3PeaksTrading/status/2126415553128743287",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T20:39:09Z",
+   "created_at_ct": "2026-11-27T14:39:09-06:00",
+   "text": "$VIX futures curve really compressed down today as a good sign overall.. \n\nDec futures fell from 25 to sub 23 now. Only 15 cents of backwardation vs Jan https://t.co/LXVZ9mHnTp",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "medium",
+     "reason": "VIX futures curve compressed, Dec futures fell from 25 to sub 23 with only 15c backwardation vs Jan; read as a good sign for stocks"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 966
+   }
+  },
+  {
+   "id": "2126412866618105967",
+   "url": "https://x.com/ohiain/status/2126412866618105967",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T20:28:28Z",
+   "created_at_ct": "2026-11-27T14:28:28-06:00",
+   "text": "Today's damage outside the market...\n\n1 MacBook Pro, 3 shotguns, 2 pairs of shoes, 2 commissioned paintings, 1 vest, 1000s in clothes/gifts + on a waitlist for a new watch;)\n\nbank account bleeding, but lots of smiles &amp; the market closed strong.\n\nLife is short- spend that monyun!",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [
+    "THEME_BANKS"
+   ],
+   "stance": {
+    "THEME_BANKS": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 164,
+    "reposts": 0,
+    "replies": 15,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 18035
+   }
+  },
+  {
+   "id": "2126410909937435023",
+   "url": "https://x.com/ohiain/status/2126410909937435023",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T20:20:42Z",
+   "created_at_ct": "2026-11-27T14:20:42-06:00",
+   "text": "@801010athlete I recommend to all, I'm a happy sub!",
+   "tickers": [
+    "NET",
+    "PANW",
+    "X"
+   ],
+   "themes": [],
+   "stance": {
+    "X": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "PANW": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    },
+    "NET": {
+     "stance": "neutral",
+     "type": "breakout",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1096
+   }
+  },
+  {
+   "id": "2126409976604151837",
+   "url": "https://x.com/ohiain/status/2126409976604151837",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T20:16:59Z",
+   "created_at_ct": "2026-11-27T14:16:59-06:00",
+   "text": "@USICOfficial Incredible performance @OhMyOhMar! &amp; all who made it on the first panel- hard year, but managed well.",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2377
+   }
+  },
+  {
+   "id": "2126409693136671161",
+   "url": "https://x.com/ohiain/status/2126409693136671161",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T20:15:52Z",
+   "created_at_ct": "2026-11-27T14:15:52-06:00",
+   "text": "@USICOfficial @martinlukkt is the best of the best! congrats to him &amp; the other traders on the list! extraordinary performance.",
+   "tickers": [
+    "META"
+   ],
+   "themes": [],
+   "stance": {
+    "META": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 27,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2876
+   }
+  },
+  {
+   "id": "2126409636467331434",
+   "url": "https://x.com/kpak82/status/2126409636467331434",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T20:15:38Z",
+   "created_at_ct": "2026-11-27T14:15:38-06:00",
+   "text": "#GOLD\nIf I had to guess, I'd say it has a strong rally in December.\nPut in a bullish weekly reversal at major support zone. https://t.co/Pq9DVpnMQ2",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 90,
+    "reposts": 7,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 18,
+    "impressions": 19445
+   }
+  },
+  {
+   "id": "2126409313748959616",
+   "url": "https://x.com/ohiain/status/2126409313748959616",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-11-27T20:14:21Z",
+   "created_at_ct": "2026-11-27T14:14:21-06:00",
+   "text": "@ChrisCamillo @ShaneStoffer Just 2 goats having a regular conversation. I support your decision, Chris!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 21,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3667
+   }
+  },
+  {
+   "id": "2126406844340138391",
+   "url": "https://x.com/kpak82/status/2126406844340138391",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-27T20:04:33Z",
+   "created_at_ct": "2026-11-27T14:04:33-06:00",
+   "text": "$SPCX That was the bottom before +15% ripper. https://t.co/9M3tBCZxxG https://t.co/Eja2CWBlQC",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "recap: the Nov 25 low at trend line support with positive RSI divergence was the bottom before a +15% bounce"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 24,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3558
+   }
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "scan_at_utc": "2026-11-19T18:00:00Z",
+ "scan_at_ct": "2026-11-19T12:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-19T17:00:00Z",
+  "until_utc": "2026-11-19T18:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 3,
+ "posts": [
+  {
+   "id": "2123470403796631903",
+   "url": "https://x.com/3PeaksTrading/status/2123470403796631903",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-19T17:36:11Z",
+   "created_at_ct": "2026-11-19T11:36:11-06:00",
+   "text": "$QQQ only -0.3% and fintwit jumping off roofs.\n\nIf they close green today...",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 33,
+    "reposts": 0,
+    "replies": 6,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6459
+   }
+  },
+  {
+   "id": "2123465073792545229",
+   "url": "https://x.com/ohiain/status/2123465073792545229",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-19T17:15:00Z",
+   "created_at_ct": "2026-11-19T11:15:00-06:00",
+   "text": "The harder you push a beach ball down, the more obvious it becomes that the thing wants to float.\n\nI think about this all the time when I'm watching price action intraday. When $SPY &amp; $QQQ are flushing into support, I'm not immediately looking to buy whatever's gotten smoked the https://t.co/Dh6V83QLYR",
+   "tickers": [
+    "QQQ",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "QQQ": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 87,
+    "reposts": 4,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 59,
+    "impressions": 14164
+   }
+  },
+  {
+   "id": "2123464514721202366",
+   "url": "https://x.com/SunriseTrader/status/2123464514721202366",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-19T17:12:47Z",
+   "created_at_ct": "2026-11-19T11:12:47-06:00",
+   "text": "$TSLA swing trade no green to red stop hit.  All out made some good coin.",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "neutral",
+     "type": "stop",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4966
+   }
+  }
+ ]
+}

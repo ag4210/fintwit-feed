@@ -1,0 +1,262 @@
+{
+ "scan_at_utc": "2026-11-18T21:00:00Z",
+ "scan_at_ct": "2026-11-18T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-18T20:00:00Z",
+  "until_utc": "2026-11-18T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 7,
+ "posts": [
+  {
+   "id": "2123157730558926893",
+   "url": "https://x.com/kpak82/status/2123157730558926893",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-18T20:53:43Z",
+   "created_at_ct": "2026-11-18T14:53:43-06:00",
+   "text": "$NVDA +14% bounce was all it gave you. If you wanted more, you got more pain.\nRSI most oversold in 7 years and remaining oversold. https://t.co/GPY9DblfHZ https://t.co/2FC66PfVcH",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "+14% bounce faded; most oversold RSI in 7 years and staying oversold"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 57,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 11305
+   }
+  },
+  {
+   "id": "2123153844167467020",
+   "url": "https://x.com/DrewsCapital/status/2123153844167467020",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-11-18T20:38:17Z",
+   "created_at_ct": "2026-11-18T14:38:17-06:00",
+   "text": "Generac $GNRC strong with generators selling out after the outages sees 400 August 2027 $210 ITM short puts open $39.70, $1.6M",
+   "tickers": [
+    "GNRC"
+   ],
+   "themes": [],
+   "stance": {
+    "GNRC": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "generators selling out after outages; 400 Aug-2027 $210 ITM puts sold to open, $1.6M"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1006
+   }
+  },
+  {
+   "id": "2123152181234991104",
+   "url": "https://x.com/OptionsHawk/status/2123152181234991104",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-18T20:31:40Z",
+   "created_at_ct": "2026-11-18T14:31:40-06:00",
+   "text": "$FIRY is now up 21% lol https://t.co/c9DwjpAugk",
+   "tickers": [
+    "FIRY"
+   ],
+   "themes": [],
+   "stance": {
+    "FIRY": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "up 21%"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 6312
+   }
+  },
+  {
+   "id": "2123151369729364358",
+   "url": "https://x.com/TraderAmogh/status/2123151369729364358",
+   "handle": "TraderAmogh",
+   "name": "TraderAmogh",
+   "created_at": "2026-11-18T20:28:27Z",
+   "created_at_ct": "2026-11-18T14:28:27-06:00",
+   "text": "$ANET \n\nAttempts to clear its 50SMA after finding support during recent correction https://t.co/LlpvKwEYz8",
+   "tickers": [
+    "ANET"
+   ],
+   "themes": [],
+   "stance": {
+    "ANET": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4549
+   }
+  },
+  {
+   "id": "2123150801657016450",
+   "url": "https://x.com/TraderAmogh/status/2123150801657016450",
+   "handle": "TraderAmogh",
+   "name": "TraderAmogh",
+   "created_at": "2026-11-18T20:26:12Z",
+   "created_at_ct": "2026-11-18T14:26:12-06:00",
+   "text": "$AMD\n\nAttempting to reverse after tagging that important 500 level earlier today. Its a leader among chips right now along with $ANET https://t.co/XjvsqkYS3y",
+   "tickers": [
+    "AMD",
+    "ANET"
+   ],
+   "themes": [
+    "THEME_SEMI"
+   ],
+   "stance": {
+    "AMD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "ANET": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "THEME_SEMI": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 17,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 6290
+   }
+  },
+  {
+   "id": "2123150587000942857",
+   "url": "https://x.com/OptionsHawk/status/2123150587000942857",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-18T20:25:20Z",
+   "created_at_ct": "2026-11-18T14:25:20-06:00",
+   "text": "Disney $DIS aggressive buy 1000 April $130 calls $6.10 offer, big breakout today https://t.co/5ibv30kjRr",
+   "tickers": [
+    "DIS"
+   ],
+   "themes": [],
+   "stance": {
+    "DIS": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "aggressive buy of 1,000 April $130 calls on a big breakout"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 2,
+    "replies": 0,
+    "quotes": 1,
+    "bookmarks": 2,
+    "impressions": 6454
+   }
+  },
+  {
+   "id": "2123149941954793571",
+   "url": "https://x.com/TraderAmogh/status/2123149941954793571",
+   "handle": "TraderAmogh",
+   "name": "TraderAmogh",
+   "created_at": "2026-11-18T20:22:47Z",
+   "created_at_ct": "2026-11-18T14:22:47-06:00",
+   "text": "$OKTA\n\nInitiated a new position earlier today as it attempts to bounce off recent support zone\n\nTarget ~ 230 https://t.co/s8Yuzzg0s6",
+   "tickers": [
+    "OKTA"
+   ],
+   "themes": [],
+   "stance": {
+    "OKTA": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "new position bouncing off support; target 230"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 5199
+   }
+  }
+ ]
+}

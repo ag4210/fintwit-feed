@@ -1,0 +1,526 @@
+{
+ "scan_at_utc": "2026-11-27T19:00:00Z",
+ "scan_at_ct": "2026-11-27T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-27T18:00:00Z",
+  "until_utc": "2026-11-27T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 15,
+ "posts": [
+  {
+   "id": "2126388581283279175",
+   "url": "https://x.com/JC_ParetsX/status/2126388581283279175",
+   "handle": "JC_ParetsX",
+   "name": "J.C. Parets",
+   "created_at": "2026-11-27T18:51:58Z",
+   "created_at_ct": "2026-11-27T12:51:58-06:00",
+   "text": "The average stock in the S&amp;P500 was up 5% this week, and needs just a 0.73% rally on Monday to close the month at a new all-time high.",
+   "tickers": [
+    "S",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 91,
+    "reposts": 4,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 14465
+   }
+  },
+  {
+   "id": "2126386160452972963",
+   "url": "https://x.com/kpak82/status/2126386160452972963",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-27T18:42:21Z",
+   "created_at_ct": "2026-11-27T12:42:21-06:00",
+   "text": "$AAPL new ATH close. \nBack at the same price we tagged 2 weeks ago.\nYes, it eventually going to go a lot lower, the question is when?\nIf you buy put options expiring in 2-3 weeks, good chance you get chopped up and lose.\nIf you buy 5-6 months out, you will likely see (smaller)",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "expects a lot lower eventually after ATH close at the level tagged 2 weeks ago; favors 5-6 month puts over short-dated"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 918
+   }
+  },
+  {
+   "id": "2126384609629999461",
+   "url": "https://x.com/3PeaksTrading/status/2126384609629999461",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T18:36:11Z",
+   "created_at_ct": "2026-11-27T12:36:11-06:00",
+   "text": "Zweig Breadth Thrust odds keep rising.. huge jump today in breadth helps get the 10 day EMA up to 0.527 \n\nNeeds to clear 0.615 threshold by Dec 7 so plenty of time left. \n\nRemember this signal is suepr rare but when the 10 day rises from the 0.40 oversold level to above 0.615 in 10 tradings or less it signals a massive shift in markets and has sizable 3/6/12 month bull returns.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 495,
+    "reposts": 69,
+    "replies": 16,
+    "quotes": 5,
+    "bookmarks": 171,
+    "impressions": 42050
+   }
+  },
+  {
+   "id": "2126383989531525538",
+   "url": "https://x.com/traderstewie/status/2126383989531525538",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-27T18:33:44Z",
+   "created_at_ct": "2026-11-27T12:33:44-06:00",
+   "text": "AOT Top Pick Strategy +49.56% \n\nWeek 47: $TNA +5.10% \n\n(For trade details click link below)\n\n2026 YTD: +49.56% \n\n2025: +10.19%\n\n2024: +37.46%\n\n2023: +131.86%\n\n2022: +115.74% (Bear market year)\n\nTrade stats and how the strategy works, click below: \nhttps://t.co/PNxyKwkZPw https://t.co/Pr9ipibUwQ",
+   "tickers": [
+    "MSTR",
+    "TNA"
+   ],
+   "themes": [],
+   "stance": {
+    "TNA": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "high",
+     "reason": "AOT Top Pick weekly result +5.10%; trade result, not a new call"
+    },
+    "MSTR": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5851
+   }
+  },
+  {
+   "id": "2126383768915050620",
+   "url": "https://x.com/kpak82/status/2126383768915050620",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T18:32:51Z",
+   "created_at_ct": "2026-11-27T12:32:51-06:00",
+   "text": "Just realized the market closed 30 minutes ago💀\nI was staring at weekly and monthly charts 🤣",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 99,
+    "reposts": 0,
+    "replies": 7,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 9079
+   }
+  },
+  {
+   "id": "2126383516585976260",
+   "url": "https://x.com/3PeaksTrading/status/2126383516585976260",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T18:31:51Z",
+   "created_at_ct": "2026-11-27T12:31:51-06:00",
+   "text": "Reminder to use my discount code for the best @TrendSpider deal of the year on Black Friday! \n\nhttps://t.co/uAuSbzWvxv https://t.co/hR7a7ZUe35",
+   "tickers": [],
+   "themes": [
+    "THEME_AI"
+   ],
+   "stance": {
+    "THEME_AI": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4544
+   }
+  },
+  {
+   "id": "2126382678392143898",
+   "url": "https://x.com/3PeaksTrading/status/2126382678392143898",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T18:28:31Z",
+   "created_at_ct": "2026-11-27T12:28:31-06:00",
+   "text": "Seattles socialist mayor not helping the cause.. going to be interesting to track into 2027 if our real estate prices fade more. Have a few of the biggest Mega cap employers here in King County including $MSFT $AMZN $COST so tech sector layoffs are a major regional headwind https://t.co/42TgIznugy",
+   "tickers": [
+    "AMZN",
+    "COST",
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "Seattle politics and tech layoffs a regional real-estate headwind; no stock call"
+    },
+    "AMZN": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "Seattle politics and tech layoffs a regional real-estate headwind; no stock call"
+    },
+    "COST": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low",
+     "reason": "Seattle politics and tech layoffs a regional real-estate headwind; no stock call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 1297
+   }
+  },
+  {
+   "id": "2126382477765644794",
+   "url": "https://x.com/kpak82/status/2126382477765644794",
+   "handle": "kpak82",
+   "name": "kpak",
+   "created_at": "2026-11-27T18:27:43Z",
+   "created_at_ct": "2026-11-27T12:27:43-06:00",
+   "text": "I dont leave 1-2 runners like most people do so that they can brag about a potential lotto move later.\nLeaving a few runners, keeps you mentally attached on a trade that is out of gas).\nBetter to rest and reset your mind and start planning for the next meal.\nI already have a scenario in mind for my next entry.\nI have my trap set. If it triggers in the next 1-2 weeks, I will take that trade without hesitation/regrets.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 77,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 1,
+    "bookmarks": 13,
+    "impressions": 13518
+   }
+  },
+  {
+   "id": "2126380999315788237",
+   "url": "https://x.com/3PeaksTrading/status/2126380999315788237",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T18:21:51Z",
+   "created_at_ct": "2026-11-27T12:21:51-06:00",
+   "text": "@Trade_34 just the closing mark price since the closing bid asks spreads are wide but will cash settle to true price.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 215
+   }
+  },
+  {
+   "id": "2126380624953094467",
+   "url": "https://x.com/3PeaksTrading/status/2126380624953094467",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T18:20:21Z",
+   "created_at_ct": "2026-11-27T12:20:21-06:00",
+   "text": "@boredombucks Yea crazy MOC move even though was a sell imbalance.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 307
+   }
+  },
+  {
+   "id": "2126380518887526908",
+   "url": "https://x.com/3PeaksTrading/status/2126380518887526908",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-27T18:19:56Z",
+   "created_at_ct": "2026-11-27T12:19:56-06:00",
+   "text": "$NVDA fixed strike IV's down nicely today across alot of expirations.\n\n Implied vols falling there is the first step to stabilizing price in stock, see if thats the start of it https://t.co/FURqCEXCBe",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "fixed-strike implied vols falling across expirations, first step to stabilizing price"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1620
+   }
+  },
+  {
+   "id": "2126377208277336473",
+   "url": "https://x.com/3PeaksTrading/status/2126377208277336473",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T18:06:47Z",
+   "created_at_ct": "2026-11-27T12:06:47-06:00",
+   "text": "Love to hear it! Great trading and butterfly's continue to be a great way to sit through some volatile action https://t.co/L4acTX9B1z",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3894
+   }
+  },
+  {
+   "id": "2126376550409138637",
+   "url": "https://x.com/3PeaksTrading/status/2126376550409138637",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T18:04:10Z",
+   "created_at_ct": "2026-11-27T12:04:10-06:00",
+   "text": "Volume ratios today and accelerated into the close jeez https://t.co/UToAWU7qXM",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 46,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 5404
+   }
+  },
+  {
+   "id": "2126376125203124593",
+   "url": "https://x.com/3PeaksTrading/status/2126376125203124593",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T18:02:29Z",
+   "created_at_ct": "2026-11-27T12:02:29-06:00",
+   "text": "Crazy move there for call fly idea if you followed along nearly got a full pin at 73090 with SPX closing at 7298! Awesome half day. Thankful for everyone on here. Enjoy the longer weekend https://t.co/Pp6WB8ahUH",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "flow",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 26,
+    "reposts": 0,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4385
+   }
+  },
+  {
+   "id": "2126375748558794905",
+   "url": "https://x.com/3PeaksTrading/status/2126375748558794905",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-11-27T18:00:59Z",
+   "created_at_ct": "2026-11-27T12:00:59-06:00",
+   "text": "SPX jammed into 7300 there for the close lol wowzaaa! Hell of a buy surge there lol https://t.co/4jgrmxVCTl",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 42,
+    "reposts": 1,
+    "replies": 4,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5168
+   }
+  }
+ ]
+}

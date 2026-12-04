@@ -1,0 +1,163 @@
+{
+ "scan_at_utc": "2026-11-19T21:00:00Z",
+ "scan_at_ct": "2026-11-19T15:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-19T20:00:00Z",
+  "until_utc": "2026-11-19T21:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 4,
+ "posts": [
+  {
+   "id": "2123520954794127374",
+   "url": "https://x.com/OptionsHawk/status/2123520954794127374",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-19T20:57:03Z",
+   "created_at_ct": "2026-11-19T14:57:03-06:00",
+   "text": "$SPY interesting trend extension off lows comes in near that VWAP level as well https://t.co/4352VTAWzA",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low",
+     "reason": "trend extension near VWAP"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 9,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 7168
+   }
+  },
+  {
+   "id": "2123520356610925020",
+   "url": "https://x.com/OptionsHawk/status/2123520356610925020",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-19T20:54:40Z",
+   "created_at_ct": "2026-11-19T14:54:40-06:00",
+   "text": "Losing that 730 triggered the heavy selling, big pocket! $SPY 714 is YTD VWAP of interest but usually fill these pockets https://t.co/UEgnCGdTms https://t.co/IwbI8J0yP6",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "bearish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "lost 730, volume pocket toward 714 YTD VWAP"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 4,
+    "impressions": 7117
+   }
+  },
+  {
+   "id": "2123518073772925137",
+   "url": "https://x.com/DefenseTrades/status/2123518073772925137",
+   "handle": "DefenseTrades",
+   "name": "DefenseTrades",
+   "created_at": "2026-11-19T20:45:36Z",
+   "created_at_ct": "2026-11-19T14:45:36-06:00",
+   "text": "My 401k contributions and company match in this environment. $SPX $SPY https://t.co/UWPx9rdXBE",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 248
+   }
+  },
+  {
+   "id": "2123513878973948277",
+   "url": "https://x.com/SunriseTrader/status/2123513878973948277",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-11-19T20:28:56Z",
+   "created_at_ct": "2026-11-19T14:28:56-06:00",
+   "text": "$GD the last of the let it rides sold today for good coin.  HT @felandostephen1  for putting it on my radar.",
+   "tickers": [
+    "GD"
+   ],
+   "themes": [],
+   "stance": {
+    "GD": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "sold the last let-it-ride shares for a good gain"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4747
+   }
+  }
+ ]
+}

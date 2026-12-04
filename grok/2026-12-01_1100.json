@@ -1,0 +1,566 @@
+{
+ "scan_at_utc": "2026-12-01T17:00:00Z",
+ "scan_at_ct": "2026-12-01T11:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-01T16:00:00Z",
+  "until_utc": "2026-12-01T17:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 17,
+ "posts": [
+  {
+   "id": "2127806980077269164",
+   "url": "https://x.com/3PeaksTrading/status/2127806980077269164",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T16:48:11Z",
+   "created_at_ct": "2026-12-01T10:48:11-06:00",
+   "text": "$QQQ buyer of 65,000 Dec 31st $715 calls at $2.57, maybe doubling down from the buys a few weeks ago which are down.\n\nOpen interest at 42K so will be curious if that grows to 100k+",
+   "tickers": [
+    "QQQ"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "65,000 Dec 31 $715 calls bought at $2.57, possibly doubling down"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 20,
+    "reposts": 1,
+    "replies": 1,
+    "quotes": 1,
+    "bookmarks": 1,
+    "impressions": 3293
+   }
+  },
+  {
+   "id": "2127806294799081637",
+   "url": "https://x.com/kpak82/status/2127806294799081637",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T16:45:28Z",
+   "created_at_ct": "2026-12-01T10:45:28-06:00",
+   "text": "$MSFT solo downside mission today with breakdown below below 4 month box and channel range.",
+   "tickers": [
+    "MSFT"
+   ],
+   "themes": [],
+   "stance": {
+    "MSFT": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "breakdown below 4-month box and channel range on a solo down day"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 5458
+   }
+  },
+  {
+   "id": "2127804944606486948",
+   "url": "https://x.com/kpak82/status/2127804944606486948",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T16:40:06Z",
+   "created_at_ct": "2026-12-01T10:40:06-06:00",
+   "text": "$AAPL +35% win so far.  \nDoing my best to maximize opportunities https://t.co/eyvt9M5t5J https://t.co/02zMyqQvyY",
+   "tickers": [
+    "AAPL"
+   ],
+   "themes": [],
+   "stance": {
+    "AAPL": {
+     "stance": "neutral",
+     "type": "result",
+     "confidence": "low",
+     "reason": "trade result recap (+35% win), no new call"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 8,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1587
+   }
+  },
+  {
+   "id": "2127803870202237430",
+   "url": "https://x.com/3PeaksTrading/status/2127803870202237430",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T16:35:49Z",
+   "created_at_ct": "2026-12-01T10:35:49-06:00",
+   "text": "Trump talking alot today...hmmm \n\nVery interesting how strong SPY holding up with crude oil and rates rising today",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [
+    "THEME_ENERGY"
+   ],
+   "stance": {
+    "SPY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    },
+    "THEME_ENERGY": {
+     "stance": "bullish",
+     "type": "macro",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 18,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4471
+   }
+  },
+  {
+   "id": "2127803546183811403",
+   "url": "https://x.com/3PeaksTrading/status/2127803546183811403",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T16:34:32Z",
+   "created_at_ct": "2026-12-01T10:34:32-06:00",
+   "text": "Those $TSLA April $430 calls they bought on Oct 13 for $27 now hitting $47... and alot of the Feb $440/$450 calls were spot on.. seeing about 2500x of the Febs selling today into this move https://t.co/uX5FsL9MZz",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "Feb $440/$450 calls paid off; 2,500 Febs being sold into the move (profit-taking)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 652
+   }
+  },
+  {
+   "id": "2127801266520969313",
+   "url": "https://x.com/ohiain/status/2127801266520969313",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T16:25:29Z",
+   "created_at_ct": "2026-12-01T10:25:29-06:00",
+   "text": "I stopped needing to be right when I learned how to be wrong properly.\n\nI spend far more time thinking about what happens if I'm wrong than what happens if I'm right.\n\nThe market can do whatever it wants, IDGAeff.\n\nI think this is called maturity!?",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 74,
+    "reposts": 2,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 12,
+    "impressions": 7847
+   }
+  },
+  {
+   "id": "2127801011977032026",
+   "url": "https://x.com/OptionsHawk/status/2127801011977032026",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-12-01T16:24:28Z",
+   "created_at_ct": "2026-12-01T10:24:28-06:00",
+   "text": "$ANT 5250 Feb. 130 calls sell to open 9.01",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "bearish",
+     "type": "flow",
+     "confidence": "low",
+     "reason": "5,250 Feb $130 calls sold to open at 9.01 (overwriting caps upside)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2324
+   }
+  },
+  {
+   "id": "2127800575752335617",
+   "url": "https://x.com/kpak82/status/2127800575752335617",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-12-01T16:22:44Z",
+   "created_at_ct": "2026-12-01T10:22:44-06:00",
+   "text": "$NVDA at the top of 4 month channel range. \nBoner +19% rally with 3 straight days higher.\nRule #69: \nNever go long at the top of major channel range.",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bearish",
+     "type": "technical",
+     "confidence": "medium",
+     "reason": "at top of 4-month channel after 19% rally; never go long at channel top"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 28,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 3,
+    "impressions": 3067
+   }
+  },
+  {
+   "id": "2127800126748184713",
+   "url": "https://x.com/3PeaksTrading/status/2127800126748184713",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T16:20:57Z",
+   "created_at_ct": "2026-12-01T10:20:57-06:00",
+   "text": "7400 strike today being a magnet with that largest gamma there controlling things.. over $2.5B of net zero day gamma",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 10,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 3585
+   }
+  },
+  {
+   "id": "2127799810766127383",
+   "url": "https://x.com/SunriseTrader/status/2127799810766127383",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T16:19:42Z",
+   "created_at_ct": "2026-12-01T10:19:42-06:00",
+   "text": "$DELL 200ma just overhead.  I will move up some stops",
+   "tickers": [
+    "DELL"
+   ],
+   "themes": [],
+   "stance": {
+    "DELL": {
+     "stance": "neutral",
+     "type": "manage",
+     "confidence": "low",
+     "reason": "200-day MA just overhead; raising stops on existing position"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1454
+   }
+  },
+  {
+   "id": "2127799455634108670",
+   "url": "https://x.com/ohiain/status/2127799455634108670",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T16:18:17Z",
+   "created_at_ct": "2026-12-01T10:18:17-06:00",
+   "text": "@dennisc230 I kinda like this guy, haha;)",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 552
+   }
+  },
+  {
+   "id": "2127798892909781242",
+   "url": "https://x.com/3PeaksTrading/status/2127798892909781242",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T16:16:03Z",
+   "created_at_ct": "2026-12-01T10:16:03-06:00",
+   "text": "SPX upper bound of weeks expected move is roughly 7455 so already getting withint 50 pts of that on Tuesday only.\n\nAlready over 115 points from last Fridays close as the full weeks implied move was about 160 pts so likely heading to that 7450 region next few days",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 3786
+   }
+  },
+  {
+   "id": "2127797589294936114",
+   "url": "https://x.com/SunriseTrader/status/2127797589294936114",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-01T16:10:52Z",
+   "created_at_ct": "2026-12-01T10:10:52-06:00",
+   "text": "$GLW paydays sold for great payday %. I now settle into the full swing with cushion.  I posted chart recently.",
+   "tickers": [
+    "GLW"
+   ],
+   "themes": [],
+   "stance": {
+    "GLW": {
+     "stance": "bullish",
+     "type": "manage",
+     "confidence": "low",
+     "reason": "took partial profits, holding rest of swing with cushion"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 4,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 1681
+   }
+  },
+  {
+   "id": "2127797178852905078",
+   "url": "https://x.com/3PeaksTrading/status/2127797178852905078",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-01T16:09:14Z",
+   "created_at_ct": "2026-12-01T10:09:14-06:00",
+   "text": "Good question but because if stock squeezes to 500 and IV surges first then those long dated far OTM calls expand due to call skew and IV which is a common thing when TSLA gets wild to upside https://t.co/RBVasmOqtH",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 4023
+   }
+  },
+  {
+   "id": "2127797084086804643",
+   "url": "https://x.com/alphatrends/status/2127797084086804643",
+   "handle": "alphatrends",
+   "name": "Brian Shannon, CMT ⚓️",
+   "created_at": "2026-12-01T16:08:52Z",
+   "created_at_ct": "2026-12-01T10:08:52-06:00",
+   "text": "@tradertvshawn @traderTVLIVE 👊perfect pullback to prior day VWAP and buy above daily VWAP as outlined on pg 134 of AVWAP book https://t.co/BQxwhJP9t8",
+   "tickers": [
+    "ANT"
+   ],
+   "themes": [],
+   "stance": {
+    "ANT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 438
+   }
+  },
+  {
+   "id": "2127796113550016625",
+   "url": "https://x.com/3PeaksTrading/status/2127796113550016625",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-01T16:05:00Z",
+   "created_at_ct": "2026-12-01T10:05:00-06:00",
+   "text": "$TSLA exploding to highs and a buyer of 1500 September 2027 $700 calls at $9.45... not a typo lol",
+   "tickers": [
+    "TSLA"
+   ],
+   "themes": [],
+   "stance": {
+    "TSLA": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "buyer of 1,500 Sep-2027 $700 calls at $9.45 as stock hits highs"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 2391
+   }
+  },
+  {
+   "id": "2127794864083415503",
+   "url": "https://x.com/ohiain/status/2127794864083415503",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-01T16:00:02Z",
+   "created_at_ct": "2026-12-01T10:00:02-06:00",
+   "text": "before I enter a trade, I glance at the indices + the group the stock belongs to.\n\nif both are showing signs of bottoming intraday, that's another layer of conviction for me bc I want to trade an RS name with the wind at my back.\n\nsubtle nuance, but it matters immensely! ;)",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 141,
+    "reposts": 6,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 42,
+    "impressions": 9522
+   }
+  }
+ ]
+}

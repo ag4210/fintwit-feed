@@ -1,0 +1,100 @@
+{
+ "scan_at_utc": "2026-11-06T21:30:00Z",
+ "scan_at_ct": "2026-11-06T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-06T21:00:00Z",
+  "until_utc": "2026-11-06T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2118816319164547508",
+   "url": "https://x.com/3PeaksTrading/status/2118816319164547508",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T21:22:30Z",
+   "created_at_ct": "2026-11-06T15:22:30-06:00",
+   "text": "$DKNG getting killed by prediction markets as expected.. amazing it got under $17 today.. \n\nUsing Kalshi is 100x better for sports betting once you get the hang of it and can even post your own bid/offers just like a stock",
+   "tickers": [
+    "DKNG"
+   ],
+   "themes": [],
+   "stance": {
+    "DKNG": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 24,
+    "reposts": 3,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 5117
+   }
+  },
+  {
+   "id": "2118814402661208274",
+   "url": "https://x.com/3PeaksTrading/status/2118814402661208274",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-06T21:14:53Z",
+   "created_at_ct": "2026-11-06T15:14:53-06:00",
+   "text": "$SPX options for next week Nov13 expiration pricing in a +/- 221 point move. Thats what a 27% implied vol does\n\nSo a fair range to expect is either down to 7155 or up to 7600.. markets makers not trying to get caught with pants down https://t.co/5nONboBMxe",
+   "tickers": [
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 46,
+    "reposts": 5,
+    "replies": 11,
+    "quotes": 0,
+    "bookmarks": 12,
+    "impressions": 6263
+   }
+  }
+ ]
+}

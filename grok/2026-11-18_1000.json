@@ -1,0 +1,194 @@
+{
+ "scan_at_utc": "2026-11-18T16:00:00Z",
+ "scan_at_ct": "2026-11-18T10:00:00-06:00",
+ "window": {
+  "since_utc": "2026-11-18T15:00:00Z",
+  "until_utc": "2026-11-18T16:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 5,
+ "posts": [
+  {
+   "id": "2123083297807008053",
+   "url": "https://x.com/OptionsHawk/status/2123083297807008053",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-18T15:57:57Z",
+   "created_at_ct": "2026-11-18T09:57:57-06:00",
+   "text": "$NVDA Dec. 31st (W) spread sold 6K of the $125 puts and bought the $175/$200 call spreads, small net debit",
+   "tickers": [
+    "NVDA",
+    "W"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "bullish",
+     "type": "entry",
+     "confidence": "medium",
+     "reason": "Dec-31 weekly risk reversal: sold 6,000 $125 puts, bought $175/$200 call spreads"
+    },
+    "W": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 15,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 5,
+    "impressions": 7494
+   }
+  },
+  {
+   "id": "2123081598916771896",
+   "url": "https://x.com/3PeaksTrading/status/2123081598916771896",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-11-18T15:51:12Z",
+   "created_at_ct": "2026-11-18T09:51:12-06:00",
+   "text": "$VIX Dec future is still red on day.. very telling here and would not ignore",
+   "tickers": [
+    "VIX"
+   ],
+   "themes": [],
+   "stance": {
+    "VIX": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 74,
+    "reposts": 4,
+    "replies": 10,
+    "quotes": 0,
+    "bookmarks": 6,
+    "impressions": 11955
+   }
+  },
+  {
+   "id": "2123081085068460483",
+   "url": "https://x.com/OptionsHawk/status/2123081085068460483",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-18T15:49:10Z",
+   "created_at_ct": "2026-11-18T09:49:10-06:00",
+   "text": "Treasury $TLT buyer 10,000 June $84 calls $1.61",
+   "tickers": [
+    "TLT"
+   ],
+   "themes": [],
+   "stance": {
+    "TLT": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "10,000 June 84 calls bought"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 1,
+    "bookmarks": 5,
+    "impressions": 6710
+   }
+  },
+  {
+   "id": "2123080700056289499",
+   "url": "https://x.com/ohiain/status/2123080700056289499",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-11-18T15:47:38Z",
+   "created_at_ct": "2026-11-18T09:47:38-06:00",
+   "text": "$SPCX 150 is the pivot I'm watching, a reclaim + close above, and we could squeeze the living cr*p out of shorts toward 170s+.\n\nlots of overhead supply to chew through, but price looks like it's attempting a HL off the lows.\n\nstill needs the 150 confirmation!\n\nChart: $SPCX. https://t.co/p7Gs48xvSh",
+   "tickers": [
+    "SPCX"
+   ],
+   "themes": [],
+   "stance": {
+    "SPCX": {
+     "stance": "bullish",
+     "type": "level",
+     "confidence": "medium",
+     "reason": "150 pivot: reclaim and close above could squeeze shorts toward the 170s"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 120,
+    "reposts": 5,
+    "replies": 12,
+    "quotes": 0,
+    "bookmarks": 22,
+    "impressions": 10066
+   }
+  },
+  {
+   "id": "2123078782055751954",
+   "url": "https://x.com/OptionsHawk/status/2123078782055751954",
+   "handle": "OptionsHawk",
+   "name": "OptionsHawk",
+   "created_at": "2026-11-18T15:40:01Z",
+   "created_at_ct": "2026-11-18T09:40:01-06:00",
+   "text": "$ASO impressive, consumer names continue to be the area working for bulls https://t.co/Bq3QKDv8oN",
+   "tickers": [
+    "ASO"
+   ],
+   "themes": [],
+   "stance": {
+    "ASO": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "medium",
+     "reason": "consumer names working"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 5591
+   }
+  }
+ ]
+}

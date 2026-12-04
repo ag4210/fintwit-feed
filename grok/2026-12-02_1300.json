@@ -1,0 +1,477 @@
+{
+ "scan_at_utc": "2026-12-02T19:00:00Z",
+ "scan_at_ct": "2026-12-02T13:00:00-06:00",
+ "window": {
+  "since_utc": "2026-12-02T18:00:00Z",
+  "until_utc": "2026-12-02T19:00:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 14,
+ "posts": [
+  {
+   "id": "2128202326611546533",
+   "url": "https://x.com/ohiain/status/2128202326611546533",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T18:59:09Z",
+   "created_at_ct": "2026-12-02T12:59:09-06:00",
+   "text": "@insidegadsmind lol.\nhttps://t.co/ilZsvYjdXq",
+   "tickers": [
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPY": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": true,
+   "metrics": {
+    "likes": 1,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 378
+   }
+  },
+  {
+   "id": "2128201761295089712",
+   "url": "https://x.com/DrewsCapital/status/2128201761295089712",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-02T18:56:54Z",
+   "created_at_ct": "2026-12-02T12:56:54-06:00",
+   "text": "SanDisk $SNDK size buys 10,200 March 2027 $107.50 calls $11.34, $11.5M, following yesterday's February $105 call buys that added 19K to OI",
+   "tickers": [
+    "SNDK"
+   ],
+   "themes": [],
+   "stance": {
+    "SNDK": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "high",
+     "reason": "10,200 Mar-2027 $107.50 calls bought $11.34 ($11.5M) after Feb $105 call buys added 19K OI"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 7,
+    "reposts": 1,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 657
+   }
+  },
+  {
+   "id": "2128200096034828306",
+   "url": "https://x.com/OptionsHawk/status/2128200096034828306",
+   "handle": "OptionsHawk",
+   "name": "Joe Kunkle",
+   "created_at": "2026-12-02T18:50:17Z",
+   "created_at_ct": "2026-12-02T12:50:17-06:00",
+   "text": "Still the plan... https://t.co/HvGvSUM74v",
+   "tickers": [
+    "S",
+    "SPX",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "SPX": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    },
+    "S": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 25,
+    "reposts": 0,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 10492
+   }
+  },
+  {
+   "id": "2128199456365662315",
+   "url": "https://x.com/3PeaksTrading/status/2128199456365662315",
+   "handle": "3PeaksTrading",
+   "name": "3PeaksTrading",
+   "created_at": "2026-12-02T18:47:45Z",
+   "created_at_ct": "2026-12-02T12:47:45-06:00",
+   "text": "$ES_F anchored VWAP year to date since Jan 1 is right here at 7425. \n\nNo surprise why market is stabilizing and gettign choppy at this area after the bounce. \n\nA bigger signal would be clearing above and closing the week above most importantly. https://t.co/d6qqeBmnDH",
+   "tickers": [
+    "F"
+   ],
+   "themes": [],
+   "stance": {
+    "F": {
+     "stance": "bullish",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 14,
+    "reposts": 1,
+    "replies": 2,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 3060
+   }
+  },
+  {
+   "id": "2128198608704950366",
+   "url": "https://x.com/ohiain/status/2128198608704950366",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-12-02T18:44:22Z",
+   "created_at_ct": "2026-12-02T12:44:22-06:00",
+   "text": "$BB +36% in 2 weeks, the clues were all there.\n\nshakeout + gap up, AVWAP reclaim attempt, above VPOC, 9/21EMAs curling higher + price tightening.\n\nstudy the structure before the expansion.\n\nhowever... up 5 days in a row now? you couldn't pay me to buy it here.\n\nChart: $BB. https://t.co/OACrBoJInZ https://t.co/57hTMGhm5E",
+   "tickers": [
+    "BB"
+   ],
+   "themes": [],
+   "stance": {
+    "BB": {
+     "stance": "neutral",
+     "type": "exit",
+     "confidence": "medium",
+     "reason": "up 5 days in a row and extended; would not buy here (recap of prior win)"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 40,
+    "reposts": 1,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 9,
+    "impressions": 4851
+   }
+  },
+  {
+   "id": "2128198024572829992",
+   "url": "https://x.com/SunriseTrader/status/2128198024572829992",
+   "handle": "SunriseTrader",
+   "name": "Sunrise Trader",
+   "created_at": "2026-12-02T18:42:03Z",
+   "created_at_ct": "2026-12-02T12:42:03-06:00",
+   "text": "For the best education from my chart posts...cover and start where it says buy or confirm. Follow left to right top to bottom to see the trade progression and what my eyes see.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 11,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 4650
+   }
+  },
+  {
+   "id": "2128197733735706915",
+   "url": "https://x.com/SunriseTrader/status/2128197733735706915",
+   "handle": "SunriseTrader",
+   "name": "SunriseTrader",
+   "created_at": "2026-12-02T18:40:54Z",
+   "created_at_ct": "2026-12-02T12:40:54-06:00",
+   "text": "$AVGO over 50ma and won't surprise if many of these names with charts that  look like this begin to base to digest. https://t.co/uuUUciClh1",
+   "tickers": [
+    "AVGO"
+   ],
+   "themes": [],
+   "stance": {
+    "AVGO": {
+     "stance": "bullish",
+     "type": "technical",
+     "confidence": "low",
+     "reason": "reclaimed the 50-day MA; expects basing to digest"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 1,
+    "impressions": 2671
+   }
+  },
+  {
+   "id": "2128194770778669244",
+   "url": "https://x.com/ohiain/status/2128194770778669244",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T18:29:07Z",
+   "created_at_ct": "2026-12-02T12:29:07-06:00",
+   "text": "@steve2bacon I don't speak chinese, lol.",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 3,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 474
+   }
+  },
+  {
+   "id": "2128191561561419780",
+   "url": "https://x.com/DrewsCapital/status/2128191561561419780",
+   "handle": "DrewsCapital",
+   "name": "DrewsCapital",
+   "created_at": "2026-12-02T18:16:22Z",
+   "created_at_ct": "2026-12-02T12:16:22-06:00",
+   "text": "Robinhood $HOOD 2800 December 2027 $65 short puts open $12.33, $3.4M",
+   "tickers": [
+    "HOOD"
+   ],
+   "themes": [],
+   "stance": {
+    "HOOD": {
+     "stance": "bullish",
+     "type": "flow",
+     "confidence": "medium",
+     "reason": "2,800 Dec-2027 $65 puts sold to open, $3.4M"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 259
+   }
+  },
+  {
+   "id": "2128190644845773296",
+   "url": "https://x.com/ohiain/status/2128190644845773296",
+   "handle": "ohiain",
+   "name": "ohiain",
+   "created_at": "2026-12-02T18:12:44Z",
+   "created_at_ct": "2026-12-02T12:12:44-06:00",
+   "text": "$GEN compression → expansion starting to work here, the day after a daily close &gt;&gt; the 9EMA.\n\nlove seeing immediate follow-through after a key pivot reclaim.\n\nChart: $GEN. https://t.co/x1z4t1pvbY",
+   "tickers": [
+    "GEN"
+   ],
+   "themes": [],
+   "stance": {
+    "GEN": {
+     "stance": "bullish",
+     "type": "trade",
+     "confidence": "high",
+     "reason": "compression to expansion with follow-through the day after a daily close over the 9 EMA pivot"
+    }
+   },
+   "is_reply": false,
+   "is_quote": false,
+   "metrics": {
+    "likes": 16,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 8,
+    "impressions": 2461
+   }
+  },
+  {
+   "id": "2128188512059207693",
+   "url": "https://x.com/3PeaksTrading/status/2128188512059207693",
+   "handle": "3PeaksTrading",
+   "name": "Jason",
+   "created_at": "2026-12-02T18:04:15Z",
+   "created_at_ct": "2026-12-02T12:04:15-06:00",
+   "text": "To announce a gov't stake in NVDA perhaps? https://t.co/oFS9HmflCA",
+   "tickers": [
+    "NVDA"
+   ],
+   "themes": [],
+   "stance": {
+    "NVDA": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 27,
+    "reposts": 2,
+    "replies": 3,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 4874
+   }
+  },
+  {
+   "id": "2128187838143308140",
+   "url": "https://x.com/ohiain/status/2128187838143308140",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T18:01:35Z",
+   "created_at_ct": "2026-12-02T12:01:35-06:00",
+   "text": "@Remzztrades @Sri_kanthp agreeeed 10fold w/ Remz ^!!",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 467
+   }
+  },
+  {
+   "id": "2128187722485403689",
+   "url": "https://x.com/ohiain/status/2128187722485403689",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T18:01:07Z",
+   "created_at_ct": "2026-12-02T12:01:07-06:00",
+   "text": "@alamentarius to each their own?",
+   "tickers": [],
+   "themes": [
+    "MKT"
+   ],
+   "stance": {
+    "MKT": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 0,
+    "reposts": 0,
+    "replies": 1,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 537
+   }
+  },
+  {
+   "id": "2128187546106486987",
+   "url": "https://x.com/ohiain/status/2128187546106486987",
+   "handle": "ohiain",
+   "name": "iain",
+   "created_at": "2026-12-02T18:00:25Z",
+   "created_at_ct": "2026-12-02T12:00:25-06:00",
+   "text": "@kevshah7 same names, same vision.",
+   "tickers": [
+    "APP",
+    "CRWD"
+   ],
+   "themes": [],
+   "stance": {
+    "APP": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    },
+    "CRWD": {
+     "stance": "neutral",
+     "type": "commentary",
+     "confidence": "low"
+    }
+   },
+   "is_reply": true,
+   "is_quote": false,
+   "metrics": {
+    "likes": 5,
+    "reposts": 0,
+    "replies": 0,
+    "quotes": 0,
+    "bookmarks": 0,
+    "impressions": 907
+   }
+  }
+ ]
+}

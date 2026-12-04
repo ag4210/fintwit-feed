@@ -1,0 +1,114 @@
+{
+ "scan_at_utc": "2026-11-18T21:30:00Z",
+ "scan_at_ct": "2026-11-18T15:30:00-06:00",
+ "window": {
+  "since_utc": "2026-11-18T21:00:00Z",
+  "until_utc": "2026-11-18T21:30:00Z"
+ },
+ "accounts": [
+  "SRxTrades",
+  "traderstewie",
+  "ohiain",
+  "OptionsHawk",
+  "DrewsCapital",
+  "JasonP138",
+  "ChartsJavi",
+  "TogetherWeTrad3",
+  "3PeaksTrading",
+  "RandomTrade",
+  "TraderAmogh",
+  "gvstrader",
+  "JC_ParetsX",
+  "MDTrades12",
+  "kpak82",
+  "TraderMentality",
+  "alphatrends",
+  "JMVala_Trades",
+  "pharris667",
+  "SunriseTrader",
+  "DefenseTrades"
+ ],
+ "count": 2,
+ "posts": [
+  {
+   "id": "2123161329850831085",
+   "url": "https://x.com/traderstewie/status/2123161329850831085",
+   "handle": "traderstewie",
+   "name": "traderstewie",
+   "created_at": "2026-11-18T21:08:02Z",
+   "created_at_ct": "2026-11-18T15:08:02-06:00",
+   "text": "$Nasdaq $QQQ printed a smaller range INSIDE DAY candle today. The MACD/RSI divergences are still intact, thus Keeping the reversal scenario valid. V-shaped reversals are great when they happen but most Reversals aren't V-shaped. Often times a market reversal makes multiple https://t.co/qJd6rEeVvL https://t.co/NvQuBKhp8M",
+   "tickers": [
+    "NASDAQ",
+    "QQQ",
+    "V"
+   ],
+   "themes": [],
+   "stance": {
+    "QQQ": {
+     "stance": "bullish",
+     "type": "pattern",
+     "confidence": "low",
+     "reason": "inside day; MACD/RSI divergence keeps reversal valid"
+    },
+    "NASDAQ": {
+     "stance": "bullish",
+     "type": "mention",
+     "confidence": "low",
+     "reason": "inside day; MACD/RSI divergence keeps reversal valid"
+    },
+    "V": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 436,
+    "reposts": 27,
+    "replies": 25,
+    "quotes": 2,
+    "bookmarks": 64,
+    "impressions": 72813
+   }
+  },
+  {
+   "id": "2123159526706966964",
+   "url": "https://x.com/kpak82/status/2123159526706966964",
+   "handle": "kpak82",
+   "name": "kpak82",
+   "created_at": "2026-11-18T21:00:52Z",
+   "created_at_ct": "2026-11-18T15:00:52-06:00",
+   "text": "$AAOI now -45% since this post. \nIf you went long, you were careless and did not do your due diligence. \nIf you have ambition to survive in the market, you would admit your mistakes and not make the same mistakes going forward. https://t.co/mi9rfDujq4 https://t.co/Cskl1xGj1O",
+   "tickers": [
+    "AAOI",
+    "SPY"
+   ],
+   "themes": [],
+   "stance": {
+    "AAOI": {
+     "stance": "neutral",
+     "type": "entry",
+     "confidence": "low"
+    },
+    "SPY": {
+     "stance": "neutral",
+     "type": "macro",
+     "confidence": "low"
+    }
+   },
+   "is_reply": false,
+   "is_quote": true,
+   "metrics": {
+    "likes": 30,
+    "reposts": 0,
+    "replies": 5,
+    "quotes": 0,
+    "bookmarks": 2,
+    "impressions": 8447
+   }
+  }
+ ]
+}
