@@ -1,0 +1,155 @@
+{
+ "scan_time_ct": "2026-12-04 20:00",
+ "window_start_ct": "2026-12-04 16:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 16:46",
+   "url": "https://x.com/3PeaksTrading/status/2128984417460969523",
+   "tickers": [
+    "LNG"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "S&P announces quarterly rebalance; $LNG, $ROIV added to S&P 500\n\nFinally got LNG in there as was meeting the criteria for a year now https://t.co/txFkfCEFWC",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128984417460969523",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 16:46",
+   "url": "https://x.com/3PeaksTrading/status/2128984417460969523",
+   "tickers": [
+    "ROIV"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "S&P announces quarterly rebalance; $LNG, $ROIV added to S&P 500\n\nFinally got LNG in there as was meeting the criteria for a year now https://t.co/txFkfCEFWC",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2128984417460969523",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 17:19",
+   "url": "https://x.com/3PeaksTrading/status/2128992690620797301",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Looks like they margin called someone in Bitcoin into the close.. crazy flush in BTCUSD past hour hitting a low of 41,601 and trying to bounce now\n\nMay have needed to see that low 40K print as the AVWAP from March 2020 Covid lows comes in at 43,465 currently.\n\nFirst time tested that Mar 2020 AVWAP since getting above it in mid 2023",
+   "chart_notes": "Monthly BTCUSD (Coinbase) candles with an orange anchored VWAP from the March 2020 low; current monthly candle O 59,539.81 H 61,437.66 L 41,601.66 C 45,026.11 (-24.38%) dropping to the AVWAP, labeled 43,465.8 vs price 45,041.9. RSI(14) 37.73.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128992690620797301",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-04 17:26",
+   "url": "https://x.com/3PeaksTrading/status/2128994505508720716",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Even though market breadth was not bad the past few days, its not strong enough for the Zweig breadth thrust which has til Monday and too late now likely. A very rare type of signal to begin with but always worth tracking.\n\nAgain that doesn't mean the market cant go higher, its just one metric.",
+   "chart_notes": "Daily NYSE advancing issues / total active issues ($NYADV:$NYTOT) with 10-day EMA; Dec 4 close 0.472, EMA(10) 0.505; red line at ~0.615 (Zweig thrust threshold) and green line at 0.40. The EMA rose from ~0.32 in late Nov to ~0.53 but did not reach 0.615.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2128994505508720716",
+   "reply_to_url": null
+  },
+  {
+   "handle": "RandomTrade",
+   "posted_at_ct": "2026-12-04 19:18",
+   "url": "https://x.com/RandomTrade/status/2129022455872434632",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$VIX holding the 200sma doesn't look good for $SPX https://t.co/lQ8srzxIRF",
+   "chart_notes": "Daily VIX (TVC) with 50/100/200 SMAs (19.68 / 17.88 / 18.84), horizontal resistance lines at 37.12, 31.38 and 28.57, and a falling green trendline near 17.2-17.8. VIX closed 21.66 (+17.40%) after bouncing off the 200 SMA area; prior spike to ~40 in late Nov.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2129022455872434632",
+   "reply_to_url": "https://x.com/RandomTrade/status/2127913554758250505"
+  },
+  {
+   "handle": "RandomTrade",
+   "posted_at_ct": "2026-12-04 19:18",
+   "url": "https://x.com/RandomTrade/status/2129022455872434632",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$VIX holding the 200sma doesn't look good for $SPX https://t.co/lQ8srzxIRF",
+   "chart_notes": "Daily VIX (TVC) with 50/100/200 SMAs (19.68 / 17.88 / 18.84), horizontal resistance lines at 37.12, 31.38 and 28.57, and a falling green trendline near 17.2-17.8. VIX closed 21.66 (+17.40%) after bouncing off the 200 SMA area; prior spike to ~40 in late Nov.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2129022455872434632",
+   "reply_to_url": "https://x.com/RandomTrade/status/2127913554758250505"
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-04 19:23",
+   "url": "https://x.com/JasonP138/status/2129023949619319151",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "I could develop what I believe to be the most compelling agricultural commodity thesis of my career.\n\nAnd the market could still tell me that I’m wrong.\n\n https://t.co/Mh59VvDVV0",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129023949619319151",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-04 19:45",
+   "url": "https://x.com/ohiain/status/2129029428239827170",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "I'm traveling this week & coming back to $BTC down -27% this week, and 1/2 of crypto Twitter liquidated. \n\ngood grief! stay safe out there, fam.\n\ncurrently at a conference learning a ton about finding my vocational calling. Excited to share what I've been learning with you all!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129029428239827170",
+   "reply_to_url": null
+  }
+ ]
+}
