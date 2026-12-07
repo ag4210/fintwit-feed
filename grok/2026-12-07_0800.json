@@ -1,0 +1,233 @@
+{
+ "scan_time_ct": "2026-12-07 08:00",
+ "window_start_ct": "2026-12-07 07:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-07 07:33",
+   "url": "https://x.com/JC_ParetsX/status/2129932321847419388",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "The Morning Show https://t.co/9yi8qIW4PF",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129932321847419388",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-07 07:38",
+   "url": "https://x.com/alphatrends/status/2129933544768372807",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Good morning. Markets traded from 9:00 PM through the overnight session, and I don’t see that it has changed anything.\n\nThe 23/5 trading will continue to evolve, and we’ll monitor it, but for now the markets are weak and sitting below their declining 5 SMAs that is our focus, the trends.\n\nThe scenario we’d like to see is support develop to form a higher low, which could start repairing some of the damage in this downtrend. \n\nThat’s the ideal, but the market doesn’t care what we want. For now, treat it with extreme caution while price remains below the declining 20 and 50 SMAs.\n\n$SPY $QQQ $SMH",
+   "chart_notes": "Six-panel chart: top row SPY, QQQ, SMH daily since July with red 20-day and dashed 50-day SMAs both declining and price below them after an October top, grey horizontal former-support boxes broken in November (SPY ~758, QQQ ~700, SMH ~530 areas, unlabeled); bottom row 15-minute charts since late Nov with the 5 (orange) and other MAs, price slipping under a blue intraday line on Dec 7 premarket (SPY 725.11, QQQ 647.45, SMH 426.00 last prints).",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129933544768372807",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-07 07:38",
+   "url": "https://x.com/alphatrends/status/2129933544768372807",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Good morning. Markets traded from 9:00 PM through the overnight session, and I don’t see that it has changed anything.\n\nThe 23/5 trading will continue to evolve, and we’ll monitor it, but for now the markets are weak and sitting below their declining 5 SMAs that is our focus, the trends.\n\nThe scenario we’d like to see is support develop to form a higher low, which could start repairing some of the damage in this downtrend. \n\nThat’s the ideal, but the market doesn’t care what we want. For now, treat it with extreme caution while price remains below the declining 20 and 50 SMAs.\n\n$SPY $QQQ $SMH",
+   "chart_notes": "Six-panel chart: top row SPY, QQQ, SMH daily since July with red 20-day and dashed 50-day SMAs both declining and price below them after an October top, grey horizontal former-support boxes broken in November (SPY ~758, QQQ ~700, SMH ~530 areas, unlabeled); bottom row 15-minute charts since late Nov with the 5 (orange) and other MAs, price slipping under a blue intraday line on Dec 7 premarket (SPY 725.11, QQQ 647.45, SMH 426.00 last prints).",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129933544768372807",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-07 07:38",
+   "url": "https://x.com/alphatrends/status/2129933544768372807",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Good morning. Markets traded from 9:00 PM through the overnight session, and I don’t see that it has changed anything.\n\nThe 23/5 trading will continue to evolve, and we’ll monitor it, but for now the markets are weak and sitting below their declining 5 SMAs that is our focus, the trends.\n\nThe scenario we’d like to see is support develop to form a higher low, which could start repairing some of the damage in this downtrend. \n\nThat’s the ideal, but the market doesn’t care what we want. For now, treat it with extreme caution while price remains below the declining 20 and 50 SMAs.\n\n$SPY $QQQ $SMH",
+   "chart_notes": "Six-panel chart: top row SPY, QQQ, SMH daily since July with red 20-day and dashed 50-day SMAs both declining and price below them after an October top, grey horizontal former-support boxes broken in November (SPY ~758, QQQ ~700, SMH ~530 areas, unlabeled); bottom row 15-minute charts since late Nov with the 5 (orange) and other MAs, price slipping under a blue intraday line on Dec 7 premarket (SPY 725.11, QQQ 647.45, SMH 426.00 last prints).",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129933544768372807",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 07:40",
+   "url": "https://x.com/kpak82/status/2129933977930645854",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "👊 its been fun https://t.co/LyB10pOwnk",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129933977930645854",
+   "reply_to_url": "https://x.com/manuv1010/status/2129926818723745796"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 07:52",
+   "url": "https://x.com/3PeaksTrading/status/2129937057376346133",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "No merger for TSLA/SPCX so should be good for SpaceX stock to rebound. https://t.co/jruAgDSmCa",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129937057376346133",
+   "reply_to_url": "https://x.com/DeItaone/status/2129917520366686703"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 07:52",
+   "url": "https://x.com/3PeaksTrading/status/2129937057376346133",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "No merger for TSLA/SPCX so should be good for SpaceX stock to rebound. https://t.co/jruAgDSmCa",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129937057376346133",
+   "reply_to_url": "https://x.com/DeItaone/status/2129917520366686703"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 07:55",
+   "url": "https://x.com/3PeaksTrading/status/2129937768193384886",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "BTC with quite the rebound since lows..made it up over 48,500 overnight thus far. \n\nShould be interesting how it trades rest of week but likely saw some kind of short term low over weekend. \n\nAlso with the selloff in crypto and other risk assets since the last FOMC meeting, it really could start to make the Fed pivot and sound more dovish.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129937768193384886",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 07:58",
+   "url": "https://x.com/3PeaksTrading/status/2129938693721055617",
+   "tickers": [
+    "RSP"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "5 key signals to monitor today:\n\nRSP vs. QQQ: Continued equal-weight outperformance would confirm sector rotation rather than broad liquidation.\n\nNVDA and SMH: Watch whether opening weakness is absorbed or triggers another wave of semiconductor selling.\n\nMarket breadth: Positive breadth despite Nasdaq weakness would remain constructive for the broader market.\n\nTreasury yields: Whether lower yields following Friday's weak employment report provide support outside technology.\n\nVolatility: Whether pre-FOMC hedging amplifies selling pressure.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129938693721055617",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 07:58",
+   "url": "https://x.com/3PeaksTrading/status/2129938693721055617",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "5 key signals to monitor today:\n\nRSP vs. QQQ: Continued equal-weight outperformance would confirm sector rotation rather than broad liquidation.\n\nNVDA and SMH: Watch whether opening weakness is absorbed or triggers another wave of semiconductor selling.\n\nMarket breadth: Positive breadth despite Nasdaq weakness would remain constructive for the broader market.\n\nTreasury yields: Whether lower yields following Friday's weak employment report provide support outside technology.\n\nVolatility: Whether pre-FOMC hedging amplifies selling pressure.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129938693721055617",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 07:58",
+   "url": "https://x.com/3PeaksTrading/status/2129938693721055617",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "5 key signals to monitor today:\n\nRSP vs. QQQ: Continued equal-weight outperformance would confirm sector rotation rather than broad liquidation.\n\nNVDA and SMH: Watch whether opening weakness is absorbed or triggers another wave of semiconductor selling.\n\nMarket breadth: Positive breadth despite Nasdaq weakness would remain constructive for the broader market.\n\nTreasury yields: Whether lower yields following Friday's weak employment report provide support outside technology.\n\nVolatility: Whether pre-FOMC hedging amplifies selling pressure.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129938693721055617",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 07:58",
+   "url": "https://x.com/3PeaksTrading/status/2129938693721055617",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "5 key signals to monitor today:\n\nRSP vs. QQQ: Continued equal-weight outperformance would confirm sector rotation rather than broad liquidation.\n\nNVDA and SMH: Watch whether opening weakness is absorbed or triggers another wave of semiconductor selling.\n\nMarket breadth: Positive breadth despite Nasdaq weakness would remain constructive for the broader market.\n\nTreasury yields: Whether lower yields following Friday's weak employment report provide support outside technology.\n\nVolatility: Whether pre-FOMC hedging amplifies selling pressure.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129938693721055617",
+   "reply_to_url": null
+  }
+ ]
+}
