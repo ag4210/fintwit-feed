@@ -1,0 +1,233 @@
+{
+ "scan_time_ct": "2026-12-07 15:00",
+ "window_start_ct": "2026-12-07 14:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 14:32",
+   "url": "https://x.com/3PeaksTrading/status/2130037844332945703",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Interesting that $TSLA held that 360 level and 10 points off lows now after noted to subs earlier the Dec 24th $400 ITM put seller",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130037844332945703",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-07 14:34",
+   "url": "https://x.com/OptionsHawk/status/2130038215449125047",
+   "tickers": [
+    "ES_F"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$ES_F down around 200 points from last Thursday when saw the under the hood trap into Jobs, also came right as stalled at 50% retrace and trend resistance https://t.co/Q1BHGA8dx6",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130038215449125047",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-07 14:36",
+   "url": "https://x.com/SunriseTrader/status/2130038782082814213",
+   "tickers": [
+    "MCD"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@jonogg Don't know.  I just follow the charts.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130038782082814213",
+   "reply_to_url": "https://x.com/jonogg/status/2130037608965447693"
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-07 14:37",
+   "url": "https://x.com/SunriseTrader/status/2130038905357648306",
+   "tickers": [
+    "MCD"
+   ],
+   "direction": "stop_moved",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MCD  moved one of the let it ride bracket stop orders up a lot left the others with wide stops.  Good education on this chart cover and follow left to right top to bottom starting in late Sept until today. See what tomorrow brings. https://t.co/WT6LizE16M",
+   "chart_notes": "StockCharts MCD daily at 285.38 (+0.74): rally from early-Oct 'Reversal buy stick' near ~230 through 'NO Confirmation' and 'Potential temp top stick' labels to a new 'Potential temp top stick' near 287.5; EMA10 279.46, MA21 276.33, MA50 257.39, MA100 258.44, MA200 273.98; RSI(14) 66.70 with bearish divergence vs the November RSI-70 peak, MACD 6.139 vs signal 6.192 flattening, Full STO 85.90, Williams %R -14.46; dashed orange horizontal prior support/resistance levels.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130038905357648306",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-07 14:38",
+   "url": "https://x.com/traderstewie/status/2130039177375109609",
+   "tickers": [
+    "CRWD"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$CRWD $OKTA and/or $SAIL \n\nWill be worth watching these Cybersecurity plays tomorrow morning for a gap down open to set up a reversal/bounce trade. https://t.co/NeB7Ekb0zG",
+   "chart_notes": "StockCharts CRWD daily at 245.41 (-21.90, -8.19%): big red candle off the recent 278.37 high back to the MA50 244.28, EMA20 237.70 below; prior highs 286.99/276.39/272.29, recent lows 194.70/200.53; RSI 53.12, MACD 3.125 above signal -1.647.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130039177375109609",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-07 14:38",
+   "url": "https://x.com/traderstewie/status/2130039177375109609",
+   "tickers": [
+    "OKTA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$CRWD $OKTA and/or $SAIL \n\nWill be worth watching these Cybersecurity plays tomorrow morning for a gap down open to set up a reversal/bounce trade. https://t.co/NeB7Ekb0zG",
+   "chart_notes": "StockCharts OKTA daily at 205.84 (-22.57, -9.88%): large red candle off the 244.99 high down to the EMA20 204.97 / MA50 203.67 area; prior pivots 223.49, 214.89, 190.00, 184.57; RSI 51.19, MACD 6.133 vs signal 3.354.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130039177375109609",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-07 14:38",
+   "url": "https://x.com/traderstewie/status/2130039177375109609",
+   "tickers": [
+    "SAIL"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$CRWD $OKTA and/or $SAIL \n\nWill be worth watching these Cybersecurity plays tomorrow morning for a gap down open to set up a reversal/bounce trade. https://t.co/NeB7Ekb0zG",
+   "chart_notes": "StockCharts SAIL daily at 24.22 (-2.05, -7.80%): long red candle off the 27.86 high, back near the prior 24.41 high, EMA20 22.94 below; prior pivots 23.54, 22.26; RSI 57.18, MACD 1.282 vs signal 0.937; next earnings 2026-12-08.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130039177375109609",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 14:44",
+   "url": "https://x.com/3PeaksTrading/status/2130040746137051155",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Its amazing how powerful AI is in backtesting your option trades and strategies.. using an MCP to dig through thousands of combinations of results and Optimizations from the past 5 years on a specific SPX trade setup. \n\nThen it brings forth incredible value added detail within 5-10 minutes for analysis that would take me days.. \n\nIf you arent using AI bots for your trading or at least reviewing what is working or not then you are missing out on such a great tool",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130040746137051155",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 14:52",
+   "url": "https://x.com/3PeaksTrading/status/2130042686514282913",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "exit",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Tricky day but felt better about closing the opening range iron condors for 50% profit even though my backtests suggest its not optimal long term. \n\nUsually tread lightly with selling premium with VIX above 20 but today smelled like a range day and although weak it really did hold well in this 7200-50 range\n\nI will share more of this analysis about the No opening range breakout trade setup to subscribers later.\n\nBut if you held the iron condors it should be a max profit situation here with SPX likely closing above 7200 now.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130042686514282913",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 14:52",
+   "url": "https://x.com/3PeaksTrading/status/2130042876935778519",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$750M to buy MOC imbalance for SPY. \n\nSmall potatoes but helping boost",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130042876935778519",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-07 14:53",
+   "url": "https://x.com/SunriseTrader/status/2130043056217014461",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$QQQ in no mans land on the daily.  Less is more right now.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130043056217014461",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-07 14:59",
+   "url": "https://x.com/OptionsHawk/status/2130044593488228582",
+   "tickers": [
+    "MRNA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$MRNA strong close",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130044593488228582",
+   "reply_to_url": null
+  }
+ ]
+}
