@@ -1,0 +1,102 @@
+{
+ "scan_time_ct": "2026-12-07 12:00",
+ "window_start_ct": "2026-12-07 11:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-07 11:33",
+   "url": "https://x.com/JC_ParetsX/status/2129992652397682964",
+   "tickers": [
+    "KRE"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Big level for bank stocks https://t.co/tN2u6WIj5y",
+   "chart_notes": "KRE (Regional Banks) daily, ~Feb-Dec 2026: price falling back into a grey horizontal support band around 66.50 that marked the April 8 Iran-ceasefire breakout and the May pullback low (green arrow); latest candles testing the band with '??' annotation. Prior highs ~78 (Aug) and ~75.5 (Nov).",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129992652397682964",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 11:43",
+   "url": "https://x.com/3PeaksTrading/status/2129995331622649923",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Can see how SPX 7250 and 7200 gamma nodes are defining todays range.. more of a choppy session with downside bias but fairly contained so far.. \n\nAlso 7200 filled that gap from two weeks ago near Thanksgiving https://t.co/nKArhOqjsg",
+   "chart_notes": "SpotGamma SPX gamma/GEX heatmap (Dec 7, ~12:40): 5-min candles trending down from ~7260 to ~7205-7210 within a range bounded by gamma nodes near 7250 and 7200; SG implied 1D move low ~7205, Put Wall ~7300, last close ~7297, SG implied 1D move high ~7315.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129995331622649923",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 11:46",
+   "url": "https://x.com/3PeaksTrading/status/2129995888869458415",
+   "tickers": [
+    "COIN"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$COIN holding strong today at the highs +7.6% with BTC stabilizing.. saw COIN with big long term put sellers last Friday",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129995888869458415",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 11:46",
+   "url": "https://x.com/3PeaksTrading/status/2129995888869458415",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$COIN holding strong today at the highs +7.6% with BTC stabilizing.. saw COIN with big long term put sellers last Friday",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129995888869458415",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 11:55",
+   "url": "https://x.com/3PeaksTrading/status/2129998302708179313",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "VIX futures curve now slightly backwardation as this front month Dec contract inverts.. no bueno short term",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129998302708179313",
+   "reply_to_url": null
+  }
+ ]
+}
