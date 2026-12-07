@@ -1,0 +1,121 @@
+{
+ "scan_time_ct": "2026-12-07 14:30",
+ "window_start_ct": "2026-12-07 14:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-07 14:07",
+   "url": "https://x.com/SunriseTrader/status/2130031527107125533",
+   "tickers": [
+    "GOOGL"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "If you hold common on $GOOGL it went exdate 22c a share.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130031527107125533",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 14:07",
+   "url": "https://x.com/kpak82/status/2130031564234920213",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "exit",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$TSLA  got out at the bottom 5min candle. Yeah I got lucky b/c that happened to be my main target. https://t.co/uf5cSwJsWv",
+   "chart_notes": "TradingView 5-min TSLA chart (Dec 7): sharp gap-up open spike then flush to a low just above the blue horizontal line at 358.09 (arrow marks the bottom 5-min candle at 9:40 AM), price since recovered to ~368.15; embedded screenshot of his own post '$TSLA Im all out 11.50 remaining 1/4' quoting 'sold 3/4 @ 8.38 will ride 1/4'; meme overlay.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130031564234920213",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 14:12",
+   "url": "https://x.com/3PeaksTrading/status/2130032768268882355",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "and now up they go with over $3B in positive dealer flows as 7200 keeps getting defended https://t.co/oAKpfw4yqf",
+   "chart_notes": "SpotGamma HIRO intraday chart (1pm-3pm): SPX price (white) dipped to ~7201-7203, just below the implied 1d move low 7204.95 (purple line), then bounced to ~7213.35; combined HIRO dealer flow (blue bars) fell from ~6.7B near 1:40 to ~0.4B and rebounded to 3.24B.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130032768268882355",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130028183512900001"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 14:22",
+   "url": "https://x.com/kpak82/status/2130035218446999739",
+   "tickers": [
+    "IGV"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$IGV Tech software sector (daily)\nPushing below 5/9/20ema and 200ema today. https://t.co/eBloXzMtdd",
+   "chart_notes": "Image 1: his Dec 3 post screenshot - IGV daily rising-wedge V rally (5 straight up days) into a resistance zone labeled double top / 50ema / VWAP from ATHs, purple horizontal resistance line, red arrow projecting a reversal lower. Image 2: IGV daily Dec 7 at ~98.54 (-2.38): red candle off the 102.23 resistance line, breaking the rising wedge's lower trendline and pushing below 5/9/20 EMAs (~99.68/99.6/99.55), 200 EMA 99.51, 50 EMA 101.58.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130035218446999739",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-07 14:27",
+   "url": "https://x.com/SunriseTrader/status/2130036504798126328",
+   "tickers": [
+    "MCD"
+   ],
+   "direction": "stop_moved",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MCD  moved one of the let it ride bracket stop orders up a lot let the others with wide stops.  Good education on this chart cover and follow left to right top to bottom starting in late Sept until today. See what tomorrow brings. https://t.co/gDhVm5QYD2",
+   "chart_notes": "StockCharts MCD daily at 285.38 (+0.74): rally from early-Oct 'Reversal buy stick' near ~230 through 'NO Confirmation' and 'Potential temp top stick' labels to a new 'Potential temp top stick' near 287.5; EMA10 279.46, MA21 276.33, MA50 257.39, MA100 258.44, MA200 273.98; RSI(14) 66.70 with bearish divergence (dashed red) vs the November RSI-70 peak, MACD 6.139 vs signal 6.192 flattening with divergence, Full STO 85.90, Williams %R -14.46; dashed orange horizontal levels mark prior support/resistance.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130036504798126328",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 14:27",
+   "url": "https://x.com/3PeaksTrading/status/2130036531922677968",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Good thread to read through https://t.co/zSNzz4Qfwe",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130036531922677968",
+   "reply_to_url": "https://x.com/VolSignals/status/2130014777292296486"
+  }
+ ]
+}
