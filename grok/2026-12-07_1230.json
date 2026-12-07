@@ -1,0 +1,153 @@
+{
+ "scan_time_ct": "2026-12-07 12:30",
+ "window_start_ct": "2026-12-07 12:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 12:08",
+   "url": "https://x.com/3PeaksTrading/status/2130001428303548655",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "$NVDA March adjustment bought 42,000 Mar $145 calls as $155 calls adjust down but staying bullish in March for $12.5M outlay",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130001428303548655",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 12:10",
+   "url": "https://x.com/kpak82/status/2130002078479311196",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$VIX update on the boner https://t.co/qI08oicqoR https://t.co/C6FESXdGE0",
+   "chart_notes": "VIX 4-hour chart (TradingView, Dec 7): green measured box from ~18.4 (Dec 3 low, where kpak82's 'FAFO territory' post is pinned) to ~24.7, labeled 6.29 (34.10%), with a large up arrow; price 24.19 (+7.51%) near the top of the box.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130002078479311196",
+   "reply_to_url": "https://x.com/kpak82/status/2128593040243564636"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-07 12:15",
+   "url": "https://x.com/ohiain/status/2130003154645475752",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "A subtle nuance I look for intraday:\n\n$SPY / $QQQ make a LL, yet an individual name refuses to make a new low & puts in a HL instead.\n\nthat's a small but meaningful clue of underlying RS, IMO.\n\nsomething to train your eyes to recognize in a weak tape. https://t.co/1Yo6w1xiXH",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130003154645475752",
+   "reply_to_url": "https://x.com/ohiain/status/2129983172691812786"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 12:16",
+   "url": "https://x.com/3PeaksTrading/status/2130003585375379732",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": 655,
+   "timeframe": "swing",
+   "text": "$QQQ at the 50% fibonacci from past two weeks rally up (pretty normal retracement rule).. 640 would be logical area for support based on fib\n\nBelow that is the 61.8% fib at 635 roughly but now a few open gaps above here if they gun it higher after FOMC then have clear gap fill targets to watch for 655, 670",
+   "chart_notes": "QQQ 15-min multi-day chart: two-week rally from the 607.74 low (100% fib) to the 675.47 high (0%), now pulling back to the 50% fib at 641.61 with the 61.8% fib at 633.61 below; 38.2% near 649.5. Horizontal levels/open gaps above at 647.33, 649.98, 655, 660.06, 668, 671.08 and 677.14; support lines at 632.31 and 611.41.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130003585375379732",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 12:18",
+   "url": "https://x.com/3PeaksTrading/status/2130003990108942757",
+   "tickers": [
+    "MSTR"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$MSTR green still. My computer must be broken",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130003990108942757",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-07 12:24",
+   "url": "https://x.com/SunriseTrader/status/2130005621806448909",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "FOMC fed watch tool.  Looking like 25 basis points expected and the 50 basis point possibility pretty much off the table. https://t.co/A5Gdxv3zPB",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130005621806448909",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 12:26",
+   "url": "https://x.com/3PeaksTrading/status/2130006082861084876",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@Bull422 well yes that was actually factual lol where it closes is anyone guess",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130006082861084876",
+   "reply_to_url": "https://x.com/Bull422/status/2129997704671703252"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 12:29",
+   "url": "https://x.com/kpak82/status/2130006913391935865",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "exit",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "On Friday $TSLA puts were up +60%. Yeah that could have been a solid win.\nIf I dont pretend that I am trading alone, and all I worry about is announcing a trade is a winner, I would have sold half at least on Friday and not maximized the potential on the setup as I took profits today at 8.38 and 11.50.\nThere was a chance that the +60% could have gone flat or even red today, and I accepted that possibility as part of the ride toward the eventual price target/destination.\n\nIt's definitely an added pressure when sharing your trades with full transparency, but I try to manage the trade as purely and technically as possible without thinking about outside influence or judgement.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130006913391935865",
+   "reply_to_url": null
+  }
+ ]
+}
