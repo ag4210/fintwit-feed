@@ -1,0 +1,565 @@
+{
+ "scan_time_ct": "2026-12-06 20:00",
+ "window_start_ct": "2026-12-06 10:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-06 10:06",
+   "url": "https://x.com/kpak82/status/2129608347431075988",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Preemptive strike.\nTrump by the end of the week:\n\"I twitted on Sunday for them to make a giant interest rate cut. I said we desperately needed one. They did not listen to my advice and look what happened\" https://t.co/GmZA7jv6na",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129608347431075988",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-06 10:13",
+   "url": "https://x.com/kpak82/status/2129610273766195498",
+   "tickers": [
+    "TSM"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$TSM is an example of going 2 straight weeks higher but in the ugliest way possible.\nThere are lot of leaders that feel stable if youre only following the price but the charts tell a whole different story.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129610273766195498",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-06 10:25",
+   "url": "https://x.com/3PeaksTrading/status/2129613307866997218",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Bitcoin over 6K points or 15% off the panic lows now and probably was the bottom for now. \n\nWould be so on point if the cycle low also happened with the crypto President getting margin called. https://t.co/0j1RDrJFQd",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129613307866997218",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2129273211179442629"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-06 10:35",
+   "url": "https://x.com/3PeaksTrading/status/2129615707063357902",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": 8000,
+   "timeframe": "position",
+   "text": "This points to the typical pre election year high for SPX likely sometime mid 2027. Similar to 2023 and 2019.. and best part is no one expects a rally to 8000+ now. https://t.co/VBeLrEHSUi",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129615707063357902",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-06 10:49",
+   "url": "https://x.com/kpak82/status/2129619333605150963",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPCX space exploration could get canceled for good if we have another red week.\nBull absolutely need to jump in this week. Sitting on thin ice right now. https://t.co/umXrWkJZmB",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129619333605150963",
+   "reply_to_url": "https://x.com/kpak82/status/2128903263424532562"
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-06 10:52",
+   "url": "https://x.com/JC_ParetsX/status/2129620022045634702",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@FinTwitAnons I don't but things based on comedy monologues. It helps identify the environment.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129620022045634702",
+   "reply_to_url": "https://x.com/FinTwitAnons/status/2129562767896228122"
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-06 11:26",
+   "url": "https://x.com/JC_ParetsX/status/2129628675545153830",
+   "tickers": [
+    "IWM"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@Bobby1489534 Thanks. I get the free data too. Who said it was a good investment?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129628675545153830",
+   "reply_to_url": "https://x.com/Bobby1489534/status/2129626656071655535"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-06 14:04",
+   "url": "https://x.com/3PeaksTrading/status/2129668259037458581",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Imagine if they don’t raise rates this week.. only about 5% odds based on Fed fund futures but would be the right tail risk few expect in a market rally scenario. More likely that Jan hike is less probable now https://t.co/8Zn0dNiYA9",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129668259037458581",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-06 14:26",
+   "url": "https://x.com/3PeaksTrading/status/2129673906084847654",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "This guy lol 😂 https://t.co/k5Fhud37Yu",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129673906084847654",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-06 17:01",
+   "url": "https://x.com/3PeaksTrading/status/2129712912768115109",
+   "tickers": [
+    "ES"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$ES_F opening flat at 7300 as everyone expected",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129712912768115109",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-06 17:25",
+   "url": "https://x.com/JC_ParetsX/status/2129718823179714955",
+   "tickers": [
+    "META"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@Polymarket lol @ppearlman",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129718823179714955",
+   "reply_to_url": "https://x.com/Polymarket/status/2129709807334821907"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/kpak82/status/2129724029443399876",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Sunday Newsletter posted.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724029443399876",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "NBIS"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "MAGS"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 17:45",
+   "url": "https://x.com/alphatrends/status/2129724031213715848",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Notes for the video below\n\nStock Market, #Bitcoin and #Gold Analysis for Week Ending 12/4/26\n\n$QQQ\n$SMH\n$SPY\n$NVDA\n$MAGS\n$MU\n$NBIS\n$AND\n$TSLA\n$SPCX\nrisk management https://t.co/YoHqcvy5EF https://t.co/VPlOd6rHSw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129724031213715848",
+   "reply_to_url": "https://x.com/alphatrends/status/2128967364209524900"
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-06 17:51",
+   "url": "https://x.com/JC_ParetsX/status/2129725539967721801",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "It's weird how angry and uninformed these congress people were. Even the few clips I caught. Citizens think this behavior is ok? https://t.co/mbFhhcLSzM",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129725539967721801",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-06 17:56",
+   "url": "https://x.com/JC_ParetsX/status/2129726737101517102",
+   "tickers": [
+    "HACK"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "It's a good one. You won't find it in Charles Dow's work. https://t.co/PKomsi8yaG",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129726737101517102",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-06 18:17",
+   "url": "https://x.com/JC_ParetsX/status/2129732052404838758",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "👀 https://t.co/w355W9WhDO",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129732052404838758",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-06 18:18",
+   "url": "https://x.com/JC_ParetsX/status/2129732256470290684",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Rappers with face tattoos are weighing in 👀 https://t.co/w355W9WhDO",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129732256470290684",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-06 19:52",
+   "url": "https://x.com/JC_ParetsX/status/2129755919122874435",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@B1004610535022 The beginning of what",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129755919122874435",
+   "reply_to_url": "https://x.com/B1004610535022/status/2129753975897444612"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-06 19:59",
+   "url": "https://x.com/ohiain/status/2129757672534667513",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "you oversize, avg down, ignore your stop & somehow walk away with a +200% winner.\n\nthe absolute worst thing that can happen to a beginner trader is making a stupid amount of $ on their first few trades.\n\nI say this from the heart because that's exactly how I got into trading. 1",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129757672534667513",
+   "reply_to_url": null
+  }
+ ]
+}
