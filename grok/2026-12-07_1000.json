@@ -1,0 +1,210 @@
+{
+ "scan_time_ct": "2026-12-07 10:00",
+ "window_start_ct": "2026-12-07 09:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 09:33",
+   "url": "https://x.com/kpak82/status/2129962422043599253",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$TSLA \nRemember to never follow another trader blind. Make sure you know why they are entering the trade.\nIf you agree with their chart and setup and it fits your system, only then should you take it.\nBe a smart calculated gambler at the casino. \nGive yourself a fighting chance.\nEven the best setup can fail so loading all your eggs into one basket (worst habit) will eventually come back to haunt you later even if you win this round.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129962422043599253",
+   "reply_to_url": "https://x.com/TW_trades_/status/2129686147320459685"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-07 09:35",
+   "url": "https://x.com/alphatrends/status/2129963114821296137",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Earnings & Economic #s for the week of 12/7/26\n\nNo IPOs of note https://t.co/APpIQee8i0",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129963114821296137",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:38",
+   "url": "https://x.com/3PeaksTrading/status/2129963819841765700",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Now market NYSE breadth getting weaker with the bounce in Tech stocks off lows.. this rotation is so nutty but points to more chop",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129963819841765700",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:40",
+   "url": "https://x.com/3PeaksTrading/status/2129964158242394371",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$NVDA forming bull hammer candle now 5 pts off the low which retested the sub 130 low from the 'scene of the crime' gap up on Jensen returning Monday two weeks ago",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129964158242394371",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:41",
+   "url": "https://x.com/3PeaksTrading/status/2129964427575513188",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "@VolatilityVIX pretty easy choice, one is making piles of cash flow and the other does not",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129964427575513188",
+   "reply_to_url": "https://x.com/VolatilityVIX/status/2129951399538757790"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:41",
+   "url": "https://x.com/3PeaksTrading/status/2129964649709989905",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX gamma map from Spotgamma showing that 7250 big gamma magnet holding price down as expected a choppy first hour so far https://t.co/SM1VaKNtJy",
+   "chart_notes": "SpotGamma SPX gamma exposure/GEX-by-strike heatmap for Dec 7 (as of ~10:41): Hedge Wall ~7350, SG implied 1D move high ~7315, Put Wall ~7300 and last close ~7298, price ~7241 in 5-min candles chopping in the 7240-7260 area, SG implied 1D move low ~7210.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129964649709989905",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-07 09:50",
+   "url": "https://x.com/OptionsHawk/status/2129966802960859265",
+   "tickers": [
+    "SM"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SM what a rip from pre-market note, was shocked it was not up much https://t.co/G3qgD4LITb",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129966802960859265",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:55",
+   "url": "https://x.com/3PeaksTrading/status/2129967988455727494",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Negative gamma pocket down to 7220 filling in and tested now. \n\nNow seeing VIX futures perk +4% but really not much concern there given all these moves in market..\n\nAlso Bitcoin rising the past hour again and MSTR is green hmmm",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129967988455727494",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:55",
+   "url": "https://x.com/3PeaksTrading/status/2129967988455727494",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Negative gamma pocket down to 7220 filling in and tested now. \n\nNow seeing VIX futures perk +4% but really not much concern there given all these moves in market..\n\nAlso Bitcoin rising the past hour again and MSTR is green hmmm",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129967988455727494",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:55",
+   "url": "https://x.com/3PeaksTrading/status/2129967988455727494",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Negative gamma pocket down to 7220 filling in and tested now. \n\nNow seeing VIX futures perk +4% but really not much concern there given all these moves in market..\n\nAlso Bitcoin rising the past hour again and MSTR is green hmmm",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129967988455727494",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:55",
+   "url": "https://x.com/3PeaksTrading/status/2129967988455727494",
+   "tickers": [
+    "MSTR"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Negative gamma pocket down to 7220 filling in and tested now. \n\nNow seeing VIX futures perk +4% but really not much concern there given all these moves in market..\n\nAlso Bitcoin rising the past hour again and MSTR is green hmmm",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129967988455727494",
+   "reply_to_url": null
+  }
+ ]
+}
