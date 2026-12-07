@@ -1,0 +1,115 @@
+{
+ "scan_time_ct": "2026-12-07 08:30",
+ "window_start_ct": "2026-12-07 08:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-07 08:03",
+   "url": "https://x.com/JasonP138/status/2129939841337237657",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "We tend to get excited when we see an expansion in volume, but the significance of that volume depends entirely on where it occurs within the price structure.\n\nUnderstanding volume: 👇 \n\nhttps://t.co/AByI3mzZMm",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129939841337237657",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:06",
+   "url": "https://x.com/3PeaksTrading/status/2129940517740020100",
+   "tickers": [
+    "ES"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": 7337.5,
+   "stop": null,
+   "target": 7360,
+   "timeframe": "day",
+   "text": "$ES_F choppy overnight but did get up to 7320 around the Euro open before fading back but most weakness in Nasdaq. Needed to see that VPOC from 11/27 at 7267 retested also.\n\nOverall a minor dip to start Fed week is probably more ideal. Have that big key gamma strike support at 7250 but also quite a bit of resistance from 0DTE gamma at 7300-15 zone.\n\nThe weeks value area is narrow but up at 7337.50 VAL so a move above that is needed to trigger buying that would target 7360 and then 7417.50 value high",
+   "chart_notes": "ES 1-hour chart with weekly volume profile: labeled W VAH 7417.5, W POC 7367.75, W VAL 7337.5 (white lines), W VPOC 7246.75 (purple), red horizontal levels at 7509, 7318.02, 7296.45, 7211 and 7007; price 7272.25 Monday morning below the red moving average after a Friday-Sunday fade from the 7400s, sitting just above the 7246.75 VPOC.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129940517740020100",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:20",
+   "url": "https://x.com/3PeaksTrading/status/2129944234560311694",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Pretty interesting VIX futures barely up at all, just +1% on this minor dip to start week. \n\nVIX spot always is up a tad more on Mondays because of the weekend effect but VIX futures are more key on Monday. \n\nEither way its a tell that volatility seems subdued and more reason to think it may compress after FOMC with next week being large Dec triple witching OPEX already... followed by two weeks of holidays which is very hard to sustain VIX higher as we saw on Thanksgiving week.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129944234560311694",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-07 08:24",
+   "url": "https://x.com/SunriseTrader/status/2129945179386007827",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Hello stock fans a new full week starts and 23/5 trading has started.  Trade 'em well and see it first",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129945179386007827",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 08:28",
+   "url": "https://x.com/kpak82/status/2129946156675277137",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "X is buggy right now. Chat/DM does not work.\nBtw if you are joining my sub this week, I already made all my entries last week. There will likely be no new trades alerted this week unless we dump hard, then I might look for short term bullish bottom reversal.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129946156675277137",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:29",
+   "url": "https://x.com/3PeaksTrading/status/2129946381762875477",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": 7300,
+   "timeframe": "day",
+   "text": "SPX 0-DTE gamma map shows 7220 as downside level that would be target on further weakness otherwise a grind up to 7300 region is probably on tap https://t.co/4Bv0jp5qQr",
+   "chart_notes": "SpotGamma SPX 0DTE gamma heatmap (5-minute candles, strikes 7200-7360): price near 7265 at 09:20; labeled Hedge Wall ~7350, Put Wall ~7300 with Last Closing just below it; large negative (red) gamma bars clustered around 7220 on the strike plot, a bright red pocket near 7220 into the close.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129946381762875477",
+   "reply_to_url": null
+  }
+ ]
+}
