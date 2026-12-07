@@ -1,0 +1,212 @@
+{
+ "scan_time_ct": "2026-12-07 09:30",
+ "window_start_ct": "2026-12-07 09:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:02",
+   "url": "https://x.com/3PeaksTrading/status/2129954662203982331",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "VIX futures curve still in contango but just by 30 cents now. \n\nAlso Dec expires next week on 12/16 so something to watch into next week is the trend of this term structure, especially after FOMC passes do we get realized vol subsiding or not https://t.co/yhNgREG6Mn",
+   "chart_notes": "volchart.io VIX futures term structure (CBOE delayed): Dec 21.10, Jan 21.40, Feb 21.68, Mar 21.75, Apr 22.00, May 22.00, Jun 22.10, Jul 22.20 - shallow contango; month 1-2 difference 0.30 (1.42%), month 7 to 4 contango 1.61%.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129954662203982331",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-07 09:03",
+   "url": "https://x.com/OptionsHawk/status/2129955000642420957",
+   "tickers": [
+    "CSCO"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$CSCO hot out past last week high again https://t.co/Yh59yRJruH",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129955000642420957",
+   "reply_to_url": "https://x.com/OptionsHawk/status/2128527181609578909"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:06",
+   "url": "https://x.com/3PeaksTrading/status/2129955740546932952",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Bitcoin futs still holding up well relative.. over 47K now and well off those weekend lows is interesting \n\nStill need to watch crypto even if dont care for it since correlations are so high with stocks lately",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129955740546932952",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:07",
+   "url": "https://x.com/3PeaksTrading/status/2129956045997162657",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Do the people talking about 23/5 trading realize after hours and premarket trading has been around for years?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129956045997162657",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-07 09:08",
+   "url": "https://x.com/OptionsHawk/status/2129956156831625607",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$QQQ rebounds to HOD here",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129956156831625607",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:09",
+   "url": "https://x.com/3PeaksTrading/status/2129956383026225533",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$QQQ 6 points off the lows and moving around at 50 cent clips\n\n645 a decent gamma level but more key to reclaim is 650 put wall and then 655 vol trigger above",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129956383026225533",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:12",
+   "url": "https://x.com/3PeaksTrading/status/2129957130690253059",
+   "tickers": [
+    "GOOGL"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@DallasAnalytics yea good catch I missed that",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129957130690253059",
+   "reply_to_url": "https://x.com/DallasAnalytics/status/2129950371627798939"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:16",
+   "url": "https://x.com/3PeaksTrading/status/2129958310376050895",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Bottom must be near https://t.co/3Axo73kp03",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129958310376050895",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-07 09:20",
+   "url": "https://x.com/JasonP138/status/2129959217100632525",
+   "tickers": [
+    "KRE"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "The $KRE regional banking ETF continues to break down. This is not a positive sign for the market. https://t.co/bHWvHyt9dM",
+   "chart_notes": "KRE weekly log chart (TrendSpider, 2019-2026): red horizontal resistance band around 75-78 that capped the early-2022 high and the mid/late-2026 highs (double top); price rolling over from the band to about 66 on Dec 7.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129959217100632525",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 09:24",
+   "url": "https://x.com/kpak82/status/2129960224492556564",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "These are every trade I called out in my private feed for the past 4 months. I dont overtrade or force trades. Every setup has charts in multiple timeframe to back it up.\n\nOverall, I've read the market accurately (I struggled when the market chopped for 3-4 months prior to that) with all my shared entries going into profit at some point for the past 4 months.\nGave some away the first month but past 3 months all profit exits shared safetly without a loss.\nHolding 3 open positions right now that are already in profit. \nRaise stops, those should not go red.\nI dont announce winners here (brag/celebrate) unless I call out my exit.\nThe hardest part is knowing when to take profits. You miss your profit exit and you could go from hero to zero real quick.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129960224492556564",
+   "reply_to_url": "https://x.com/kpak82/status/2128876086960291902"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 09:25",
+   "url": "https://x.com/3PeaksTrading/status/2129960454999183631",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MSFT nice up move holding green in first hour after those big February call spreads rolled Friday expecting upside next few months",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129960454999183631",
+   "reply_to_url": null
+  }
+ ]
+}
