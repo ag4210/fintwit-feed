@@ -1,0 +1,81 @@
+{
+ "scan_time_ct": "2026-12-07 07:00",
+ "window_start_ct": "2026-12-07 06:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-07 06:31",
+   "url": "https://x.com/OptionsHawk/status/2129916622001627309",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@ABC12D2 I mean, the only way it can see upside is standalone, as the merger premium was going to be nil, grabbed 370",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129916622001627309",
+   "reply_to_url": "https://x.com/ABC12D2/status/2129916091988324859"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 06:44",
+   "url": "https://x.com/kpak82/status/2129919871978778815",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "trim",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$TSLA +250% win \nYes, I had conviction and told my members to hold into this week.\nShared charts to support my conviction.\nThis win now funds 3 more trades.\n3 more high quality setups we can play. https://t.co/NnxInKBf6T",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129919871978778815",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 06:47",
+   "url": "https://x.com/kpak82/status/2129920623140827615",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$TSLA warning was shared for free at the top. Sharing is caring. https://t.co/66rbT8PqGp",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129920623140827615",
+   "reply_to_url": "https://x.com/kpak82/status/2128639299457569260"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 06:53",
+   "url": "https://x.com/kpak82/status/2129922144393994474",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Chart before news. https://t.co/Pk9IPrRTL6",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129922144393994474",
+   "reply_to_url": "https://x.com/DeItaone/status/2129905818229203274"
+  }
+ ]
+}
