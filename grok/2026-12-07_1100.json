@@ -1,0 +1,153 @@
+{
+ "scan_time_ct": "2026-12-07 11:00",
+ "window_start_ct": "2026-12-07 10:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 10:34",
+   "url": "https://x.com/3PeaksTrading/status/2129977840959713754",
+   "tickers": [
+    "AAPL"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "$AAPL fading from morning highs but still green and 1050 May $385 calls bougtht at $12.30 for $1.3M",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129977840959713754",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-07 10:40",
+   "url": "https://x.com/ohiain/status/2129979480533840151",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "long",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "still pretty heavy PA off the open, with not much follow-through.\n\n$QQQ is entering the potential HL area I'd like to see hold after rejecting/closing below all MAs Friday. Otherwise, a retest of the swing lows is on the table.\n\nI took a feeler position this AM but will likely get stopped by EOD if buyers don't step in & give me some cushion.\n\noutside of catching cybersecurity off the lows last week, there hasn't been much IMO. My focus this week is on constructive PBs within the strongest groups/names.\n\npay close attention to the names holding up amidst this weakness.\n\nChart: $QQQ.",
+   "chart_notes": "QQQ daily (TradingView, Dec 7): last 643.17 (-1.72%), sitting just above a horizontal level at 637.01 after closing below the short-term moving averages; prior high/resistance line at 748.65; 200-day MA (black) near ~620 below; recent swing lows around ~610; shaded demand zones near ~595 and ~565. RS rating 53.4, 15.7% off the 52-week high.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129979480533840151",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 10:49",
+   "url": "https://x.com/3PeaksTrading/status/2129981691225886798",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": 7250,
+   "timeframe": "day",
+   "text": "SPX test into 7200 lows as London market closes...tricky read today with this gamma picture but a reversal from here could target 7250 larger node https://t.co/WlQZ1oIc3U",
+   "chart_notes": "SpotGamma SPX gamma/GEX-by-strike heatmap (Dec 7, ~11:49): 5-min candles slid from ~7260 to the ~7210 area and are bouncing; large positive gamma node near 7250-7260; SG implied 1D move high ~7315, Put Wall ~7300, last close ~7297, SG implied 1D move low ~7205.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129981691225886798",
+   "reply_to_url": null
+  },
+  {
+   "handle": "gvstrader",
+   "posted_at_ct": "2026-12-07 10:50",
+   "url": "https://x.com/gvstrader/status/2129981904287928432",
+   "tickers": [
+    "CRWD"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@AOTtrades The daily chart is interesting... https://t.co/8GtunppQ5x",
+   "chart_notes": "CRWD daily (StockCharts, Dec 7 11:27): -7.99% to 245.96 after a high of 279.37, pulling back toward the top of a descending channel (from the 286.99 high) that it broke out of; 20 EMA at 237.75; channel low 194.70; RSI 53; MACD crossed up.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129981904287928432",
+   "reply_to_url": "https://x.com/AOTtrades/status/2129942750091264151"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 10:53",
+   "url": "https://x.com/3PeaksTrading/status/2129982768566395025",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "So far these 5 things to watch are mixed at best. But yields lower and NVDA higher since open is good. Now if get a breadth bounce and VIX fade rest of day its more ideal. https://t.co/CrWejkXlzx",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129982768566395025",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2129938693721055617"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 10:53",
+   "url": "https://x.com/3PeaksTrading/status/2129982768566395025",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "So far these 5 things to watch are mixed at best. But yields lower and NVDA higher since open is good. Now if get a breadth bounce and VIX fade rest of day its more ideal. https://t.co/CrWejkXlzx",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129982768566395025",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2129938693721055617"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-07 10:55",
+   "url": "https://x.com/ohiain/status/2129983172691812786",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "My focus is solely on PBs within the strongest groups, and we're finally getting some.\n\nyes, the tape is heavy today, but if you're long-focused, pay attention to what's holding up best.\n\nfind the RS, identify a tight pivot to risk against & wait for buyers to step in/confirm.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129983172691812786",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 10:56",
+   "url": "https://x.com/3PeaksTrading/status/2129983306183897199",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "TICK readings now jumpy to highs as well +700. \n\nGood response from buyers off that low into Euro close",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129983306183897199",
+   "reply_to_url": null
+  }
+ ]
+}
