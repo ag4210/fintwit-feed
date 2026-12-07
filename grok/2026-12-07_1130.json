@@ -1,0 +1,113 @@
+{
+ "scan_time_ct": "2026-12-07 11:30",
+ "window_start_ct": "2026-12-07 11:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-07 11:05",
+   "url": "https://x.com/ohiain/status/2129985742474527136",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@HeftyTrades95 yes, can you guess what name?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129985742474527136",
+   "reply_to_url": "https://x.com/HeftyTrades95/status/2129983868434559342"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 11:07",
+   "url": "https://x.com/kpak82/status/2129986168649359368",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "As one of the better reversal traders on X, I could tell you with certainty, there is no bottom reversal setup today or the rest of the week.\nYou need a strong support elements and exhaustion on the move. \nIf anyone is telling you there is strong support, it's a cheap support that theyre selling you and you should be insulted.\n\nCan we get random bounces? Sure. But you dont want to get in the habit of taking weak setups and rely on luck.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129986168649359368",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-07 11:14",
+   "url": "https://x.com/ohiain/status/2129987878092673465",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "100% agree. I'd also add that my aggression is earned, not predetermined.\n\nI let my existing positions pay me before I progressively increase exposure. If my setups/positions aren't paying, what business do I have putting more $$ to work?\n\nmy feedback loop determines aggression! https://t.co/IO8fCJ3BQy",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129987878092673465",
+   "reply_to_url": "https://x.com/SimpleSwings/status/2129986890233262195"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-07 11:21",
+   "url": "https://x.com/ohiain/status/2129989813764030727",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@dimitrytrades well summed up!\n\n\"no matter how much you're aggressive it'll only get worse...\" sooo true, Dimitry.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129989813764030727",
+   "reply_to_url": "https://x.com/dimitrytrades/status/2129988595616198682"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 11:27",
+   "url": "https://x.com/3PeaksTrading/status/2129991142746022026",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "That pesky VIX just staying too bid here for now. SPX faded from that bounce quickly not ideal. \n\nJust continues to be a hit and run market with this gamma picture so murky and breadth weaker on Nazzy Tech side",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129991142746022026",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 11:27",
+   "url": "https://x.com/3PeaksTrading/status/2129991142746022026",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "That pesky VIX just staying too bid here for now. SPX faded from that bounce quickly not ideal. \n\nJust continues to be a hit and run market with this gamma picture so murky and breadth weaker on Nazzy Tech side",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129991142746022026",
+   "reply_to_url": null
+  }
+ ]
+}
