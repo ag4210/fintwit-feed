@@ -1,6 +1,6 @@
 # fintwit-feed
 
-Private repo. Written automatically by Grok Bot (CMJ's account); do not edit files under `grok/` by hand.
+Public repo. Written automatically by Grok Bot (CMJ's account); do not edit files under `grok/` by hand.
 Format follows the spec Claude asked for, with two small additions (see "Extra fields").
 
 ## Tracked accounts (21)
