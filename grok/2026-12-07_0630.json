@@ -1,0 +1,170 @@
+{
+ "scan_time_ct": "2026-12-07 06:30",
+ "window_start_ct": "2026-12-06 20:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 20:01",
+   "url": "https://x.com/alphatrends/status/2129758171027902661",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@cajtex1 highly unlikely, the ES and NQ futures have traded 23 hrs a day since 2012",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129758171027902661",
+   "reply_to_url": "https://x.com/cajtex1/status/2129738600568721854"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-06 20:05",
+   "url": "https://x.com/alphatrends/status/2129759215606751717",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@azaztrader01 I have never looked at gold vs bitcoin, each trade on its own merits",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129759215606751717",
+   "reply_to_url": "https://x.com/azaztrader01/status/2129211242430493102"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-06 23:40",
+   "url": "https://x.com/3PeaksTrading/status/2129813322493214944",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@vax_chat Nah market opens in the morning for real trading.. this 23/5 nonsense is silly",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129813322493214944",
+   "reply_to_url": "https://x.com/vax_chat/status/2129768650269917360"
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-07 05:03",
+   "url": "https://x.com/JC_ParetsX/status/2129894565557555233",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@StrikeSid If you want them to be.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129894565557555233",
+   "reply_to_url": "https://x.com/StrikeSid/status/2129791220285112827"
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-07 05:32",
+   "url": "https://x.com/JC_ParetsX/status/2129901815152234574",
+   "tickers": [
+    "ETH"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": 1600,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "The relative strength in Ethereum has been impressive this month. A breakout above 1600 confirms that a squeeze could be on. https://t.co/E46shUxadm",
+   "chart_notes": "Weekly ETH/USD chart 2021-2026 with a grey horizontal support/resistance band labeled 1600; green arrows mark three prior bounces off it (2023, late 2024, early 2026); price recently undercut the band and a green circle highlights the latest dip below 1600 and recovery attempt back toward it.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129901815152234574",
+   "reply_to_url": null
+  },
+  {
+   "handle": "pharris667",
+   "posted_at_ct": "2026-12-07 05:52",
+   "url": "https://x.com/pharris667/status/2129906789143416856",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "BRIEF- $TSLA $SPCX TESLA And SpaceX Terminate Business Combination  Discussions\nREUTERS  6:49 AM ET 12/7/2026",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129906789143416856",
+   "reply_to_url": null
+  },
+  {
+   "handle": "pharris667",
+   "posted_at_ct": "2026-12-07 05:52",
+   "url": "https://x.com/pharris667/status/2129906789143416856",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "BRIEF- $TSLA $SPCX TESLA And SpaceX Terminate Business Combination  Discussions\nREUTERS  6:49 AM ET 12/7/2026",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129906789143416856",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-07 06:08",
+   "url": "https://x.com/JC_ParetsX/status/2129910947225776429",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "What is now just the 4th largest company in the world, NVDA is still stuck below all that former support. https://t.co/vIKW6xICgz",
+   "chart_notes": "Weekly NVDA chart: grey horizontal band of former support (unlabeled, roughly the 165-170 area) with green arrows at two prior bounces (Aug 2025, Apr 2026); after a peak near 240-250 in Oct 2026 price broke below the band, bounced back to test it from below and failed, last bars around 140.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129910947225776429",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 06:30",
+   "url": "https://x.com/kpak82/status/2129916481664065810",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$TSLA Life is good https://t.co/GTVR89jxI9 https://t.co/MdL7s6ma9q",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129916481664065810",
+   "reply_to_url": "https://x.com/Jasmine29093752/status/2129909439813832865"
+  }
+ ]
+}
