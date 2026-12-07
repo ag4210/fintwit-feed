@@ -1,0 +1,113 @@
+{
+ "scan_time_ct": "2026-12-07 13:00",
+ "window_start_ct": "2026-12-07 12:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 12:37",
+   "url": "https://x.com/3PeaksTrading/status/2130008870949191811",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "exit",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "X subs: I just closed out the SPX 0DTE condor for +55% profit so while can still hold for more into end of day.. feels like this is best to avoid a sweaty final few hours lol.\n\nAlso its always nice to start the week with a winner! $355 per contract profit but even better prices now past few mins",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130008870949191811",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-07 12:37",
+   "url": "https://x.com/ohiain/status/2130008873536770534",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@LeifSoreide same thoughts, Leif! thanks for sharing:)",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130008873536770534",
+   "reply_to_url": "https://x.com/LeifSoreide/status/2130007900420464851"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 12:38",
+   "url": "https://x.com/kpak82/status/2130009035277475909",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "If youre in a swing position, do not watch 5, 15minute candles. Go play with your cat. Go enjoy life. That's the advantage and freedom you get from trading daily timeframe or higher.\nYou only need to check back at the end of the day.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130009035277475909",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-07 12:41",
+   "url": "https://x.com/ohiain/status/2130009720270590222",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@trevorwtrades I look at volume equilibrium/anomalies on the daily & weekly.\n\nWhen entering, I'd prefer to see strong volume come in after the fact to confirm the move... however, it's not a requirement for entry.\n\nPrice pays! & volume confirms/denys institutional sponsorship.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130009720270590222",
+   "reply_to_url": "https://x.com/trevorwtrades/status/2129983945777250401"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 12:56",
+   "url": "https://x.com/3PeaksTrading/status/2130013553923150114",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Breadth weaker today overall staying softer into that bounce https://t.co/dYYIsbgLiV",
+   "chart_notes": "Four intraday breadth panels: NYSE advance-decline $ADD at -1153 and Nasdaq $ADQD at -1932, both trending down all session after an early spike; up-minus-down volume $VOLD -108.2M and $VOLQD -358.5M, also making lows; up/down volume ratios -1.95:1 NYSE and -2.56:1 Nasdaq.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130013553923150114",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-07 12:59",
+   "url": "https://x.com/ohiain/status/2130014456071827528",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "struggling to gauge whether it's time to press or sit?\n\n3 questions I routinely ask myself:\n\nis there a plethora of tight setups?\nare new stocks emerging as leaders?\nare entire groups/themes building healthy bases?\n\n& if I'm struggling to answer yes, why am I forcing exposure?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130014456071827528",
+   "reply_to_url": null
+  }
+ ]
+}
