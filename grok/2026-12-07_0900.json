@@ -1,0 +1,271 @@
+{
+ "scan_time_ct": "2026-12-07 09:00",
+ "window_start_ct": "2026-12-07 08:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:32",
+   "url": "https://x.com/3PeaksTrading/status/2129947148750115001",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": 7220,
+   "timeframe": "day",
+   "text": "Guess 7220 is in play right off the open with this weak opening drive",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129947148750115001",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2129946381762875477"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:33",
+   "url": "https://x.com/3PeaksTrading/status/2129947530754679223",
+   "tickers": [
+    "RSP"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$RSP green again with $IWM also near flat.. showing that crazy sector rotation as the main story and mostly just Tech selling off",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129947530754679223",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:33",
+   "url": "https://x.com/3PeaksTrading/status/2129947530754679223",
+   "tickers": [
+    "IWM"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$RSP green again with $IWM also near flat.. showing that crazy sector rotation as the main story and mostly just Tech selling off",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129947530754679223",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:38",
+   "url": "https://x.com/3PeaksTrading/status/2129948558539579470",
+   "tickers": [
+    "AAPL"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$AAPL $MSFT strong today here seeing some Tech positive rotation as other Mag7 get sold harder",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129948558539579470",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:38",
+   "url": "https://x.com/3PeaksTrading/status/2129948558539579470",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$AAPL $MSFT strong today here seeing some Tech positive rotation as other Mag7 get sold harder",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129948558539579470",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-07 08:39",
+   "url": "https://x.com/OptionsHawk/status/2129948798340473220",
+   "tickers": [
+    "DIS"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "DIS... https://t.co/7ZJga09oSz https://t.co/B2hLfn5AxD",
+   "chart_notes": "DIS daily chart (OptionsHawk): strong uptrend since early Nov, price 132.50 (+2.09%) breaking out of a tight flag just under ~131 to new highs, above rising short-term MAs and a pink dash-dot line near 124; volume-by-price shelves on the right; RSI ~75.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2129948798340473220",
+   "reply_to_url": "https://x.com/OptionsHawk/status/2127502498516832383"
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-07 08:41",
+   "url": "https://x.com/SunriseTrader/status/2129949506888425800",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "exit",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$AVGO out of the trade made just shy of $3 a share on the remaining shares. ER soon",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129949506888425800",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:45",
+   "url": "https://x.com/3PeaksTrading/status/2129950311666385179",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPCX opening flush getting bought up from 127 now above 130 with a bull hammer and filled that gap from 11/27",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129950311666385179",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-07 08:45",
+   "url": "https://x.com/OptionsHawk/status/2129950413361418691",
+   "tickers": [
+    "FOXA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$FOXA emerges out of long weekly range https://t.co/Vc2rcw0wDJ",
+   "chart_notes": "FOXA 12-hour chart: price 70.47 (+3.04%) breaking above the top of a range that has capped it since August (~70), above a stack of rising MAs (67.81, 66.73, 66.24, 65.62, 64.90, 64.83, 63.33, 61.40); 0.382 retracement marked at 58.02, prior high marker 76.38; RSI 62.88 and momentum histograms turning up.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2129950413361418691",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:46",
+   "url": "https://x.com/3PeaksTrading/status/2129950660926066737",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "If you are bearish here and seeing the VIX not playing ball its probably not what the bears wanted to see.. \n\nCan see upside reversals form now with this VIX barely up",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129950660926066737",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 08:49",
+   "url": "https://x.com/kpak82/status/2129951364197282083",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "$TSLA (weekly) the gap down ruined my candle prediction but I'll gladly take it. https://t.co/nXE3ECxJAb",
+   "chart_notes": "Two images: a screenshot of kpak's Dec 6 post with a TSLA weekly chart, and a TSLA weekly TradingView chart (Dec 7): rising parallel channel since July inside a large symmetrical triangle (black converging trendlines), red descending resistance line near 400, purple horizontal at 415.41, a measured +130.48 (43.88%) rally to the channel top circled in orange at ~430, red arrow projecting a drop; current weekly candle gapped down to 363.89 (-11.39%) below the 5/9/20 EMAs (380.62/378.28/375.46); label notes watching for a false breakout reversal back below the triangle.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2129951364197282083",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 08:51",
+   "url": "https://x.com/3PeaksTrading/status/2129951934903882039",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX rangebound between 7220-7350 before Fed Wednesday would probably be the most likely market at this point and would frustrate most traders I would think if just chopped for 2 days\n\nFull weeks options expected move is +/-167 pts currently",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129951934903882039",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 08:55",
+   "url": "https://x.com/kpak82/status/2129953061762150550",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "exit",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Yes, I give all my exits (If I dont call out an exit, it went to zero. Simple, no funny business). \nSo you can get the same success as me if you choose to copy exactly what I do.\nNo vague \"Im holding a few runners\" so I can advertise a +800% winner later. That's a common trick most subs use.\n$TSLA Closed out remaining 1/4 +400%\nIt could go lower. I dont care. Im grateful for the trade and will wait for the next fresh setup now.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129953061762150550",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 08:56",
+   "url": "https://x.com/kpak82/status/2129953154389127350",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "exit",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Yes, I give all my exits (If I dont call out an exit, it went to zero. Simple, no funny business). \nSo you can get the same success/fail as me if you choose to copy exactly what I do.\nNo vague \"Im holding a few runners\" so I can advertise a +800% winner later. That's a common trick most subs use.\n$TSLA Closed out remaining 1/4 +400%\nIt could go lower. I dont care. Im grateful for the trade and will wait for the next fresh setup now.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129953154389127350",
+   "reply_to_url": null
+  }
+ ]
+}
