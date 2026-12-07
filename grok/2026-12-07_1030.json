@@ -1,0 +1,138 @@
+{
+ "scan_time_ct": "2026-12-07 10:30",
+ "window_start_ct": "2026-12-07 10:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-07 10:06",
+   "url": "https://x.com/alphatrends/status/2129970920626573732",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Last week I told subscribers it is a bad idea to be involved in merger/acquisition stocks in reference to a question about $TSLA\n\nToday the deal fell apart t is now down to the important VWAP from the July gap down (mentioned pre market in Discord), no position or interest in getting involved",
+   "chart_notes": "Screenshot of alphatrends' Dec 4 Discord warning plus TSLA charts: daily chart with blue arrows marking repeated tests of rising moving-average/VWAP support and a recent spike high, and a 30-minute chart showing a sharp drop on Dec 7 back toward an anchored VWAP line.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2129970920626573732",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ChartsJavi",
+   "posted_at_ct": "2026-12-07 10:08",
+   "url": "https://x.com/ChartsJavi/status/2129971318464606700",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY https://t.co/NKU0nfNJaL https://t.co/fk1nLTZBSu",
+   "chart_notes": "SPY daily (Deepvue): rejected at the 739.51 VPOC / volume-profile shelf after the 21 EMA and 200 SMA (~734.81) area; circled rejection with an arrow pointing lower, last candle 721.75 (-0.87%). Dashed horizontal levels at 760.40, 749.53, 739.51 and 689.70; RSI 42.19.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2129971318464606700",
+   "reply_to_url": "https://x.com/ChartsJavi/status/2128361845249486861"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 10:12",
+   "url": "https://x.com/3PeaksTrading/status/2129972358601658599",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@pnani456 more of the Monday effect there today but yes",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129972358601658599",
+   "reply_to_url": "https://x.com/pnani456/status/2129971836603535462"
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-07 10:23",
+   "url": "https://x.com/JasonP138/status/2129975167241892195",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@ShinyRoks I've backtested volume before but volume isn't a great tool for systematic trading.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129975167241892195",
+   "reply_to_url": "https://x.com/ShinyRoks/status/2129972352280912256"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 10:23",
+   "url": "https://x.com/3PeaksTrading/status/2129975183641620929",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$VIX futures into 22 level now, feels like pre FOMC hedging action today but gonna need to see that subside clearly.\n\nSPX still with that large confluence of gamma at 7250 so likely ceiling there today",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129975183641620929",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 10:23",
+   "url": "https://x.com/3PeaksTrading/status/2129975183641620929",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$VIX futures into 22 level now, feels like pre FOMC hedging action today but gonna need to see that subside clearly.\n\nSPX still with that large confluence of gamma at 7250 so likely ceiling there today",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129975183641620929",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-07 10:28",
+   "url": "https://x.com/3PeaksTrading/status/2129976241260539905",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@scottz06 VIX futures is what I am talking about since more key",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129976241260539905",
+   "reply_to_url": "https://x.com/scottz06/status/2129975766901534751"
+  }
+ ]
+}
