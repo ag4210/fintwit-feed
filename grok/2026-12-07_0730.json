@@ -1,0 +1,96 @@
+{
+ "scan_time_ct": "2026-12-07 07:30",
+ "window_start_ct": "2026-12-07 07:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-07 07:10",
+   "url": "https://x.com/alphatrends/status/2129926601597182271",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@cajtex1 I did a 16 minute video about 23/5 trading for subscribers, see that",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129926601597182271",
+   "reply_to_url": "https://x.com/cajtex1/status/2129848122457141254"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 07:17",
+   "url": "https://x.com/kpak82/status/2129928382657728782",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "💪 https://t.co/r03VLqANYr",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129928382657728782",
+   "reply_to_url": "https://x.com/412_Jason/status/2129928065044353486"
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-07 07:22",
+   "url": "https://x.com/JC_ParetsX/status/2129929560011796616",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "By my math, it's over $100 Trillion tied up in some kind of 60/40 https://t.co/XKjpnnM2tD",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129929560011796616",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 07:23",
+   "url": "https://x.com/kpak82/status/2129929697114886376",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "🫡 we wait patiently and then pounce. Thats what I preach. Never be afraid to lose on a conviction setup.\nAlways save your chances for the quality plays only. https://t.co/fGNrauIJoa",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2129929697114886376",
+   "reply_to_url": "https://x.com/GoatedMarino/status/2129925141362876840"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-07 07:27",
+   "url": "https://x.com/kpak82/status/2129930750350778654",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "🤝 https://t.co/aX5HGV0Kgu",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2129930750350778654",
+   "reply_to_url": "https://x.com/Raggs2026/status/2129929814601834604"
+  }
+ ]
+}
