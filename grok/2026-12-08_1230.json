@@ -1,0 +1,193 @@
+{
+ "scan_time_ct": "2026-12-08 12:30",
+ "window_start_ct": "2026-12-08 12:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-08 12:09",
+   "url": "https://x.com/SunriseTrader/status/2130364059929489889",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@BillGeorge4860 i own it",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130364059929489889",
+   "reply_to_url": "https://x.com/BillGeorge4860/status/2130359545394511958"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 12:11",
+   "url": "https://x.com/3PeaksTrading/status/2130364720075194495",
+   "tickers": [
+    "IGV"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "This ratio chart of Software versus Semiconductors I posted in August was a nice clue of where the money was flowing into end of summer and Fall. \n\nNow the update @trendspider ratio chart of $IGV vs $SMH is breaking out and also seeing a golden cross with 50 MA crossing over 200 MA. \n\nTo follow this symbol in Trendspider just type in \"=IGV/SMH\"",
+   "chart_notes": "TrendSpider ratio chart IGV/SMH (labeled COMPOSITE), Aug 2025 - Dec 2026: a long decline from ~0.40 to a low ~0.135 in Jun 2026, then an uptrend. The 50-period MA (yellow) is crossing above the 200-period MA (red dash-dot) near ~0.21, a golden cross, and the ratio is breaking out to ~0.24. RSI is 65.61.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130364720075194495",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2092987737221869760"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 12:11",
+   "url": "https://x.com/3PeaksTrading/status/2130364720075194495",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "This ratio chart of Software versus Semiconductors I posted in August was a nice clue of where the money was flowing into end of summer and Fall. \n\nNow the update @trendspider ratio chart of $IGV vs $SMH is breaking out and also seeing a golden cross with 50 MA crossing over 200 MA. \n\nTo follow this symbol in Trendspider just type in \"=IGV/SMH\"",
+   "chart_notes": "TrendSpider ratio chart IGV/SMH (labeled COMPOSITE), Aug 2025 - Dec 2026: a long decline from ~0.40 to a low ~0.135 in Jun 2026, then an uptrend. The 50-period MA (yellow) is crossing above the 200-period MA (red dash-dot) near ~0.21, a golden cross, and the ratio is breaking out to ~0.24. RSI is 65.61.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130364720075194495",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2092987737221869760"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 12:13",
+   "url": "https://x.com/3PeaksTrading/status/2130365118282412134",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": 7275,
+   "timeframe": "day",
+   "text": "SPX over 7250 now and nearing that charm target which has shifted more up to 7275 roughly.. buyers in control here since VIX peaked two hours ago https://t.co/MCRARbwRWi",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130365118282412134",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130345923649953948"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 12:14",
+   "url": "https://x.com/3PeaksTrading/status/2130365467474944445",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Because VIX futures are a traded product while VIX spot is just a noisy statistic based on 30 day IV across an average of strikes. https://t.co/CMUnFHq7I7",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130365467474944445",
+   "reply_to_url": "https://x.com/Hkumar031072/status/2130361506604941799"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 12:15",
+   "url": "https://x.com/3PeaksTrading/status/2130365587041996878",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@TheShadowHeDo Yes I have several using Option Omega backtester",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130365587041996878",
+   "reply_to_url": "https://x.com/TheShadowHeDo/status/2130343555269001638"
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 12:16",
+   "url": "https://x.com/OptionsHawk/status/2130365854357545452",
+   "tickers": [
+    "MAR"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MAR another name that just keeps working https://t.co/FI6EymnIEZ",
+   "chart_notes": "MAR daily (OptionsHawk): a strong uptrend from ~340 in Sep to ~430 by early Nov, then a sideways base ~410-432 through Nov, holding above the rising 8/21-day MAs. Today +1.36% to 430.15-430.16 (H 430.23), pressing the top of the range toward a breakout to new highs. A horizontal line sits ~401 and longer MAs are ~395, 384, 366 and 359. RSI is ~62.6.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130365854357545452",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 12:16",
+   "url": "https://x.com/3PeaksTrading/status/2130365950323269844",
+   "tickers": [
+    "LULU"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Lululemon $LULU will exit its footwear business as part of a strategic shift; Will lay off the whole footwear team, Bloomberg reports",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130365950323269844",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 12:19",
+   "url": "https://x.com/3PeaksTrading/status/2130366636310106564",
+   "tickers": [
+    "IBIT"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Bitcoin spiking higher on that headline.. $IBIT https://t.co/DN8HOV8bTK",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130366636310106564",
+   "reply_to_url": "https://x.com/DeItaone/status/2130363709662900446"
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-08 12:21",
+   "url": "https://x.com/JasonP138/status/2130367212296835090",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "One of the hardest things to learn as a trader is that you can be right about the economy and completely wrong about the market.\n\nThe thesis isn't the trade.\n\nPrice determines what I own. \n\nRisk management determines how long I own it.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130367212296835090",
+   "reply_to_url": null
+  }
+ ]
+}
