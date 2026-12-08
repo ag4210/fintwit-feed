@@ -1,0 +1,83 @@
+{
+ "scan_time_ct": "2026-12-08 10:30",
+ "window_start_ct": "2026-12-08 10:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 10:16",
+   "url": "https://x.com/alphatrends/status/2130335742216036497",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "After getting rejected at the 🔴⚓️VWAP from the recent leg lower, Bitcoin is coming into the 🟢AVWAP from that low.  \n\nIt is a level of interest to gauge whether buyers defend the level or if it continues in its severe downtrend.\n\nI have no position and only interest as an observer of risk appetite.\n\n#Bitcoin $BTC.X $IBIT",
+   "chart_notes": "Two panels. Bitcoin daily: severe downtrend from ~84-88k in Oct, broke below a blue horizontal/long-term line near ~55-56k (circled) in early Dec, low near ~41k, last 46,373.19; red anchored VWAP from the recent leg lower overhead near ~45-48k on daily. 1-hour panel: red arrows mark rejection at the red anchored VWAP (~48k) from the leg lower; green AVWAP from the ~41k low rising to ~46k with green arrows at prior tests and a '?' at the current test; price 46,373.19.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130335742216036497",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 10:16",
+   "url": "https://x.com/alphatrends/status/2130335742216036497",
+   "tickers": [
+    "IBIT"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "After getting rejected at the 🔴⚓️VWAP from the recent leg lower, Bitcoin is coming into the 🟢AVWAP from that low.  \n\nIt is a level of interest to gauge whether buyers defend the level or if it continues in its severe downtrend.\n\nI have no position and only interest as an observer of risk appetite.\n\n#Bitcoin $BTC.X $IBIT",
+   "chart_notes": "Same Bitcoin chart: rejected at red AVWAP from the leg lower (~48k on 1h), now testing green AVWAP from the ~41k low (~46k); no position, observing risk appetite.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130335742216036497",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 10:18",
+   "url": "https://x.com/OptionsHawk/status/2130336136400937231",
+   "tickers": [
+    "REGN"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "Regeneron $REGN power move seeing 150 May $1280 calls bought for $550K https://t.co/XsLWdqcFmT",
+   "chart_notes": "REGN daily (OptionsHawk): strong uptrend, gap/breakout in early Nov from ~830 to ~950-1000, consolidation box roughly 900-975 through late Nov (dashed lines), then breakout to new highs; last 1,045.22 (+15.00, +1.46%), price above rising short-term MAs; RSI ~72; volume profile heavy below ~800-850.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130336136400937231",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 10:23",
+   "url": "https://x.com/3PeaksTrading/status/2130337568625656069",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "The other big factor into the Fed meeting tomorrow is time. The fact that there is 3 weeks left in 2026 so they are trying to navigate the end of the year dynamics.\n\nThe month of December and how it ends usually decides alot about big pension fund flows and new year money entering markets when the calendar flips to Jan.\n\nSo any sort of dovish reaction talk from the Fed is maybe a clue they are more committed to supporting markets (especially after the ugly jobs report)\n\nDecember triple witching OPEX leads into Xmas so a minor window of favorable flows in markets should tell us a lot about how January 2027 begins.\n\nSPX opened 2026 at 6850 roughly so its interesting Nov 20th low was 6882 and pretty darn close to that 'flat for the year' mark. Do we retest that again once more?\n\nAlot of important people would prefer this tape to get window dressed higher into 7500+ by Dec 31 for obvious reasons so just a thought on drivers to be aware of besides what hits the 'news headlines'",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130337568625656069",
+   "reply_to_url": null
+  }
+ ]
+}
