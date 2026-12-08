@@ -1,0 +1,79 @@
+{
+ "scan_time_ct": "2026-12-08 08:00",
+ "window_start_ct": "2026-12-08 07:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 07:41",
+   "url": "https://x.com/ohiain/status/2130296688971489314",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@KarenSmithFL Martin is the goat! I'll look into this recommendation, thanks Karen.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130296688971489314",
+   "reply_to_url": "https://x.com/KarenSmithFL/status/2130294063106580735"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 07:43",
+   "url": "https://x.com/ohiain/status/2130297147048296892",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@Klauss1435485 Klauss! I believe in you, my friend. Trading is the hardest thing I've ever set out to do. The wind will push you if you're willing to build the boat, keep at it! Godspeed.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130297147048296892",
+   "reply_to_url": "https://x.com/Klauss1435485/status/2130296440463503710"
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 07:46",
+   "url": "https://x.com/OptionsHawk/status/2130298030398259265",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPY $QQQ\nWhen the market flips to caution/bear-mode, which was early September utilizing my NYAD signal, one can still extract Alpha both via short-term timing extreme sentiment indicators, but also can utilize pairs trading, long favorite/quality versus short a weaker peer",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130298030398259265",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 07:46",
+   "url": "https://x.com/OptionsHawk/status/2130298030398259265",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPY $QQQ\nWhen the market flips to caution/bear-mode, which was early September utilizing my NYAD signal, one can still extract Alpha both via short-term timing extreme sentiment indicators, but also can utilize pairs trading, long favorite/quality versus short a weaker peer",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130298030398259265",
+   "reply_to_url": null
+  }
+ ]
+}
