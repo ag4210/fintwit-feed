@@ -1,0 +1,229 @@
+{
+ "scan_time_ct": "2026-12-08 09:30",
+ "window_start_ct": "2026-12-08 09:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:06",
+   "url": "https://x.com/3PeaksTrading/status/2130318035093459007",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPX expected move today in the options is only +/- 40 pts which seems cheap based on recent action but also market is likely expecting a choppy range today ahead of FOMC tmrw.\n\nVol quickly held 21 level on VIX futures for now. Hard to see much more of a VIX crush before the event of course.\n\nOptions pricing in 146 points of movement thru Friday which also seems low",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130318035093459007",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:08",
+   "url": "https://x.com/3PeaksTrading/status/2130318713803182264",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$ANT bouncing off its 8 EMA at 110 now.. buyers came in where they should https://t.co/NYDN1nIR8N",
+   "chart_notes": "ANT daily candles mid-Nov to Dec 8: rally from ~75 (Nov 25 low) to a ~126 high on Dec 4, then two red pullback days; today's small red candle at 113.75 sits on the rising thin yellow line (~110, the 8 EMA the post cites); a thicker orange moving average below at 98.89.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130318713803182264",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-08 09:12",
+   "url": "https://x.com/kpak82/status/2130319574729883926",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Posted new swing trade entry in the private feed.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130319574729883926",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 09:15",
+   "url": "https://x.com/ohiain/status/2130320244006609268",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "It takes years to build a ship, but only minutes to put it in the water.\n\nhow well it was built determines whether it survives the storms... trading is no different.\n\nputting $$ to work is the easy part- building a system that can withstand adversity is where the hard work lies.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130320244006609268",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:15",
+   "url": "https://x.com/3PeaksTrading/status/2130320308343328775",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@ThompChester It was up from the open which is what matters and well off the lows",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130320308343328775",
+   "reply_to_url": "https://x.com/ThompChester/status/2130315643366875469"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:15",
+   "url": "https://x.com/3PeaksTrading/status/2130320487914131458",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@ravenloft43 The nice part is that does not matter to my trading lol implied vol already prices in risk",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130320487914131458",
+   "reply_to_url": "https://x.com/ravenloft43/status/2130320053090545943"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:17",
+   "url": "https://x.com/3PeaksTrading/status/2130320748959158609",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "FOMC the big event tomorrow but also have $AVGO earnings tmrw PM and then next week $MU earnings so a few very key events for Semi stocks into the next week",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130320748959158609",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:17",
+   "url": "https://x.com/3PeaksTrading/status/2130320748959158609",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "FOMC the big event tomorrow but also have $AVGO earnings tmrw PM and then next week $MU earnings so a few very key events for Semi stocks into the next week",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130320748959158609",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:18",
+   "url": "https://x.com/3PeaksTrading/status/2130321115197460819",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "FOMC the big event tomorrow but also have $AVGO earnings tmrw PM and then next week $MU earnings so a few very key events for Semi stocks into the next week\n\nAlso Jensen testimony coming Thursday and when the $NVDA 10Q comes out fine it could really be a clearing event for Implied vol's in Semis",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130321115197460819",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:18",
+   "url": "https://x.com/3PeaksTrading/status/2130321115197460819",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "FOMC the big event tomorrow but also have $AVGO earnings tmrw PM and then next week $MU earnings so a few very key events for Semi stocks into the next week\n\nAlso Jensen testimony coming Thursday and when the $NVDA 10Q comes out fine it could really be a clearing event for Implied vol's in Semis",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130321115197460819",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:18",
+   "url": "https://x.com/3PeaksTrading/status/2130321115197460819",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "FOMC the big event tomorrow but also have $AVGO earnings tmrw PM and then next week $MU earnings so a few very key events for Semi stocks into the next week\n\nAlso Jensen testimony coming Thursday and when the $NVDA 10Q comes out fine it could really be a clearing event for Implied vol's in Semis",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130321115197460819",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:19",
+   "url": "https://x.com/3PeaksTrading/status/2130321491904589879",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "You just know we are going to be near this big 7250 SPX strike going into FOMC... \n\nThe massive Dec 31st put hedge still holding and drives a lot of the market maker exposure",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130321491904589879",
+   "reply_to_url": null
+  }
+ ]
+}
