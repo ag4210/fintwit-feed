@@ -1,0 +1,305 @@
+{
+ "scan_time_ct": "2026-12-08 15:00",
+ "window_start_ct": "2026-12-08 14:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/3PeaksTrading/status/2130400784835813404",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Strong candle forming into close for $SPX here and I find it very interesting todays low (7204) did NOT pierce yesterdays low of 7200\n\nWill review market model and stats later after close and have some FOMC day thoughts probably https://t.co/CCIhaeBEfF",
+   "chart_notes": "Intraday SPX candlestick chart on a black background. Right-axis labels: 7400, 7348.51 (cyan), 7297.07, 7260.7 (green), 7200. A dashed horizontal line near the session low is labeled $7200.67. A white horizontal line crosses higher near the 7297 area. Cyan, red and olive lines slope down from the upper left. Early candles are green near the highs, then red candles pull back; the latest candle on the right is green and sits above the $7200.67 low line.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400784835813404",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/alphatrends/status/2130400896035193127",
+   "tickers": [
+    "APP"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "From @traderTVLIVE today \n\nTrader TV  https://t.co/5SNgVjE21o  $APP $TSLA $SPCX $LULU $GS $XLF $ORCL $WIX $TRMB https://t.co/eg5j8K90xj",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400896035193127",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/alphatrends/status/2130400896035193127",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "From @traderTVLIVE today \n\nTrader TV  https://t.co/5SNgVjE21o  $APP $TSLA $SPCX $LULU $GS $XLF $ORCL $WIX $TRMB https://t.co/eg5j8K90xj",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400896035193127",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/alphatrends/status/2130400896035193127",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "From @traderTVLIVE today \n\nTrader TV  https://t.co/5SNgVjE21o  $APP $TSLA $SPCX $LULU $GS $XLF $ORCL $WIX $TRMB https://t.co/eg5j8K90xj",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400896035193127",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/alphatrends/status/2130400896035193127",
+   "tickers": [
+    "LULU"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "From @traderTVLIVE today \n\nTrader TV  https://t.co/5SNgVjE21o  $APP $TSLA $SPCX $LULU $GS $XLF $ORCL $WIX $TRMB https://t.co/eg5j8K90xj",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400896035193127",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/alphatrends/status/2130400896035193127",
+   "tickers": [
+    "GS"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "From @traderTVLIVE today \n\nTrader TV  https://t.co/5SNgVjE21o  $APP $TSLA $SPCX $LULU $GS $XLF $ORCL $WIX $TRMB https://t.co/eg5j8K90xj",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400896035193127",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/alphatrends/status/2130400896035193127",
+   "tickers": [
+    "XLF"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "From @traderTVLIVE today \n\nTrader TV  https://t.co/5SNgVjE21o  $APP $TSLA $SPCX $LULU $GS $XLF $ORCL $WIX $TRMB https://t.co/eg5j8K90xj",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400896035193127",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/alphatrends/status/2130400896035193127",
+   "tickers": [
+    "ORCL"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "From @traderTVLIVE today \n\nTrader TV  https://t.co/5SNgVjE21o  $APP $TSLA $SPCX $LULU $GS $XLF $ORCL $WIX $TRMB https://t.co/eg5j8K90xj",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400896035193127",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/alphatrends/status/2130400896035193127",
+   "tickers": [
+    "WIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "From @traderTVLIVE today \n\nTrader TV  https://t.co/5SNgVjE21o  $APP $TSLA $SPCX $LULU $GS $XLF $ORCL $WIX $TRMB https://t.co/eg5j8K90xj",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400896035193127",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 14:35",
+   "url": "https://x.com/alphatrends/status/2130400896035193127",
+   "tickers": [
+    "TRMB"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "From @traderTVLIVE today \n\nTrader TV  https://t.co/5SNgVjE21o  $APP $TSLA $SPCX $LULU $GS $XLF $ORCL $WIX $TRMB https://t.co/eg5j8K90xj",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130400896035193127",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-08 14:38",
+   "url": "https://x.com/JasonP138/status/2130401575818735911",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@jack72223 They will raise. We do know that.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130401575818735911",
+   "reply_to_url": "https://x.com/jack72223/status/2130401088054694119"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 14:38",
+   "url": "https://x.com/3PeaksTrading/status/2130401709084360948",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "My Grok bot just created a nice seasonality table showing December odds going back to 1950.\n\n% of years higher is 76% while the avg full month of Dec return is +1.41% with the bulk of that coming after mid month usually https://t.co/Gy7aftfyj6",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130401709084360948",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-08 14:45",
+   "url": "https://x.com/SunriseTrader/status/2130403348205748520",
+   "tickers": [
+    "WDC"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$WDC makes the $300 roll and confirms yesterday stick back over the 21ma. https://t.co/KKOY2WjA8H",
+   "chart_notes": "WDC daily StockCharts chart, Tuesday Dec 8 2026. Last 300.03, +1.20 (+0.40%); open 299.61, high 304.43, low 288.89, previous close 298.83. Moving averages: EMA(10) 307.04, EMA(21) 298.51, MA(50) 342.32, MA(100) 469.02, MA(200) 423.20. Price is just above the 21 EMA and below the 10 EMA after a long decline from the summer highs near 700 into the November lows around 250, with a December bounce back toward 300. A yellow arrow on the right marks the latest bars near 300. Volume panel is labeled Confirmed. No entry, stop or target is drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130403348205748520",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-08 14:45",
+   "url": "https://x.com/kpak82/status/2130403522277687482",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Gandalf already came and gone. Wait for next time. https://t.co/D59eytA306",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130403522277687482",
+   "reply_to_url": "https://x.com/SRuiter92/status/2130402608263176407"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-08 14:47",
+   "url": "https://x.com/kpak82/status/2130403957071626475",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "FOMC is just one daily candle. Doesnt really change major trends. https://t.co/GpDVGvJo7N",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130403957071626475",
+   "reply_to_url": "https://x.com/SwingTipz/status/2130403296338936122"
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-08 14:51",
+   "url": "https://x.com/JasonP138/status/2130404866652512769",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@jack72223 For sure.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130404866652512769",
+   "reply_to_url": "https://x.com/jack72223/status/2130402316876386765"
+  }
+ ]
+}
