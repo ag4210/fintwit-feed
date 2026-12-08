@@ -1,0 +1,77 @@
+{
+ "scan_time_ct": "2026-12-08 07:30",
+ "window_start_ct": "2026-12-08 07:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 07:05",
+   "url": "https://x.com/OptionsHawk/status/2130287603505397935",
+   "tickers": [
+    "ASO"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$ASO $1B Buyback ($3.4B market cap)",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130287603505397935",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 07:20",
+   "url": "https://x.com/ohiain/status/2130291497031324092",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Some of the greatest traders to ever walk this earth spent years losing money.\n\nWhen I was down ~$60K in my first 2+ years of trading, I genuinely questioned whether I was cut out for this.\n\nI wish someone had shown me these numbers during my first 2 years of trading...\n\n- @ptj_official ~5 years ish.\n\nblew up twice in his early 20s (late 1970s). By ~1980 (around age 25–26) he was doing well trading his own account and founded Tudor Investment Corporation.\n\n- @OliverKell_ ~6 years of little/no money, then profitable.\n\nexplicitly said he had been trading ~10 years but “didn’t make any money for the first six.” After that he regularly made 70–90% years before his record +941% in the 2020 US Investing Championship.\n\n- @markminervini ~ 6 years.\n\nlost money/went broke for about 6 years in the 1980s before figuring out his approach. Then produced exceptional results and won the US Investing Championship (1997 and later).\n\n- Kristjan Kullamägi (@Qullamaggie)~2 years.\n\nstarted in 2011. Blew up 3-4 accounts in the first 2 years. 2013 was his first profitable year; he then became consistently profitable and later reported turning a small account into 9figs.\n\n- @TheOneLanceB ~2 years.\n\n1st year at Trillium: no profitable months. Hit consistent profitability around the two-year mark, then scaled aggressively and became a top trader at the firm.\n\n- William O’Neil, around age 30.\n\nroughly a decade of experience before he was running his own successful operation and developing CAN SLIM.\n\n- Jesse Livermore ~6 years.\n\ncommonly cited figure for the time it took him to become successful.\n\n- Marty Schwartz ~10 years.\n\nspent ~9 years as a fundamental analyst losing money in the market. Switched to technical trading and became highly profitable.\n\n...\n\nAnd you're questioning your ability after 8 months?\n\nthe more I study the careers of exceptional traders, the more I realize just how unreasonable my expectations were when I first started.\n\nstay in there!! I believe in you.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130291497031324092",
+   "reply_to_url": "https://x.com/Ollie_AllCaps/status/2130148306843996592"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 07:26",
+   "url": "https://x.com/ohiain/status/2130292894674059322",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@timalex85 Tom Baldwin, Jeff Neumann, Daljit Dhaliwal & Phil Goedeker... you could argue within their first year/2 they become consistently profitable.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130292894674059322",
+   "reply_to_url": "https://x.com/timalex85/status/2130291917892235376"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 07:26",
+   "url": "https://x.com/ohiain/status/2130293043148259586",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@KoolDudeho what do you think is the root cause of this drawdown?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130293043148259586",
+   "reply_to_url": "https://x.com/KoolDudeho/status/2130292861392371775"
+  }
+ ]
+}
