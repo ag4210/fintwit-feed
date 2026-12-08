@@ -1,0 +1,155 @@
+{
+ "scan_time_ct": "2026-12-08 13:30",
+ "window_start_ct": "2026-12-08 13:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:01",
+   "url": "https://x.com/3PeaksTrading/status/2130377188067491990",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "HIRO dealer hedging flows just keep rising to highs today... strong action overall since London markets closed https://t.co/0uPjuZG2WC",
+   "chart_notes": "SpotGamma HIRO intraday (Dec 8 11:57): S&P 500 7,265.58. Header: S&P 500 Total All -799M Flow, 36M L, 660M C, 828M. Blue price candles opened near the highs around 7,265-7,270, sold off to a low near 7,205 around 11:00, then rallied back through the Last Closing line at 7,222.92 to about 7,266. The white HIRO line dropped sharply negative mid-morning (toward about -6B) and then climbed back to modestly positive into the afternoon. Left-axis label 7,249.00; green vertical HIRO Pillar lines near 10:00 and 1:00.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130377188067491990",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:04",
+   "url": "https://x.com/3PeaksTrading/status/2130377929586770050",
+   "tickers": [
+    "LULU"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@0xBillow probably so",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130377929586770050",
+   "reply_to_url": "https://x.com/0xBillow/status/2130376898584977622"
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 13:06",
+   "url": "https://x.com/OptionsHawk/status/2130378484593897472",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$VIX -6.66% oh no",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130378484593897472",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-08 13:07",
+   "url": "https://x.com/JC_ParetsX/status/2130378735270625707",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "lol https://t.co/NxXsUvetAI",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130378735270625707",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-08 13:08",
+   "url": "https://x.com/JC_ParetsX/status/2130379050766004561",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "👀 https://t.co/HNiv92QvQI",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130379050766004561",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:10",
+   "url": "https://x.com/3PeaksTrading/status/2130379531374702782",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "'Charming' rally into 7255-60 pocket of large GEX.. https://t.co/atvY6emot5",
+   "chart_notes": "SpotGamma Strike Plot Zoom, 0DTE GEX: strike axis marked 7,200, 7,220, 7,240, 7,260, 7,280. Candles fell from an early high near 7,270 to a low near 7,205, then rallied into the mid/upper 7,250s. A horizontal Last Close line sits near 7,223. Left-side GEX bars show a large purple bar around 7,250 and larger red bars higher, around 7,265-7,280; right-side heatmap blobs (red and purple) cluster near those upper strikes. Post text calls the move a rally into the 7255-60 pocket of large GEX.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130379531374702782",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 13:26",
+   "url": "https://x.com/OptionsHawk/status/2130383553548746981",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Stat guys...when is last time $VIX fell 7% or more day ahead of FOMC Meeting?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130383553548746981",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:28",
+   "url": "https://x.com/3PeaksTrading/status/2130384139417498093",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MSFT keeps going now above 475 into highs and +4% on day is notable https://t.co/eIPr2QAeSX",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130384139417498093",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130310712350359577"
+  }
+ ]
+}
