@@ -1,0 +1,265 @@
+{
+ "scan_time_ct": "2026-12-08 14:00",
+ "window_start_ct": "2026-12-08 13:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-08 13:31",
+   "url": "https://x.com/JC_ParetsX/status/2130384743976116423",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Good question https://t.co/9uheKPB5hc",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130384743976116423",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-08 13:31",
+   "url": "https://x.com/JasonP138/status/2130384881184370707",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@JanSmolen48 Ok",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130384881184370707",
+   "reply_to_url": "https://x.com/JanSmolen48/status/2130374941446951280"
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-08 13:33",
+   "url": "https://x.com/JasonP138/status/2130385176983142656",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@qstmarkets Good point. And will keep your drawsowns small.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130385176983142656",
+   "reply_to_url": "https://x.com/qstmarkets/status/2130372802515435731"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:35",
+   "url": "https://x.com/3PeaksTrading/status/2130385876874399929",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$NVDA sinking on some random rumors on X about thier auditor resigning but not confirmed",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130385876874399929",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:37",
+   "url": "https://x.com/3PeaksTrading/status/2130386365997363619",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "Have a feeling instead of expecting $NVDA to get back over 200 in 2027 its going to be a great premium selling candidate for many months as this IV will compress through time and not overnight.\n\nEven if stays in this range of 120-175 it should be great for strangle and iron condor sales for months to come",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130386365997363619",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:44",
+   "url": "https://x.com/3PeaksTrading/status/2130387981110579234",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPCX very strong today bouncing back +4.5% after the dip after merger news",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130387981110579234",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:49",
+   "url": "https://x.com/3PeaksTrading/status/2130389239301030240",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Musk says Tesla $TSLA and SpaceX $SPCX are building towards 100GW/Y production capacity each https://t.co/LNsdqz4WA2",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130389239301030240",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:49",
+   "url": "https://x.com/3PeaksTrading/status/2130389239301030240",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Musk says Tesla $TSLA and SpaceX $SPCX are building towards 100GW/Y production capacity each https://t.co/LNsdqz4WA2",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130389239301030240",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-08 13:50",
+   "url": "https://x.com/kpak82/status/2130389475838583217",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Trading a beautiful reversal setup is like dating the geeky, sweet (no-makeup) girl in high school who’s on the math team. \nMost people are afraid of what others will think, but you know she’s a 10. \nThen comes prom night, she finally dresses up, and everyone wishes they’d asked her out.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130389475838583217",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-08 13:50",
+   "url": "https://x.com/SunriseTrader/status/2130389650430984240",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "trim",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MSFT back over the 10ema.  I did take my paydays for good paydays %.  I now settle into the full swing trade with cushion.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130389650430984240",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-08 13:55",
+   "url": "https://x.com/SunriseTrader/status/2130390708192412006",
+   "tickers": [
+    "MNST"
+   ],
+   "direction": "trim",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$MNST sold a rung of the trade shares.  Still own shares with stops all set no green to red.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130390708192412006",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 13:57",
+   "url": "https://x.com/OptionsHawk/status/2130391433400205622",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "$ANT buyer 2000 Jan. 2028 $240 calls for $10.55, also sees 15,000 Jan. 2028 $170 calls sold to buy the $100 puts in a likely collar trade",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130391433400205622",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 13:59",
+   "url": "https://x.com/3PeaksTrading/status/2130391843569557559",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Like Warren Buffett said.. 'When they are crying, you better be buying' https://t.co/etK8KpZrpX",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130391843569557559",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-08 14:00",
+   "url": "https://x.com/JasonP138/status/2130391968354046058",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Everyone is trying to predict what the Fed will do tomorrow.\n\nI'm more interested in what the bond market does after the decision.\n\nRemember, the market doesn't trade on whether the news is good or bad. It trades on whether the news is better or worse than expected.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130391968354046058",
+   "reply_to_url": null
+  }
+ ]
+}
