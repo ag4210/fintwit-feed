@@ -1,0 +1,214 @@
+{
+ "scan_time_ct": "2026-12-08 14:30",
+ "window_start_ct": "2026-12-08 14:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-08 14:02",
+   "url": "https://x.com/JasonP138/status/2130392661395656885",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Full post: https://t.co/70qdoCtz3L",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130392661395656885",
+   "reply_to_url": "https://x.com/JasonP138/status/2130391968354046058"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 14:05",
+   "url": "https://x.com/3PeaksTrading/status/2130393332501426331",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@PointNinetyNine Can just look at what IV did after and it sank which is usually a tell they sold",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130393332501426331",
+   "reply_to_url": "https://x.com/PointNinetyNine/status/2130391395412423144"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 14:05",
+   "url": "https://x.com/3PeaksTrading/status/2130393408309174301",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@trademetry you seem convinced",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130393408309174301",
+   "reply_to_url": "https://x.com/trademetry/status/2130390349570875892"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 14:06",
+   "url": "https://x.com/3PeaksTrading/status/2130393721367830867",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "More evidence of a tailwind from the volatility markets after VIX cut in half and futures curve holding in contango https://t.co/N0uDYSGdNQ",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130393721367830867",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 14:06",
+   "url": "https://x.com/3PeaksTrading/status/2130393721367830867",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "More evidence of a tailwind from the volatility markets after VIX cut in half and futures curve holding in contango https://t.co/N0uDYSGdNQ",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130393721367830867",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 14:12",
+   "url": "https://x.com/3PeaksTrading/status/2130395087977001189",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@traderloco123 dealers buying futures to hedge exposure back to neutral",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130395087977001189",
+   "reply_to_url": "https://x.com/traderloco123/status/2130380443992076503"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-08 14:13",
+   "url": "https://x.com/kpak82/status/2130395293078175798",
+   "tickers": [
+    "TSLA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Good way to mentally accept a new trade position after a big win like $TSLA?\nYou pretend that you are holding a runner but instead with that money you are entering the fresh new position that's fully charged ready to make noise vs trying to squeeze a few more drops out of an extended move.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130395293078175798",
+   "reply_to_url": null
+  },
+  {
+   "handle": "DrewsCapital",
+   "posted_at_ct": "2026-12-08 14:24",
+   "url": "https://x.com/DrewsCapital/status/2130398171734180330",
+   "tickers": [
+    "APP"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$APP great recovery after the Culper Research short announcement, near HOD, up 10.8%, back above 200MA",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130398171734180330",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 14:26",
+   "url": "https://x.com/3PeaksTrading/status/2130398751386968207",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "exit",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Closed out another SPX winning 0DTE trade for +90% profit today which was opened at 10:31 am EST and shared with X subscribers.\n\n$545 profit if took a 1 lot only. \n\nThat pays for 18 months of my X sub service at $29/mo. Maybe we are underpricing things lol https://t.co/hlKWKWZxjS",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130398751386968207",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 14:27",
+   "url": "https://x.com/OptionsHawk/status/2130398786413531355",
+   "tickers": [
+    "BCO"
+   ],
+   "direction": "trim",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Brinks (BCO) strong move since write-up on the 4K Dec. 115 calls which close today 12.34 and opens 6K Dec. 130 calls $2.16 as a runner\n\nSweet member write-up, again, so many names working out there https://t.co/blnP1FNpDz",
+   "chart_notes": "Screenshot of OptionsHawk's Nov 5 BCO write-up with a monthly BCO chart (O 74.90 H 74.90 L 68.81 C 69.76, -7.12%): multi-year range roughly 70-130 since 2018, a rising trendline from the 2020 lows now near ~100, price pulled back to ~70 at the bottom of the range; right-side price labels include 130.83, 115.70, 105.09, 94.11, 79.41, 69.95. No entry/stop/target drawn.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130398786413531355",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 14:28",
+   "url": "https://x.com/3PeaksTrading/status/2130399206619910196",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Lol who knows with this administration but just alot of muddy details around NVDA for now. https://t.co/ZWLxtR83ZY",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130399206619910196",
+   "reply_to_url": "https://x.com/jitesh_parikh/status/2130391645556486609"
+  }
+ ]
+}
