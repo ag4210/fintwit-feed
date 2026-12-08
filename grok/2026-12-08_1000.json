@@ -1,0 +1,117 @@
+{
+ "scan_time_ct": "2026-12-08 10:00",
+ "window_start_ct": "2026-12-08 09:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:35",
+   "url": "https://x.com/3PeaksTrading/status/2130325298654904586",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Choppy opening hour with SPX staying inside of opening range thus far looking like a choppy Tuesday setting up. \n\nMaybe better day to get in a workout and plan trades for Fed day..",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130325298654904586",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 09:35",
+   "url": "https://x.com/ohiain/status/2130325400190669187",
+   "tickers": [
+    "PLTR"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@PrimeTrading_ I might be long from the 50ema...",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130325400190669187",
+   "reply_to_url": "https://x.com/PrimeTrading_/status/2130129157539717324"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:37",
+   "url": "https://x.com/3PeaksTrading/status/2130326015583158584",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "NYSE and Nasdaq breadth weak still since opening pop but not as bad as Monday. https://t.co/ZGukMuZdoX",
+   "chart_notes": "Intraday $ADD (NYSE advance-decline) and $ADQD (Nasdaq advance-decline) charts: both spiked positive at the open then reversed lower; $ADD at -780 (white line near +84.99), $ADQD at -590 (last -588), still negative but well above the prior session's lows near -2000.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130326015583158584",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-08 09:42",
+   "url": "https://x.com/JC_ParetsX/status/2130327118022164857",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@notpopgaa I'm just asking a question. What hopium?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130327118022164857",
+   "reply_to_url": "https://x.com/notpopgaa/status/2130326255530897661"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 09:45",
+   "url": "https://x.com/3PeaksTrading/status/2130327996561289385",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPX lower gamma target getting hit now 7220-7210 after that bigger upside node held as resistance at 7270. https://t.co/VPi6ai9QJ7 https://t.co/vQSvO5PY2b",
+   "chart_notes": "SpotGamma 0DTE GEX heatmap for SPX, Dec 8 2026, 5-min candles: price peaked near ~7265 around 10:00 ET and has dropped to ~7210 by 10:45 ET, below the Last Closing line (~7222); Put Wall ~7300 and 1D implied move high ~7295 above, 1D implied move low ~7180 below; large positive gamma node near 7270 acted as resistance.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130327996561289385",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130316394755727686"
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 10:00",
+   "url": "https://x.com/OptionsHawk/status/2130331674819145890",
+   "tickers": [
+    "CSCO"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Cisco $CSCO up another 5%!  Hawk App so good at identifying these cluster buying days! https://t.co/Yh59yRJruH",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130331674819145890",
+   "reply_to_url": "https://x.com/OptionsHawk/status/2128527181609578909"
+  }
+ ]
+}
