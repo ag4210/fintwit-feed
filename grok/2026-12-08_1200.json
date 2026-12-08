@@ -1,0 +1,155 @@
+{
+ "scan_time_ct": "2026-12-08 12:00",
+ "window_start_ct": "2026-12-08 11:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 11:40",
+   "url": "https://x.com/ohiain/status/2130356980539588626",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@CandleTheTruth the 9ema reaction today was telling!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130356980539588626",
+   "reply_to_url": "https://x.com/CandleTheTruth/status/2130293978910097756"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 11:41",
+   "url": "https://x.com/ohiain/status/2130357097149747610",
+   "tickers": [
+    "APP"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@capybara_kr $APP looks fantastic, currently pitched at the 200day. I'm tracking it also!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130357097149747610",
+   "reply_to_url": "https://x.com/capybara_kr/status/2130291180026114389"
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-08 11:41",
+   "url": "https://x.com/SunriseTrader/status/2130357104267727091",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MSFT daily  playing with the 200ema and 10ema today.  A move over next level on my radar.  200ma and gap holding price. https://t.co/UDu1a0u0wV",
+   "chart_notes": "MSFT daily (StockCharts, Dec 8, 12:31 pm): fell from a ~555 high (orange line) through its 10 EMA (475.05), 21 MA (495.76), 50 MA (514.07) and 100 MA (495.44). Annotated 'Back test to 200ma' (200 MA 446.32), then 'confirms' and 'follow thru' candles. Today +2.70% to 470.95 (H 475.08), testing the 200 EMA (470.98) and the 10 EMA. A dotted gap/support line sits ~430 and resistance ~488. RSI 39.57 is turning up; MACD -15.2 is below its signal; next earnings 2027-01-28.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130357104267727091",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-08 11:44",
+   "url": "https://x.com/SunriseTrader/status/2130357927986987199",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Scrolling charts looking for opportunity.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130357927986987199",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-08 11:46",
+   "url": "https://x.com/SunriseTrader/status/2130358267037827317",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$AMZN still in a choppy base but price is back over all major ma's",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130358267037827317",
+   "reply_to_url": null
+  },
+  {
+   "handle": "DrewsCapital",
+   "posted_at_ct": "2026-12-08 11:53",
+   "url": "https://x.com/DrewsCapital/status/2130360113466945680",
+   "tickers": [
+    "FTNT"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$FTNT up 10% today and 25% since last Tuesday, massive move back from the earnings selloff https://t.co/FX1RxcQial https://t.co/N70hgvhOsT",
+   "chart_notes": "FTNT daily: a big earnings gap down in early Nov from ~175 to ~130, a base ~120-135 through mid-Nov, then a recovery above the 200 MA (135.69), 50 MA (150.30) and 20 MA (156.66) with a gap up in early Dec. Today +10.39% to 185.88 (O 169.88), the 10 EMA is at 162.75, and it is approaching the Oct highs ~190-197. RSI is 71; the MACD histogram is positive and rising.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130360113466945680",
+   "reply_to_url": "https://x.com/DrewsCapital/status/2127500191540637879"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 11:56",
+   "url": "https://x.com/3PeaksTrading/status/2130360965216776586",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "VIX futures smack right back down.. https://t.co/RLWGHXvPes",
+   "chart_notes": "/VX VIX futures intraday: spiked to ~22.2, then sold off to 21.10 (-0.898, -4.08%), back below a dashed moving average at 21.48.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130360965216776586",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 11:58",
+   "url": "https://x.com/3PeaksTrading/status/2130361291030376793",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "If you start the day green and higher is still a turnaround tuesday if you rally 50 pts off the lows fro SPX?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130361291030376793",
+   "reply_to_url": null
+  }
+ ]
+}
