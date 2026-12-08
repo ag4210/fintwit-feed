@@ -1,0 +1,102 @@
+{
+ "scan_time_ct": "2026-12-08 11:30",
+ "window_start_ct": "2026-12-08 11:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 11:02",
+   "url": "https://x.com/OptionsHawk/status/2130347299473940636",
+   "tickers": [
+    "RBLX"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Roblox $RBLX and chill https://t.co/pTpFg4yGSf",
+   "chart_notes": "RBLX weekly: long downtrend from the Sep-2025 high (~140-150) to a Jul-2026 low (~36), then a base. This week it broke out +13.68% to 67.91 (O 66.01 H 68.03 L 61.66), back above its cluster of moving averages (~62.12, 61.21, 57.58, 55.51) with a green parabolic-SAR flip. Volume profile is heavy ~50-71 and thins above 71. RSI is ~64 and rising above its MA ~48.6; momentum histograms are positive.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130347299473940636",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 11:16",
+   "url": "https://x.com/OptionsHawk/status/2130350753814630888",
+   "tickers": [
+    "BUG"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "$BUG cyber-security ETF that came public 2019 new highs https://t.co/y3GxxUqYds",
+   "chart_notes": "BUG (Global X Cybersecurity ETF) monthly: broke out of a 2021-2025 range (~25-37) after a 2026 dip near ~23, and has run up parabolically to new all-time highs at 58.82 (+15.20% this month, H 59.10). It is well above rising MAs (~46.74/46.44, 39.08, 35.95, 33.00) and the parabolic SAR is green.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130350753814630888",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 11:17",
+   "url": "https://x.com/3PeaksTrading/status/2130351028403114495",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$ANT green https://t.co/v9nk3zS6XA",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130351028403114495",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130318713803182264"
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 11:18",
+   "url": "https://x.com/OptionsHawk/status/2130351432243315104",
+   "tickers": [
+    "BUG"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "@realwallyg Multi decade themes beat cyclical themes every time",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130351432243315104",
+   "reply_to_url": "https://x.com/realwallyg/status/2130350926733226146"
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 11:28",
+   "url": "https://x.com/OptionsHawk/status/2130353822610661717",
+   "tickers": [
+    "TENB"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "TENB hot again, 650 Jan 2029 $70 calls bought today $1.2M https://t.co/N9bC0IWclw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130353822610661717",
+   "reply_to_url": "https://x.com/OptionsHawk/status/2128561979094946015"
+  }
+ ]
+}
