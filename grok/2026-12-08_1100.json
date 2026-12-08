@@ -1,0 +1,140 @@
+{
+ "scan_time_ct": "2026-12-08 11:00",
+ "window_start_ct": "2026-12-08 10:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 10:41",
+   "url": "https://x.com/3PeaksTrading/status/2130342081310925107",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "One thing is for sure in this market trading 0DTE has been the way to go as can reduce overnight exposure or even hedge into a gap opening by fading the move. \n\nCombine that with watching real time gamma exposure and some backtested system plays in SPX and not sure why need much else from single stocks",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130342081310925107",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 10:45",
+   "url": "https://x.com/3PeaksTrading/status/2130343044729929738",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "London markets close and $SPX bounces off 7200 support while also VIX rolls lower by 50 cents",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130343044729929738",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 10:45",
+   "url": "https://x.com/3PeaksTrading/status/2130343044729929738",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "London markets close and $SPX bounces off 7200 support while also VIX rolls lower by 50 cents",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130343044729929738",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 10:47",
+   "url": "https://x.com/3PeaksTrading/status/2130343563049435338",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Good to see this large Jan put spread closing out today.. https://t.co/dypSoTuDvB",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130343563049435338",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 10:57",
+   "url": "https://x.com/3PeaksTrading/status/2130345923649953948",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Nice little ripper back into 7230 SPX range here and VIX going red into London close was a good clue.\n\nWas expecting 7200 to hold for now so looking ideal for our SPX 0DTE trade I shared with subscribers earlier. \n\nLooking at the @Spotgamma map its interesting to note that upper confluence of 7260-70 as a potential charm pressure target pin if things continue up..",
+   "chart_notes": "SpotGamma Dec 8 SPX 0DTE GEX/heatmap, 5-min candles: opened ~7250-7270 and sold off to ~7205-7210, then bounced back to ~7230 (current ~7232). A yellow box highlights the upper confluence zone ~7263-7272, where the heatmap shows strong positive gamma nodes. A 'Last Closing' line sits near ~7222, the 1-day implied move high is near ~7295 and low near ~7185, and the call wall is near ~7300.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130345923649953948",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 10:58",
+   "url": "https://x.com/3PeaksTrading/status/2130346208116019303",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@options_insight yea would need a combo of that but also AVGO report tmrw is key for Semi's",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130346208116019303",
+   "reply_to_url": "https://x.com/options_insight/status/2130250763821592936"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 10:59",
+   "url": "https://x.com/3PeaksTrading/status/2130346483593728215",
+   "tickers": [
+    "PLTR"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$PLTR surging today +4% and after the Jan call buyers we noted last Friday into dip https://t.co/3jfLGDM5Ne",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130346483593728215",
+   "reply_to_url": null
+  }
+ ]
+}
