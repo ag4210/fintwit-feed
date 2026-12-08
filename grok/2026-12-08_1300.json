@@ -1,0 +1,98 @@
+{
+ "scan_time_ct": "2026-12-08 13:00",
+ "window_start_ct": "2026-12-08 12:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-08 12:31",
+   "url": "https://x.com/alphatrends/status/2130369657366577459",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "someone just deleted a response and it wouldnt let me post my reply which was this- \n\nas always, timeframe matters\n\nIf I bought the low this morning I think we are in a bull market\nIf I bought the high in October I think we are in a bear market\n\nnot enough people mention their timeframe and apply broad logic which confuses the audience",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130369657366577459",
+   "reply_to_url": "https://x.com/alphatrends/status/2130349266292064360"
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-08 12:37",
+   "url": "https://x.com/SunriseTrader/status/2130371227411947668",
+   "tickers": [
+    "IBM"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$IBM filled the July gap.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130371227411947668",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 12:44",
+   "url": "https://x.com/OptionsHawk/status/2130373052831781131",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "In Depth FOMC Preview... https://t.co/Iq1ZmIxTZ2",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130373052831781131",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 12:47",
+   "url": "https://x.com/3PeaksTrading/status/2130373832854982981",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "$ANT small dip today got bought and saw an opening seller of 1850 June $115 short puts for $4M in premium sold near $23 avg fill. \n\nImplies a cost basis at 92 long term",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130373832854982981",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-08 12:55",
+   "url": "https://x.com/SunriseTrader/status/2130375619720667604",
+   "tickers": [
+    "HPE"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$HPE daily broke the 200ma and back test yesterday.  Gap up confirms today. https://t.co/VWYEJMw5Kw",
+   "chart_notes": "HPE daily (StockCharts, Dec 8, 1:52 pm): fell from a ~74 Oct high to ~37 in late Nov, briefly under the 200 MA (43.84). Annotated 'Backtest to 200ma', then 'confirms' on today's gap-up candle: +7.32% to 47.19 (O 44.60, H 47.28, L 44.53), above the 10 EMA (45.72) and 21 MA (45.89). The 50 MA (54.28) and 100 MA (54.22) are overhead, with red dotted resistance lines ~50, 54, 58 and 62. RSI 48.80; the MACD has crossed up (-1.952 vs -2.716); next earnings 2027-03-02.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130375619720667604",
+   "reply_to_url": null
+  }
+ ]
+}
