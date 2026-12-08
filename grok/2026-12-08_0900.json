@@ -1,0 +1,248 @@
+{
+ "scan_time_ct": "2026-12-08 09:00",
+ "window_start_ct": "2026-12-08 08:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-08 08:35",
+   "url": "https://x.com/OptionsHawk/status/2130310302055194711",
+   "tickers": [
+    "CMCSA"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$CMCSA flying up 6% to multi-week high",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130310302055194711",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 08:36",
+   "url": "https://x.com/3PeaksTrading/status/2130310447182307594",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$VIX futures down -3%.\n\nLots of vanna fuel starting to build up if this VIX falls after FOMC meeting.. Every point lower in VIX equals thousands of ES futures needed to buy from market makers.\n\nWorks on opposite side if Vol's do spike but I imagine the next week sees more IV reversion than explosion.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130310447182307594",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 08:37",
+   "url": "https://x.com/3PeaksTrading/status/2130310712350359577",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$MSFT kaboom into 470 now with a strong opening range higher... large size Feb call spreads Friday were timely",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130310712350359577",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 08:43",
+   "url": "https://x.com/3PeaksTrading/status/2130312401644089507",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$QQQ into that gap above now 10 pts above the Monday lows.. https://t.co/VBSRwAK4Eg",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130312401644089507",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130003585375379732"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 08:49",
+   "url": "https://x.com/3PeaksTrading/status/2130313752461594847",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Bitcoin was a nice signal yesterday that Nasdaq probably bounces back as BTC was well off the weekend lows. \n\nNow seeing BTC fade a bit lower after the stock market open so may get this SPX move stalling around overnight highs. \n\nBreadth overall is negative here this morning which is not ideal.. mostly a Mag7 tech bounce",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130313752461594847",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 08:49",
+   "url": "https://x.com/3PeaksTrading/status/2130313752461594847",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Bitcoin was a nice signal yesterday that Nasdaq probably bounces back as BTC was well off the weekend lows. \n\nNow seeing BTC fade a bit lower after the stock market open so may get this SPX move stalling around overnight highs. \n\nBreadth overall is negative here this morning which is not ideal.. mostly a Mag7 tech bounce",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130313752461594847",
+   "reply_to_url": null
+  },
+  {
+   "handle": "DrewsCapital",
+   "posted_at_ct": "2026-12-08 08:51",
+   "url": "https://x.com/DrewsCapital/status/2130314259863396794",
+   "tickers": [
+    "CRTO"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$CRTO strength continuation into today after yesterday's 12% move",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130314259863396794",
+   "reply_to_url": "https://x.com/DrewsCapital/status/2125329336056381679"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 08:51",
+   "url": "https://x.com/3PeaksTrading/status/2130314419741896985",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPY nice rip into that 725 while $QQQ stronger into that Monday gap. \n\nReally need breadth to improve for this to sustain today but so far good to see VIX crushing",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130314419741896985",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 08:51",
+   "url": "https://x.com/3PeaksTrading/status/2130314419741896985",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPY nice rip into that 725 while $QQQ stronger into that Monday gap. \n\nReally need breadth to improve for this to sustain today but so far good to see VIX crushing",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130314419741896985",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-08 08:52",
+   "url": "https://x.com/JC_ParetsX/status/2130314499311731096",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "How many people are betting that we're near the beginning of one of the greatest stock market rallies in American history?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130314499311731096",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-08 08:57",
+   "url": "https://x.com/ohiain/status/2130315721317986532",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Tape it to your monitor: focus on leading groups/names!\n\n1st trade in 6 weeks yesterday & my subs + community caught one of today's strongest movers with me.\n\nany guesses??\n\nI guess I'm officially out of retirement.\n\nkeep it stupid simple!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130315721317986532",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-08 08:58",
+   "url": "https://x.com/kpak82/status/2130316173120061719",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Setting rules, boundaries, and expectations, reduces anxiety for me.\nBlock out all noise and negative influence \nAvoid chatrooms, degenerate impulsive/gambling buddies unless you want the same results as them.\nIf you want to be battle tested and strong, you dont want to hang out with cowards/herd.\nEither you find someone you can emulate or build from scratch which is what I did.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130316173120061719",
+   "reply_to_url": "https://x.com/GoatedMarino/status/2130168304710869435"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-08 08:59",
+   "url": "https://x.com/3PeaksTrading/status/2130316394755727686",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX strong move but right into some gamma resistance at 7275, while 7295-7300 also is a ceiling for today likely.\n\nPullback now can target 7220 if it fades more with this negative gamma red map in control https://t.co/Bk3ARPTfS8",
+   "chart_notes": "SpotGamma 0DTE GEX heatmap for SPX, Dec 8 2026, 5-min candles: price ripped from ~7235 to ~7265 by 10:00 ET into a red (negative gamma) map; labeled lines Put Wall ~7300, 1D implied move high ~7296, Last Closing ~7223, 1D implied move low ~7184; gamma strike bars on the left with a large negative node near 7290; the post cites gamma resistance at 7275, ceiling 7295-7300 and a pullback target of 7220.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130316394755727686",
+   "reply_to_url": null
+  }
+ ]
+}
