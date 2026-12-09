@@ -1,0 +1,45 @@
+{
+ "scan_time_ct": "2026-12-09 12:30",
+ "window_start_ct": "2026-12-09 12:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-09 12:03",
+   "url": "https://x.com/JasonP138/status/2130725135695179953",
+   "tickers": [
+    "TLT"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@Isx33I That’s not abnormal.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130725135695179953",
+   "reply_to_url": "https://x.com/Isx33I/status/2130722639287095583"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 12:22",
+   "url": "https://x.com/3PeaksTrading/status/2130729882317636035",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "A sea of negative gamma on the SPX map which makes for fluid moves both sides. \n\nLooking at gamma beyond just 0DTE positions that 7250 still the king level but 7285 and 7325 stick out to upside while lower sees 7180 to 7150 as some zones to watch https://t.co/pyQM2tkn3L",
+   "chart_notes": "SpotGamma SPX gamma map, intraday from 09:00. Left panel is GEX by strike (0DTE GEX off, Strike Plot Zoom on): mostly red negative-gamma bars, the largest labeled -2.2B just above 7300 and -2.3B at 7200, with a prominent purple positive bar between 7300 and 7350. Main panel: SPX candles pushed up toward the 7290 area in the morning, then drifted sideways; spot is tagged 7240, just under the 7250 line. Right-side labels: orange 'Hedge Wall' below 7350, purple 'SG Implied 1d Move High' near 7290, orange 'Put Wall' on the 7250 line, gray 'Last Closing' just above the put wall, and purple 'SG Implied 1d Move Low' between 7150 and 7200. The heatmap background is mostly red.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130729882317636035",
+   "reply_to_url": null
+  }
+ ]
+}
