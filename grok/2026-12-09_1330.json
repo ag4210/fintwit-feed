@@ -1,0 +1,174 @@
+{
+ "scan_time_ct": "2026-12-09 13:30",
+ "window_start_ct": "2026-12-09 13:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-09 13:01",
+   "url": "https://x.com/JC_ParetsX/status/2130739637291524119",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "small-caps are just built different https://t.co/mDhSHMFJKM",
+   "chart_notes": "Optuma chart, 2021-2026, two growth-vs-value ratio lines. Black 'Growth vs Value Large-caps IWF / IWD' (left axis ~1.43-2.43) peaked near 2.36 in 2025, rolled over and broke sharply below a grey horizontal support band (around 2.00-2.03) to the ~1.90 area at the right edge. Blue 'Growth vs Value Small-caps IWO / IWN' (right axis ~0.26-0.62) pulled back to its own grey horizontal support band (around 0.32-0.33), where a green circle marks the latest touch, and has turned back up from it.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130739637291524119",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:02",
+   "url": "https://x.com/3PeaksTrading/status/2130739863146393771",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "First move flush down looks like a non event so far.. -1232 TICK low stop run is good to see",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130739863146393771",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:04",
+   "url": "https://x.com/3PeaksTrading/status/2130740466396328010",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "All about the presser speech to come but so far VIX contained even with Dollar index rising",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130740466396328010",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:09",
+   "url": "https://x.com/3PeaksTrading/status/2130741528834584797",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX retesting that overnight low.. under 7200 sees 7180 as first key level needing to hold.. \n\nSure would be funny if we just close back up at 7250 unchanged today as the dominant SPX gamma strike",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130741528834584797",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-09 13:17",
+   "url": "https://x.com/alphatrends/status/2130743618239623388",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "stay focused on what matters, price represents the opinions of everyone who participates in the market, not the sidelined, no skin in the game media\n\nit doesn't make those opinions useless but only price pays\n\n$SPY $QQQ $SMH Daily chart on top w 🔵20 SMA and ⚫️50SMA\n\n30 minute timeframe below with key VWAPs and 🟠5SMA\n\na lot of work needs to be done to repair the markets",
+   "chart_notes": "Six-panel grid. Top row daily SPY, QQQ, SMH (since July): each peaked in Oct and sold off hard; price is below the declining blue 20 SMA and grey 50 SMA on all three, a red arrow points down from the October highs, and grey horizontal former-support boxes from the Aug-Nov range are broken (SPY last 718.28; SMH last 426.79). Bottom row 30-minute SPY, QQQ, SMH (since late Nov) with orange 5 SMA and green/black VWAP lines: all three trade below the declining orange 5 SMA; SPY (last 718.28) is sitting on the flat green VWAP; QQQ (last 648.88) is just under the green VWAP; SMH (last 426.79) is below both VWAPs and resting on a blue horizontal line near its session lows. Watermark ALPHATRENDS.NET.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130743618239623388",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-09 13:17",
+   "url": "https://x.com/alphatrends/status/2130743618239623388",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "stay focused on what matters, price represents the opinions of everyone who participates in the market, not the sidelined, no skin in the game media\n\nit doesn't make those opinions useless but only price pays\n\n$SPY $QQQ $SMH Daily chart on top w 🔵20 SMA and ⚫️50SMA\n\n30 minute timeframe below with key VWAPs and 🟠5SMA\n\na lot of work needs to be done to repair the markets",
+   "chart_notes": "Six-panel grid. Top row daily SPY, QQQ, SMH (since July): each peaked in Oct and sold off hard; price is below the declining blue 20 SMA and grey 50 SMA on all three, a red arrow points down from the October highs, and grey horizontal former-support boxes from the Aug-Nov range are broken (SPY last 718.28; SMH last 426.79). Bottom row 30-minute SPY, QQQ, SMH (since late Nov) with orange 5 SMA and green/black VWAP lines: all three trade below the declining orange 5 SMA; SPY (last 718.28) is sitting on the flat green VWAP; QQQ (last 648.88) is just under the green VWAP; SMH (last 426.79) is below both VWAPs and resting on a blue horizontal line near its session lows. Watermark ALPHATRENDS.NET.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130743618239623388",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-09 13:17",
+   "url": "https://x.com/alphatrends/status/2130743618239623388",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "stay focused on what matters, price represents the opinions of everyone who participates in the market, not the sidelined, no skin in the game media\n\nit doesn't make those opinions useless but only price pays\n\n$SPY $QQQ $SMH Daily chart on top w 🔵20 SMA and ⚫️50SMA\n\n30 minute timeframe below with key VWAPs and 🟠5SMA\n\na lot of work needs to be done to repair the markets",
+   "chart_notes": "Six-panel grid. Top row daily SPY, QQQ, SMH (since July): each peaked in Oct and sold off hard; price is below the declining blue 20 SMA and grey 50 SMA on all three, a red arrow points down from the October highs, and grey horizontal former-support boxes from the Aug-Nov range are broken (SPY last 718.28; SMH last 426.79). Bottom row 30-minute SPY, QQQ, SMH (since late Nov) with orange 5 SMA and green/black VWAP lines: all three trade below the declining orange 5 SMA; SPY (last 718.28) is sitting on the flat green VWAP; QQQ (last 648.88) is just under the green VWAP; SMH (last 426.79) is below both VWAPs and resting on a blue horizontal line near its session lows. Watermark ALPHATRENDS.NET.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130743618239623388",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:19",
+   "url": "https://x.com/3PeaksTrading/status/2130744252129034457",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Getting near that test of the big 7180 lower gamma zone.. not ideal if they close below here so a big test of support on SPX",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130744252129034457",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-09 13:22",
+   "url": "https://x.com/JC_ParetsX/status/2130745022953799942",
+   "tickers": [
+    "DXY"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Gold isn't confirming this move higher in the Dollar https://t.co/wxKwe84G79",
+   "chart_notes": "Optuma overlay, Jun 2026-2027: black 'US Dollar Index DXY' and gold-colored 'Gold (Inverted)'. Both rose together from September into late November. At the right edge the dollar line pushes to new highs with a green up arrow, while the inverted-gold line rolls over lower with a red down arrow, i.e. gold is rising while the dollar rises, so gold is not confirming the dollar's move.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130745022953799942",
+   "reply_to_url": null
+  }
+ ]
+}
