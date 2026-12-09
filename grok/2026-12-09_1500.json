@@ -1,0 +1,472 @@
+{
+ "scan_time_ct": "2026-12-09 15:00",
+ "window_start_ct": "2026-12-09 14:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:32",
+   "url": "https://x.com/3PeaksTrading/status/2130762480372842885",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Always more curious how Fed week closes Friday as the crazy volatility intraday is pure noise. \n\nInteresting that SPY 715 put wall got tested and held so far.. lines up just below that bigger 7180 SPX node which acted as magnet after Warsh ended talk https://t.co/LBYOA8GZ4b",
+   "chart_notes": "GEX 0DTE SPX strike-plot zoom, intraday. Price pushed up toward the morning high near 7285, faded through midday, then sold off sharply after about 14:00 toward the lows near 7160-7170 and bounced. Right-side labels: '3D Implied Move High' near the top of the range, 'Put Wall' around the mid-lower area, and '3D Implied Move Low' near the lows. Left panel is a strike-by-strike bar profile.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130762480372842885",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:32",
+   "url": "https://x.com/3PeaksTrading/status/2130762480372842885",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Always more curious how Fed week closes Friday as the crazy volatility intraday is pure noise. \n\nInteresting that SPY 715 put wall got tested and held so far.. lines up just below that bigger 7180 SPX node which acted as magnet after Warsh ended talk https://t.co/LBYOA8GZ4b",
+   "chart_notes": "GEX 0DTE SPX strike-plot zoom, intraday. Price pushed up toward the morning high near 7285, faded through midday, then sold off sharply after about 14:00 toward the lows near 7160-7170 and bounced. Right-side labels: '3D Implied Move High' near the top of the range, 'Put Wall' around the mid-lower area, and '3D Implied Move Low' near the lows. Left panel is a strike-by-strike bar profile.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130762480372842885",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:39",
+   "url": "https://x.com/3PeaksTrading/status/2130764298993733812",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@andey_options Not sure what you mean, nothing is assumed. Its fed day lol. Just pointed out the levels that matter before and after, made for some great levels to trade against if wanted to. Market likely still heads higher into next week is what matters.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130764298993733812",
+   "reply_to_url": "https://x.com/andey_options/status/2130763127914451384"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:40",
+   "url": "https://x.com/3PeaksTrading/status/2130764436168437975",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": 7175,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@C_Norman63 Yes but will cut loose if close under 7175",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130764436168437975",
+   "reply_to_url": "https://x.com/C_Norman63/status/2130763874391454021"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:42",
+   "url": "https://x.com/3PeaksTrading/status/2130765129381982356",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPX now quickly bouncing 50 pts off the lows.. \n\nThis realized volatility makes it hard for VIX to get back under 20 just yet but likely coming next week into VIX expiration...",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130765129381982356",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:42",
+   "url": "https://x.com/3PeaksTrading/status/2130765129381982356",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPX now quickly bouncing 50 pts off the lows.. \n\nThis realized volatility makes it hard for VIX to get back under 20 just yet but likely coming next week into VIX expiration...",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130765129381982356",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 14:42",
+   "url": "https://x.com/OptionsHawk/status/2130765158343733714",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "One of the whippiest post FOMC tapes seen, VIX back red here",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130765158343733714",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:43",
+   "url": "https://x.com/3PeaksTrading/status/2130765281362604219",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPCX $ANT staying green all day and barely budged on the market dip",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130765281362604219",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:43",
+   "url": "https://x.com/3PeaksTrading/status/2130765281362604219",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPCX $ANT staying green all day and barely budged on the market dip",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130765281362604219",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:44",
+   "url": "https://x.com/3PeaksTrading/status/2130765466599915905",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "If that was such a hawkish speech.. then why is gold exploding higher to close the day at highs",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130765466599915905",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 14:48",
+   "url": "https://x.com/kpak82/status/2130766464554521029",
+   "tickers": [
+    "MAGS"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MAGS sliding below 3 week bear channel.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130766464554521029",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:50",
+   "url": "https://x.com/3PeaksTrading/status/2130766947264696489",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX implied move still 16 pts in next 10 mins lol thats volatility",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130766947264696489",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:51",
+   "url": "https://x.com/3PeaksTrading/status/2130767252123504731",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPY MOC $900M to buy imbalance",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130767252123504731",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:51",
+   "url": "https://x.com/3PeaksTrading/status/2130767332591145086",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@sspencer_smb insanely thin depth of book Goldman was saying this week",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130767332591145086",
+   "reply_to_url": "https://x.com/sspencer_smb/status/2130766870236348760"
+  },
+  {
+   "handle": "DrewsCapital",
+   "posted_at_ct": "2026-12-09 14:51",
+   "url": "https://x.com/DrewsCapital/status/2130767378812371230",
+   "tickers": [
+    "AU"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "Anglo $AU 1050 February 2027 $85 calls bought $6.70, similar to the other gold miners seeing call buyers today",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130767378812371230",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:52",
+   "url": "https://x.com/3PeaksTrading/status/2130767476615238027",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "7250 not dead yet lol wowza https://t.co/QTxQNRNUGw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130767476615238027",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130741528834584797"
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 14:53",
+   "url": "https://x.com/OptionsHawk/status/2130767810238538181",
+   "tickers": [
+    "U"
+   ],
+   "direction": "watch",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Unity $U still working https://t.co/58AlWABAON",
+   "chart_notes": "Unity Software (U) daily chart. Header: O 46.70 H 46.80 L 41.00 C 41.06, period -5.64 (-12.08%). Right-side volume profile labels include 54.23, 48.36, 44.11, 41.96, 39.81, 36.99, 35.00, 32.66, 29.00 and 25.00. Several moving averages cross the price; the lower panel is RSI. No entry, stop or target is drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130767810238538181",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:55",
+   "url": "https://x.com/3PeaksTrading/status/2130768223335514198",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "exit",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Scalping butterflies for +425% lol https://t.co/VSHIfUe2eV",
+   "chart_notes": "Two SPX 0DTE butterfly fills. Opened 11:26:17a BTO 0.95 debit, +1 Dec 9 7235 call, -2 Dec 9 7250 call, +1 Dec 9 7265 call. Closed 12:53:03p STC 5.00 credit, same 7235/7250/7265 butterfly. Debit 0.95 to credit 5.00 is the +425% scalp.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130768223335514198",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 14:56",
+   "url": "https://x.com/kpak82/status/2130768448678760789",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY nope. Wicked back above. https://t.co/uJW1JAArU8",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130768448678760789",
+   "reply_to_url": "https://x.com/kpak82/status/2130761053508165892"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:57",
+   "url": "https://x.com/3PeaksTrading/status/2130768761687019817",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$QQQ closing green with a 10 point rally in last hour is wild",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130768761687019817",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:59",
+   "url": "https://x.com/3PeaksTrading/status/2130769262084251728",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "exit",
+   "bias": "neutral",
+   "entry": 7180,
+   "stop": null,
+   "target": 7250,
+   "timeframe": "day",
+   "text": "Should have held for a 7250 pin but damn quick $800 profit on these iron flys.. what a crazy tape but the 7180 support was the buy point https://t.co/TYrywlPHYL",
+   "chart_notes": "Two SPX 0DTE iron-condor/iron-fly fills centered on 7250. Opened 11:06:14a BTO 18.00 credit: +1 Dec 9 7230 put, -1 Dec 9 7250 put, -1 Dec 9 7250 call, +1 Dec 9 7270 call. Closed 12:53:33p STC 10.00 debit, same four legs. Credit 18 to debit 10 matches the $800 profit in the text.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130769262084251728",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:59",
+   "url": "https://x.com/3PeaksTrading/status/2130769401834320262",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@NathanT06540040 @andey_options looks like a bullish close as was saying is the risk!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130769401834320262",
+   "reply_to_url": "https://x.com/NathanT06540040/status/2130767218854027638"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 15:00",
+   "url": "https://x.com/kpak82/status/2130769527696654513",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Keeping it real. \nJust for the record. I already accepted and didnt mind a red market close today. https://t.co/cdr7agkwJK https://t.co/t4M1rpMoct",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130769527696654513",
+   "reply_to_url": "https://x.com/kpak82/status/2130761508711809168"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 15:00",
+   "url": "https://x.com/3PeaksTrading/status/2130769666062913652",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": 7250,
+   "timeframe": "day",
+   "text": "Congrats if any subs decided to follow the idea of cheap call flys for a move towards 7250... that did not look likely 30 minutes ago but wow! https://t.co/ljfDYu9QWw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130769666062913652",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 15:00",
+   "url": "https://x.com/kpak82/status/2130769675340415200",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Keeping it real. \nJust for the record. I already accepted and didnt mind a green market close today. https://t.co/SK7860uyjN https://t.co/t4M1rpMoct",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130769675340415200",
+   "reply_to_url": "https://x.com/kpak82/status/2130761508711809168"
+  }
+ ]
+}
