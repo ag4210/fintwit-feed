@@ -1,0 +1,246 @@
+{
+ "scan_time_ct": "2026-12-09 14:30",
+ "window_start_ct": "2026-12-09 14:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:04",
+   "url": "https://x.com/3PeaksTrading/status/2130755422630092979",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Gold futures up into highs now.. with USD back down.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130755422630092979",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:06",
+   "url": "https://x.com/3PeaksTrading/status/2130756106628870223",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Warsh: \"Always interested in the Presidents views\"",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130756106628870223",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 14:11",
+   "url": "https://x.com/OptionsHawk/status/2130757230073119009",
+   "tickers": [
+    "XBI"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "$XBI\n\nOncology another big year https://t.co/yQcJpSMNyn",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130757230073119009",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 14:16",
+   "url": "https://x.com/OptionsHawk/status/2130758543158702544",
+   "tickers": [
+    "FCX"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Interesting, just above 3pm a wave of aggressive call buys in AI-related names, Copper (FCX, TECK), Power Infra. (BE, BKR, VRT)",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130758543158702544",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 14:16",
+   "url": "https://x.com/OptionsHawk/status/2130758543158702544",
+   "tickers": [
+    "TECK"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Interesting, just above 3pm a wave of aggressive call buys in AI-related names, Copper (FCX, TECK), Power Infra. (BE, BKR, VRT)",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130758543158702544",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 14:16",
+   "url": "https://x.com/OptionsHawk/status/2130758543158702544",
+   "tickers": [
+    "BE"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Interesting, just above 3pm a wave of aggressive call buys in AI-related names, Copper (FCX, TECK), Power Infra. (BE, BKR, VRT)",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130758543158702544",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 14:16",
+   "url": "https://x.com/OptionsHawk/status/2130758543158702544",
+   "tickers": [
+    "BKR"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Interesting, just above 3pm a wave of aggressive call buys in AI-related names, Copper (FCX, TECK), Power Infra. (BE, BKR, VRT)",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130758543158702544",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 14:16",
+   "url": "https://x.com/OptionsHawk/status/2130758543158702544",
+   "tickers": [
+    "VRT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Interesting, just above 3pm a wave of aggressive call buys in AI-related names, Copper (FCX, TECK), Power Infra. (BE, BKR, VRT)",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130758543158702544",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 14:19",
+   "url": "https://x.com/3PeaksTrading/status/2130759347722735761",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "And so far rejected at 7225-30 SPX and rolling back down.. but as was saying earlier these Fed days often close red this year only to reverse in the coming days.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130759347722735761",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 14:21",
+   "url": "https://x.com/SunriseTrader/status/2130759864448360520",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "Slow choppy boring markets are usually constructive markets. It quietly separates winners from losers and shakes out weak hands. The trend-followers are frustrated, but the people quietly accumulating quality at better prices are usually the ones who look smart six to twelve months from now.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130759864448360520",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 14:24",
+   "url": "https://x.com/kpak82/status/2130760633750810818",
+   "tickers": [
+    "IBB"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$IBB biotech sector\nWorking on weekly bearish reversal at major resistance zone at ATHs.\nNot bullish for the market.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130760633750810818",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 14:26",
+   "url": "https://x.com/kpak82/status/2130761053508165892",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY below 2 week range https://t.co/lHY3UQbjE3",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130761053508165892",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 14:28",
+   "url": "https://x.com/kpak82/status/2130761508711809168",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "👩‍🌾 https://t.co/GO3jNdScea",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130761508711809168",
+   "reply_to_url": null
+  }
+ ]
+}
