@@ -1,0 +1,322 @@
+{
+ "scan_time_ct": "2026-12-09 09:00",
+ "window_start_ct": "2026-12-09 08:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:31",
+   "url": "https://x.com/3PeaksTrading/status/2130671758441361550",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Strong bid early for Semi stocks on the open $SMH",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130671758441361550",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:32",
+   "url": "https://x.com/3PeaksTrading/status/2130672046975922554",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$QQQ green and big opening drive up 4 points in a minute",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130672046975922554",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-09 08:41",
+   "url": "https://x.com/JC_ParetsX/status/2130674276147790271",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "It's wild how much the indexes can blind investors to what stocks are actually doing",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130674276147790271",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:43",
+   "url": "https://x.com/3PeaksTrading/status/2130674699969695899",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Clearing event for $NVDA and all of Semi's https://t.co/VoIEufUjWE",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130674699969695899",
+   "reply_to_url": "https://x.com/sspencer_smb/status/2130673843605815330"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:43",
+   "url": "https://x.com/3PeaksTrading/status/2130674699969695899",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Clearing event for $NVDA and all of Semi's https://t.co/VoIEufUjWE",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130674699969695899",
+   "reply_to_url": "https://x.com/sspencer_smb/status/2130673843605815330"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:44",
+   "url": "https://x.com/3PeaksTrading/status/2130674931818242135",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@chicfryrice @spotgamma by end of week is possible imo",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130674931818242135",
+   "reply_to_url": "https://x.com/chicfryrice/status/2130674058249338901"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:48",
+   "url": "https://x.com/3PeaksTrading/status/2130675993069449512",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Would almost prefer this rally to save itself for later after starting lower but we'll see what the market wants.. so far its good to see VIX futures under 20.50 now.\n\nSPX expected move today of just over +/- 60 points while through Thursday its pricing 100 points of move. Seems reasonable honestly and may turn out to be cheap implied move priced in",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130675993069449512",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:48",
+   "url": "https://x.com/3PeaksTrading/status/2130675993069449512",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Would almost prefer this rally to save itself for later after starting lower but we'll see what the market wants.. so far its good to see VIX futures under 20.50 now.\n\nSPX expected move today of just over +/- 60 points while through Thursday its pricing 100 points of move. Seems reasonable honestly and may turn out to be cheap implied move priced in",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130675993069449512",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 08:48",
+   "url": "https://x.com/kpak82/status/2130676065496388091",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "FOMC days are the best days to drain mental capital.\nThe days where whatever move we make into 2pm could be erased in the first 5min candle and then chop around randomly with another 2-3 big up and down spikes the rest of the day.\nYour best gains today will be avoiding this mental gymnastics while everyone else burns out.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130676065496388091",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:50",
+   "url": "https://x.com/3PeaksTrading/status/2130676398813827515",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "Friendly reminder the VIX has crashed 50% since the high print of 40 last month. \n\nMarkets are just fine and usually do not see a crazy selloff repeat like that in November for several months after VIX is cut in half",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130676398813827515",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:51",
+   "url": "https://x.com/3PeaksTrading/status/2130676602560446605",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Early market breadth is strong AF as the kids say https://t.co/mZWtQhEe5r",
+   "chart_notes": "Four intraday breadth panels (thinkorswim). Top left $ADD (NYSE advance-decline) at 640.00: steady climb through the session with small red pullbacks, then a tall green bar at the right edge. Top right $ADQD (Nasdaq advance-decline) at 1107.00, labeled Hi: 1134: same steady climb with a tall green bar at the right, just under the session high. Bottom left $VOLD (NYSE up/down volume) at 38,998,396 and bottom right $VOLQD (Nasdaq up/down volume) at 106,263,481, both with rising green volume bars; both panels show up/down volume ratios of 3.05:1 NYSE and 3.1:1 NASD.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130676602560446605",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-09 08:54",
+   "url": "https://x.com/JC_ParetsX/status/2130677391856951527",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "We haven't even seen 10% of NYSE stocks make a new 52-week low. Even on the market's worst days it's stayed in the single digits. In order to have a bear market, mathematically the prices of stocks need to fall.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130677391856951527",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 08:54",
+   "url": "https://x.com/OptionsHawk/status/2130677393669099581",
+   "tickers": [
+    "AVAV"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$AVAV up 25%, nice, got cheap https://t.co/u0LJ3tyNyB",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130677393669099581",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:57",
+   "url": "https://x.com/3PeaksTrading/status/2130678217350750562",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Bitcoin jumping +5.7% back above $50,000 as crypto getting an early lift.. and big move this week off the panic low https://t.co/ZvKduDhego",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130678217350750562",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2128992690620797301"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:58",
+   "url": "https://x.com/3PeaksTrading/status/2130678423676997840",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": 7300,
+   "timeframe": "day",
+   "text": "SPX 7285 high so far getting close to that 7300 first target for today based on gamma profile. \n\nStill a long day ahead but good to see VIX down with Semi stocks higher",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130678423676997840",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:58",
+   "url": "https://x.com/3PeaksTrading/status/2130678423676997840",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX 7285 high so far getting close to that 7300 first target for today based on gamma profile. \n\nStill a long day ahead but good to see VIX down with Semi stocks higher",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130678423676997840",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:58",
+   "url": "https://x.com/3PeaksTrading/status/2130678423676997840",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX 7285 high so far getting close to that 7300 first target for today based on gamma profile. \n\nStill a long day ahead but good to see VIX down with Semi stocks higher",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130678423676997840",
+   "reply_to_url": null
+  }
+ ]
+}
