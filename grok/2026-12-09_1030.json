@@ -1,0 +1,102 @@
+{
+ "scan_time_ct": "2026-12-09 10:30",
+ "window_start_ct": "2026-12-09 10:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 10:04",
+   "url": "https://x.com/SunriseTrader/status/2130695089681055985",
+   "tickers": [
+    "HPE"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$HPE  with follow thru.  A move and hold over 48.55 next on my radar. Picked up a small divy as well. https://t.co/08aKIwD0Md",
+   "chart_notes": "HPE daily chart (StockCharts), Wednesday 9-Dec-2026 11:02 am. Open 46.17, high 48.49, low 45.84, last 47.85, +0.85 (+1.80%); previous close 47.01. Listed averages: EMA(10) 45.37, MA(21) 46.74, MA(50) 53.81, MA(100) 54.06, MA(200) 43.82. RSI(14) 50.20. On the right edge a yellow-highlighted candle sits just above the rising 200 MA after a sharp late-November drop; a label 'Backtest to 200ma' points up to the early-December pullback into that average and a label 'confirms' points to the following bounce, with a dotted vertical line at the Dec 7 area. Recent candles have pushed back above the 10 EMA and 21 MA toward the mid-47s/48s. No horizontal price level is drawn; the 48.55 level is stated only in the post text.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130695089681055985",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 10:05",
+   "url": "https://x.com/3PeaksTrading/status/2130695427171451123",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPY buyer today for 1100 June 30th $740 calls at $38 for near $4.5M",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130695427171451123",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 10:10",
+   "url": "https://x.com/SunriseTrader/status/2130696643658019165",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$NVDA holding the 200ma weekly chart and bounce",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130696643658019165",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 10:15",
+   "url": "https://x.com/SunriseTrader/status/2130697883410424077",
+   "tickers": [
+    "MNST"
+   ],
+   "direction": "exit",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$MNST all out made less than a dollar per share. No green to red stops hit",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130697883410424077",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 10:27",
+   "url": "https://x.com/ohiain/status/2130700776280576073",
+   "tickers": [
+    "ANET"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": 195.85,
+   "stop": 191.27,
+   "target": null,
+   "timeframe": "swing",
+   "text": "1 of my fav setups is the 65min launchpad.\n\nprice builds a base around the 65min 50EMA (daily 9EMA), shakes out weak hands through undercuts/reclaims, then gets super tight off the right side.\n\nThis is exactly how I find tight areas to risk against. $ANET is a perfect example: https://t.co/fnyGs0CNNi",
+   "chart_notes": "ANET 65-minute chart (TradingView, Dec 09 2026 11:25 UTC-5). Header bar O 194.32 H 195.89 L 194.32 C 195.85, +1.65 (+0.85%). After a November decline to the ~160s, price rallied and has tightened on the right side between a green horizontal line labeled 'trigger' at 195.85 and a red horizontal line labeled 'invalidation' at 191.27; a black horizontal line sits just below at 188.88. A hand-drawn arrow points up from the tight area. Labels: 'DTL' on two descending trendlines from earlier highs, '32.34%' near the November swing high, and a text box 'launchpad setup off the 65min EMA + swing high AVWAP reclaim.' Pink and blue moving-average lines run through the base. An older horizontal line is drawn across the ~158-159 lows.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130700776280576073",
+   "reply_to_url": null
+  }
+ ]
+}
