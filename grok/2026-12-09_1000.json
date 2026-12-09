@@ -1,0 +1,271 @@
+{
+ "scan_time_ct": "2026-12-09 10:00",
+ "window_start_ct": "2026-12-09 09:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 09:31",
+   "url": "https://x.com/kpak82/status/2130686843452571968",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$MSFT  people who bought the top yesterday, now averaging down at a -3.5% discount. \nAnd then averaging down more next week.\nIt's like getting married in Vegas where you act on impulse, and it usually downhill from there no matter how much you try.\nBest course of action is to admit your mistake and start fresh.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130686843452571968",
+   "reply_to_url": "https://x.com/kpak82/status/2130419025645547721"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:32",
+   "url": "https://x.com/3PeaksTrading/status/2130687136924156052",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX 7250 like a magnet as expected as 0DTE flows push market around.. market breadth still strong and Semi's holding firm is positive https://t.co/VoSokx4GsR",
+   "chart_notes": "Strike Plot Zoom intraday SPX chart by strike with 0DTE GEX bars on the left (2026-12-09). Price axis marked 7180 to 7300; horizontal lines labeled '0D Implied to Move High' near the top, 'Put Wall' and 'Flip Wall' around 7250, 'Last Closing', and '0D Implied to Move Low' near the bottom. White candles rallied from the open to a morning high around 7290, then pulled back toward the 7260 area; a blue line traces the move up and the pullback.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130687136924156052",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:36",
+   "url": "https://x.com/3PeaksTrading/status/2130688144031068424",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Testing out a SPX double diagonal spread trade during FOMC week where you enter the day prior to Fed day and sell the 1 DTE while buying the 3 DTE. \n\nTarget 20% and get out at open next day (today) \n\nQuick $1000 profit on a 1 lot and mainly takes advantage of theta and vega into the event.\n\nIf anyone is more interested in learning this type of complex spread trade let me know and I can do a post for learning.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130688144031068424",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:38",
+   "url": "https://x.com/3PeaksTrading/status/2130688523498033554",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX perfect test and bounce at 7250 and on that dip Nasdaq breadth is making new highs... Tech strong",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130688523498033554",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:43",
+   "url": "https://x.com/3PeaksTrading/status/2130689862869381194",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$ANT just keeps marching higher back to 120 now after that big put seller yday https://t.co/yYFAyjWiUm",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130689862869381194",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130373832854982981"
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 09:44",
+   "url": "https://x.com/SunriseTrader/status/2130689961250976204",
+   "tickers": [
+    "WDC"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$WDC confirming dbl doji so far today  a hold over the 10ema first up on my radar then the small overhead gap. Updated chart. https://t.co/Cahp4KwS8w",
+   "chart_notes": "WDC daily chart (StockCharts), Wednesday 9-Dec-2026 10:40 am. Open 294.61, high 307.10, low 294.22, last 307.03, +8.51 (+2.85%); previous close 298.52. Listed averages: EMA(10) 306.81, MA(21) 299.27, MA(50) 339.98, MA(100) 406.20, MA(200) 422.49. RSI(14) 48.02. Price is back above the 10 EMA and 21 MA after a long decline from the summer highs, still well below the 50, 100 and 200 MAs; the latest candles on the right edge are small doji-type bodies. No horizontal level, gap or target is drawn.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130689961250976204",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 09:44",
+   "url": "https://x.com/SunriseTrader/status/2130690094843781223",
+   "tickers": [
+    "DKNG"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@TB221127 @StockTraderr I haven't traded it in a long time.  None here at this time.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130690094843781223",
+   "reply_to_url": "https://x.com/TB221127/status/2130687492005212491"
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 09:49",
+   "url": "https://x.com/SunriseTrader/status/2130691315264585940",
+   "tickers": [
+    "AMD"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$AMD looking better today,  Gap overhead and 200ma.  Still own it and now green on the name",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130691315264585940",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 09:50",
+   "url": "https://x.com/ohiain/status/2130691534903275826",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@igwegbearinze yup, agreed!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130691534903275826",
+   "reply_to_url": "https://x.com/igwegbearinze/status/2130691435548602473"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:50",
+   "url": "https://x.com/3PeaksTrading/status/2130691645645713873",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$NVDA holding above yesterdays highs.. key level today to watch for acceptance higher if it can",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130691645645713873",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:52",
+   "url": "https://x.com/3PeaksTrading/status/2130692014723473912",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@jholstine Yeah have traded 3 times now and its solid, wanted to get a handful of forward tests in on top of the backtests which has a smaller sample size since FOMC day is only 8 times a year",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130692014723473912",
+   "reply_to_url": "https://x.com/jholstine/status/2130691376861913500"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:54",
+   "url": "https://x.com/3PeaksTrading/status/2130692602219692329",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MU up over 10% today just going nuts in the memory group ahead of its earnings next week also will be key.\n\n$SNDK rebounding hard after the massive Feb call buyer yesterday added",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130692602219692329",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:54",
+   "url": "https://x.com/3PeaksTrading/status/2130692602219692329",
+   "tickers": [
+    "SNDK"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MU up over 10% today just going nuts in the memory group ahead of its earnings next week also will be key.\n\n$SNDK rebounding hard after the massive Feb call buyer yesterday added",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130692602219692329",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 09:56",
+   "url": "https://x.com/SunriseTrader/status/2130693067925856603",
+   "tickers": [
+    "CRWD"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$CRWD flagging and back test to 10/50ma's https://t.co/TDN2W7LrT6",
+   "chart_notes": "CRWD daily chart (StockCharts), Wednesday 9-Dec-2026 10:53 am. Open 247.88, high 253.37, low 246.00, last 250.13, -7.10 (-2.76%); previous close 257.23. Listed averages: EMA(10) 245.90, MA(20) 233.79, MA(50) 243.99, MA(100) 229.52, MA(200) 184.40, EMA(200) 197.54. RSI 54.12. Labels: 'ER GAP' at a gap in early September, 'ER and announce buying ZS. buy pullback' near an October pullback, 'Reversal stick' at the late-November low, and 'Blue line = RSI 80' / 'RSI 70' on the RSI panel. Price pulled back from the early-December highs near 275-280 and sits just above the 10 EMA (245.90) and 50 MA (243.99), with a red candle on the right edge.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130693067925856603",
+   "reply_to_url": null
+  }
+ ]
+}
