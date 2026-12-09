@@ -1,0 +1,138 @@
+{
+ "scan_time_ct": "2026-12-09 08:30",
+ "window_start_ct": "2026-12-09 08:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:13",
+   "url": "https://x.com/3PeaksTrading/status/2130667036737249523",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Yes but as we know the FOMC day closing move is almost always reversed the next day so its often a great reversion trade rest of week https://t.co/XN9OQCFTsq",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130667036737249523",
+   "reply_to_url": "https://x.com/PAtoNC1973/status/2130666448263504005"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:17",
+   "url": "https://x.com/3PeaksTrading/status/2130668129860858013",
+   "tickers": [
+    "IGV"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "@RyanDetrick @FrankCappelleri posted this ratio chart of software to semi's and its definitely been interesting to track the shift https://t.co/tk2nXXuy8V",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130668129860858013",
+   "reply_to_url": "https://x.com/RyanDetrick/status/2130667724741197974"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:17",
+   "url": "https://x.com/3PeaksTrading/status/2130668129860858013",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "@RyanDetrick @FrankCappelleri posted this ratio chart of software to semi's and its definitely been interesting to track the shift https://t.co/tk2nXXuy8V",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130668129860858013",
+   "reply_to_url": "https://x.com/RyanDetrick/status/2130667724741197974"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:18",
+   "url": "https://x.com/3PeaksTrading/status/2130668381133304204",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Outside of FOMC day and CPI tmrw, today will also be a key test for Semi's with the $AVGO earnings report tonight and $NVDA 10Q still is due out today which could be a clearing event once that uncertainty is passed",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130668381133304204",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:18",
+   "url": "https://x.com/3PeaksTrading/status/2130668381133304204",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Outside of FOMC day and CPI tmrw, today will also be a key test for Semi's with the $AVGO earnings report tonight and $NVDA 10Q still is due out today which could be a clearing event once that uncertainty is passed",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130668381133304204",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:21",
+   "url": "https://x.com/3PeaksTrading/status/2130669157868081552",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": 7325,
+   "timeframe": "swing",
+   "text": "$ES_F gentle pullback this week overall even though most bears would tell you the sky is falling.\n\nExactly what you want to see as this 7200-25 zone of support continues to act well. This falling wedge pattern of sorts is also constructive on the 1 hour chart.\n\nThe risk here is still a post Fed flush down into 7150 SPX which I see as a key gamma node today if things turn south but on the upside we would target SPX 7325 and 7355 with the end of week potential bull scenario extending up to 7400",
+   "chart_notes": "ES (/ES E-mini S&P 500) 1-hour chart, CME, with weekly volume profile. On the right side of the chart, two descending white dotted trendlines converge into a falling wedge; price has pulled back from the 7400s into the wedge and is chopping sideways in the lower part of it, with the latest candles turning up toward the upper dotted line near the green PW line at 7253.75. Labeled levels on the right axis: W VAH 7426 (white), W POC 7409 (white), ZG near 7398.45, red 7386, W VAL 7347.25 (yellow), red 7308, PW 7253.75 (green), 7221.69 (yellow), red 7104.07 and red 7010.76. Header shows stage Accumulation (W). No entry, stop or target is drawn as a labeled trade level on the chart; the post text states the 7200-25 support zone, downside risk to 7150 SPX, and upside targets SPX 7325 and 7355, with an end-of-week bull scenario up to 7400.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130669157868081552",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 08:25",
+   "url": "https://x.com/3PeaksTrading/status/2130670062118019425",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": 7400,
+   "timeframe": null,
+   "text": "Looking at the @Spotgamma synthetic open interest gamma model on SPX \n\nThe slope of the line flattens near this 7200 which is exactly why the market is holding support there. Gamma slopes higher into 7400 which would be a first target on a rally while the whole SPX picture is still in negative gamma up into 7600 so wild moves likely and a rally higher could feed on itself if VIX declines.",
+   "chart_notes": "SpotGamma synthetic open interest gamma model on SPX. Purple bars are total gamma by strike and the light-blue curve is total gamma. A vertical line marks Last Close 7222.54. The blue total-gamma curve sits below zero (negative gamma) across most of the strike range: it is around -1.5B near 6900, dips to about -2B around 7100-7200 where the slope flattens, stays negative through the 7300s-7500s, then slopes higher and crosses above zero just past 7600 toward 7700. No entry or stop is labeled; the post text calls 7200 support, 7400 a first target on a rally, and says the picture is still negative gamma up into 7600.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130670062118019425",
+   "reply_to_url": null
+  }
+ ]
+}
