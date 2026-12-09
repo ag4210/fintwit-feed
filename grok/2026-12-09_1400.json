@@ -1,0 +1,246 @@
+{
+ "scan_time_ct": "2026-12-09 14:00",
+ "window_start_ct": "2026-12-09 13:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:33",
+   "url": "https://x.com/3PeaksTrading/status/2130747621883236456",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Dealer hedging flows turning up here.. see if it lasts https://t.co/ZnSd4ER7nx",
+   "chart_notes": "SpotGamma intraday SPX chart (header 'SPX: 7,247.05') with blue/purple candles and a white dealer-hedging (HIRO) line, left price axis 7180-7250, right axis hedging flow in $M/B. A white horizontal line marks 'Put Wall $7250'; price chopped around 7245-7250 early, sold off from ~2pm to a low near 7180 around 2:17 that touched the purple horizontal line '5G Implied Id Move Low $7182.27', then bounced to ~7218 at the right edge (~2:30). The white hedging-flow line fell from positive territory into deeply negative (toward -1.8B) during the selloff and turns sharply up at the right edge.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130747621883236456",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:37",
+   "url": "https://x.com/3PeaksTrading/status/2130748770577166537",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX 7180 trying to hold that key gamma now with this 20 pt bounce but need to get over 7220 for some confirmation",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130748770577166537",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130744252129034457"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:38",
+   "url": "https://x.com/3PeaksTrading/status/2130749031165116784",
+   "tickers": [
+    "TLT"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$TLT high of day as the 30 year rate falls..",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130749031165116784",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:40",
+   "url": "https://x.com/3PeaksTrading/status/2130749448859140537",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "oh boy here we go lol low of day held at 7179 so far not too bad for precision support of 7180 https://t.co/uzMRRXD2hX",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130749448859140537",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130729882317636035"
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-09 13:41",
+   "url": "https://x.com/JC_ParetsX/status/2130749626244641040",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "\"Interest rates continue to fall on news that the Fed is raising interest rates\"",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130749626244641040",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:48",
+   "url": "https://x.com/3PeaksTrading/status/2130751336195187081",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Tricky Fed day with all this negative gamma pretty much making the close a coin flip.. more interesting usually is how tomorrow reacts to today",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130751336195187081",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 13:55",
+   "url": "https://x.com/kpak82/status/2130753215075590410",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Stock market heat map.\nLots of reliable stocks holding the market up right now😒 https://t.co/AVP6i4dcuX",
+   "chart_notes": "Finviz S&P 500 heat map by sector. Mixed/narrow tape: megacap tech mostly red (MSFT -4.33%, META -1.99%, AAPL -1.32%, GOOGL -1.28%) while NVDA +1.18% and semiconductors/memory (SKHY +3.12%, AMD +2.77%) are green; TSLA -3.18%, AMZN -1.16%, LLY -0.83%, JNJ -1.34%, BRK-B -1.21%, WMT red; SPCX +2.36% (industrials) green. Breadth looks split, with large reliable names dragging.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130753215075590410",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:55",
+   "url": "https://x.com/3PeaksTrading/status/2130753234881102130",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Will be interesting if this stop run under 7200 holds...they just flushed alot of longs and reversed https://t.co/rpWMQ2DB08",
+   "chart_notes": "Intraday SPX candlestick chart spanning Tue-Thu with many horizontal levels labeled on the right: 7325.28, 7320, 7308, 7295.25, 7257 (green 'PW' put-wall label), 7246.13, 7240, 7221, a white price tag $7209.75, 7185 and 7180. Price chopped in a range roughly 7220-7280 through Tuesday and Wednesday; on Wednesday afternoon it flushed down toward the 7200 area and reversed back up to about 7209.75 (the white tag) at the right edge. Red/blue curved moving-average lines run across the upper part of the chart; a multicolor strip runs along the top.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130753234881102130",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 13:56",
+   "url": "https://x.com/OptionsHawk/status/2130753353030512886",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "+1265 TICK\n\nNasdaq up/down volume ratio hits a new day high",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130753353030512886",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 13:58",
+   "url": "https://x.com/OptionsHawk/status/2130753895152689612",
+   "tickers": [
+    "SIL"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "Silver (SIL) aggressive buy 2750 April $78 calls 8.30 offer into FOMC dip",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130753895152689612",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:58",
+   "url": "https://x.com/3PeaksTrading/status/2130754012073037887",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Big rebound on SPY there and VIX spot now red on day.. VIX futures flat\n\nWould be comical if they closed unchanged at 7250 roughly today and then gap big tomorrow",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130754012073037887",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 13:58",
+   "url": "https://x.com/3PeaksTrading/status/2130754012073037887",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Big rebound on SPY there and VIX spot now red on day.. VIX futures flat\n\nWould be comical if they closed unchanged at 7250 roughly today and then gap big tomorrow",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130754012073037887",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 13:58",
+   "url": "https://x.com/OptionsHawk/status/2130754074270458157",
+   "tickers": [
+    "GDX"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "$GDX call buys into dip https://t.co/tx1Wyow4iI",
+   "chart_notes": "Options-flow table (not a price chart) for GDX: 14:34:12 Sep 27 100 calls, 1,633 contracts at $7.05, block, net premium +$1.15M, bullish long call; 14:31:12 Feb 27 87 calls, 5,473 at $3.89, block, +$1.73M, bullish long call; 14:17:15 Feb 27 85 calls, 1,264 at $4.49, block, +$539.7K, bullish long call; 13:39:18 Feb 27 90 calls, 10,351 at $3.38, sweep, -$3.2M, near bid, neutral short call; 13:37:38 Mar 27 88 calls, 1,303 at $5.15, block, +$662.6K, bullish long call.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130754074270458157",
+   "reply_to_url": null
+  }
+ ]
+}
