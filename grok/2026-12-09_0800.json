@@ -1,0 +1,172 @@
+{
+ "scan_time_ct": "2026-12-09 08:00",
+ "window_start_ct": "2026-12-09 07:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 07:31",
+   "url": "https://x.com/ohiain/status/2130656508450853177",
+   "tickers": [
+    "PLTR"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@TheOptionCartel yea, bby!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130656508450853177",
+   "reply_to_url": "https://x.com/TheOptionCartel/status/2130408985698369689"
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-09 07:32",
+   "url": "https://x.com/JC_ParetsX/status/2130656898537951639",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "The Morning Show https://t.co/vBrVc0WrWw",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130656898537951639",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 07:40",
+   "url": "https://x.com/SunriseTrader/status/2130658823048421636",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Hello stock fans.  FOMC day",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130658823048421636",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 07:49",
+   "url": "https://x.com/3PeaksTrading/status/2130661122416288015",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Bitcoin back to near 50,000 now this morning and has held up great this week after the weekend washout bottom... good clue for risk on appetite perhaps into Fed day",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130661122416288015",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 07:49",
+   "url": "https://x.com/ohiain/status/2130661192301433331",
+   "tickers": [
+    "REGN"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$REGN: From initial discovery to execution.\n\nCurrently one of the strongest names in the market, and I wanted to share a few receipts dating back to the beginning of November to walk you through exactly how I track, stalk, and eventually execute on a relative strength name.\n\nA lot of the work happens weeks before I even consider taking a trade.\n\nI started tracking $REGN in early November following its catalyst and subsequent change in character. When a stock starts displaying significant RS, I don't necessarily need to participate immediately. I want to see how it digests that initial move, how supply behaves on pullbacks, and whether buyers continue to defend key higher timeframe pivots.\n\nFrom there, my process is relatively simple:\n\n- identify emerging leadership early through catalysts/RS.\n- track the progress of the weekly/daily structure.\n- wait for compression into a meaningful daily pivot.\n- use the 30min TF to find a tight area to risk against.\n- let price confirm the idea before executing.\n\nOn December 1st, the 30min pivot gave you an opportunity to essentially bottom-tick the subsequent move with a clearly defined area of invalidation. There was no need to predict the bottom. You simply had to recognize the location, wait for confirmation, and execute.\n\nFast forward to December 9th, and $REGN is now on its 6th consecutive green day, gaining momentum through the 1,000 psychological pivot.\n\nThe beauty of tracking these names early is that by the time everyone starts talking about them, you've already spent weeks studying their behavior, identifying your pivots, and preparing for an opportunity.\n\nI spend significantly more time stalking stocks than I do actually trading them. The execution itself is probably the simplest part of my entire process.\n\nThese receipts are quite literally a step-by-step representation of how I approach momentum swing trading, from initial discovery all the way through execution.\n\nI hope walking through the evolution of these setups helps connect some of the dots for you all. Let me know if it does!\n\nChart: $REGN.",
+   "chart_notes": "Four images. (1) Screenshot of the author's own Nov 18 post listing relative-strength names he was tracking, including $REGN, while the broader market made new lows. (2) Daily REGN chart (TradingView, Nov 24) titled \"$REGN 2 tight days + gap up off the 9ema reclaim\": daily bar O 950.00 H 984.29 L 948.09 C 979.95 (+4.00%); price gapped up and closed near the highs above the rising 9/21 EMAs after two tight days. (3) Split image (Dec 1) titled \"$REGN 30min pivot off the 9ema\": left daily panel; right 30-minute panel with labeled horizontal lines Yesterday's High (red), VWAP (977.2x), Today Open and Yesterday's Low (green), and a highlighted price tag 981.26; price on the 30-minute panel is turning up off the Yesterday's Low line near the VWAP. (4) Weekly REGN chart (Dec 9): weekly bar O 1,029.44 H 1,061.95 L 1,024.34 C 1,060.48 (+2.44%); horizontal lines at 991.73 (black), 927.89 (orange) and 859.34 (black); annotations \"strong reaction to ER + HVC = watch\", \"HL off HVC + 21ema\", \"countless unfilled gap ups = streets caught offguard = breakouts\", and a dotted line to the latest high labeled \"10.07%\" with the joke note \"Elon sending a rocket ship to the moon...\". Price is pushing to new highs above the 991.73 line along rising moving averages. No entry, stop or target is labeled on any image.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130661192301433331",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 07:50",
+   "url": "https://x.com/ohiain/status/2130661299314934192",
+   "tickers": [
+    "REGN"
+   ],
+   "direction": "long",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$REGN: From initial discovery to execution.\n\n$REGN is currently one of the strongest names in the market, and I wanted to share a few receipts dating back to the beginning of November to walk you through exactly how I track, stalk, and eventually execute on a relative strength name.\n\nA lot of the work happens weeks before I even consider taking a trade.\n\nI started tracking $REGN in early November following its catalyst and subsequent change in character. When a stock starts displaying significant RS, I don't necessarily need to participate immediately. I want to see how it digests that initial move, how supply behaves on pullbacks, and whether buyers continue to defend key higher timeframe pivots.\n\nFrom there, my process is relatively simple:\n\n- identify emerging leadership early through catalysts/RS.\n- track the progress of the weekly/daily structure.\n- wait for compression into a meaningful daily pivot.\n- use the 30min TF to find a tight area to risk against.\n- let price confirm the idea before executing.\n\nOn December 1st, the 30min pivot gave you an opportunity to essentially bottom-tick the subsequent move with a clearly defined area of invalidation. There was no need to predict the bottom. You simply had to recognize the location, wait for confirmation, and execute.\n\nFast forward to December 9th, and $REGN is now on its 6th consecutive green day, gaining momentum through the 1,000 psychological pivot.\n\nThe beauty of tracking these names early is that by the time everyone starts talking about them, you've already spent weeks studying their behavior, identifying your pivots, and preparing for an opportunity.\n\nI spend significantly more time stalking stocks than I do actually trading them. The execution itself is probably the simplest part of my entire process.\n\nThese receipts are quite literally a step-by-step representation of how I approach momentum swing trading, from initial discovery all the way through execution.\n\nI hope walking through the evolution of these setups helps connect some of the dots for you all. Let me know if it does!\n\nChart: $REGN.",
+   "chart_notes": "Four images. (1) Screenshot of the author's own Nov 18 post listing relative-strength names he was tracking, including $REGN, while the broader market made new lows. (2) Daily REGN chart (TradingView, Nov 24) titled \"$REGN 2 tight days + gap up off the 9ema reclaim\": daily bar O 950.00 H 984.29 L 948.09 C 979.95 (+4.00%); price gapped up and closed near the highs above the rising 9/21 EMAs after two tight days. (3) Split image (Dec 1) titled \"$REGN 30min pivot off the 9ema\": left daily panel; right 30-minute panel with labeled horizontal lines Yesterday's High (red), VWAP (977.2x), Today Open and Yesterday's Low (green), and a highlighted price tag 981.26; price on the 30-minute panel is turning up off the Yesterday's Low line near the VWAP. (4) Weekly REGN chart (Dec 9): weekly bar O 1,029.44 H 1,061.95 L 1,024.34 C 1,060.48 (+2.44%); horizontal lines at 991.73 (black), 927.89 (orange) and 859.34 (black); annotations \"strong reaction to ER + HVC = watch\", \"HL off HVC + 21ema\", \"countless unfilled gap ups = streets caught offguard = breakouts\", and a dotted line to the latest high labeled \"10.07%\" with the joke note \"Elon sending a rocket ship to the moon...\". Price is pushing to new highs above the 991.73 line along rising moving averages. No entry, stop or target is labeled on any image.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130661299314934192",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 07:51",
+   "url": "https://x.com/3PeaksTrading/status/2130661721329242317",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "VIX futures staying in contango even with the small dip in stock futures overnight. Good to see with December VIX expiring a week from today. https://t.co/HQvuW3ZkBy",
+   "chart_notes": "VIX futures term-structure chart (CBOE delayed quotes): the Last curve rises steadily from 21.060 (Dec) through 21.450 (Jan), 21.700 (Feb), 21.820 (Mar), 22.150 (Apr), 22.170 (May), 22.200 (Jun) to 22.360 (Jul), i.e. contango across all months; VIX index dashed green line near 22.6. Table shows month-to-month % contango 1.85%, 1.17%, 0.55%, 1.51%, 0.09%, 0.14%, 0.72%; month 7 to 4 contango 1.74% / 0.58%.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130661721329242317",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 07:52",
+   "url": "https://x.com/SunriseTrader/status/2130661962866659798",
+   "tickers": [
+    "WDC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@rnmenterprises A miss that slipped by me.  Nov 25 was the best reversal indicator for at least a bounce the confirmation was Nov 27",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130661962866659798",
+   "reply_to_url": "https://x.com/rnmenterprises/status/2130410491050873148"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 07:57",
+   "url": "https://x.com/3PeaksTrading/status/2130663176832430114",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Here are some post FOMC scenarios to monitor \n\nToday's dot plot and forward guidance could ultimately matter more than the rate decision itself, particularly following Friday's significant payroll miss. For a sustainable year-end rally, the market would benefit from both a supportive Fed and stabilization in semiconductor stocks.",
+   "chart_notes": "Image is a scenario table \"Post-FOMC scenarios to monitor\", not a price chart. Market reaction -> interpretation: yields fall, equities rally, breadth expands -> dovish Fed relief rally; yields fall, equities struggle -> economic growth concerns dominate; yields rise, Nasdaq underperforms -> hawkish policy repricing and valuation pressure; RSP outperforms QQQ despite a dovish Fed -> structural rotation away from AI continues; NVDA and SMH lead a broad rally -> improving confidence in the AI trade.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130663176832430114",
+   "reply_to_url": null
+  }
+ ]
+}
