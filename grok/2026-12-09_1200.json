@@ -1,0 +1,62 @@
+{
+ "scan_time_ct": "2026-12-09 12:00",
+ "window_start_ct": "2026-12-09 11:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-09 11:45",
+   "url": "https://x.com/JC_ParetsX/status/2130720487219265581",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Huge trade tho https://t.co/1J6m89yQef",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130720487219265581",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 11:56",
+   "url": "https://x.com/ohiain/status/2130723366059577373",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@swingtrading_pd The 65-minute chart evenly divides the regular US stock trading day into exactly 6 equal bars, while the hourly (60-minute) chart does not.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130723366059577373",
+   "reply_to_url": "https://x.com/swingtrading_pd/status/2130704439040410028"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 11:57",
+   "url": "https://x.com/ohiain/status/2130723585710866447",
+   "tickers": [
+    "ZS"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@CD_AlphaHunt buyable for me, not yet, coming into the area.. yes. I like the 265 support gap/9ema test for an area of interest!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130723585710866447",
+   "reply_to_url": "https://x.com/CD_AlphaHunt/status/2130711641025351930"
+  }
+ ]
+}
