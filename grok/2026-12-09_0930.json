@@ -1,0 +1,273 @@
+{
+ "scan_time_ct": "2026-12-09 09:30",
+ "window_start_ct": "2026-12-09 09:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 09:01",
+   "url": "https://x.com/ohiain/status/2130679127069843601",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY & $QQQ trying to put in a HL, with $SOXX + $DRAM trying to join the fun.\n\nFunny how quickly things can change. I've spent the last 6+ weeks waiting for this HL (if we get the close).\n\nPatience is easy to preach but incredibly difficult to practice.\n\nI try my best to do both. https://t.co/NNGQLbQm8n",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130679127069843601",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 09:01",
+   "url": "https://x.com/ohiain/status/2130679127069843601",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY & $QQQ trying to put in a HL, with $SOXX + $DRAM trying to join the fun.\n\nFunny how quickly things can change. I've spent the last 6+ weeks waiting for this HL (if we get the close).\n\nPatience is easy to preach but incredibly difficult to practice.\n\nI try my best to do both. https://t.co/NNGQLbQm8n",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130679127069843601",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 09:01",
+   "url": "https://x.com/ohiain/status/2130679127069843601",
+   "tickers": [
+    "SOXX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY & $QQQ trying to put in a HL, with $SOXX + $DRAM trying to join the fun.\n\nFunny how quickly things can change. I've spent the last 6+ weeks waiting for this HL (if we get the close).\n\nPatience is easy to preach but incredibly difficult to practice.\n\nI try my best to do both. https://t.co/NNGQLbQm8n",
+   "chart_notes": "SOXX daily chart (TradingView), Invesco PHLX Semiconductor Sector Index Fund: O 130.16 H 134.29 L 130.15 C 133.60, +2.65 (+2.02%). The daily candles show a long decline from the summer/autumn highs into a December low, then a small bounce on the right edge. A black line declines from the October highs, and a pink moving average slopes down above price. No higher-low label or horizontal level is drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130679127069843601",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 09:01",
+   "url": "https://x.com/ohiain/status/2130679127069843601",
+   "tickers": [
+    "DRAM"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY & $QQQ trying to put in a HL, with $SOXX + $DRAM trying to join the fun.\n\nFunny how quickly things can change. I've spent the last 6+ weeks waiting for this HL (if we get the close).\n\nPatience is easy to preach but incredibly difficult to practice.\n\nI try my best to do both. https://t.co/NNGQLbQm8n",
+   "chart_notes": "DRAM daily chart (TradingView): O 38.72 H 41.45 L 38.71 C 41.24, +1.42 (+3.57%). The daily candles show a spring-to-summer rally, a decline into a November low, and a bounce on the right edge with the latest candles green, close 41.24. A pink moving average slopes down above price. No higher-low label or horizontal level is drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130679127069843601",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 09:02",
+   "url": "https://x.com/SunriseTrader/status/2130679559792324821",
+   "tickers": [
+    "HPE"
+   ],
+   "direction": "trim",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$HPE my paydays sold for good payday %.   I now settle into the full swing with $ in my pocket.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130679559792324821",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:06",
+   "url": "https://x.com/3PeaksTrading/status/2130680518748635374",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPCX strong to highs now nearly back to 140 erasing that silly selloff since merger dropped",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130680518748635374",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 09:08",
+   "url": "https://x.com/SunriseTrader/status/2130680959997776030",
+   "tickers": [
+    "AMZN"
+   ],
+   "direction": "exit",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$AMZN stop hit no green to red made less than $1 a share profit.  The name goes back on go-to list",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130680959997776030",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:10",
+   "url": "https://x.com/3PeaksTrading/status/2130681401234325931",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": 670,
+   "timeframe": "day",
+   "text": "$QQQ its happening... first gap filled at 655! Next one up is 670. https://t.co/VBSRwAK4Eg",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130681401234325931",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2130003585375379732"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:20",
+   "url": "https://x.com/3PeaksTrading/status/2130683976130175199",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Expected move butterflies today could be a nice way to play a binary move.. all about 7250 SPX holding today.. below that would get interesting for a reversal lower.\n\nBut if concerned this opening thrust higher offers cheap put fly protection from here..",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130683976130175199",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 09:22",
+   "url": "https://x.com/ohiain/status/2130684604348567987",
+   "tickers": [
+    "REGN"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "@SixSigmaCapital She's a beauty!\n\nhttps://t.co/pR1LBP2FxI",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130684604348567987",
+   "reply_to_url": "https://x.com/SixSigmaCapital/status/2130684398290780294"
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 09:25",
+   "url": "https://x.com/OptionsHawk/status/2130685195041022448",
+   "tickers": [
+    "EWY"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "South Korea (EWY) July $155/$125 bull risk reversal opens 1600X at $7.72 debit",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130685195041022448",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 09:26",
+   "url": "https://x.com/SunriseTrader/status/2130685503972491487",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$MU updated chart price back over 10/21 ma's daily. https://t.co/GklKbeoBDN",
+   "chart_notes": "MU daily chart (StockCharts), Wednesday 9-Dec-2026 10:24 am. Last 725.77, +60.62 (+9.11%) after the close; previous close 665.15. Listed averages: EMA(10) 702.03, EMA(21) 705.68, MA(50) 832.61, MA(200) 789.24, MA(100) 891.08. Price is back above the 10 and 21 EMAs and still below the 50-, 100- and 200-day averages. Labels on the chart: 'Blue line = RSI 80', 'RSI 30', and 'Reversal stick' at the latest tall green candle and volume bar on the right edge.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130685503972491487",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 09:27",
+   "url": "https://x.com/OptionsHawk/status/2130685749939069239",
+   "tickers": [
+    "GIS"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "General Mills (GIS) ugly chart and 2K April 30 puts buy here 1.70 to 1.75",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130685749939069239",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 09:30",
+   "url": "https://x.com/3PeaksTrading/status/2130686529311998259",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Nice reversion back towards the big 7250 strike and HIRO dealer hedge flows turned lower near that SPX high https://t.co/hx3WyhgPHM",
+   "chart_notes": "Intraday S&P 500 chart, Dec 9 9:39:09, header S&P 500: 7,258.95. Blue/purple candles with a white HIRO line. Price climbed from the open to a session high around 10:10, then reversed lower toward 7,258. A purple horizontal line across the top is labeled 7,300. Left-side labels include 7,250 and Last Close. The white HIRO line peaked near the price high and turned lower toward the right edge.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2130686529311998259",
+   "reply_to_url": null
+  }
+ ]
+}
