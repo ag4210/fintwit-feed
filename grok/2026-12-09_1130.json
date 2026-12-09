@@ -1,0 +1,117 @@
+{
+ "scan_time_ct": "2026-12-09 11:30",
+ "window_start_ct": "2026-12-09 11:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 11:04",
+   "url": "https://x.com/kpak82/status/2130710255176736822",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "currently up +20% so another alert gave my members chance to profit. No exit yet so it could still end up being a loser later. https://t.co/5SQ3YUOQXv",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130710255176736822",
+   "reply_to_url": "https://x.com/kpak82/status/2130319574729883926"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 11:15",
+   "url": "https://x.com/3PeaksTrading/status/2130712904735523250",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$QQQ quick slide back to 650 strike which is a key vol trigger and put wall today. 655 gamma and gap fill held as resistance.\n\nOverall if you are bullish into next week and beyond the best scenario today is more likely a dip as markets tend to reverse the FOMC move in days after",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130712904735523250",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 11:17",
+   "url": "https://x.com/3PeaksTrading/status/2130713386203898100",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Interesting that Bitcoin staying at highs of day with this SPX pullback to under that 7250 large gamma zone",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130713386203898100",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 11:17",
+   "url": "https://x.com/3PeaksTrading/status/2130713386203898100",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Interesting that Bitcoin staying at highs of day with this SPX pullback to under that 7250 large gamma zone",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130713386203898100",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-09 11:18",
+   "url": "https://x.com/JC_ParetsX/status/2130713614285955583",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "👀 https://t.co/cEjJ4GuOnO",
+   "chart_notes": "Quoted chart (Financial Times / NBER, Baker et al. 2024): 'Sports betting is displacing longer-term investing.' After online sports betting was legalised, sports-betting deposits per household per quarter rise steadily to roughly +55 to +60 by three years after legalisation, while net investment into brokerage accounts falls to roughly -60. JC_ParetsX adds only the eyes emoji.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130713614285955583",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 11:23",
+   "url": "https://x.com/SunriseTrader/status/2130714875307712894",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPCX updated chart and a chart with no ma's or notes. Clean easy to see https://t.co/xKV8JvWvI4",
+   "chart_notes": "Two SPCX daily charts (StockCharts), Wednesday 9-Dec-2026. Annotated chart (12:19 pm): open 132.72, high 139.34, low 130.78, last 136.59, +1.46 (+1.08%), previous close 135.12; a box at the top right reads 'After the close 3.2% short'. IPO note: 'IPO 6-12-2026 priced at $135 opened at $150. hod 176.52, lod 149.34, close 160.95'. Averages: EMA(10) 134.79, MA(21) 136.04, MA(50) 143.91, MA(100) 140.46, MA(200) undef. RSI(14) 49.45. Trade-management labels: 'Buy new trade used 15 min chart for entry' on the volume panel in late July; 'Put some shares into let it ride' near the August low; 'All shares into let it ride' in September; 'upped stops' at the October peak; 'sold some' in late October; 'New trade still have let it rides' at the late-November dip. A dashed descending trendline from the June high and a dashed ascending trendline from the August low form a large triangle, and price is inside it near the right edge around the mid-130s, around the 10 EMA and 21 MA. Clean chart (12:18 pm): the same triangle with no moving averages or trade labels; last 136.66, +1.54 (+1.14%). No numeric entry, stop or target is written on either chart.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130714875307712894",
+   "reply_to_url": null
+  }
+ ]
+}
