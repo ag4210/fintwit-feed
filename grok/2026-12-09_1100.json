@@ -1,0 +1,159 @@
+{
+ "scan_time_ct": "2026-12-09 11:00",
+ "window_start_ct": "2026-12-09 10:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 10:41",
+   "url": "https://x.com/ohiain/status/2130704432019206520",
+   "tickers": [
+    "U"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@stevenpetnia what a beauty, did you take!? talked about this live yesterday.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130704432019206520",
+   "reply_to_url": "https://x.com/stevenpetnia/status/2130502053843616123"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-09 10:43",
+   "url": "https://x.com/kpak82/status/2130704956894175396",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$ANT went up +75% in 7 days.\nUp 2% today. \nSomeone shorted expecting poop right away. Aint that easy. https://t.co/wWwLfl3cAf",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130704956894175396",
+   "reply_to_url": "https://x.com/73GMONEY/status/2130699342616895801"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 10:44",
+   "url": "https://x.com/3PeaksTrading/status/2130705164202024974",
+   "tickers": [
+    "MSFT"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Weird how back and forth these sector rotations are each day.. $MSFT down today after a few big up days.. weighing somewhat on the Mag7 group even while $NVDA is higher\n\nIts almost like Mag7 is not a thing anymore and each name in that basket has decoupled from the group. Same thing happened back in the day with FANG stocks (Facebook, Apple, Netflix, Google) lol. \n\nEach market creates new phases and leaders.. it feels like heading into 2027 that is unfolding so will be key to see which names lead (if you care about single stocks that is)",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130705164202024974",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 10:44",
+   "url": "https://x.com/3PeaksTrading/status/2130705164202024974",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Weird how back and forth these sector rotations are each day.. $MSFT down today after a few big up days.. weighing somewhat on the Mag7 group even while $NVDA is higher\n\nIts almost like Mag7 is not a thing anymore and each name in that basket has decoupled from the group. Same thing happened back in the day with FANG stocks (Facebook, Apple, Netflix, Google) lol. \n\nEach market creates new phases and leaders.. it feels like heading into 2027 that is unfolding so will be key to see which names lead (if you care about single stocks that is)",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130705164202024974",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 10:45",
+   "url": "https://x.com/3PeaksTrading/status/2130705479999582236",
+   "tickers": [
+    "SNDK"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@realwallyg yes that was the one yesterday, still has bigger $105 calls in OI too",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2130705479999582236",
+   "reply_to_url": "https://x.com/realwallyg/status/2130694784687997304"
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-09 10:45",
+   "url": "https://x.com/OptionsHawk/status/2130705499402424538",
+   "tickers": [
+    "CMG"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$CMG multi-week highs",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130705499402424538",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-09 10:57",
+   "url": "https://x.com/3PeaksTrading/status/2130708547176648740",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Excited to be an affiliate partner with @spotgamma\n\nMany of you already know how frequently I use their tools in my daily market analysis, from SPX dealer positioning and gamma exposure to volatility skew and earnings setups.\n\nIt's a platform that has become an integral part of my trading process, and I'll continue sharing examples of how I use it to navigate markets.\n\nA great day to use dealer hedging flows and gamma into Fed day.\n\nFor those interested in exploring the tools themselves, you can now sign up through my referral link below.\n\nhttps://t.co/sZTSmf1kX0",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130708547176648740",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-09 10:58",
+   "url": "https://x.com/SunriseTrader/status/2130708757072269323",
+   "tickers": [
+    "PLTR"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$PLTR formed a high tight base and breaking out today.  190's up next on my radar https://t.co/tJcQ4VzZCa",
+   "chart_notes": "PLTR daily chart (StockCharts), Wednesday 9-Dec-2026. Header: open 183.23, high 188.80, low 181.69, last 187.96, +3.54 (+1.92%), previous close 184.42; volume 6,147,690. Averages: EMA(10) 178.05, MA(21) 169.06, MA(50) 181.42, MA(100) 173.75, MA(200) 156.40. RSI(14) 60.37, below the RSI 70 line. After an October peak labeled 'Potential temp top' / 'confirmed' near the 205-210 area, price sold off in November to a '200ma test' around the mid-140s, then a 'back test to gap buy' bounce. December candles on the right edge have climbed back above the 10 EMA, 21 MA and 50 MA and are pushing toward the upper 180s in a tight base just under the 190 area. An August 'ER GAP' is marked lower on the chart. No horizontal price line is labeled with a number; the post text says the 190s are next on the radar.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2130708757072269323",
+   "reply_to_url": null
+  }
+ ]
+}
