@@ -1,0 +1,41 @@
+{
+ "scan_time_ct": "2026-12-09 07:30",
+ "window_start_ct": "2026-12-09 07:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 07:16",
+   "url": "https://x.com/ohiain/status/2130652781643977024",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "What you create, you remember & what you consume, you forget.\n\n99% of people will bookmark this article and do absolutely nothing with it.\n\nTake 1-3 concepts from this, backtest them, and figure out how they fit into your system. The repetition is how you develop pattern recognition, conviction, and sustainable routines.\n\nBeating the market year after year will be the hardest thing you've ever done in your life. The routines you build behind closed doors will ultimately make or break you as a trader.\n\nDon't just consume good information... do something with it.\n\nGreat article, @BlogJulianKomar!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130652781643977024",
+   "reply_to_url": "https://x.com/BlogJulianKomar/status/2130255588546269497"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 07:19",
+   "url": "https://x.com/ohiain/status/2130653479425425610",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@investingluc banger, again & again.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130653479425425610",
+   "reply_to_url": "https://x.com/investingluc/status/2130653074880381387"
+  }
+ ]
+}
