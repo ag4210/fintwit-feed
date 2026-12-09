@@ -1,0 +1,45 @@
+{
+ "scan_time_ct": "2026-12-09 07:00",
+ "window_start_ct": "2026-12-09 06:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 06:51",
+   "url": "https://x.com/ohiain/status/2130646535562232084",
+   "tickers": [
+    "U"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@RoiSinge I trade price and manage my risk. I don't trade bagholders, but I get what you're saying!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130646535562232084",
+   "reply_to_url": "https://x.com/RoiSinge/status/2130602836165534033"
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-09 06:54",
+   "url": "https://x.com/ohiain/status/2130647313068499376",
+   "tickers": [
+    "U"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@ylroc_ nice!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2130647313068499376",
+   "reply_to_url": "https://x.com/ylroc_/status/2130512622642708865"
+  }
+ ]
+}
