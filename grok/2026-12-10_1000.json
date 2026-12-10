@@ -1,0 +1,134 @@
+{
+ "scan_time_ct": "2026-12-10 10:00",
+ "window_start_ct": "2026-12-10 09:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 09:34",
+   "url": "https://x.com/kpak82/status/2131050037266235748",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Every trade I take is one shot. One entry. \nIf Im right (usually find out within 1 week), I bank. If Im wrong, I dont average down,it goes to zero.\n\nThe most dangerous people to follow are the ones that tell you to keep adding after the trade goes in the opposite direction as if that was the plan all along.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131050037266235748",
+   "reply_to_url": null
+  },
+  {
+   "handle": "DrewsCapital",
+   "posted_at_ct": "2026-12-10 09:35",
+   "url": "https://x.com/DrewsCapital/status/2131050169118736626",
+   "tickers": [
+    "IBM"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$IBM at Quantum Day sees nearly $5B in annual quantum book of business by 2030 and $30B in annual quantum revenue potential within a decade",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131050169118736626",
+   "reply_to_url": "https://x.com/DrewsCapital/status/2131033469367341251"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:38",
+   "url": "https://x.com/3PeaksTrading/status/2131050831772520703",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "I am not sure how anyone trades without knowing where the gamma levels and exposure is most powerful.. its just so important in a volatile tape\n\nAlso this 7140 lines up with the full weeks expected move since last Friday which was about +/- 155 points so a level where market makers in theory should support on first test..",
+   "chart_notes": "Dark candlestick chart; the post is about SPX gamma and says 7140 lines up with the full week's expected move and is a level market makers should support on first test. Right-side price labels: 7450.91 (green), 7375.71 (red), 7322.48 (cyan), 7297.07 (white), 7253.99 (yellow), 7147.4 (red). A red horizontal line crosses the lower chart at the 7147.4 label. Candles sold off from the upper left, and the latest large red candle is sitting on that lower red line. A cyan curve slopes down from the upper left, a red horizontal line sits near 7375, and a pale curved line rises then falls through the middle. Green outlined boxes mark candles at the upper left, with a few green outlined candles just above the lower red line.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2131050831772520703",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:43",
+   "url": "https://x.com/3PeaksTrading/status/2131052306737266735",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Iran deal for Christmas! LOL https://t.co/fz5uJ02kAa",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131052306737266735",
+   "reply_to_url": "https://x.com/DeItaone/status/2131050255722615124"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:45",
+   "url": "https://x.com/3PeaksTrading/status/2131052702448926893",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "add",
+   "bias": "bullish",
+   "entry": 7140,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "We just added some longs for next weeks expiration into that 7140 support test.. lets see what happens",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131052702448926893",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 09:50",
+   "url": "https://x.com/kpak82/status/2131053929144443369",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Shared new swing trade position in the private feed.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131053929144443369",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-10 09:56",
+   "url": "https://x.com/OptionsHawk/status/2131055530437414988",
+   "tickers": [
+    "AMC"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$AMC classic flight to quality move 😂 https://t.co/iQjqQgGxPE",
+   "chart_notes": "OptionsHawk daily candlestick chart of AMC Entertainment Holdings (Nasdaq), roughly mid-August 2026 through mid-January. Right price scale runs from 1.25 to 4.00. After months of chop mostly between about 2 and 3.3, the latest candles at the right edge spike sharply higher in a tall green candle toward about 3.75. Several colored moving-average lines cross the price panel. A volume-profile histogram on the right is labeled with volume amounts, including 248.490M, 205.490M and 188.664M. The lower panel is RSI+VolR (14, 20, 2, 2, close), with readings 55.83, 72.18, 47.00 and 59.54, and the RSI lines turn up at the right edge. The caption calls this a classic flight-to-quality move with a laughing emoji, so the tone is sarcastic rather than a stated long or short.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131055530437414988",
+   "reply_to_url": null
+  }
+ ]
+}
