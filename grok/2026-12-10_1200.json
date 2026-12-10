@@ -1,0 +1,136 @@
+{
+ "scan_time_ct": "2026-12-10 12:00",
+ "window_start_ct": "2026-12-10 11:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 11:43",
+   "url": "https://x.com/3PeaksTrading/status/2131082311273984314",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "VIX staying too bid here so far giving us great clues all morning with that inversion.\n\nNot much to do til that shifts.. just continues to be a mostly 0DTE focused tape for me",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131082311273984314",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-10 11:44",
+   "url": "https://x.com/ohiain/status/2131082583790506254",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@dimitrytrades crazy stuff we're seeing today!",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131082583790506254",
+   "reply_to_url": "https://x.com/dimitrytrades/status/2131076097089712346"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 11:46",
+   "url": "https://x.com/3PeaksTrading/status/2131083139456061588",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$SPCX continues to be a relative strength name staying green today in this mess of a market",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131083139456061588",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 11:51",
+   "url": "https://x.com/3PeaksTrading/status/2131084467985117432",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "@TLAMB91 ahh yea like to look at the quarterly charts at end of year too, pretty sure everyone has been spoiled by corrections being so fast and even in 2022 it was a choppy bear trend so a bit different",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131084467985117432",
+   "reply_to_url": "https://x.com/TLAMB91/status/2131083884121186626"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 11:54",
+   "url": "https://x.com/3PeaksTrading/status/2131085278026895653",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Markets move you know? I dont think you are understanding how dynamic the gamma in this market is.. delta and gamma exposures shift so you should try to keep up. I've already noted the action all day today and when it was likely to selloff from highs... the VIX inverting is the story today.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131085278026895653",
+   "reply_to_url": "https://x.com/andey_options/status/2131084459252310222"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 11:56",
+   "url": "https://x.com/kpak82/status/2131085693623374048",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "trim",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY closed 1/2. Pretty much free ride on the remaining 1/2 https://t.co/ROpJIafW1d",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131085693623374048",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-10 11:57",
+   "url": "https://x.com/SunriseTrader/status/2131085854718484566",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "If there are no trades, there are no trades.  Don't make one up.  Go play, get other work done or study.  Keep the hands off the buy/sell button until a trade develops for your style.  I am cleaning up chart lists.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131085854718484566",
+   "reply_to_url": null
+  }
+ ]
+}
