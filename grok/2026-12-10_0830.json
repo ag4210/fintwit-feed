@@ -1,0 +1,250 @@
+{
+ "scan_time_ct": "2026-12-10 08:30",
+ "window_start_ct": "2026-12-10 08:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:09",
+   "url": "https://x.com/3PeaksTrading/status/2131028493182054552",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Lots of noise and opinions out there whenever markets are volatile. \n\nBut on Fed meeting weeks I like to watch for the Friday weekly candle close as that is where the rubber meets the road after lots of noise thru the weeks intraday and overnight price action.\n\nSPX 7250 big gamma level from the Dec 31st put holder continues to be a tough area to sustain above but this entire week so far has traded mostly 7200-7300 and VIX has actually not done much.\n\nVIX is down 3 points still from Fridays highs.. very telling in a market just likely frustrating short term traders.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131028493182054552",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:09",
+   "url": "https://x.com/3PeaksTrading/status/2131028493182054552",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Lots of noise and opinions out there whenever markets are volatile. \n\nBut on Fed meeting weeks I like to watch for the Friday weekly candle close as that is where the rubber meets the road after lots of noise thru the weeks intraday and overnight price action.\n\nSPX 7250 big gamma level from the Dec 31st put holder continues to be a tough area to sustain above but this entire week so far has traded mostly 7200-7300 and VIX has actually not done much.\n\nVIX is down 3 points still from Fridays highs.. very telling in a market just likely frustrating short term traders.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131028493182054552",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:16",
+   "url": "https://x.com/3PeaksTrading/status/2131030268488368496",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX gamma map for todays 0DTE exposure stands out a bit weaker with that structure seeing 7140 as the biggest lower level of support with 7190 as first level here.\n\nA sea of red negative gamma thought overall can also fuel short covering rallies with little resistance above today too",
+   "chart_notes": "SpotGamma 'SPX Gamma Exposure and GEX by Strike' chart dated 2026-12-10. Left panel GEX by strike (0DTE GEX toggle off): mostly red negative-gamma bars across strikes from below 7100 to above 7300, with a large purple positive bar just above 7150 and smaller purple bars around 7250 and near 7100. Main panel is a dark-red negative-gamma heatmap; the intraday SPX candles spike up early toward the 7250-7300 area, then drop sharply and chop around the 7200 line. Two labels sit at the 7250 horizontal line: 'HVL Ceiling' just above it and 'Put Wall' on it. Price axis marks 7300, 7250, 7200, 7150, 7100.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131030268488368496",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:16",
+   "url": "https://x.com/3PeaksTrading/status/2131030399040311358",
+   "tickers": [
+    "GOLD"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@LCBInvestor lol huh? I wasnt making a prediction about what would happen this morning. It was yesterdays observation",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131030399040311358",
+   "reply_to_url": "https://x.com/LCBInvestor/status/2131029296349434133"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:19",
+   "url": "https://x.com/3PeaksTrading/status/2131031014424424759",
+   "tickers": [
+    "NVDA"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$NVDA has Jensen testimony today as a catalyst as well.\n\n$AVGO strong report but faded back to flat.. next week the big ones will be $MU and $ORCL reporting earnings which should be very key for the AI group",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131031014424424759",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:19",
+   "url": "https://x.com/3PeaksTrading/status/2131031014424424759",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$NVDA has Jensen testimony today as a catalyst as well.\n\n$AVGO strong report but faded back to flat.. next week the big ones will be $MU and $ORCL reporting earnings which should be very key for the AI group",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131031014424424759",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:19",
+   "url": "https://x.com/3PeaksTrading/status/2131031014424424759",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$NVDA has Jensen testimony today as a catalyst as well.\n\n$AVGO strong report but faded back to flat.. next week the big ones will be $MU and $ORCL reporting earnings which should be very key for the AI group",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131031014424424759",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:19",
+   "url": "https://x.com/3PeaksTrading/status/2131031014424424759",
+   "tickers": [
+    "ORCL"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$NVDA has Jensen testimony today as a catalyst as well.\n\n$AVGO strong report but faded back to flat.. next week the big ones will be $MU and $ORCL reporting earnings which should be very key for the AI group",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131031014424424759",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:20",
+   "url": "https://x.com/3PeaksTrading/status/2131031360219627761",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Trump shouting get off my lawn to the Fed https://t.co/2qCva6dftH",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131031360219627761",
+   "reply_to_url": null
+  },
+  {
+   "handle": "DrewsCapital",
+   "posted_at_ct": "2026-12-10 08:29",
+   "url": "https://x.com/DrewsCapital/status/2131033469367341251",
+   "tickers": [
+    "IBM"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$IBM hosts its Quantum Day today, BofA says the event could speed up quantum-safe product sales",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131033469367341251",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:29",
+   "url": "https://x.com/3PeaksTrading/status/2131033665652339036",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Its wild looking at the current gamma exposure on SPX.. \n\nCould easily be 7140 later today or 7300 again. And for next weeks big Dec expiration still no reason why cant rally to 7400 or dip to 7000 but all about dealer hedging flows and if VIX cant sustain above 21-22 then you know what is coming",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131033665652339036",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:29",
+   "url": "https://x.com/3PeaksTrading/status/2131033665652339036",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Its wild looking at the current gamma exposure on SPX.. \n\nCould easily be 7140 later today or 7300 again. And for next weeks big Dec expiration still no reason why cant rally to 7400 or dip to 7000 but all about dealer hedging flows and if VIX cant sustain above 21-22 then you know what is coming",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131033665652339036",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-10 08:30",
+   "url": "https://x.com/JasonP138/status/2131033904505381133",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "In September, the Fed projected rates would end 2027 at 4.1%.\n\nYesterday, that number moved to 4.6%.\n\nCore inflation expectations moved from 2.5% to 2.7%.\n\nThe investment environment we are heading into may be very different from the one investors are prepared for.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131033904505381133",
+   "reply_to_url": null
+  }
+ ]
+}
