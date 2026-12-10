@@ -1,0 +1,552 @@
+{
+ "scan_time_ct": "2026-12-10 11:00",
+ "window_start_ct": "2026-12-10 10:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 10:33",
+   "url": "https://x.com/3PeaksTrading/status/2131064809454235916",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Pretty amazing the 0DTE straddle was about $60 to start the day lol had a hunch that was too low",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131064809454235916",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 10:34",
+   "url": "https://x.com/alphatrends/status/2131065043282477493",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@dvandenbord @RichardMoglen 100% of the time the markets are up one year after the midterms!  😂🤣",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131065043282477493",
+   "reply_to_url": "https://x.com/dvandenbord/status/2131064750268117106"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 10:36",
+   "url": "https://x.com/alphatrends/status/2131065581105500187",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@EddyElfenbein https://t.co/Va8kTokVZe",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131065581105500187",
+   "reply_to_url": "https://x.com/EddyElfenbein/status/2131065282592473517"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 10:38",
+   "url": "https://x.com/3PeaksTrading/status/2131066085126656318",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": 7110,
+   "timeframe": "day",
+   "text": "And 7110 target tagged now into the London market close.. see if get VIX to chill from here but so far have to be cautious on that backwardation in VIX futures",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131066085126656318",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2131062646669766784"
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-10 10:41",
+   "url": "https://x.com/JasonP138/status/2131066751089566073",
+   "tickers": [
+    "DXY"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "This is a strong dollar environment. https://t.co/hpkm6bh1Km",
+   "chart_notes": "Monthly DXY line chart 1991-2027 (last 104.72) with green dotted uptrend lines labeled 'Strong Dollar Environment'; lower panel 10yr-3mo yield curve with red arrows 'Money Supply Tightening' and a red '?' at the recent bounce.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131066751089566073",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-10 10:44",
+   "url": "https://x.com/ohiain/status/2131067527623287204",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Look how many times $QQQ & $SPY have rejected the 9EMA since topping. Not loving the overall market until we reclaim it.\n\n$NTSK & $BB are looking incredible today.\n\nPay attention to the names in the top right-hand corner of your charts. That's where accumulation is showing up! https://t.co/P9ZUw3poZ2",
+   "chart_notes": "Daily QQQ chart (642.06, -1.78%) in downtrend below falling moving averages and 200MA, bounce rejected under the short EMAs.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131067527623287204",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-10 10:44",
+   "url": "https://x.com/ohiain/status/2131067527623287204",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Look how many times $QQQ & $SPY have rejected the 9EMA since topping. Not loving the overall market until we reclaim it.\n\n$NTSK & $BB are looking incredible today.\n\nPay attention to the names in the top right-hand corner of your charts. That's where accumulation is showing up! https://t.co/P9ZUw3poZ2",
+   "chart_notes": "Daily SPY chart (712.65, -1.67%) below falling moving averages after topping near 780s, lower highs rejecting the 9EMA.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131067527623287204",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-10 10:44",
+   "url": "https://x.com/ohiain/status/2131067527623287204",
+   "tickers": [
+    "NTSK"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Look how many times $QQQ & $SPY have rejected the 9EMA since topping. Not loving the overall market until we reclaim it.\n\n$NTSK & $BB are looking incredible today.\n\nPay attention to the names in the top right-hand corner of your charts. That's where accumulation is showing up! https://t.co/P9ZUw3poZ2",
+   "chart_notes": "Post says it looks incredible today and sits in the top-right of the charts (accumulation); no chart of NTSK attached.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131067527623287204",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-10 10:44",
+   "url": "https://x.com/ohiain/status/2131067527623287204",
+   "tickers": [
+    "BB"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Look how many times $QQQ & $SPY have rejected the 9EMA since topping. Not loving the overall market until we reclaim it.\n\n$NTSK & $BB are looking incredible today.\n\nPay attention to the names in the top right-hand corner of your charts. That's where accumulation is showing up! https://t.co/P9ZUw3poZ2",
+   "chart_notes": "Post says it looks incredible today, top-right accumulation; no chart of BB attached.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131067527623287204",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:45",
+   "url": "https://x.com/traderstewie/status/2131067680765657528",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@Bigcat5tim Not positive thus far but let's see how it looks after 2pm into the close to be more certain",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131067680765657528",
+   "reply_to_url": "https://x.com/Bigcat5tim/status/2131062838802444300"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 10:51",
+   "url": "https://x.com/kpak82/status/2131069335800037718",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "exit",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPY puts = winner.\n$AAPL in profit, comfortable ride (raise stops).\n2 fresh positions. \nThe ones in blue, I have holding with no exits posted yet.\n\"Hit\"  means it went into some profit. Covering my butt in case some wise-ass comes back to say \"non of your trades ever gave me a chance\".",
+   "chart_notes": "Screenshot of kpak82's alert spreadsheet (alert date / exit) listing option trades since 9/14; blue rows are recent: AAPL bear call spread Jan15 365/375 hit +67% 12/3, AAPL bear ETF AAPD hit +4% 12/10, SPY Jan15 640 puts @2.35 hit 3.90-4.00 on 12/10, 12/8 redacted Jan15 @2.70 hit 3.25, 12/10 redacted Jan22 @2.31 open.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2131069335800037718",
+   "reply_to_url": "https://x.com/kpak82/status/2129960224492556564"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 10:51",
+   "url": "https://x.com/kpak82/status/2131069335800037718",
+   "tickers": [
+    "AAPL"
+   ],
+   "direction": "stop_moved",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPY puts = winner.\n$AAPL in profit, comfortable ride (raise stops).\n2 fresh positions. \nThe ones in blue, I have holding with no exits posted yet.\n\"Hit\"  means it went into some profit. Covering my butt in case some wise-ass comes back to say \"non of your trades ever gave me a chance\".",
+   "chart_notes": "Screenshot of kpak82's alert spreadsheet (alert date / exit) listing option trades since 9/14; blue rows are recent: AAPL bear call spread Jan15 365/375 hit +67% 12/3, AAPL bear ETF AAPD hit +4% 12/10, SPY Jan15 640 puts @2.35 hit 3.90-4.00 on 12/10, 12/8 redacted Jan15 @2.70 hit 3.25, 12/10 redacted Jan22 @2.31 open.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2131069335800037718",
+   "reply_to_url": "https://x.com/kpak82/status/2129960224492556564"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/kpak82/status/2131069471519642094",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "exit",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPY puts = winner.\n$AAPL in profit, comfortable ride (raise stops).\n2 fresh positions. \nThe ones in blue, I have holding with no exits posted yet.\n\"Hit\"  means it went into some profit. Covering my butt in case some wise-ass comes back to say \"non of your trades ever gave me a chance\".",
+   "chart_notes": "Screenshot of kpak82's alert spreadsheet (alert date / exit) listing option trades since 9/14; blue rows are recent: AAPL bear call spread Jan15 365/375 hit +67% 12/3, AAPL bear ETF AAPD hit +4% 12/10, SPY Jan15 640 puts @2.35 hit 3.90-4.00 on 12/10, 12/8 redacted Jan15 @2.70 hit 3.25, 12/10 redacted Jan22 @2.31 open.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2131069471519642094",
+   "reply_to_url": "https://x.com/kpak82/status/2129960224492556564"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/kpak82/status/2131069471519642094",
+   "tickers": [
+    "AAPL"
+   ],
+   "direction": "stop_moved",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPY puts = winner.\n$AAPL in profit, comfortable ride (raise stops).\n2 fresh positions. \nThe ones in blue, I have holding with no exits posted yet.\n\"Hit\"  means it went into some profit. Covering my butt in case some wise-ass comes back to say \"non of your trades ever gave me a chance\".",
+   "chart_notes": "Screenshot of kpak82's alert spreadsheet (alert date / exit) listing option trades since 9/14; blue rows are recent: AAPL bear call spread Jan15 365/375 hit +67% 12/3, AAPL bear ETF AAPD hit +4% 12/10, SPY Jan15 640 puts @2.35 hit 3.90-4.00 on 12/10, 12/8 redacted Jan15 @2.70 hit 3.25, 12/10 redacted Jan22 @2.31 open.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2131069471519642094",
+   "reply_to_url": "https://x.com/kpak82/status/2129960224492556564"
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/traderstewie/status/2131069615430386000",
+   "tickers": [
+    "S"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Seems like the increasing/escalating activity in Cybersecurity breaches and non-stop cyber attacks across private(businesses) and public(government) entities is becoming the #1 issue\n\n$S\n$NTSK\n$NET\n$PANW\n$CRWD\n$SAIL\n$OKTA \n$RBRK\n$FTNT",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131069615430386000",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/traderstewie/status/2131069615430386000",
+   "tickers": [
+    "NTSK"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Seems like the increasing/escalating activity in Cybersecurity breaches and non-stop cyber attacks across private(businesses) and public(government) entities is becoming the #1 issue\n\n$S\n$NTSK\n$NET\n$PANW\n$CRWD\n$SAIL\n$OKTA \n$RBRK\n$FTNT",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131069615430386000",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/traderstewie/status/2131069615430386000",
+   "tickers": [
+    "NET"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Seems like the increasing/escalating activity in Cybersecurity breaches and non-stop cyber attacks across private(businesses) and public(government) entities is becoming the #1 issue\n\n$S\n$NTSK\n$NET\n$PANW\n$CRWD\n$SAIL\n$OKTA \n$RBRK\n$FTNT",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131069615430386000",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/traderstewie/status/2131069615430386000",
+   "tickers": [
+    "PANW"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Seems like the increasing/escalating activity in Cybersecurity breaches and non-stop cyber attacks across private(businesses) and public(government) entities is becoming the #1 issue\n\n$S\n$NTSK\n$NET\n$PANW\n$CRWD\n$SAIL\n$OKTA \n$RBRK\n$FTNT",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131069615430386000",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/traderstewie/status/2131069615430386000",
+   "tickers": [
+    "CRWD"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Seems like the increasing/escalating activity in Cybersecurity breaches and non-stop cyber attacks across private(businesses) and public(government) entities is becoming the #1 issue\n\n$S\n$NTSK\n$NET\n$PANW\n$CRWD\n$SAIL\n$OKTA \n$RBRK\n$FTNT",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131069615430386000",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/traderstewie/status/2131069615430386000",
+   "tickers": [
+    "SAIL"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Seems like the increasing/escalating activity in Cybersecurity breaches and non-stop cyber attacks across private(businesses) and public(government) entities is becoming the #1 issue\n\n$S\n$NTSK\n$NET\n$PANW\n$CRWD\n$SAIL\n$OKTA \n$RBRK\n$FTNT",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131069615430386000",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/traderstewie/status/2131069615430386000",
+   "tickers": [
+    "OKTA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Seems like the increasing/escalating activity in Cybersecurity breaches and non-stop cyber attacks across private(businesses) and public(government) entities is becoming the #1 issue\n\n$S\n$NTSK\n$NET\n$PANW\n$CRWD\n$SAIL\n$OKTA \n$RBRK\n$FTNT",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131069615430386000",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/traderstewie/status/2131069615430386000",
+   "tickers": [
+    "RBRK"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Seems like the increasing/escalating activity in Cybersecurity breaches and non-stop cyber attacks across private(businesses) and public(government) entities is becoming the #1 issue\n\n$S\n$NTSK\n$NET\n$PANW\n$CRWD\n$SAIL\n$OKTA \n$RBRK\n$FTNT",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131069615430386000",
+   "reply_to_url": null
+  },
+  {
+   "handle": "traderstewie",
+   "posted_at_ct": "2026-12-10 10:52",
+   "url": "https://x.com/traderstewie/status/2131069615430386000",
+   "tickers": [
+    "FTNT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Seems like the increasing/escalating activity in Cybersecurity breaches and non-stop cyber attacks across private(businesses) and public(government) entities is becoming the #1 issue\n\n$S\n$NTSK\n$NET\n$PANW\n$CRWD\n$SAIL\n$OKTA \n$RBRK\n$FTNT",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131069615430386000",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 10:53",
+   "url": "https://x.com/kpak82/status/2131069914215526550",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "exit",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPY puts = winner.\n$AAPL in profit, comfortable ride (raise stops).\n2 fresh positions. \nThe ones in blue, I am holding with no exits posted yet.\n\"Hit\"  means it went into some profit. Covering my butt in case some wise-ass comes back to say \"non of your trades ever gave me a chance\".",
+   "chart_notes": "Screenshot of kpak82's alert spreadsheet (alert date / exit) listing option trades since 9/14; blue rows are recent: AAPL bear call spread Jan15 365/375 hit +67% 12/3, AAPL bear ETF AAPD hit +4% 12/10, SPY Jan15 640 puts @2.35 hit 3.90-4.00 on 12/10, 12/8 redacted Jan15 @2.70 hit 3.25, 12/10 redacted Jan22 @2.31 open.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2131069914215526550",
+   "reply_to_url": "https://x.com/kpak82/status/2129960224492556564"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 10:53",
+   "url": "https://x.com/kpak82/status/2131069914215526550",
+   "tickers": [
+    "AAPL"
+   ],
+   "direction": "stop_moved",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPY puts = winner.\n$AAPL in profit, comfortable ride (raise stops).\n2 fresh positions. \nThe ones in blue, I am holding with no exits posted yet.\n\"Hit\"  means it went into some profit. Covering my butt in case some wise-ass comes back to say \"non of your trades ever gave me a chance\".",
+   "chart_notes": "Screenshot of kpak82's alert spreadsheet (alert date / exit) listing option trades since 9/14; blue rows are recent: AAPL bear call spread Jan15 365/375 hit +67% 12/3, AAPL bear ETF AAPD hit +4% 12/10, SPY Jan15 640 puts @2.35 hit 3.90-4.00 on 12/10, 12/8 redacted Jan15 @2.70 hit 3.25, 12/10 redacted Jan22 @2.31 open.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2131069914215526550",
+   "reply_to_url": "https://x.com/kpak82/status/2129960224492556564"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 10:55",
+   "url": "https://x.com/3PeaksTrading/status/2131070268860969290",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Hacker headline comes out right as London market closing to flush out into 7104 low print thus far.. hmmm\n\nScalpers market no doubt but TICK now jumping to highs +800",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131070268860969290",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 10:56",
+   "url": "https://x.com/3PeaksTrading/status/2131070623359320150",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@SJD10304 wow @grok is this true? Amazing to consider",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131070623359320150",
+   "reply_to_url": "https://x.com/SJD10304/status/2131065582158307391"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 10:57",
+   "url": "https://x.com/3PeaksTrading/status/2131070799272665302",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "watch",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$MU is still green on the day lolz",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131070799272665302",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 10:59",
+   "url": "https://x.com/3PeaksTrading/status/2131071291604271172",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Pretty wild to note the S&P 500 has not had a 4 month losing streak since 2011. Need December to close above 7340 to be green https://t.co/fZIGNGOtxs",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131071291604271172",
+   "reply_to_url": "https://x.com/grok/status/2131070779647201580"
+  }
+ ]
+}
