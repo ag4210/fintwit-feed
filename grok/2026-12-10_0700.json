@@ -1,0 +1,26 @@
+{
+ "scan_time_ct": "2026-12-10 07:00",
+ "window_start_ct": "2026-12-10 06:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-10 06:57",
+   "url": "https://x.com/JC_ParetsX/status/2131010362782974052",
+   "tickers": [
+    "BTC"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "Good chart showing this baby correction, compared to other deeper drawdowns Bitcoin has seen in the past https://t.co/ibaVTIOcuI",
+   "chart_notes": "Ritholtz Wealth Management log-scale chart 'Bitcoin's Past Bear Markets Fell 77% to 84%' (daily closes to Dec 7): orange peak markers at $1,137 (2013), $19,042 (2017), $67,734 (2021) and $125,261 (2025); blue trough markers at $183 (-84%), $3,157 (-83%) and $15,632 (-77%); the latest point is $47,263, labeled '~62% so far' below the $125,261 peak. No trade levels drawn.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131010362782974052",
+   "reply_to_url": null
+  }
+ ]
+}
