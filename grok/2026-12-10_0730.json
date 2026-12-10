@@ -1,0 +1,24 @@
+{
+ "scan_time_ct": "2026-12-10 07:30",
+ "window_start_ct": "2026-12-10 07:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-10 07:28",
+   "url": "https://x.com/SunriseTrader/status/2131018167334166859",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "Hello stock fans CPI report on deck",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131018167334166859",
+   "reply_to_url": null
+  }
+ ]
+}
