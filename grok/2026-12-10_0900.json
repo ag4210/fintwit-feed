@@ -1,0 +1,554 @@
+{
+ "scan_time_ct": "2026-12-10 09:00",
+ "window_start_ct": "2026-12-10 08:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-10 08:32",
+   "url": "https://x.com/OptionsHawk/status/2131034365862011014",
+   "tickers": [
+    "U"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$U $RBLX $NET $ANT $SPOT been super impressive rel. strength growth names",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131034365862011014",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-10 08:32",
+   "url": "https://x.com/OptionsHawk/status/2131034365862011014",
+   "tickers": [
+    "RBLX"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$U $RBLX $NET $ANT $SPOT been super impressive rel. strength growth names",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131034365862011014",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-10 08:32",
+   "url": "https://x.com/OptionsHawk/status/2131034365862011014",
+   "tickers": [
+    "NET"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$U $RBLX $NET $ANT $SPOT been super impressive rel. strength growth names",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131034365862011014",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-10 08:32",
+   "url": "https://x.com/OptionsHawk/status/2131034365862011014",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$U $RBLX $NET $ANT $SPOT been super impressive rel. strength growth names",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131034365862011014",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-10 08:32",
+   "url": "https://x.com/OptionsHawk/status/2131034365862011014",
+   "tickers": [
+    "SPOT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$U $RBLX $NET $ANT $SPOT been super impressive rel. strength growth names",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131034365862011014",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:32",
+   "url": "https://x.com/3PeaksTrading/status/2131034372317028695",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$QQQ already back over 650... the thin liquidity in this market is pretty amazing\n\n$MU green and above 750 now also is good to see for Semi's",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131034372317028695",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:32",
+   "url": "https://x.com/3PeaksTrading/status/2131034372317028695",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$QQQ already back over 650... the thin liquidity in this market is pretty amazing\n\n$MU green and above 750 now also is good to see for Semi's",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131034372317028695",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:33",
+   "url": "https://x.com/3PeaksTrading/status/2131034610930962751",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "and just like that SPX already back over 7230 nearly flat on the day. \n\nThis is the recipe for wild moves both directions and watching this gamma map and dealer flows into next week will be fun",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131034610930962751",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2131030268488368496"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:34",
+   "url": "https://x.com/3PeaksTrading/status/2131034934219583977",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$SPCX above 140 acting well after held green yesterday\n\nSpaceX says the are standing down from today's Falcon 9 launch due to a vessel in the keep out zone. Now targeting tomorrow, Friday December 11 for Falcon 9 to launch NROL-53 to orbit",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131034934219583977",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-10 08:36",
+   "url": "https://x.com/OptionsHawk/status/2131035399443374381",
+   "tickers": [
+    "PLTR"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$PLTR multi-week high, another impressive one https://t.co/tJmZ9JfdQi",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131035399443374381",
+   "reply_to_url": "https://x.com/OptionsHawk/status/2131034365862011014"
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-10 08:38",
+   "url": "https://x.com/JC_ParetsX/status/2131035792386752959",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "How do you have a bear market without the prices of stocks falling?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131035792386752959",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:40",
+   "url": "https://x.com/3PeaksTrading/status/2131036331514179863",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Oh look SPX 7250 retesting lol hell of a rip off the premarket lows but negative gamma fuel in charge\n\nWould be impressive to close above this big level and now charge towards 7325 which shows as next key gamma node above",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131036331514179863",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:41",
+   "url": "https://x.com/3PeaksTrading/status/2131036599194640532",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "VIX futures collapsing as I was thinking is likely post CPI.. now sub 20\n\nThe only surprise was the silly selloff in SPY premarket...now green",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131036599194640532",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:41",
+   "url": "https://x.com/3PeaksTrading/status/2131036599194640532",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "VIX futures collapsing as I was thinking is likely post CPI.. now sub 20\n\nThe only surprise was the silly selloff in SPY premarket...now green",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131036599194640532",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 08:41",
+   "url": "https://x.com/kpak82/status/2131036691439952266",
+   "tickers": [
+    "ES_F"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$ES_F 4H plunge protection team. Wicked the candle back into chop range. https://t.co/qP2JDxaPmH",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131036691439952266",
+   "reply_to_url": "https://x.com/kpak82/status/2131024130430689459"
+  },
+  {
+   "handle": "JasonP138",
+   "posted_at_ct": "2026-12-10 08:42",
+   "url": "https://x.com/JasonP138/status/2131036888270360763",
+   "tickers": [
+    "INDA"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "$INDA: Still holding up well. https://t.co/OA5KOVcP6r",
+   "chart_notes": "TrendSpider weekly line chart (log scale) of INDA, last price 52.63. A red horizontal resistance band is drawn between 50.49 and 51.32 on the right side; after a sharp drop in early 2026 and months of chop below it, the latest weekly line has pushed up through the band and is holding above it at 52.63.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131036888270360763",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-10 08:42",
+   "url": "https://x.com/JC_ParetsX/status/2131036913393951185",
+   "tickers": [
+    "META"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "anyone betting this consolidation resolves higher, in the direction of the underlying trend? https://t.co/t04fY3QgCw",
+   "chart_notes": "Optuma weekly candlestick chart of Meta Platforms ($META), log scale. A large pink shaded rectangle highlights a multi-year sideways consolidation from about late 2024 through 2026 on the right side of the chart, sitting near the top of the long uptrend that began from the 2022 lows. No price levels are labeled on the box.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131036913393951185",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-10 08:43",
+   "url": "https://x.com/JC_ParetsX/status/2131036965961175207",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@wmaxwellfryer @MarioOttai549 what is an ai trade?",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131036965961175207",
+   "reply_to_url": "https://x.com/wmaxwellfryer/status/2131036478461391353"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:43",
+   "url": "https://x.com/3PeaksTrading/status/2131037130424201424",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "$AVGO really flying after that open.. now into the upper implied move level of 340...",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131037130424201424",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-10 08:45",
+   "url": "https://x.com/OptionsHawk/status/2131037648357900504",
+   "tickers": [
+    "SNOW"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SNOW working out of inverse H&S pattern, a pattern seen across a ton of names in tech right now",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131037648357900504",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 08:49",
+   "url": "https://x.com/kpak82/status/2131038581292683764",
+   "tickers": [
+    "ES_F"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$ES_F 4H 11 minutes until cand close.\nIt'll be interesting to see if it holds below the channel. https://t.co/FutgFZhLLt",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131038581292683764",
+   "reply_to_url": "https://x.com/kpak82/status/2131036691439952266"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:50",
+   "url": "https://x.com/3PeaksTrading/status/2131038744300130481",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Would be surprised if SPX gets past this 7250 just that easily but a nice opening range move there to exit some winning spreads at least. \n\nSome weak breadth so far is the issue with this move being mostly Tech driven. Need more sectors to join in for an extended move towards 7300",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131038744300130481",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 08:50",
+   "url": "https://x.com/kpak82/status/2131038803196567666",
+   "tickers": [
+    "ES_F"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$ES_F 4H 11 minutes until candle close.\nIt'll be interesting to see if it holds below the channel. https://t.co/FutgFZhLLt",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131038803196567666",
+   "reply_to_url": "https://x.com/kpak82/status/2131036691439952266"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:52",
+   "url": "https://x.com/3PeaksTrading/status/2131039455687606551",
+   "tickers": [
+    "AVGO"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Those $AVGO big call buyers sitting pretty now.. and also 2000 Feb $280 in the money calls bought last Friday was a nice signal https://t.co/7y3W1tWk3T",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131039455687606551",
+   "reply_to_url": "https://x.com/3PeaksTrading/status/2128955681214697723"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 08:53",
+   "url": "https://x.com/kpak82/status/2131039669723005115",
+   "tickers": [
+    "IWM"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Interesting to note, both $IWM and $DJI below 2 week box/chop range.\nIf it holds current price into close, that would be a bearish turn.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131039669723005115",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 08:53",
+   "url": "https://x.com/kpak82/status/2131039669723005115",
+   "tickers": [
+    "DJI"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Interesting to note, both $IWM and $DJI below 2 week box/chop range.\nIf it holds current price into close, that would be a bearish turn.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131039669723005115",
+   "reply_to_url": null
+  },
+  {
+   "handle": "OptionsHawk",
+   "posted_at_ct": "2026-12-10 08:54",
+   "url": "https://x.com/OptionsHawk/status/2131039757505630395",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "position",
+   "text": "Anthropic (ANT) 10,000 Dec. 2027 $155 short calls open 23.61, likely a holder willing to be called away",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131039757505630395",
+   "reply_to_url": null
+  },
+  {
+   "handle": "ohiain",
+   "posted_at_ct": "2026-12-10 08:54",
+   "url": "https://x.com/ohiain/status/2131039874295709852",
+   "tickers": [
+    "ANET"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$ANET now pushing into the $200 psych pivot & working incredibly well.\n\nI walked you through the setup step by step yesterday. The accumulation, undercuts/reclaims, supply absorption, and tightening price action off the right side. What more do you need?\n\nKeep it stupid simple + train your eyes to recognize these characteristics through repetition. You'd be surprised how often the same patterns present themselves.\n\nAnyone make some $$ off this idea?!",
+   "chart_notes": "TradingView 65-minute candlestick chart of Arista Networks (ANET), header O 193.50 H 201.10 L 192.59 C 200.86 (+5.86, +3.01%). Price has rallied off a higher low in late November / early December and the latest candles are pushing up at the right edge. A pink shaded supply zone spans the top of the chart (around the 210-215 area). A red/pink moving-average line runs through price and turns up on the right; a green rising line (anchored VWAP, per the on-chart note) rises from the late-November low toward price. A horizontal line marks the prior swing-low support around the 158 area. A small label '32.38%' sits near an earlier swing high. Text box on the right: 'Quick hand setup off the 65min EMA + rising high AVWAP reclaims.' Right-side price tags read 195.83 (green), 192.27 (red) and 188.88 (black).",
+   "is_update_to_earlier_call": true,
+   "post_id": "2131039874295709852",
+   "reply_to_url": "https://x.com/ohiain/status/2130700776280576073"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 08:56",
+   "url": "https://x.com/3PeaksTrading/status/2131040265624522765",
+   "tickers": [
+    "SPCX"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPCX hot early move and opening sellers of 4500 Dec 23th $145 ITM puts at $8.55 for $4M\n\nPretty confident player",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131040265624522765",
+   "reply_to_url": null
+  }
+ ]
+}
