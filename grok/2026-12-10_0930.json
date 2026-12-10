@@ -1,0 +1,478 @@
+{
+ "scan_time_ct": "2026-12-10 09:30",
+ "window_start_ct": "2026-12-10 09:00",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:01",
+   "url": "https://x.com/3PeaksTrading/status/2131041720431415669",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "7260 gamma built in on that rally so likely a tough spot to blow through with this breadth starting off weaker. \n\nSPX fading from there thus far as a nice clue to trim some gainers.. \n\nWe just closed out another SPX credit spread winner for over 60% profit https://t.co/e4mzubSvUN",
+   "chart_notes": "SpotGamma 0DTE SPX strike chart. Intraday candles dropped toward about 7180, rallied into the lines just above 7250, and pulled back; the current-price tag on the strike axis is 7228. Three horizontal lines just above 7250 are labeled Last Closing (top), Put Wall, and SG Implied 1d Move High. A lower horizontal line near 7130 is labeled SG Implied 1d Move Low. The left strike-plot shows gamma bars by strike.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131041720431415669",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:05",
+   "url": "https://x.com/3PeaksTrading/status/2131042687008878917",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "Rotating back down to lows would be less ideal but breadth is the problem here today and if lose 7190 first leve here there is not much gamma support til 7140 level pointed out earlier..\n\nNegative gamma volatility is exhausting for sure",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131042687008878917",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 09:07",
+   "url": "https://x.com/kpak82/status/2131043128366784830",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "This market is no joke. It's really hard to make money even when you guess right.\nI know b/c I can put myself in the daytrader and swing trader's mindset (I started as a daytrader) and without patience and wide/no stop, you get shaken out. If you play short term options, almost impossible.\nThere's always extra chop/stop hunts.\nMuch more difficult than 8-10yrs ago.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131043128366784830",
+   "reply_to_url": null
+  },
+  {
+   "handle": "gvstrader",
+   "posted_at_ct": "2026-12-10 09:08",
+   "url": "https://x.com/gvstrader/status/2131043386664894917",
+   "tickers": [
+    "MU"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@AOTtrades I have my eyes on this one, look at the stiff resistance here... https://t.co/Ii7yEgcHNO",
+   "chart_notes": "StockCharts 60-minute candlestick chart of Micron Technology (MU), last price 758.32 (+2.60%). Price declined from September highs around 1100 to a late-November low labeled 546.33, then recovered. A blue horizontal resistance line sits at 758.32, and the latest candles are testing it from below. Blue curved lines are drawn under two rounded bases, one in early November near 650 and one in December near 653. Labeled swing highs above the resistance line include 774.81, 775.73 and 776.73.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131043386664894917",
+   "reply_to_url": "https://x.com/AOTtrades/status/2131042420964131045"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:08",
+   "url": "https://x.com/3PeaksTrading/status/2131043485117784526",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@ThompChester valuation means nothing in times like this lol",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131043485117784526",
+   "reply_to_url": "https://x.com/ThompChester/status/2131043020736970932"
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 09:10",
+   "url": "https://x.com/kpak82/status/2131044003676066009",
+   "tickers": [
+    "ES_F"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$ES_F LOL they held it below the channel. And current 4H candle that just started moving below the box. https://t.co/W5XgCGaXZD",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131044003676066009",
+   "reply_to_url": "https://x.com/kpak82/status/2131038803196567666"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:11",
+   "url": "https://x.com/3PeaksTrading/status/2131044233310339142",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "SPX options today pricing in just under 60 points of movement the rest of day.. seems light based on first hour gyrations lol",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131044233310339142",
+   "reply_to_url": null
+  },
+  {
+   "handle": "SunriseTrader",
+   "posted_at_ct": "2026-12-10 09:18",
+   "url": "https://x.com/SunriseTrader/status/2131045822590853300",
+   "tickers": [
+    "NOW"
+   ],
+   "direction": "exit",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$NOW took a loss stop hit all out.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131045822590853300",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 09:18",
+   "url": "https://x.com/kpak82/status/2131045966480339395",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY $QQQ $IWM $DJI \nJust be aware, this dip today (if it holds) makes things a lot worse/bearish for the next few days.\nDont listen to the people telling you \"I've been waiting for this level to buy\"\nLook at the chart. Where has price been defended/contained by the bulls and where are we today.\nGoing lower does not mean you click buy and keep averaging down.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131045966480339395",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 09:18",
+   "url": "https://x.com/kpak82/status/2131045966480339395",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY $QQQ $IWM $DJI \nJust be aware, this dip today (if it holds) makes things a lot worse/bearish for the next few days.\nDont listen to the people telling you \"I've been waiting for this level to buy\"\nLook at the chart. Where has price been defended/contained by the bulls and where are we today.\nGoing lower does not mean you click buy and keep averaging down.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131045966480339395",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 09:18",
+   "url": "https://x.com/kpak82/status/2131045966480339395",
+   "tickers": [
+    "IWM"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY $QQQ $IWM $DJI \nJust be aware, this dip today (if it holds) makes things a lot worse/bearish for the next few days.\nDont listen to the people telling you \"I've been waiting for this level to buy\"\nLook at the chart. Where has price been defended/contained by the bulls and where are we today.\nGoing lower does not mean you click buy and keep averaging down.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131045966480339395",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 09:18",
+   "url": "https://x.com/kpak82/status/2131045966480339395",
+   "tickers": [
+    "DJI"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "$SPY $QQQ $IWM $DJI \nJust be aware, this dip today (if it holds) makes things a lot worse/bearish for the next few days.\nDont listen to the people telling you \"I've been waiting for this level to buy\"\nLook at the chart. Where has price been defended/contained by the bulls and where are we today.\nGoing lower does not mean you click buy and keep averaging down.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131045966480339395",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:19",
+   "url": "https://x.com/3PeaksTrading/status/2131046175201742859",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": 7140,
+   "timeframe": "day",
+   "text": "7140 gamma growing to $1b billion exposure past 15 minutes.. nice target https://t.co/Nl2mkVkgrg",
+   "chart_notes": "SpotGamma 0DTE SPX strike chart. Candles rallied toward the horizontal lines just above 7250 and then sold off; the current-price tag on the strike axis is 7171. Those upper lines are labeled Last Closing, Put Wall and SG Implied 1d Move High. A lower horizontal line around 7130 is labeled SG Implied 1d Move Low. The left strike-plot shows gamma bars by strike, including a large bar lower on the axis.",
+   "is_update_to_earlier_call": true,
+   "post_id": "2131046175201742859",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:22",
+   "url": "https://x.com/3PeaksTrading/status/2131046804217340072",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Its pretty telling VIX cant get much above low 20's this week.. thats a clue for expiration next week imo https://t.co/3wwVRF73yU",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131046804217340072",
+   "reply_to_url": "https://x.com/VolSignals/status/2131036392868442568"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:26",
+   "url": "https://x.com/3PeaksTrading/status/2131047958317805844",
+   "tickers": [
+    "GLD"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "@LCBInvestor you seem pretty convinced lol",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131047958317805844",
+   "reply_to_url": "https://x.com/LCBInvestor/status/2131047482847375840"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:26",
+   "url": "https://x.com/3PeaksTrading/status/2131048038475124882",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "@alihobbalah yea so short term support in theory",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131048038475124882",
+   "reply_to_url": "https://x.com/alihobbalah/status/2131047477801586897"
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 09:28",
+   "url": "https://x.com/3PeaksTrading/status/2131048346383274417",
+   "tickers": [
+    "SPX"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": 7140,
+   "timeframe": "day",
+   "text": "Nice play into 7140s target if saw that weak breadth as red flag as I shared... still crazy to trade this action for most people lol https://t.co/5zVOld2TqG",
+   "chart_notes": null,
+   "is_update_to_earlier_call": true,
+   "post_id": "2131048346383274417",
+   "reply_to_url": "https://x.com/Couzin_Vinny/status/2131047361971384741"
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 09:30",
+   "url": "https://x.com/alphatrends/status/2131049026665787556",
+   "tickers": [
+    "AFRM"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "These are all the https://t.co/a69TOxEoFG trade ideas discussed with subscribers last night, red = short candidate\n\n$AFRM $AMT $AVT $JEF $NEXA $TRMB $VOYG $WIX https://t.co/rbSzAzCLlu",
+   "chart_notes": "Attached image is a watchlist table plus daily candlestick charts. The post says red = short candidate. In the table, AFRM, AVT, JEF, NEXA, TRMB, VOYG and WIX are shaded red with red down-arrows; AMT is shaded green with a green up-arrow. The daily charts show most of these names sliding or sitting under their moving averages; VOYG is up on the day but still in the lower part of its range. Yellow boxes on the charts are last prices, not stated entry, stop or target levels.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131049026665787556",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 09:30",
+   "url": "https://x.com/alphatrends/status/2131049026665787556",
+   "tickers": [
+    "AMT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "These are all the https://t.co/a69TOxEoFG trade ideas discussed with subscribers last night, red = short candidate\n\n$AFRM $AMT $AVT $JEF $NEXA $TRMB $VOYG $WIX https://t.co/rbSzAzCLlu",
+   "chart_notes": "Attached image is a watchlist table plus daily candlestick charts. The post says red = short candidate. In the table, AFRM, AVT, JEF, NEXA, TRMB, VOYG and WIX are shaded red with red down-arrows; AMT is shaded green with a green up-arrow. The daily charts show most of these names sliding or sitting under their moving averages; VOYG is up on the day but still in the lower part of its range. Yellow boxes on the charts are last prices, not stated entry, stop or target levels.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131049026665787556",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 09:30",
+   "url": "https://x.com/alphatrends/status/2131049026665787556",
+   "tickers": [
+    "AVT"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "These are all the https://t.co/a69TOxEoFG trade ideas discussed with subscribers last night, red = short candidate\n\n$AFRM $AMT $AVT $JEF $NEXA $TRMB $VOYG $WIX https://t.co/rbSzAzCLlu",
+   "chart_notes": "Attached image is a watchlist table plus daily candlestick charts. The post says red = short candidate. In the table, AFRM, AVT, JEF, NEXA, TRMB, VOYG and WIX are shaded red with red down-arrows; AMT is shaded green with a green up-arrow. The daily charts show most of these names sliding or sitting under their moving averages; VOYG is up on the day but still in the lower part of its range. Yellow boxes on the charts are last prices, not stated entry, stop or target levels.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131049026665787556",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 09:30",
+   "url": "https://x.com/alphatrends/status/2131049026665787556",
+   "tickers": [
+    "JEF"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "These are all the https://t.co/a69TOxEoFG trade ideas discussed with subscribers last night, red = short candidate\n\n$AFRM $AMT $AVT $JEF $NEXA $TRMB $VOYG $WIX https://t.co/rbSzAzCLlu",
+   "chart_notes": "Attached image is a watchlist table plus daily candlestick charts. The post says red = short candidate. In the table, AFRM, AVT, JEF, NEXA, TRMB, VOYG and WIX are shaded red with red down-arrows; AMT is shaded green with a green up-arrow. The daily charts show most of these names sliding or sitting under their moving averages; VOYG is up on the day but still in the lower part of its range. Yellow boxes on the charts are last prices, not stated entry, stop or target levels.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131049026665787556",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 09:30",
+   "url": "https://x.com/alphatrends/status/2131049026665787556",
+   "tickers": [
+    "NEXA"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "These are all the https://t.co/a69TOxEoFG trade ideas discussed with subscribers last night, red = short candidate\n\n$AFRM $AMT $AVT $JEF $NEXA $TRMB $VOYG $WIX https://t.co/rbSzAzCLlu",
+   "chart_notes": "Attached image is a watchlist table plus daily candlestick charts. The post says red = short candidate. In the table, AFRM, AVT, JEF, NEXA, TRMB, VOYG and WIX are shaded red with red down-arrows; AMT is shaded green with a green up-arrow. The daily charts show most of these names sliding or sitting under their moving averages; VOYG is up on the day but still in the lower part of its range. Yellow boxes on the charts are last prices, not stated entry, stop or target levels.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131049026665787556",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 09:30",
+   "url": "https://x.com/alphatrends/status/2131049026665787556",
+   "tickers": [
+    "TRMB"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "These are all the https://t.co/a69TOxEoFG trade ideas discussed with subscribers last night, red = short candidate\n\n$AFRM $AMT $AVT $JEF $NEXA $TRMB $VOYG $WIX https://t.co/rbSzAzCLlu",
+   "chart_notes": "Attached image is a watchlist table plus daily candlestick charts. The post says red = short candidate. In the table, AFRM, AVT, JEF, NEXA, TRMB, VOYG and WIX are shaded red with red down-arrows; AMT is shaded green with a green up-arrow. The daily charts show most of these names sliding or sitting under their moving averages; VOYG is up on the day but still in the lower part of its range. Yellow boxes on the charts are last prices, not stated entry, stop or target levels.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131049026665787556",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 09:30",
+   "url": "https://x.com/alphatrends/status/2131049026665787556",
+   "tickers": [
+    "VOYG"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "These are all the https://t.co/a69TOxEoFG trade ideas discussed with subscribers last night, red = short candidate\n\n$AFRM $AMT $AVT $JEF $NEXA $TRMB $VOYG $WIX https://t.co/rbSzAzCLlu",
+   "chart_notes": "Attached image is a watchlist table plus daily candlestick charts. The post says red = short candidate. In the table, AFRM, AVT, JEF, NEXA, TRMB, VOYG and WIX are shaded red with red down-arrows; AMT is shaded green with a green up-arrow. The daily charts show most of these names sliding or sitting under their moving averages; VOYG is up on the day but still in the lower part of its range. Yellow boxes on the charts are last prices, not stated entry, stop or target levels.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131049026665787556",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 09:30",
+   "url": "https://x.com/alphatrends/status/2131049026665787556",
+   "tickers": [
+    "WIX"
+   ],
+   "direction": "watch",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "These are all the https://t.co/a69TOxEoFG trade ideas discussed with subscribers last night, red = short candidate\n\n$AFRM $AMT $AVT $JEF $NEXA $TRMB $VOYG $WIX https://t.co/rbSzAzCLlu",
+   "chart_notes": "Attached image is a watchlist table plus daily candlestick charts. The post says red = short candidate. In the table, AFRM, AVT, JEF, NEXA, TRMB, VOYG and WIX are shaded red with red down-arrows; AMT is shaded green with a green up-arrow. The daily charts show most of these names sliding or sitting under their moving averages; VOYG is up on the day but still in the lower part of its range. Yellow boxes on the charts are last prices, not stated entry, stop or target levels.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131049026665787556",
+   "reply_to_url": null
+  }
+ ]
+}
