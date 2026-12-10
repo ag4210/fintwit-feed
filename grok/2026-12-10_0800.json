@@ -1,0 +1,157 @@
+{
+ "scan_time_ct": "2026-12-10 08:00",
+ "window_start_ct": "2026-12-10 07:30",
+ "accounts_checked": 21,
+ "posts": [
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-10 07:33",
+   "url": "https://x.com/JC_ParetsX/status/2131019460278423785",
+   "tickers": [],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "The Morning Show https://t.co/Xml3kJVVsr",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131019460278423785",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 07:36",
+   "url": "https://x.com/alphatrends/status/2131020143220433068",
+   "tickers": [
+    "SPY"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Good morning. Yesterday saw some large volatility after the Fed announcement and then after news from $NVDA. \n\nAs noted, it often takes a couple of days for the market to figure out what it wants to do after a Fed decision. \n\nWe can hold on to a shred of hope that a near term low has been formed only because the market has not gone lower from Monday’s low, at least not yet. \n\nThe headwinds continue to be strong with the declining 5, 20, and 50 day SMAs, and that keeps the risks high.\n\nLow risk, high probability swing trade setups remain elusive, and those that do present themselves should still be traded with smaller share size due to overall market risks. \n\nIt is frustrating to have fewer opportunities, but as the saying goes, “It’s better to be on the sidelines in cash wishing you were in the market than it is to be in the market wishing you were in cash.”\n\n$SPY $QQQ $SMH\n\nDaily on top \n🔵20 sma\n⚫️50sma\n🔴Oct hi VWAP\n30 min below\n🟠5sma\n🔵WTD VWAP\n⚫️VWAP 11/25 low\n🟢VWAP 11/20 low\n◻️box = price data averaged out of 5sma today",
+   "chart_notes": "Six-panel grid. Top row daily SPY, QQQ, SMH (Jul-Dec): each peaked in October and sold off; price is below the declining blue 20 SMA, black/grey 50 SMA and red Oct-high VWAP, and the grey horizontal former-support boxes from the Aug-Nov range are broken. Last printed: SPY 718.90, QQQ 646.70, SMH 428.08. Bottom row 30-minute SPY, QQQ, SMH (late Nov-Dec) with orange 5 SMA, blue WTD VWAP, black VWAP from the 11/25 low and green VWAP from the 11/20 low; a small outlined box on the right of the SPY and QQQ panels marks price averaged out of the 5 SMA today. On the 30-minute panels price is chopping around that cluster of lines (SPY last 718.90, QQQ last 646.70); SMH 30-minute last 428.08 is under the orange 5 SMA and just above a blue horizontal WTD VWAP. Watermark ALPHATRENDS.NET.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131020143220433068",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 07:36",
+   "url": "https://x.com/alphatrends/status/2131020143220433068",
+   "tickers": [
+    "QQQ"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Good morning. Yesterday saw some large volatility after the Fed announcement and then after news from $NVDA. \n\nAs noted, it often takes a couple of days for the market to figure out what it wants to do after a Fed decision. \n\nWe can hold on to a shred of hope that a near term low has been formed only because the market has not gone lower from Monday’s low, at least not yet. \n\nThe headwinds continue to be strong with the declining 5, 20, and 50 day SMAs, and that keeps the risks high.\n\nLow risk, high probability swing trade setups remain elusive, and those that do present themselves should still be traded with smaller share size due to overall market risks. \n\nIt is frustrating to have fewer opportunities, but as the saying goes, “It’s better to be on the sidelines in cash wishing you were in the market than it is to be in the market wishing you were in cash.”\n\n$SPY $QQQ $SMH\n\nDaily on top \n🔵20 sma\n⚫️50sma\n🔴Oct hi VWAP\n30 min below\n🟠5sma\n🔵WTD VWAP\n⚫️VWAP 11/25 low\n🟢VWAP 11/20 low\n◻️box = price data averaged out of 5sma today",
+   "chart_notes": "Six-panel grid. Top row daily SPY, QQQ, SMH (Jul-Dec): each peaked in October and sold off; price is below the declining blue 20 SMA, black/grey 50 SMA and red Oct-high VWAP, and the grey horizontal former-support boxes from the Aug-Nov range are broken. Last printed: SPY 718.90, QQQ 646.70, SMH 428.08. Bottom row 30-minute SPY, QQQ, SMH (late Nov-Dec) with orange 5 SMA, blue WTD VWAP, black VWAP from the 11/25 low and green VWAP from the 11/20 low; a small outlined box on the right of the SPY and QQQ panels marks price averaged out of the 5 SMA today. On the 30-minute panels price is chopping around that cluster of lines (SPY last 718.90, QQQ last 646.70); SMH 30-minute last 428.08 is under the orange 5 SMA and just above a blue horizontal WTD VWAP. Watermark ALPHATRENDS.NET.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131020143220433068",
+   "reply_to_url": null
+  },
+  {
+   "handle": "alphatrends",
+   "posted_at_ct": "2026-12-10 07:36",
+   "url": "https://x.com/alphatrends/status/2131020143220433068",
+   "tickers": [
+    "SMH"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "swing",
+   "text": "Good morning. Yesterday saw some large volatility after the Fed announcement and then after news from $NVDA. \n\nAs noted, it often takes a couple of days for the market to figure out what it wants to do after a Fed decision. \n\nWe can hold on to a shred of hope that a near term low has been formed only because the market has not gone lower from Monday’s low, at least not yet. \n\nThe headwinds continue to be strong with the declining 5, 20, and 50 day SMAs, and that keeps the risks high.\n\nLow risk, high probability swing trade setups remain elusive, and those that do present themselves should still be traded with smaller share size due to overall market risks. \n\nIt is frustrating to have fewer opportunities, but as the saying goes, “It’s better to be on the sidelines in cash wishing you were in the market than it is to be in the market wishing you were in cash.”\n\n$SPY $QQQ $SMH\n\nDaily on top \n🔵20 sma\n⚫️50sma\n🔴Oct hi VWAP\n30 min below\n🟠5sma\n🔵WTD VWAP\n⚫️VWAP 11/25 low\n🟢VWAP 11/20 low\n◻️box = price data averaged out of 5sma today",
+   "chart_notes": "Six-panel grid. Top row daily SPY, QQQ, SMH (Jul-Dec): each peaked in October and sold off; price is below the declining blue 20 SMA, black/grey 50 SMA and red Oct-high VWAP, and the grey horizontal former-support boxes from the Aug-Nov range are broken. Last printed: SPY 718.90, QQQ 646.70, SMH 428.08. Bottom row 30-minute SPY, QQQ, SMH (late Nov-Dec) with orange 5 SMA, blue WTD VWAP, black VWAP from the 11/25 low and green VWAP from the 11/20 low; a small outlined box on the right of the SPY and QQQ panels marks price averaged out of the 5 SMA today. On the 30-minute panels price is chopping around that cluster of lines (SPY last 718.90, QQQ last 646.70); SMH 30-minute last 428.08 is under the orange 5 SMA and just above a blue horizontal WTD VWAP. Watermark ALPHATRENDS.NET.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131020143220433068",
+   "reply_to_url": null
+  },
+  {
+   "handle": "JC_ParetsX",
+   "posted_at_ct": "2026-12-10 07:38",
+   "url": "https://x.com/JC_ParetsX/status/2131020727998443886",
+   "tickers": [
+    "ANT"
+   ],
+   "direction": "watch",
+   "bias": "bullish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$ANT hitting new all-time highs this morning on news of \"person\" of the year. Are you shorting it up here? https://t.co/Vun0NHH6j9",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131020727998443886",
+   "reply_to_url": null
+  },
+  {
+   "handle": "kpak82",
+   "posted_at_ct": "2026-12-10 07:51",
+   "url": "https://x.com/kpak82/status/2131024130430689459",
+   "tickers": [
+    "ES_F"
+   ],
+   "direction": "market_view",
+   "bias": "bearish",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": null,
+   "text": "$ES_F 4H working on breakdown below 2 week box range and 3 week ascending (bear) channel.",
+   "chart_notes": null,
+   "is_update_to_earlier_call": false,
+   "post_id": "2131024130430689459",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 07:55",
+   "url": "https://x.com/3PeaksTrading/status/2131024968167424128",
+   "tickers": [
+    "ES_F"
+   ],
+   "direction": "market_view",
+   "bias": "mixed",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "CPI cooled 0.1% in November but inline with estimates \n\nES_F quick pop to 7260 and right back down to 7200 with this weak structure on the gamma profile today. Really just a choppy range all week thus far \n\nOdd to see VIX futures only up 2% with this market move though. https://t.co/7nk2N4eXmW",
+   "chart_notes": "Dark ES gamma-profile chart from about Dec 4 through Dec 10. The left side holds the upper range; price then breaks down through descending white dashed channel lines into a lower choppy range on the right (Sun-Thu), with tall wicks. Right-side labels include W VAH 7417.5, ZG, W POC 7367.75, VT, W VAL 7337.5, a cyan level 7318.32, PW 7266.51, and lower labels 7253.92, 7234.39, 7217.06, 7201.48, 7192.25 and 7185.31. The recent candles on the right oscillate in the lower band, consistent with the post's pop to 7260 and fade back to 7200.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131024968167424128",
+   "reply_to_url": null
+  },
+  {
+   "handle": "3PeaksTrading",
+   "posted_at_ct": "2026-12-10 07:55",
+   "url": "https://x.com/3PeaksTrading/status/2131024968167424128",
+   "tickers": [
+    "VIX"
+   ],
+   "direction": "market_view",
+   "bias": "neutral",
+   "entry": null,
+   "stop": null,
+   "target": null,
+   "timeframe": "day",
+   "text": "CPI cooled 0.1% in November but inline with estimates \n\nES_F quick pop to 7260 and right back down to 7200 with this weak structure on the gamma profile today. Really just a choppy range all week thus far \n\nOdd to see VIX futures only up 2% with this market move though. https://t.co/7nk2N4eXmW",
+   "chart_notes": "Dark ES gamma-profile chart from about Dec 4 through Dec 10. The left side holds the upper range; price then breaks down through descending white dashed channel lines into a lower choppy range on the right (Sun-Thu), with tall wicks. Right-side labels include W VAH 7417.5, ZG, W POC 7367.75, VT, W VAL 7337.5, a cyan level 7318.32, PW 7266.51, and lower labels 7253.92, 7234.39, 7217.06, 7201.48, 7192.25 and 7185.31. The recent candles on the right oscillate in the lower band, consistent with the post's pop to 7260 and fade back to 7200.",
+   "is_update_to_earlier_call": false,
+   "post_id": "2131024968167424128",
+   "reply_to_url": null
+  }
+ ]
+}
